@@ -18,6 +18,7 @@ const COUNTRIES = [
   { file: 'be', code: 'BE' },
   { file: 'ca', code: 'CA' },
   { file: 'kr', code: 'KR' },
+  { file: 'ph', code: 'PH' },
 ] as const;
 
 const ROW_COLORS: Record<RowKey, string> = {
@@ -26,9 +27,9 @@ const ROW_COLORS: Record<RowKey, string> = {
 };
 
 const BENEFIT_DEFAULTS: Partial<Record<BenefitType, Record<string, number>>> = {
-  meal: { BE: 176, CA: 0, KR: 200000 },
-  eco: { BE: 21, CA: 0, KR: 0 },
-  commute: { BE: 40, CA: 50, KR: 50000 },
+  meal: { BE: 176, CA: 0, KR: 200000, PH: 2000 },
+  eco: { BE: 21, CA: 0, KR: 0, PH: 0 },
+  commute: { BE: 40, CA: 50, KR: 50000, PH: 1500 },
 };
 
 const BENEFIT_TYPES: BenefitType[] = ['meal', 'eco', 'car', 'phone', 'commute', 'other'];
@@ -210,7 +211,7 @@ export default function App() {
               <span className="lbl">{t.country}</span>
               <select className="in" value={countryFile} onChange={(e) => switchCountry(e.target.value)}>
                 {COUNTRIES.map((c) => (
-                  <option key={c.file} value={c.file}>{cache[c.file]?.name[lang] ?? { BE: lang === 'nl' ? 'België' : 'Belgium', CA: 'Canada', KR: lang === 'nl' ? 'Zuid-Korea' : 'South Korea' }[c.code]}</option>
+                  <option key={c.file} value={c.file}>{cache[c.file]?.name[lang] ?? { BE: lang === 'nl' ? 'België' : 'Belgium', CA: 'Canada', KR: lang === 'nl' ? 'Zuid-Korea' : 'South Korea', PH: lang === 'nl' ? 'Filipijnen' : 'Philippines' }[c.code]}</option>
                 ))}
               </select>
             </label>

@@ -36,6 +36,10 @@ jobs:
         continue-on-error: true
         timeout-minutes: 60
         run: python3 scripts/fetch_kr.py
+      - name: Philippines, rent and living costs
+        continue-on-error: true
+        timeout-minutes: 20
+        run: python3 scripts/fetch_ph.py
       - name: Blend in costs that visitors shared
         continue-on-error: true
         run: python3 scripts/apply_shared.py

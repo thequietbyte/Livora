@@ -172,18 +172,27 @@ def find(values: list[str], texts: list[str], words: list[str]) -> str | None:
     return None
 
 
+def norm(t: str) -> str:
+    return re.sub(r"\s+", " ", t).strip(". ").lower()
+
+
 def fies() -> dict[str, dict[str, float]]:
     """Per region id: yearly spending of a one-person family, and the shares
     of food at home and of transport in all families' spending (2023)."""
     ms, mg = meta(FIES_SIZE), meta(FIES_GROUP)
     geo_s, size, ind = variable(ms, "Region"), variable(ms, "Family Size"), variable(ms, "Indicator")
     geo_g, grp, dec = variable(mg, "Region"), variable(mg, "Expenditure Group"), variable(mg, "Indicator")
-    one = size["values"][size["valueTexts"].index("One person")]
-    avg = next(c for c, t in zip(ind["values"], ind["valueTexts"]) if t.startswith("Average Expenditure"))
-    groups = {k: next(c for c, t in zip(grp["values"], grp["valueTexts"]) if t.strip() == k.strip())
-              for k in (FIES_FOOD, FIES_TRANSPORT)}
-    groups["total"] = next(c for c, t in zip(grp["values"], grp["valueTexts"]) if t.startswith(FIES_TOTAL))
-    allinc = dec["values"][dec["valueTexts"].index("All Income Groups")]
+    def pick(v: dict, start: str) -> str:
+        want = norm(start)
+        for c, t in zip(v["values"], v["valueTexts"]):
+            if norm(t).startswith(want):
+                return c
+        raise KeyError(f"{start!r} not in {v['valueTexts'][:50]}")
+    one = pick(size, "One person")
+    avg = pick(ind, "Average Expenditure")
+    groups = {k: pick(grp, k) for k in (FIES_FOOD, FIES_TRANSPORT)}
+    groups["total"] = pick(grp, FIES_TOTAL)
+    allinc = pick(dec, "All Income")
 
     codes_s, codes_g = {}, {}
     for rid, _, words, _, _ in REGIONS:
@@ -204,8 +213,8 @@ def fies() -> dict[str, dict[str, float]]:
         spend = next((v for k, v in a.items() if k[0] == text_s[codes_s[rid]]), None)
         row = {gtext[c]: v for k, v in b.items() for c in groups.values() if k[0] == text_g[codes_g[rid]] and k[1] == gtext[c]}
         total = next((v for k, v in row.items() if k.startswith(FIES_TOTAL)), None)
-        food = row.get(next(t for c, t in gtext.items() if c == groups[FIES_FOOD]))
-        trans = row.get(next(t for c, t in gtext.items() if c == groups[FIES_TRANSPORT]))
+        food = row.get(gtext[groups[FIES_FOOD]])
+        trans = row.get(gtext[groups[FIES_TRANSPORT]])
         if not (spend and total and food and trans):
             print(f"  FIES: incomplete for {rid}: {spend} {total} {food} {trans}", file=sys.stderr)
             continue
@@ -233,6 +242,7 @@ def cpi() -> tuple[dict[str, dict[str, dict[str, float]]], str]:
     gtext = dict(zip(geo["values"], geo["valueTexts"]))
     ctext = {k: dict(zip(com["values"], com["valueTexts"]))[c] for k, c in items.items()}
     months = [t for t in per["valueTexts"] if t != "Ave"]
+    print(f"  CPI: {len(data)} cells, e.g. {list(data.items())[:3]} ... {list(data.items())[-3:]}")
     latest = max(((y, months.index(p)) for (_, _, y, p) in data if p in months), default=None)
     label = f"{months[latest[1]]} {latest[0]}" if latest else "?"
     out = {}
@@ -261,11 +271,14 @@ def meralco_rate() -> tuple[float, str] | None:
     link = links[0] if links[0].startswith("http") else MERALCO.rstrip("/") + links[0]
     page = re.sub(r"<[^>]+>", " ", http(link, timeout=60))
     page = re.sub(r"\s+", " ", page)
-    m = re.search(r"(?:P|₱|PHP)\s?(\d{1,2}\.\d{2,4})\s*(?:per kWh|/kWh)", page)
-    if not m:
+    # The advisory gives both the change (P0.39 per kWh) and the new overall
+    # rate (P15.59 per kWh): take the amounts a household rate can be.
+    found = [float(x) for x in re.findall(r"(?:P|₱|PHP)\s?(\d{1,2}\.\d{2,4})\s*(?:per kWh|/kWh)", page)]
+    found = [x for x in found if 5 <= x <= 40]
+    if not found:
         return None
     month = re.search(r"rates?-(?:this-)?([a-z]+)-(\d{4})", link)
-    return float(m.group(1)), (f"{month.group(1).capitalize()} {month.group(2)}" if month else "")
+    return max(found), (f"{month.group(1).capitalize()} {month.group(2)}" if month else "")
 
 
 def slug(s: str) -> str:
@@ -347,8 +360,7 @@ def main() -> None:
         for cname, base in cities:
             cid = slug(cname)
             rent = r500(base * rent_up) if rent_up else prev.get(cid, base)
-            out_cities.append({"id": cid, "name": cname, "rent": rent, "range": [r500(rent * 0.65), r500(rent * 1.6)],
-                               "estimated": "none"})
+            out_cities.append({"id": cid, "name": cname, "rent": rent, "range": [r500(rent * 0.65), r500(rent * 1.6)]})
         regions.append({"id": rid, "name": name, "deposit": 2, "costs": costs, "cities": out_cities})
 
     data = {
