@@ -52,94 +52,741 @@
    "deposit": 3,
    "cities": [
     {
-     "id": "antwerp",
-     "name": "Antwerp",
-     "rent": 960
+     "id": "aartselaar",
+     "name": "Aartselaar",
+     "nis": "11001",
+     "rent": 950,
+     "range": [
+      850,
+      1162
+     ],
+     "leases": 165
     },
     {
-     "id": "mechelen",
-     "name": "Mechelen",
-     "rent": 830
+     "id": "antwerpen",
+     "name": "Antwerpen",
+     "nis": "11002",
+     "rent": 820,
+     "range": [
+      595,
+      999
+     ],
+     "leases": 16360
     },
     {
-     "id": "lier",
-     "name": "Lier",
-     "rent": 880
+     "id": "arendonk",
+     "name": "Arendonk",
+     "nis": "13001",
+     "rent": 860,
+     "range": [
+      725,
+      995
+     ],
+     "leases": 183
     },
     {
-     "id": "turnhout",
-     "name": "Turnhout",
-     "rent": 890
+     "id": "baarle-hertog",
+     "name": "Baarle-Hertog",
+     "nis": "13002",
+     "rent": 847,
+     "range": [
+      536,
+      990
+     ],
+     "leases": 77
     },
     {
-     "id": "mol",
-     "name": "Mol",
-     "rent": 760
+     "id": "balen",
+     "name": "Balen",
+     "nis": "13003",
+     "rent": 850,
+     "range": [
+      705,
+      1100
+     ],
+     "leases": 202
     },
     {
-     "id": "herentals",
-     "name": "Herentals",
-     "rent": 810
+     "id": "beerse",
+     "name": "Beerse",
+     "nis": "13004",
+     "rent": 848,
+     "range": [
+      690,
+      1070
+     ],
+     "leases": 218
     },
     {
-     "id": "geel",
-     "name": "Geel",
-     "rent": 760
+     "id": "berlaar",
+     "name": "Berlaar",
+     "nis": "12002",
+     "rent": 870,
+     "range": [
+      700,
+      1000
+     ],
+     "leases": 159
+    },
+    {
+     "id": "boechout",
+     "name": "Boechout",
+     "nis": "11004",
+     "rent": 900,
+     "range": [
+      845,
+      1075
+     ],
+     "leases": 151
+    },
+    {
+     "id": "bonheiden",
+     "name": "Bonheiden",
+     "nis": "12005",
+     "rent": 1075,
+     "range": [
+      900,
+      1250
+     ],
+     "leases": 135
     },
     {
      "id": "boom",
      "name": "Boom",
-     "rent": 940
+     "nis": "11005",
+     "rent": 860,
+     "range": [
+      721,
+      990
+     ],
+     "leases": 298
     },
     {
-     "id": "kapellen",
-     "name": "Kapellen",
-     "rent": 930
-    },
-    {
-     "id": "schoten",
-     "name": "Schoten",
-     "rent": 900
+     "id": "bornem",
+     "name": "Bornem",
+     "nis": "12007",
+     "rent": 872,
+     "range": [
+      728,
+      975
+     ],
+     "leases": 261
     },
     {
      "id": "brasschaat",
      "name": "Brasschaat",
-     "rent": 880
+     "nis": "11008",
+     "rent": 950,
+     "range": [
+      820,
+      1200
+     ],
+     "leases": 530
     },
     {
-     "id": "mortsel",
-     "name": "Mortsel",
-     "rent": 930
+     "id": "brecht",
+     "name": "Brecht",
+     "nis": "11009",
+     "rent": 925,
+     "range": [
+      790,
+      1110
+     ],
+     "leases": 268
     },
     {
-     "id": "kontich",
-     "name": "Kontich",
-     "rent": 810
+     "id": "dessel",
+     "name": "Dessel",
+     "nis": "13006",
+     "rent": 885,
+     "range": [
+      751,
+      1095
+     ],
+     "leases": 120
+    },
+    {
+     "id": "duffel",
+     "name": "Duffel",
+     "nis": "12009",
+     "rent": 850,
+     "range": [
+      615,
+      975
+     ],
+     "leases": 276
     },
     {
      "id": "edegem",
      "name": "Edegem",
-     "rent": 940
+     "nis": "11013",
+     "rent": 950,
+     "range": [
+      850,
+      1100
+     ],
+     "leases": 329
+    },
+    {
+     "id": "essen",
+     "name": "Essen",
+     "nis": "11016",
+     "rent": 875,
+     "range": [
+      788,
+      1075
+     ],
+     "leases": 165
+    },
+    {
+     "id": "geel",
+     "name": "Geel",
+     "nis": "13008",
+     "rent": 725,
+     "range": [
+      410,
+      870
+     ],
+     "leases": 1063
+    },
+    {
+     "id": "grobbendonk",
+     "name": "Grobbendonk",
+     "nis": "13010",
+     "rent": 850,
+     "range": [
+      730,
+      950
+     ],
+     "leases": 117
     },
     {
      "id": "heist-op-den-berg",
      "name": "Heist-op-den-Berg",
-     "rent": 870
+     "nis": "12014",
+     "rent": 855,
+     "range": [
+      750,
+      1050
+     ],
+     "leases": 543
+    },
+    {
+     "id": "hemiksem",
+     "name": "Hemiksem",
+     "nis": "11018",
+     "rent": 875,
+     "range": [
+      750,
+      1050
+     ],
+     "leases": 99
+    },
+    {
+     "id": "herentals",
+     "name": "Herentals",
+     "nis": "13011",
+     "rent": 820,
+     "range": [
+      690,
+      945
+     ],
+     "leases": 494
+    },
+    {
+     "id": "herenthout",
+     "name": "Herenthout",
+     "nis": "13012",
+     "rent": 825,
+     "range": [
+      768,
+      985
+     ],
+     "leases": 88
+    },
+    {
+     "id": "herselt",
+     "name": "Herselt",
+     "nis": "13013",
+     "rent": 870,
+     "range": [
+      700,
+      995
+     ],
+     "leases": 99
     },
     {
      "id": "hoogstraten",
      "name": "Hoogstraten",
-     "rent": 860
+     "nis": "13014",
+     "rent": 920,
+     "range": [
+      750,
+      1135
+     ],
+     "leases": 365
+    },
+    {
+     "id": "hove",
+     "name": "Hove",
+     "nis": "11021",
+     "rent": 1000,
+     "range": [
+      880,
+      1350
+     ],
+     "leases": 51
+    },
+    {
+     "id": "hulshout",
+     "name": "Hulshout",
+     "nis": "13016",
+     "rent": 875,
+     "range": [
+      755,
+      960
+     ],
+     "leases": 87
+    },
+    {
+     "id": "kalmthout",
+     "name": "Kalmthout",
+     "nis": "11022",
+     "rent": 880,
+     "range": [
+      715,
+      1150
+     ],
+     "leases": 277
+    },
+    {
+     "id": "kapellen",
+     "name": "Kapellen",
+     "nis": "11023",
+     "rent": 975,
+     "range": [
+      850,
+      1200
+     ],
+     "leases": 293
+    },
+    {
+     "id": "kasterlee",
+     "name": "Kasterlee",
+     "nis": "13017",
+     "rent": 885,
+     "range": [
+      752,
+      1098
+     ],
+     "leases": 254
+    },
+    {
+     "id": "kontich",
+     "name": "Kontich",
+     "nis": "11024",
+     "rent": 975,
+     "range": [
+      835,
+      1200
+     ],
+     "leases": 218
+    },
+    {
+     "id": "laakdal",
+     "name": "Laakdal",
+     "nis": "13053",
+     "rent": 822,
+     "range": [
+      695,
+      900
+     ],
+     "leases": 182
+    },
+    {
+     "id": "lier",
+     "name": "Lier",
+     "nis": "12021",
+     "rent": 875,
+     "range": [
+      768,
+      982
+     ],
+     "leases": 750
+    },
+    {
+     "id": "lille",
+     "name": "Lille",
+     "nis": "13019",
+     "rent": 850,
+     "range": [
+      785,
+      995
+     ],
+     "leases": 186
+    },
+    {
+     "id": "lint",
+     "name": "Lint",
+     "nis": "11025",
+     "rent": 895,
+     "range": [
+      798,
+      1010
+     ],
+     "leases": 88
+    },
+    {
+     "id": "malle",
+     "name": "Malle",
+     "nis": "11057",
+     "rent": 880,
+     "range": [
+      760,
+      1100
+     ],
+     "leases": 223
+    },
+    {
+     "id": "mechelen",
+     "name": "Mechelen",
+     "nis": "12025",
+     "rent": 900,
+     "range": [
+      700,
+      1100
+     ],
+     "leases": 1927
+    },
+    {
+     "id": "meerhout",
+     "name": "Meerhout",
+     "nis": "13021",
+     "rent": 850,
+     "range": [
+      725,
+      999
+     ],
+     "leases": 99
+    },
+    {
+     "id": "merksplas",
+     "name": "Merksplas",
+     "nis": "13023",
+     "rent": 875,
+     "range": [
+      720,
+      1100
+     ],
+     "leases": 134
+    },
+    {
+     "id": "mol",
+     "name": "Mol",
+     "nis": "13025",
+     "rent": 800,
+     "range": [
+      620,
+      950
+     ],
+     "leases": 703
+    },
+    {
+     "id": "mortsel",
+     "name": "Mortsel",
+     "nis": "11029",
+     "rent": 880,
+     "range": [
+      760,
+      1020
+     ],
+     "leases": 445
+    },
+    {
+     "id": "niel",
+     "name": "Niel",
+     "nis": "11030",
+     "rent": 900,
+     "range": [
+      800,
+      1028
+     ],
+     "leases": 88
+    },
+    {
+     "id": "nijlen",
+     "name": "Nijlen",
+     "nis": "12026",
+     "rent": 860,
+     "range": [
+      780,
+      980
+     ],
+     "leases": 198
+    },
+    {
+     "id": "olen",
+     "name": "Olen",
+     "nis": "13029",
+     "rent": 830,
+     "range": [
+      675,
+      1000
+     ],
+     "leases": 147
+    },
+    {
+     "id": "oud-turnhout",
+     "name": "Oud-Turnhout",
+     "nis": "13031",
+     "rent": 900,
+     "range": [
+      800,
+      1185
+     ],
+     "leases": 167
+    },
+    {
+     "id": "putte",
+     "name": "Putte",
+     "nis": "12029",
+     "rent": 890,
+     "range": [
+      800,
+      980
+     ],
+     "leases": 266
+    },
+    {
+     "id": "puurs-sint-amands",
+     "name": "Puurs-Sint-Amands",
+     "nis": "12041",
+     "rent": 875,
+     "range": [
+      750,
+      975
+     ],
+     "leases": 355
+    },
+    {
+     "id": "ranst",
+     "name": "Ranst",
+     "nis": "11035",
+     "rent": 925,
+     "range": [
+      805,
+      1100
+     ],
+     "leases": 201
+    },
+    {
+     "id": "ravels",
+     "name": "Ravels",
+     "nis": "13035",
+     "rent": 950,
+     "range": [
+      800,
+      1162
+     ],
+     "leases": 264
+    },
+    {
+     "id": "retie",
+     "name": "Retie",
+     "nis": "13036",
+     "rent": 825,
+     "range": [
+      650,
+      975
+     ],
+     "leases": 167
+    },
+    {
+     "id": "rijkevorsel",
+     "name": "Rijkevorsel",
+     "nis": "13037",
+     "rent": 841,
+     "range": [
+      680,
+      990
+     ],
+     "leases": 149
+    },
+    {
+     "id": "rumst",
+     "name": "Rumst",
+     "nis": "11037",
+     "rent": 875,
+     "range": [
+      778,
+      1088
+     ],
+     "leases": 132
+    },
+    {
+     "id": "schelle",
+     "name": "Schelle",
+     "nis": "11038",
+     "rent": 880,
+     "range": [
+      668,
+      995
+     ],
+     "leases": 69
+    },
+    {
+     "id": "schilde",
+     "name": "Schilde",
+     "nis": "11039",
+     "rent": 1200,
+     "range": [
+      995,
+      1500
+     ],
+     "leases": 194
+    },
+    {
+     "id": "schoten",
+     "name": "Schoten",
+     "nis": "11040",
+     "rent": 910,
+     "range": [
+      790,
+      1050
+     ],
+     "leases": 383
+    },
+    {
+     "id": "sint-katelijne-waver",
+     "name": "Sint-Katelijne-Waver",
+     "nis": "12035",
+     "rent": 900,
+     "range": [
+      575,
+      1075
+     ],
+     "leases": 230
+    },
+    {
+     "id": "stabroek",
+     "name": "Stabroek",
+     "nis": "11044",
+     "rent": 875,
+     "range": [
+      750,
+      985
+     ],
+     "leases": 283
+    },
+    {
+     "id": "turnhout",
+     "name": "Turnhout",
+     "nis": "13040",
+     "rent": 800,
+     "range": [
+      650,
+      920
+     ],
+     "leases": 1376
+    },
+    {
+     "id": "vorselaar",
+     "name": "Vorselaar",
+     "nis": "13044",
+     "rent": 800,
+     "range": [
+      685,
+      950
+     ],
+     "leases": 86
+    },
+    {
+     "id": "vosselaar",
+     "name": "Vosselaar",
+     "nis": "13046",
+     "rent": 863,
+     "range": [
+      798,
+      1080
+     ],
+     "leases": 139
     },
     {
      "id": "westerlo",
      "name": "Westerlo",
-     "rent": 770
+     "nis": "13049",
+     "rent": 830,
+     "range": [
+      725,
+      955
+     ],
+     "leases": 264
+    },
+    {
+     "id": "wijnegem",
+     "name": "Wijnegem",
+     "nis": "11050",
+     "rent": 975,
+     "range": [
+      850,
+      1200
+     ],
+     "leases": 99
     },
     {
      "id": "willebroek",
      "name": "Willebroek",
-     "rent": 790
+     "nis": "12040",
+     "rent": 950,
+     "range": [
+      839,
+      1095
+     ],
+     "leases": 240
+    },
+    {
+     "id": "wommelgem",
+     "name": "Wommelgem",
+     "nis": "11052",
+     "rent": 950,
+     "range": [
+      845,
+      1050
+     ],
+     "leases": 133
+    },
+    {
+     "id": "wuustwezel",
+     "name": "Wuustwezel",
+     "nis": "11053",
+     "rent": 898,
+     "range": [
+      755,
+      1150
+     ],
+     "leases": 290
+    },
+    {
+     "id": "zandhoven",
+     "name": "Zandhoven",
+     "nis": "11054",
+     "rent": 950,
+     "range": [
+      835,
+      1100
+     ],
+     "leases": 158
+    },
+    {
+     "id": "zoersel",
+     "name": "Zoersel",
+     "nis": "11055",
+     "rent": 960,
+     "range": [
+      800,
+      1198
+     ],
+     "leases": 250
     }
    ]
   },
@@ -149,79 +796,609 @@
    "deposit": 3,
    "cities": [
     {
-     "id": "ghent",
-     "name": "Ghent",
-     "rent": 930
-    },
-    {
      "id": "aalst",
      "name": "Aalst",
-     "rent": 760
+     "nis": "41002",
+     "rent": 800,
+     "range": [
+      665,
+      925
+     ],
+     "leases": 1679
     },
     {
-     "id": "sint-niklaas",
-     "name": "Sint-Niklaas",
-     "rent": 900
+     "id": "aalter",
+     "name": "Aalter",
+     "nis": "44084",
+     "rent": 840,
+     "range": [
+      700,
+      975
+     ],
+     "leases": 512
     },
     {
-     "id": "dendermonde",
-     "name": "Dendermonde",
-     "rent": 910
+     "id": "assenede",
+     "name": "Assenede",
+     "nis": "43002",
+     "rent": 882,
+     "range": [
+      750,
+      970
+     ],
+     "leases": 198
     },
     {
-     "id": "oudenaarde",
-     "name": "Oudenaarde",
-     "rent": 860
+     "id": "berlare",
+     "name": "Berlare",
+     "nis": "42003",
+     "rent": 850,
+     "range": [
+      730,
+      1000
+     ],
+     "leases": 195
     },
     {
-     "id": "lokeren",
-     "name": "Lokeren",
-     "rent": 890
+     "id": "beveren-kruibeke-zwijndrecht",
+     "name": "Beveren-Kruibeke-Zwijndrecht",
+     "nis": "46030",
+     "rent": 870,
+     "range": [
+      760,
+      975
+     ],
+     "leases": 1169
     },
     {
-     "id": "ninove",
-     "name": "Ninove",
-     "rent": 750
+     "id": "brakel",
+     "name": "Brakel",
+     "nis": "45059",
+     "rent": 750,
+     "range": [
+      650,
+      900
+     ],
+     "leases": 132
     },
     {
-     "id": "geraardsbergen",
-     "name": "Geraardsbergen",
-     "rent": 720
-    },
-    {
-     "id": "ronse",
-     "name": "Ronse",
-     "rent": 900
-    },
-    {
-     "id": "eeklo",
-     "name": "Eeklo",
-     "rent": 860
-    },
-    {
-     "id": "wetteren",
-     "name": "Wetteren",
-     "rent": 800
+     "id": "buggenhout",
+     "name": "Buggenhout",
+     "nis": "42004",
+     "rent": 928,
+     "range": [
+      788,
+      1050
+     ],
+     "leases": 149
     },
     {
      "id": "deinze",
      "name": "Deinze",
-     "rent": 850
+     "nis": "44083",
+     "rent": 872,
+     "range": [
+      745,
+      1060
+     ],
+     "leases": 761
     },
     {
-     "id": "zele",
-     "name": "Zele",
-     "rent": 880
+     "id": "denderleeuw",
+     "name": "Denderleeuw",
+     "nis": "41011",
+     "rent": 800,
+     "range": [
+      662,
+      950
+     ],
+     "leases": 211
     },
     {
-     "id": "temse",
-     "name": "Temse",
-     "rent": 710
+     "id": "dendermonde",
+     "name": "Dendermonde",
+     "nis": "42006",
+     "rent": 795,
+     "range": [
+      650,
+      925
+     ],
+     "leases": 783
+    },
+    {
+     "id": "destelbergen",
+     "name": "Destelbergen",
+     "nis": "44013",
+     "rent": 1050,
+     "range": [
+      895,
+      1255
+     ],
+     "leases": 191
+    },
+    {
+     "id": "eeklo",
+     "name": "Eeklo",
+     "nis": "43005",
+     "rent": 795,
+     "range": [
+      688,
+      890
+     ],
+     "leases": 533
+    },
+    {
+     "id": "erpe-mere",
+     "name": "Erpe-Mere",
+     "nis": "41082",
+     "rent": 820,
+     "range": [
+      700,
+      940
+     ],
+     "leases": 239
+    },
+    {
+     "id": "evergem",
+     "name": "Evergem",
+     "nis": "44019",
+     "rent": 950,
+     "range": [
+      825,
+      1115
+     ],
+     "leases": 487
+    },
+    {
+     "id": "gavere",
+     "name": "Gavere",
+     "nis": "44020",
+     "rent": 900,
+     "range": [
+      800,
+      1125
+     ],
+     "leases": 169
+    },
+    {
+     "id": "gent",
+     "name": "Gent",
+     "nis": "44021",
+     "rent": 698,
+     "range": [
+      521,
+      950
+     ],
+     "leases": 14040
+    },
+    {
+     "id": "geraardsbergen",
+     "name": "Geraardsbergen",
+     "nis": "41018",
+     "rent": 790,
+     "range": [
+      650,
+      900
+     ],
+     "leases": 468
+    },
+    {
+     "id": "haaltert",
+     "name": "Haaltert",
+     "nis": "41024",
+     "rent": 875,
+     "range": [
+      800,
+      1050
+     ],
+     "leases": 211
+    },
+    {
+     "id": "hamme",
+     "name": "Hamme",
+     "nis": "42008",
+     "rent": 785,
+     "range": [
+      618,
+      900
+     ],
+     "leases": 412
+    },
+    {
+     "id": "herzele",
+     "name": "Herzele",
+     "nis": "41027",
+     "rent": 820,
+     "range": [
+      690,
+      920
+     ],
+     "leases": 237
+    },
+    {
+     "id": "horebeke",
+     "name": "Horebeke",
+     "nis": "45062",
+     "rent": 900,
+     "range": [
+      835,
+      925
+     ],
+     "leases": 8
+    },
+    {
+     "id": "kaprijke",
+     "name": "Kaprijke",
+     "nis": "43007",
+     "rent": 895,
+     "range": [
+      770,
+      1075
+     ],
+     "leases": 107
+    },
+    {
+     "id": "kluisbergen",
+     "name": "Kluisbergen",
+     "nis": "45060",
+     "rent": 800,
+     "range": [
+      662,
+      900
+     ],
+     "leases": 71
+    },
+    {
+     "id": "kruisem",
+     "name": "Kruisem",
+     "nis": "45068",
+     "rent": 875,
+     "range": [
+      758,
+      995
+     ],
+     "leases": 194
+    },
+    {
+     "id": "laarne",
+     "name": "Laarne",
+     "nis": "42010",
+     "rent": 900,
+     "range": [
+      800,
+      1050
+     ],
+     "leases": 173
+    },
+    {
+     "id": "lebbeke",
+     "name": "Lebbeke",
+     "nis": "42011",
+     "rent": 845,
+     "range": [
+      720,
+      950
+     ],
+     "leases": 283
+    },
+    {
+     "id": "lede",
+     "name": "Lede",
+     "nis": "41034",
+     "rent": 835,
+     "range": [
+      750,
+      950
+     ],
+     "leases": 218
+    },
+    {
+     "id": "lierde",
+     "name": "Lierde",
+     "nis": "45063",
+     "rent": 860,
+     "range": [
+      700,
+      985
+     ],
+     "leases": 45
+    },
+    {
+     "id": "lievegem",
+     "name": "Lievegem",
+     "nis": "44085",
+     "rent": 900,
+     "range": [
+      760,
+      1050
+     ],
+     "leases": 366
+    },
+    {
+     "id": "lochristi",
+     "name": "Lochristi",
+     "nis": "44087",
+     "rent": 950,
+     "range": [
+      800,
+      1190
+     ],
+     "leases": 387
+    },
+    {
+     "id": "lokeren",
+     "name": "Lokeren",
+     "nis": "46029",
+     "rent": 800,
+     "range": [
+      665,
+      930
+     ],
+     "leases": 772
+    },
+    {
+     "id": "maarkedal",
+     "name": "Maarkedal",
+     "nis": "45064",
+     "rent": 935,
+     "range": [
+      795,
+      1100
+     ],
+     "leases": 54
+    },
+    {
+     "id": "maldegem",
+     "name": "Maldegem",
+     "nis": "43010",
+     "rent": 850,
+     "range": [
+      735,
+      960
+     ],
+     "leases": 389
     },
     {
      "id": "merelbeke-melle",
      "name": "Merelbeke-Melle",
-     "rent": 850
+     "nis": "44088",
+     "rent": 865,
+     "range": [
+      583,
+      1075
+     ],
+     "leases": 635
+    },
+    {
+     "id": "nazareth-de-pinte",
+     "name": "Nazareth-De Pinte",
+     "nis": "44086",
+     "rent": 1050,
+     "range": [
+      880,
+      1250
+     ],
+     "leases": 294
+    },
+    {
+     "id": "ninove",
+     "name": "Ninove",
+     "nis": "41048",
+     "rent": 809,
+     "range": [
+      654,
+      935
+     ],
+     "leases": 590
+    },
+    {
+     "id": "oosterzele",
+     "name": "Oosterzele",
+     "nis": "44052",
+     "rent": 950,
+     "range": [
+      850,
+      1100
+     ],
+     "leases": 126
+    },
+    {
+     "id": "oudenaarde",
+     "name": "Oudenaarde",
+     "nis": "45035",
+     "rent": 800,
+     "range": [
+      695,
+      935
+     ],
+     "leases": 649
+    },
+    {
+     "id": "ronse",
+     "name": "Ronse",
+     "nis": "45041",
+     "rent": 700,
+     "range": [
+      449,
+      825
+     ],
+     "leases": 503
+    },
+    {
+     "id": "sint-gillis-waas",
+     "name": "Sint-Gillis-Waas",
+     "nis": "46020",
+     "rent": 860,
+     "range": [
+      730,
+      1015
+     ],
+     "leases": 268
+    },
+    {
+     "id": "sint-laureins",
+     "name": "Sint-Laureins",
+     "nis": "43014",
+     "rent": 850,
+     "range": [
+      750,
+      1075
+     ],
+     "leases": 85
+    },
+    {
+     "id": "sint-lievens-houtem",
+     "name": "Sint-Lievens-Houtem",
+     "nis": "41063",
+     "rent": 900,
+     "range": [
+      780,
+      1018
+     ],
+     "leases": 108
+    },
+    {
+     "id": "sint-martens-latem",
+     "name": "Sint-Martens-Latem",
+     "nis": "44064",
+     "rent": 1350,
+     "range": [
+      1200,
+      1940
+     ],
+     "leases": 82
+    },
+    {
+     "id": "sint-niklaas",
+     "name": "Sint-Niklaas",
+     "nis": "46021",
+     "rent": 800,
+     "range": [
+      678,
+      950
+     ],
+     "leases": 1534
+    },
+    {
+     "id": "stekene",
+     "name": "Stekene",
+     "nis": "46024",
+     "rent": 830,
+     "range": [
+      745,
+      950
+     ],
+     "leases": 283
+    },
+    {
+     "id": "temse",
+     "name": "Temse",
+     "nis": "46025",
+     "rent": 850,
+     "range": [
+      696,
+      955
+     ],
+     "leases": 496
+    },
+    {
+     "id": "waasmunster",
+     "name": "Waasmunster",
+     "nis": "42023",
+     "rent": 950,
+     "range": [
+      785,
+      1025
+     ],
+     "leases": 162
+    },
+    {
+     "id": "wetteren",
+     "name": "Wetteren",
+     "nis": "42025",
+     "rent": 850,
+     "range": [
+      750,
+      950
+     ],
+     "leases": 437
+    },
+    {
+     "id": "wichelen",
+     "name": "Wichelen",
+     "nis": "42026",
+     "rent": 850,
+     "range": [
+      775,
+      950
+     ],
+     "leases": 126
+    },
+    {
+     "id": "wortegem-petegem",
+     "name": "Wortegem-Petegem",
+     "nis": "45061",
+     "rent": 875,
+     "range": [
+      765,
+      1100
+     ],
+     "leases": 47
+    },
+    {
+     "id": "zele",
+     "name": "Zele",
+     "nis": "42028",
+     "rent": 825,
+     "range": [
+      650,
+      950
+     ],
+     "leases": 261
+    },
+    {
+     "id": "zelzate",
+     "name": "Zelzate",
+     "nis": "43018",
+     "rent": 790,
+     "range": [
+      650,
+      900
+     ],
+     "leases": 165
+    },
+    {
+     "id": "zottegem",
+     "name": "Zottegem",
+     "nis": "41081",
+     "rent": 750,
+     "range": [
+      650,
+      875
+     ],
+     "leases": 485
+    },
+    {
+     "id": "zulte",
+     "name": "Zulte",
+     "nis": "44081",
+     "rent": 798,
+     "range": [
+      690,
+      925
+     ],
+     "leases": 246
+    },
+    {
+     "id": "zwalm",
+     "name": "Zwalm",
+     "nis": "45065",
+     "rent": 938,
+     "range": [
+      800,
+      1200
+     ],
+     "leases": 64
     }
    ]
   },
@@ -231,84 +1408,686 @@
    "deposit": 3,
    "cities": [
     {
-     "id": "bruges",
-     "name": "Bruges",
-     "rent": 850
+     "id": "alveringem",
+     "name": "Alveringem",
+     "nis": "38002",
+     "rent": 740,
+     "range": [
+      550,
+      890
+     ],
+     "leases": 39
     },
     {
-     "id": "kortrijk",
-     "name": "Kortrijk",
-     "rent": 710
+     "id": "anzegem",
+     "name": "Anzegem",
+     "nis": "34002",
+     "rent": 800,
+     "range": [
+      650,
+      955
+     ],
+     "leases": 198
     },
     {
-     "id": "ostend",
-     "name": "Ostend",
-     "rent": 790
+     "id": "ardooie",
+     "name": "Ardooie",
+     "nis": "37020",
+     "rent": 815,
+     "range": [
+      685,
+      900
+     ],
+     "leases": 156
     },
     {
-     "id": "roeselare",
-     "name": "Roeselare",
-     "rent": 750
+     "id": "avelgem",
+     "name": "Avelgem",
+     "nis": "34003",
+     "rent": 700,
+     "range": [
+      575,
+      850
+     ],
+     "leases": 139
     },
     {
-     "id": "ypres",
-     "name": "Ypres",
-     "rent": 740
-    },
-    {
-     "id": "waregem",
-     "name": "Waregem",
-     "rent": 660
-    },
-    {
-     "id": "knokke-heist",
-     "name": "Knokke-Heist",
-     "rent": 680
-    },
-    {
-     "id": "menen",
-     "name": "Menen",
-     "rent": 770
-    },
-    {
-     "id": "izegem",
-     "name": "Izegem",
-     "rent": 720
-    },
-    {
-     "id": "tielt",
-     "name": "Tielt",
-     "rent": 730
-    },
-    {
-     "id": "torhout",
-     "name": "Torhout",
-     "rent": 680
-    },
-    {
-     "id": "poperinge",
-     "name": "Poperinge",
-     "rent": 680
-    },
-    {
-     "id": "diksmuide",
-     "name": "Diksmuide",
-     "rent": 730
-    },
-    {
-     "id": "harelbeke",
-     "name": "Harelbeke",
-     "rent": 800
+     "id": "beernem",
+     "name": "Beernem",
+     "nis": "31003",
+     "rent": 806,
+     "range": [
+      718,
+      950
+     ],
+     "leases": 249
     },
     {
      "id": "blankenberge",
      "name": "Blankenberge",
-     "rent": 730
+     "nis": "31004",
+     "rent": 750,
+     "range": [
+      640,
+      872
+     ],
+     "leases": 630
+    },
+    {
+     "id": "bredene",
+     "name": "Bredene",
+     "nis": "35002",
+     "rent": 752,
+     "range": [
+      650,
+      900
+     ],
+     "leases": 246
+    },
+    {
+     "id": "brugge",
+     "name": "Brugge",
+     "nis": "31005",
+     "rent": 753,
+     "range": [
+      470,
+      935
+     ],
+     "leases": 3071
+    },
+    {
+     "id": "damme",
+     "name": "Damme",
+     "nis": "31006",
+     "rent": 875,
+     "range": [
+      700,
+      1200
+     ],
+     "leases": 132
+    },
+    {
+     "id": "de-haan",
+     "name": "De Haan",
+     "nis": "35029",
+     "rent": 775,
+     "range": [
+      650,
+      990
+     ],
+     "leases": 256
+    },
+    {
+     "id": "de-panne",
+     "name": "De Panne",
+     "nis": "38008",
+     "rent": 745,
+     "range": [
+      625,
+      850
+     ],
+     "leases": 199
+    },
+    {
+     "id": "deerlijk",
+     "name": "Deerlijk",
+     "nis": "34009",
+     "rent": 825,
+     "range": [
+      725,
+      900
+     ],
+     "leases": 161
+    },
+    {
+     "id": "dentergem",
+     "name": "Dentergem",
+     "nis": "37002",
+     "rent": 830,
+     "range": [
+      700,
+      985
+     ],
+     "leases": 108
+    },
+    {
+     "id": "diksmuide",
+     "name": "Diksmuide",
+     "nis": "32003",
+     "rent": 750,
+     "range": [
+      625,
+      850
+     ],
+     "leases": 292
+    },
+    {
+     "id": "gistel",
+     "name": "Gistel",
+     "nis": "35005",
+     "rent": 790,
+     "range": [
+      650,
+      950
+     ],
+     "leases": 157
+    },
+    {
+     "id": "harelbeke",
+     "name": "Harelbeke",
+     "nis": "34013",
+     "rent": 750,
+     "range": [
+      650,
+      850
+     ],
+     "leases": 428
+    },
+    {
+     "id": "heuvelland",
+     "name": "Heuvelland",
+     "nis": "33039",
+     "rent": 750,
+     "range": [
+      668,
+      840
+     ],
+     "leases": 69
+    },
+    {
+     "id": "hooglede",
+     "name": "Hooglede",
+     "nis": "36006",
+     "rent": 730,
+     "range": [
+      551,
+      890
+     ],
+     "leases": 147
+    },
+    {
+     "id": "houthulst",
+     "name": "Houthulst",
+     "nis": "32006",
+     "rent": 790,
+     "range": [
+      665,
+      895
+     ],
+     "leases": 123
+    },
+    {
+     "id": "ichtegem",
+     "name": "Ichtegem",
+     "nis": "35006",
+     "rent": 771,
+     "range": [
+      630,
+      900
+     ],
+     "leases": 176
+    },
+    {
+     "id": "ieper",
+     "name": "Ieper",
+     "nis": "33011",
+     "rent": 710,
+     "range": [
+      628,
+      815
+     ],
+     "leases": 712
+    },
+    {
+     "id": "ingelmunster",
+     "name": "Ingelmunster",
+     "nis": "36007",
+     "rent": 775,
+     "range": [
+      650,
+      892
+     ],
+     "leases": 140
+    },
+    {
+     "id": "izegem",
+     "name": "Izegem",
+     "nis": "36008",
+     "rent": 728,
+     "range": [
+      620,
+      820
+     ],
+     "leases": 442
+    },
+    {
+     "id": "jabbeke",
+     "name": "Jabbeke",
+     "nis": "31012",
+     "rent": 932,
+     "range": [
+      850,
+      1170
+     ],
+     "leases": 188
+    },
+    {
+     "id": "knokke-heist",
+     "name": "Knokke-Heist",
+     "nis": "31043",
+     "rent": 1032,
+     "range": [
+      800,
+      1500
+     ],
+     "leases": 1055
+    },
+    {
+     "id": "koekelare",
+     "name": "Koekelare",
+     "nis": "32010",
+     "rent": 785,
+     "range": [
+      625,
+      875
+     ],
+     "leases": 123
+    },
+    {
+     "id": "koksijde",
+     "name": "Koksijde",
+     "nis": "38014",
+     "rent": 800,
+     "range": [
+      632,
+      960
+     ],
+     "leases": 412
+    },
+    {
+     "id": "kortemark",
+     "name": "Kortemark",
+     "nis": "32011",
+     "rent": 790,
+     "range": [
+      675,
+      900
+     ],
+     "leases": 183
+    },
+    {
+     "id": "kortrijk",
+     "name": "Kortrijk",
+     "nis": "34022",
+     "rent": 620,
+     "range": [
+      470,
+      825
+     ],
+     "leases": 2152
+    },
+    {
+     "id": "kuurne",
+     "name": "Kuurne",
+     "nis": "34023",
+     "rent": 750,
+     "range": [
+      520,
+      875
+     ],
+     "leases": 158
+    },
+    {
+     "id": "langemark-poelkapelle",
+     "name": "Langemark-Poelkapelle",
+     "nis": "33040",
+     "rent": 728,
+     "range": [
+      582,
+      850
+     ],
+     "leases": 116
+    },
+    {
+     "id": "ledegem",
+     "name": "Ledegem",
+     "nis": "36010",
+     "rent": 772,
+     "range": [
+      561,
+      878
+     ],
+     "leases": 124
+    },
+    {
+     "id": "lendelede",
+     "name": "Lendelede",
+     "nis": "34025",
+     "rent": 734,
+     "range": [
+      615,
+      878
+     ],
+     "leases": 68
+    },
+    {
+     "id": "lichtervelde",
+     "name": "Lichtervelde",
+     "nis": "36011",
+     "rent": 795,
+     "range": [
+      690,
+      895
+     ],
+     "leases": 91
+    },
+    {
+     "id": "lo-reninge",
+     "name": "Lo-Reninge",
+     "nis": "32030",
+     "rent": 795,
+     "range": [
+      650,
+      900
+     ],
+     "leases": 22
+    },
+    {
+     "id": "menen",
+     "name": "Menen",
+     "nis": "34027",
+     "rent": 650,
+     "range": [
+      500,
+      750
+     ],
+     "leases": 542
+    },
+    {
+     "id": "mesen",
+     "name": "Mesen",
+     "nis": "33016",
+     "rent": 656,
+     "range": [
+      630,
+      725
+     ],
+     "leases": 15
+    },
+    {
+     "id": "middelkerke",
+     "name": "Middelkerke",
+     "nis": "35011",
+     "rent": 700,
+     "range": [
+      566,
+      832
+     ],
+     "leases": 552
+    },
+    {
+     "id": "moorslede",
+     "name": "Moorslede",
+     "nis": "36012",
+     "rent": 798,
+     "range": [
+      650,
+      850
+     ],
+     "leases": 184
+    },
+    {
+     "id": "nieuwpoort",
+     "name": "Nieuwpoort",
+     "nis": "38016",
+     "rent": 750,
+     "range": [
+      625,
+      945
+     ],
+     "leases": 372
+    },
+    {
+     "id": "oostende",
+     "name": "Oostende",
+     "nis": "35013",
+     "rent": 725,
+     "range": [
+      625,
+      850
+     ],
+     "leases": 1832
+    },
+    {
+     "id": "oostkamp",
+     "name": "Oostkamp",
+     "nis": "31022",
+     "rent": 820,
+     "range": [
+      657,
+      950
+     ],
+     "leases": 364
+    },
+    {
+     "id": "oostrozebeke",
+     "name": "Oostrozebeke",
+     "nis": "37010",
+     "rent": 745,
+     "range": [
+      670,
+      875
+     ],
+     "leases": 81
+    },
+    {
+     "id": "oudenburg",
+     "name": "Oudenburg",
+     "nis": "35014",
+     "rent": 770,
+     "range": [
+      568,
+      940
+     ],
+     "leases": 161
+    },
+    {
+     "id": "pittem",
+     "name": "Pittem",
+     "nis": "37011",
+     "rent": 820,
+     "range": [
+      705,
+      950
+     ],
+     "leases": 104
+    },
+    {
+     "id": "poperinge",
+     "name": "Poperinge",
+     "nis": "33021",
+     "rent": 675,
+     "range": [
+      550,
+      790
+     ],
+     "leases": 311
+    },
+    {
+     "id": "roeselare",
+     "name": "Roeselare",
+     "nis": "36015",
+     "rent": 725,
+     "range": [
+      585,
+      850
+     ],
+     "leases": 1414
+    },
+    {
+     "id": "spiere-helkijn",
+     "name": "Spiere-Helkijn",
+     "nis": "34043",
+     "rent": 664,
+     "range": [
+      368,
+      825
+     ],
+     "leases": 48
+    },
+    {
+     "id": "staden",
+     "name": "Staden",
+     "nis": "36019",
+     "rent": 770,
+     "range": [
+      675,
+      850
+     ],
+     "leases": 158
+    },
+    {
+     "id": "tielt",
+     "name": "Tielt",
+     "nis": "37022",
+     "rent": 735,
+     "range": [
+      625,
+      865
+     ],
+     "leases": 497
+    },
+    {
+     "id": "torhout",
+     "name": "Torhout",
+     "nis": "31033",
+     "rent": 750,
+     "range": [
+      650,
+      890
+     ],
+     "leases": 333
+    },
+    {
+     "id": "veurne",
+     "name": "Veurne",
+     "nis": "38025",
+     "rent": 800,
+     "range": [
+      672,
+      900
+     ],
+     "leases": 240
+    },
+    {
+     "id": "vleteren",
+     "name": "Vleteren",
+     "nis": "33041",
+     "rent": 668,
+     "range": [
+      566,
+      850
+     ],
+     "leases": 30
+    },
+    {
+     "id": "waregem",
+     "name": "Waregem",
+     "nis": "34040",
+     "rent": 800,
+     "range": [
+      675,
+      925
+     ],
+     "leases": 782
+    },
+    {
+     "id": "wervik",
+     "name": "Wervik",
+     "nis": "33029",
+     "rent": 620,
+     "range": [
+      336,
+      750
+     ],
+     "leases": 354
     },
     {
      "id": "wevelgem",
      "name": "Wevelgem",
-     "rent": 760
+     "nis": "34041",
+     "rent": 730,
+     "range": [
+      600,
+      860
+     ],
+     "leases": 408
+    },
+    {
+     "id": "wielsbeke",
+     "name": "Wielsbeke",
+     "nis": "37017",
+     "rent": 780,
+     "range": [
+      650,
+      925
+     ],
+     "leases": 129
+    },
+    {
+     "id": "wingene",
+     "name": "Wingene",
+     "nis": "37021",
+     "rent": 790,
+     "range": [
+      700,
+      920
+     ],
+     "leases": 334
+    },
+    {
+     "id": "zedelgem",
+     "name": "Zedelgem",
+     "nis": "31040",
+     "rent": 775,
+     "range": [
+      595,
+      935
+     ],
+     "leases": 260
+    },
+    {
+     "id": "zonnebeke",
+     "name": "Zonnebeke",
+     "nis": "33037",
+     "rent": 770,
+     "range": [
+      668,
+      850
+     ],
+     "leases": 123
+    },
+    {
+     "id": "zuienkerke",
+     "name": "Zuienkerke",
+     "nis": "31042",
+     "rent": 895,
+     "range": [
+      725,
+      1150
+     ],
+     "leases": 25
+    },
+    {
+     "id": "zwevegem",
+     "name": "Zwevegem",
+     "nis": "34042",
+     "rent": 738,
+     "range": [
+      479,
+      900
+     ],
+     "leases": 319
     }
    ]
   },
@@ -318,79 +2097,697 @@
    "deposit": 3,
    "cities": [
     {
-     "id": "leuven",
-     "name": "Leuven",
-     "rent": 1010
-    },
-    {
-     "id": "vilvoorde",
-     "name": "Vilvoorde",
-     "rent": 820
-    },
-    {
-     "id": "halle",
-     "name": "Halle",
-     "rent": 980
-    },
-    {
-     "id": "tienen",
-     "name": "Tienen",
-     "rent": 770
-    },
-    {
-     "id": "zaventem",
-     "name": "Zaventem",
-     "rent": 810
-    },
-    {
      "id": "aarschot",
      "name": "Aarschot",
-     "rent": 820
+     "nis": "24001",
+     "rent": 895,
+     "range": [
+      782,
+      998
+     ],
+     "leases": 548
     },
     {
-     "id": "diest",
-     "name": "Diest",
-     "rent": 800
-    },
-    {
-     "id": "dilbeek",
-     "name": "Dilbeek",
-     "rent": 870
-    },
-    {
-     "id": "grimbergen",
-     "name": "Grimbergen",
-     "rent": 810
+     "id": "affligem",
+     "name": "Affligem",
+     "nis": "23105",
+     "rent": 950,
+     "range": [
+      825,
+      1100
+     ],
+     "leases": 98
     },
     {
      "id": "asse",
      "name": "Asse",
-     "rent": 900
+     "nis": "23002",
+     "rent": 961,
+     "range": [
+      830,
+      1170
+     ],
+     "leases": 371
     },
     {
-     "id": "machelen",
-     "name": "Machelen",
-     "rent": 950
+     "id": "beersel",
+     "name": "Beersel",
+     "nis": "23003",
+     "rent": 1100,
+     "range": [
+      895,
+      1500
+     ],
+     "leases": 201
     },
     {
-     "id": "overijse",
-     "name": "Overijse",
-     "rent": 860
+     "id": "begijnendijk",
+     "name": "Begijnendijk",
+     "nis": "24007",
+     "rent": 950,
+     "range": [
+      850,
+      1100
+     ],
+     "leases": 82
     },
     {
-     "id": "tervuren",
-     "name": "Tervuren",
-     "rent": 950
+     "id": "bekkevoort",
+     "name": "Bekkevoort",
+     "nis": "24008",
+     "rent": 962,
+     "range": [
+      855,
+      1100
+     ],
+     "leases": 48
+    },
+    {
+     "id": "bertem",
+     "name": "Bertem",
+     "nis": "24009",
+     "rent": 1170,
+     "range": [
+      985,
+      1495
+     ],
+     "leases": 129
+    },
+    {
+     "id": "bever",
+     "name": "Bever",
+     "nis": "23009",
+     "rent": 875,
+     "range": [
+      812,
+      900
+     ],
+     "leases": 8
+    },
+    {
+     "id": "bierbeek",
+     "name": "Bierbeek",
+     "nis": "24011",
+     "rent": 1050,
+     "range": [
+      845,
+      1300
+     ],
+     "leases": 127
+    },
+    {
+     "id": "boortmeerbeek",
+     "name": "Boortmeerbeek",
+     "nis": "24014",
+     "rent": 1075,
+     "range": [
+      925,
+      1275
+     ],
+     "leases": 125
+    },
+    {
+     "id": "boutersem",
+     "name": "Boutersem",
+     "nis": "24016",
+     "rent": 1095,
+     "range": [
+      900,
+      1250
+     ],
+     "leases": 43
+    },
+    {
+     "id": "diest",
+     "name": "Diest",
+     "nis": "24020",
+     "rent": 800,
+     "range": [
+      650,
+      925
+     ],
+     "leases": 391
+    },
+    {
+     "id": "dilbeek",
+     "name": "Dilbeek",
+     "nis": "23016",
+     "rent": 1035,
+     "range": [
+      850,
+      1225
+     ],
+     "leases": 419
+    },
+    {
+     "id": "drogenbos",
+     "name": "Drogenbos",
+     "nis": "23098",
+     "rent": 1100,
+     "range": [
+      860,
+      1300
+     ],
+     "leases": 89
+    },
+    {
+     "id": "geetbets",
+     "name": "Geetbets",
+     "nis": "24028",
+     "rent": 788,
+     "range": [
+      640,
+      938
+     ],
+     "leases": 36
+    },
+    {
+     "id": "glabbeek",
+     "name": "Glabbeek",
+     "nis": "24137",
+     "rent": 1000,
+     "range": [
+      950,
+      1200
+     ],
+     "leases": 27
+    },
+    {
+     "id": "grimbergen",
+     "name": "Grimbergen",
+     "nis": "23025",
+     "rent": 1050,
+     "range": [
+      925,
+      1270
+     ],
+     "leases": 460
+    },
+    {
+     "id": "haacht",
+     "name": "Haacht",
+     "nis": "24033",
+     "rent": 1050,
+     "range": [
+      900,
+      1200
+     ],
+     "leases": 124
+    },
+    {
+     "id": "halle",
+     "name": "Halle",
+     "nis": "23027",
+     "rent": 910,
+     "range": [
+      800,
+      1100
+     ],
+     "leases": 595
+    },
+    {
+     "id": "herent",
+     "name": "Herent",
+     "nis": "24038",
+     "rent": 1050,
+     "range": [
+      860,
+      1225
+     ],
+     "leases": 349
+    },
+    {
+     "id": "hoegaarden",
+     "name": "Hoegaarden",
+     "nis": "24041",
+     "rent": 895,
+     "range": [
+      800,
+      1000
+     ],
+     "leases": 93
+    },
+    {
+     "id": "hoeilaart",
+     "name": "Hoeilaart",
+     "nis": "23033",
+     "rent": 1250,
+     "range": [
+      990,
+      1600
+     ],
+     "leases": 158
+    },
+    {
+     "id": "holsbeek",
+     "name": "Holsbeek",
+     "nis": "24043",
+     "rent": 1050,
+     "range": [
+      918,
+      1262
+     ],
+     "leases": 76
+    },
+    {
+     "id": "huldenberg",
+     "name": "Huldenberg",
+     "nis": "24045",
+     "rent": 1250,
+     "range": [
+      825,
+      1690
+     ],
+     "leases": 109
+    },
+    {
+     "id": "kampenhout",
+     "name": "Kampenhout",
+     "nis": "23038",
+     "rent": 1250,
+     "range": [
+      995,
+      1495
+     ],
+     "leases": 116
+    },
+    {
+     "id": "kapelle-op-den-bos",
+     "name": "Kapelle-op-den-Bos",
+     "nis": "23039",
+     "rent": 915,
+     "range": [
+      800,
+      1100
+     ],
+     "leases": 114
+    },
+    {
+     "id": "keerbergen",
+     "name": "Keerbergen",
+     "nis": "24048",
+     "rent": 1100,
+     "range": [
+      880,
+      1350
+     ],
+     "leases": 93
+    },
+    {
+     "id": "kortenaken",
+     "name": "Kortenaken",
+     "nis": "24054",
+     "rent": 950,
+     "range": [
+      820,
+      1150
+     ],
+     "leases": 43
+    },
+    {
+     "id": "kortenberg",
+     "name": "Kortenberg",
+     "nis": "24055",
+     "rent": 1050,
+     "range": [
+      865,
+      1300
+     ],
+     "leases": 235
     },
     {
      "id": "kraainem",
      "name": "Kraainem",
-     "rent": 910
+     "nis": "23099",
+     "rent": 1475,
+     "range": [
+      1050,
+      2100
+     ],
+     "leases": 238
     },
     {
      "id": "landen",
      "name": "Landen",
-     "rent": 900
+     "nis": "24059",
+     "rent": 850,
+     "range": [
+      700,
+      975
+     ],
+     "leases": 121
+    },
+    {
+     "id": "lennik",
+     "name": "Lennik",
+     "nis": "23104",
+     "rent": 960,
+     "range": [
+      850,
+      1142
+     ],
+     "leases": 84
+    },
+    {
+     "id": "leuven",
+     "name": "Leuven",
+     "nis": "24062",
+     "rent": 625,
+     "range": [
+      493,
+      890
+     ],
+     "leases": 10830
+    },
+    {
+     "id": "liedekerke",
+     "name": "Liedekerke",
+     "nis": "23044",
+     "rent": 900,
+     "range": [
+      750,
+      1012
+     ],
+     "leases": 132
+    },
+    {
+     "id": "linkebeek",
+     "name": "Linkebeek",
+     "nis": "23100",
+     "rent": 1195,
+     "range": [
+      867,
+      1875
+     ],
+     "leases": 40
+    },
+    {
+     "id": "linter",
+     "name": "Linter",
+     "nis": "24133",
+     "rent": 878,
+     "range": [
+      800,
+      975
+     ],
+     "leases": 54
+    },
+    {
+     "id": "londerzeel",
+     "name": "Londerzeel",
+     "nis": "23045",
+     "rent": 1040,
+     "range": [
+      850,
+      1249
+     ],
+     "leases": 237
+    },
+    {
+     "id": "lubbeek",
+     "name": "Lubbeek",
+     "nis": "24066",
+     "rent": 1000,
+     "range": [
+      888,
+      1188
+     ],
+     "leases": 128
+    },
+    {
+     "id": "machelen",
+     "name": "Machelen",
+     "nis": "23047",
+     "rent": 1011,
+     "range": [
+      850,
+      1200
+     ],
+     "leases": 188
+    },
+    {
+     "id": "meise",
+     "name": "Meise",
+     "nis": "23050",
+     "rent": 1100,
+     "range": [
+      860,
+      1550
+     ],
+     "leases": 224
+    },
+    {
+     "id": "merchtem",
+     "name": "Merchtem",
+     "nis": "23052",
+     "rent": 930,
+     "range": [
+      800,
+      1170
+     ],
+     "leases": 306
+    },
+    {
+     "id": "opwijk",
+     "name": "Opwijk",
+     "nis": "23060",
+     "rent": 880,
+     "range": [
+      775,
+      1075
+     ],
+     "leases": 180
+    },
+    {
+     "id": "oud-heverlee",
+     "name": "Oud-Heverlee",
+     "nis": "24086",
+     "rent": 1150,
+     "range": [
+      900,
+      1450
+     ],
+     "leases": 134
+    },
+    {
+     "id": "overijse",
+     "name": "Overijse",
+     "nis": "23062",
+     "rent": 1200,
+     "range": [
+      890,
+      1595
+     ],
+     "leases": 322
+    },
+    {
+     "id": "pajottegem",
+     "name": "Pajottegem",
+     "nis": "23106",
+     "rent": 945,
+     "range": [
+      800,
+      1100
+     ],
+     "leases": 194
+    },
+    {
+     "id": "pepingen",
+     "name": "Pepingen",
+     "nis": "23064",
+     "rent": 1150,
+     "range": [
+      900,
+      1450
+     ],
+     "leases": 23
+    },
+    {
+     "id": "roosdaal",
+     "name": "Roosdaal",
+     "nis": "23097",
+     "rent": 927,
+     "range": [
+      825,
+      1100
+     ],
+     "leases": 82
+    },
+    {
+     "id": "rotselaar",
+     "name": "Rotselaar",
+     "nis": "24094",
+     "rent": 1025,
+     "range": [
+      875,
+      1175
+     ],
+     "leases": 142
+    },
+    {
+     "id": "scherpenheuvel-zichem",
+     "name": "Scherpenheuvel-Zichem",
+     "nis": "24134",
+     "rent": 875,
+     "range": [
+      780,
+      980
+     ],
+     "leases": 301
+    },
+    {
+     "id": "sint-genesius-rode",
+     "name": "Sint-Genesius-Rode",
+     "nis": "23101",
+     "rent": 1250,
+     "range": [
+      975,
+      1850
+     ],
+     "leases": 169
+    },
+    {
+     "id": "sint-pieters-leeuw",
+     "name": "Sint-Pieters-Leeuw",
+     "nis": "23077",
+     "rent": 1000,
+     "range": [
+      815,
+      1250
+     ],
+     "leases": 302
+    },
+    {
+     "id": "steenokkerzeel",
+     "name": "Steenokkerzeel",
+     "nis": "23081",
+     "rent": 1100,
+     "range": [
+      850,
+      1415
+     ],
+     "leases": 92
+    },
+    {
+     "id": "ternat",
+     "name": "Ternat",
+     "nis": "23086",
+     "rent": 897,
+     "range": [
+      668,
+      1045
+     ],
+     "leases": 148
+    },
+    {
+     "id": "tervuren",
+     "name": "Tervuren",
+     "nis": "24104",
+     "rent": 1350,
+     "range": [
+      975,
+      2150
+     ],
+     "leases": 373
+    },
+    {
+     "id": "tielt-winge",
+     "name": "Tielt-Winge",
+     "nis": "24135",
+     "rent": 925,
+     "range": [
+      798,
+      1030
+     ],
+     "leases": 90
+    },
+    {
+     "id": "tienen",
+     "name": "Tienen",
+     "nis": "24107",
+     "rent": 850,
+     "range": [
+      731,
+      940
+     ],
+     "leases": 534
+    },
+    {
+     "id": "tremelo",
+     "name": "Tremelo",
+     "nis": "24109",
+     "rent": 990,
+     "range": [
+      850,
+      1200
+     ],
+     "leases": 155
+    },
+    {
+     "id": "vilvoorde",
+     "name": "Vilvoorde",
+     "nis": "23088",
+     "rent": 950,
+     "range": [
+      825,
+      1190
+     ],
+     "leases": 529
+    },
+    {
+     "id": "wemmel",
+     "name": "Wemmel",
+     "nis": "23102",
+     "rent": 1090,
+     "range": [
+      850,
+      1300
+     ],
+     "leases": 257
+    },
+    {
+     "id": "wezembeek-oppem",
+     "name": "Wezembeek-Oppem",
+     "nis": "23103",
+     "rent": 1365,
+     "range": [
+      767,
+      1950
+     ],
+     "leases": 254
+    },
+    {
+     "id": "zaventem",
+     "name": "Zaventem",
+     "nis": "23094",
+     "rent": 1150,
+     "range": [
+      870,
+      1450
+     ],
+     "leases": 669
+    },
+    {
+     "id": "zemst",
+     "name": "Zemst",
+     "nis": "23096",
+     "rent": 1100,
+     "range": [
+      950,
+      1290
+     ],
+     "leases": 127
+    },
+    {
+     "id": "zoutleeuw",
+     "name": "Zoutleeuw",
+     "nis": "24130",
+     "rent": 895,
+     "range": [
+      795,
+      975
+     ],
+     "leases": 88
     }
    ]
   },
@@ -400,74 +2797,418 @@
    "deposit": 3,
    "cities": [
     {
-     "id": "hasselt",
-     "name": "Hasselt",
-     "rent": 840
+     "id": "alken",
+     "name": "Alken",
+     "nis": "73001",
+     "rent": 850,
+     "range": [
+      750,
+      960
+     ],
+     "leases": 107
     },
     {
-     "id": "genk",
-     "name": "Genk",
-     "rent": 680
-    },
-    {
-     "id": "sint-truiden",
-     "name": "Sint-Truiden",
-     "rent": 710
-    },
-    {
-     "id": "tongeren-borgloon",
-     "name": "Tongeren-Borgloon",
-     "rent": 650
+     "id": "as",
+     "name": "As",
+     "nis": "71002",
+     "rent": 825,
+     "range": [
+      750,
+      980
+     ],
+     "leases": 71
     },
     {
      "id": "beringen",
      "name": "Beringen",
-     "rent": 740
-    },
-    {
-     "id": "lommel",
-     "name": "Lommel",
-     "rent": 680
-    },
-    {
-     "id": "maasmechelen",
-     "name": "Maasmechelen",
-     "rent": 740
+     "nis": "71004",
+     "rent": 840,
+     "range": [
+      650,
+      950
+     ],
+     "leases": 512
     },
     {
      "id": "bilzen-hoeselt",
      "name": "Bilzen-Hoeselt",
-     "rent": 820
+     "nis": "73110",
+     "rent": 818,
+     "range": [
+      650,
+      950
+     ],
+     "leases": 552
     },
     {
-     "id": "heusden-zolder",
-     "name": "Heusden-Zolder",
-     "rent": 710
-    },
-    {
-     "id": "houthalen-helchteren",
-     "name": "Houthalen-Helchteren",
-     "rent": 830
-    },
-    {
-     "id": "diepenbeek",
-     "name": "Diepenbeek",
-     "rent": 780
-    },
-    {
-     "id": "maaseik",
-     "name": "Maaseik",
-     "rent": 750
-    },
-    {
-     "id": "pelt",
-     "name": "Pelt",
-     "rent": 670
+     "id": "bocholt",
+     "name": "Bocholt",
+     "nis": "72003",
+     "rent": 835,
+     "range": [
+      750,
+      972
+     ],
+     "leases": 136
     },
     {
      "id": "bree",
      "name": "Bree",
-     "rent": 810
+     "nis": "72004",
+     "rent": 830,
+     "range": [
+      728,
+      925
+     ],
+     "leases": 316
+    },
+    {
+     "id": "diepenbeek",
+     "name": "Diepenbeek",
+     "nis": "71011",
+     "rent": 466,
+     "range": [
+      365,
+      590
+     ],
+     "leases": 871
+    },
+    {
+     "id": "dilsen-stokkem",
+     "name": "Dilsen-Stokkem",
+     "nis": "72041",
+     "rent": 875,
+     "range": [
+      696,
+      1000
+     ],
+     "leases": 232
+    },
+    {
+     "id": "genk",
+     "name": "Genk",
+     "nis": "71016",
+     "rent": 800,
+     "range": [
+      647,
+      950
+     ],
+     "leases": 903
+    },
+    {
+     "id": "gingelom",
+     "name": "Gingelom",
+     "nis": "71017",
+     "rent": 868,
+     "range": [
+      650,
+      990
+     ],
+     "leases": 38
+    },
+    {
+     "id": "halen",
+     "name": "Halen",
+     "nis": "71020",
+     "rent": 842,
+     "range": [
+      778,
+      950
+     ],
+     "leases": 108
+    },
+    {
+     "id": "hamont-achel",
+     "name": "Hamont-Achel",
+     "nis": "72037",
+     "rent": 885,
+     "range": [
+      700,
+      1050
+     ],
+     "leases": 139
+    },
+    {
+     "id": "hasselt",
+     "name": "Hasselt",
+     "nis": "71072",
+     "rent": 700,
+     "range": [
+      459,
+      900
+     ],
+     "leases": 2639
+    },
+    {
+     "id": "hechtel-eksel",
+     "name": "Hechtel-Eksel",
+     "nis": "72038",
+     "rent": 800,
+     "range": [
+      695,
+      950
+     ],
+     "leases": 115
+    },
+    {
+     "id": "heers",
+     "name": "Heers",
+     "nis": "73022",
+     "rent": 878,
+     "range": [
+      800,
+      950
+     ],
+     "leases": 60
+    },
+    {
+     "id": "herk-de-stad",
+     "name": "Herk-de-Stad",
+     "nis": "71024",
+     "rent": 850,
+     "range": [
+      770,
+      1124
+     ],
+     "leases": 123
+    },
+    {
+     "id": "herstappe",
+     "name": "Herstappe",
+     "nis": "73028",
+     "rent": 850,
+     "estimated": true
+    },
+    {
+     "id": "heusden-zolder",
+     "name": "Heusden-Zolder",
+     "nis": "71070",
+     "rent": 875,
+     "range": [
+      775,
+      1000
+     ],
+     "leases": 326
+    },
+    {
+     "id": "houthalen-helchteren",
+     "name": "Houthalen-Helchteren",
+     "nis": "72039",
+     "rent": 875,
+     "range": [
+      750,
+      1000
+     ],
+     "leases": 233
+    },
+    {
+     "id": "kinrooi",
+     "name": "Kinrooi",
+     "nis": "72018",
+     "rent": 900,
+     "range": [
+      658,
+      1100
+     ],
+     "leases": 137
+    },
+    {
+     "id": "lanaken",
+     "name": "Lanaken",
+     "nis": "73042",
+     "rent": 850,
+     "range": [
+      690,
+      1025
+     ],
+     "leases": 410
+    },
+    {
+     "id": "leopoldsburg",
+     "name": "Leopoldsburg",
+     "nis": "71034",
+     "rent": 800,
+     "range": [
+      682,
+      900
+     ],
+     "leases": 233
+    },
+    {
+     "id": "lommel",
+     "name": "Lommel",
+     "nis": "72020",
+     "rent": 900,
+     "range": [
+      775,
+      1075
+     ],
+     "leases": 474
+    },
+    {
+     "id": "lummen",
+     "name": "Lummen",
+     "nis": "71037",
+     "rent": 910,
+     "range": [
+      795,
+      1100
+     ],
+     "leases": 153
+    },
+    {
+     "id": "maaseik",
+     "name": "Maaseik",
+     "nis": "72021",
+     "rent": 800,
+     "range": [
+      650,
+      950
+     ],
+     "leases": 322
+    },
+    {
+     "id": "maasmechelen",
+     "name": "Maasmechelen",
+     "nis": "73107",
+     "rent": 810,
+     "range": [
+      690,
+      950
+     ],
+     "leases": 454
+    },
+    {
+     "id": "nieuwerkerken",
+     "name": "Nieuwerkerken",
+     "nis": "71045",
+     "rent": 900,
+     "range": [
+      850,
+      1050
+     ],
+     "leases": 46
+    },
+    {
+     "id": "oudsbergen",
+     "name": "Oudsbergen",
+     "nis": "72042",
+     "rent": 895,
+     "range": [
+      780,
+      1000
+     ],
+     "leases": 216
+    },
+    {
+     "id": "peer",
+     "name": "Peer",
+     "nis": "72030",
+     "rent": 850,
+     "range": [
+      720,
+      980
+     ],
+     "leases": 206
+    },
+    {
+     "id": "pelt",
+     "name": "Pelt",
+     "nis": "72043",
+     "rent": 850,
+     "range": [
+      730,
+      1000
+     ],
+     "leases": 434
+    },
+    {
+     "id": "riemst",
+     "name": "Riemst",
+     "nis": "73066",
+     "rent": 850,
+     "range": [
+      700,
+      1040
+     ],
+     "leases": 133
+    },
+    {
+     "id": "sint-truiden",
+     "name": "Sint-Truiden",
+     "nis": "71053",
+     "rent": 775,
+     "range": [
+      625,
+      900
+     ],
+     "leases": 652
+    },
+    {
+     "id": "tessenderlo-ham",
+     "name": "Tessenderlo-Ham",
+     "nis": "71071",
+     "rent": 850,
+     "range": [
+      750,
+      945
+     ],
+     "leases": 341
+    },
+    {
+     "id": "tongeren-borgloon",
+     "name": "Tongeren-Borgloon",
+     "nis": "73111",
+     "rent": 800,
+     "range": [
+      695,
+      950
+     ],
+     "leases": 617
+    },
+    {
+     "id": "voeren",
+     "name": "Voeren",
+     "nis": "73109",
+     "rent": 950,
+     "range": [
+      800,
+      1250
+     ],
+     "leases": 38
+    },
+    {
+     "id": "wellen",
+     "name": "Wellen",
+     "nis": "73098",
+     "rent": 850,
+     "range": [
+      708,
+      955
+     ],
+     "leases": 60
+    },
+    {
+     "id": "zonhoven",
+     "name": "Zonhoven",
+     "nis": "71066",
+     "rent": 925,
+     "range": [
+      780,
+      1110
+     ],
+     "leases": 224
+    },
+    {
+     "id": "zutendaal",
+     "name": "Zutendaal",
+     "nis": "71067",
+     "rent": 900,
+     "range": [
+      800,
+      1050
+     ],
+     "leases": 99
     }
    ]
   },
@@ -477,99 +3218,213 @@
    "deposit": 2,
    "cities": [
     {
-     "id": "brussels-city",
-     "name": "Brussels City",
-     "rent": 1100
-    },
-    {
      "id": "anderlecht",
      "name": "Anderlecht",
-     "rent": 920
+     "nis": "21001",
+     "rent": 735,
+     "range": [
+      511,
+      970
+     ],
+     "leases": 2539
     },
     {
-     "id": "auderghem",
-     "name": "Auderghem",
-     "rent": 900
+     "id": "auderghem-oudergem",
+     "name": "Auderghem / Oudergem",
+     "nis": "21002",
+     "rent": 1100,
+     "range": [
+      780,
+      1550
+     ],
+     "leases": 1085
     },
     {
-     "id": "berchem-sainte-agathe",
-     "name": "Berchem-Sainte-Agathe",
-     "rent": 850
+     "id": "berchem-sainte-agathe-sint-agatha-berchem",
+     "name": "Berchem-Sainte-Agathe / Sint-Agatha-Berchem",
+     "nis": "21003",
+     "rent": 900,
+     "range": [
+      697,
+      1100
+     ],
+     "leases": 333
+    },
+    {
+     "id": "bruxelles-brussel",
+     "name": "Bruxelles / Brussel",
+     "nis": "21004",
+     "rent": 930,
+     "range": [
+      690,
+      1250
+     ],
+     "leases": 5760
     },
     {
      "id": "etterbeek",
      "name": "Etterbeek",
-     "rent": 960
+     "nis": "21005",
+     "rent": 1100,
+     "range": [
+      850,
+      1400
+     ],
+     "leases": 2075
     },
     {
      "id": "evere",
      "name": "Evere",
-     "rent": 900
+     "nis": "21006",
+     "rent": 950,
+     "range": [
+      641,
+      1200
+     ],
+     "leases": 1055
     },
     {
-     "id": "forest",
-     "name": "Forest",
-     "rent": 920
+     "id": "forest-vorst",
+     "name": "Forest / Vorst",
+     "nis": "21007",
+     "rent": 956,
+     "range": [
+      765,
+      1242
+     ],
+     "leases": 1134
     },
     {
      "id": "ganshoren",
      "name": "Ganshoren",
-     "rent": 1010
+     "nis": "21008",
+     "rent": 850,
+     "range": [
+      550,
+      1100
+     ],
+     "leases": 369
     },
     {
-     "id": "ixelles",
-     "name": "Ixelles",
-     "rent": 1040
+     "id": "ixelles-elsene",
+     "name": "Ixelles / Elsene",
+     "nis": "21009",
+     "rent": 1090,
+     "range": [
+      785,
+      1450
+     ],
+     "leases": 4241
     },
     {
      "id": "jette",
      "name": "Jette",
-     "rent": 890
+     "nis": "21010",
+     "rent": 819,
+     "range": [
+      536,
+      1038
+     ],
+     "leases": 1071
     },
     {
      "id": "koekelberg",
      "name": "Koekelberg",
-     "rent": 990
+     "nis": "21011",
+     "rent": 950,
+     "range": [
+      725,
+      1200
+     ],
+     "leases": 324
     },
     {
-     "id": "molenbeek-saint-jean",
-     "name": "Molenbeek-Saint-Jean",
-     "rent": 1040
+     "id": "molenbeek-saint-jean-sint-jans-molenbeek",
+     "name": "Molenbeek-Saint-Jean / Sint-Jans-Molenbeek",
+     "nis": "21012",
+     "rent": 825,
+     "range": [
+      576,
+      1100
+     ],
+     "leases": 1412
     },
     {
-     "id": "saint-gilles",
-     "name": "Saint-Gilles",
-     "rent": 1080
+     "id": "saint-gilles-sint-gillis",
+     "name": "Saint-Gilles / Sint-Gillis",
+     "nis": "21013",
+     "rent": 950,
+     "range": [
+      725,
+      1300
+     ],
+     "leases": 1588
     },
     {
-     "id": "saint-josse-ten-noode",
-     "name": "Saint-Josse-ten-Noode",
-     "rent": 950
+     "id": "saint-josse-ten-noode-sint-joost-ten-node",
+     "name": "Saint-Josse-ten-Noode / Sint-Joost-ten-Node",
+     "nis": "21014",
+     "rent": 850,
+     "range": [
+      620,
+      1225
+     ],
+     "leases": 528
     },
     {
-     "id": "schaerbeek",
-     "name": "Schaerbeek",
-     "rent": 940
+     "id": "schaerbeek-schaarbeek",
+     "name": "Schaerbeek / Schaarbeek",
+     "nis": "21015",
+     "rent": 950,
+     "range": [
+      706,
+      1217
+     ],
+     "leases": 2579
     },
     {
-     "id": "uccle",
-     "name": "Uccle",
-     "rent": 920
+     "id": "uccle-ukkel",
+     "name": "Uccle / Ukkel",
+     "nis": "21016",
+     "rent": 1200,
+     "range": [
+      900,
+      1650
+     ],
+     "leases": 2159
     },
     {
-     "id": "watermael-boitsfort",
-     "name": "Watermael-Boitsfort",
-     "rent": 880
+     "id": "watermael-boitsfort-watermaal-bosvoorde",
+     "name": "Watermael-Boitsfort / Watermaal-Bosvoorde",
+     "nis": "21017",
+     "rent": 1100,
+     "range": [
+      775,
+      1475
+     ],
+     "leases": 609
     },
     {
-     "id": "woluwe-saint-lambert",
-     "name": "Woluwe-Saint-Lambert",
-     "rent": 920
+     "id": "woluwe-saint-lambert-sint-lambrechts-woluwe",
+     "name": "Woluwe-Saint-Lambert / Sint-Lambrechts-Woluwe",
+     "nis": "21018",
+     "rent": 768,
+     "range": [
+      260,
+      1280
+     ],
+     "leases": 3646
     },
     {
-     "id": "woluwe-saint-pierre",
-     "name": "Woluwe-Saint-Pierre",
-     "rent": 960
+     "id": "woluwe-saint-pierre-sint-pieters-woluwe",
+     "name": "Woluwe-Saint-Pierre / Sint-Pieters-Woluwe",
+     "nis": "21019",
+     "rent": 1350,
+     "range": [
+      1050,
+      1900
+     ],
+     "leases": 1034
     }
    ]
   },
@@ -579,64 +3434,301 @@
    "deposit": 2,
    "cities": [
     {
-     "id": "wavre",
-     "name": "Wavre",
-     "rent": 990
-    },
-    {
-     "id": "ottignies-louvain-la-neuve",
-     "name": "Ottignies-Louvain-la-Neuve",
-     "rent": 890
-    },
-    {
-     "id": "nivelles",
-     "name": "Nivelles",
-     "rent": 950
+     "id": "beauvechain",
+     "name": "Beauvechain",
+     "nis": "25005",
+     "rent": 1010,
+     "range": [
+      725,
+      1375
+     ],
+     "leases": 69
     },
     {
      "id": "braine-l-alleud",
      "name": "Braine-l'Alleud",
-     "rent": 910
+     "nis": "25014",
+     "rent": 1100,
+     "range": [
+      875,
+      1390
+     ],
+     "leases": 607
     },
     {
-     "id": "waterloo",
-     "name": "Waterloo",
-     "rent": 950
+     "id": "braine-le-chateau",
+     "name": "Braine-le-Château",
+     "nis": "25015",
+     "rent": 1000,
+     "range": [
+      850,
+      1200
+     ],
+     "leases": 98
     },
     {
-     "id": "tubize",
-     "name": "Tubize",
-     "rent": 820
+     "id": "chastre",
+     "name": "Chastre",
+     "nis": "25117",
+     "rent": 800,
+     "range": [
+      635,
+      1200
+     ],
+     "leases": 76
     },
     {
-     "id": "rixensart",
-     "name": "Rixensart",
-     "rent": 830
+     "id": "chaumont-gistoux",
+     "name": "Chaumont-Gistoux",
+     "nis": "25018",
+     "rent": 998,
+     "range": [
+      750,
+      1450
+     ],
+     "leases": 135
     },
     {
-     "id": "jodoigne",
-     "name": "Jodoigne",
-     "rent": 790
+     "id": "court-saint-etienne",
+     "name": "Court-Saint-Etienne",
+     "nis": "25023",
+     "rent": 925,
+     "range": [
+      810,
+      1150
+     ],
+     "leases": 234
     },
     {
      "id": "genappe",
      "name": "Genappe",
-     "rent": 910
+     "nis": "25031",
+     "rent": 994,
+     "range": [
+      730,
+      1215
+     ],
+     "leases": 190
     },
     {
-     "id": "court-saint-etienne",
-     "name": "Court-Saint-Étienne",
-     "rent": 920
+     "id": "grez-doiceau",
+     "name": "Grez-Doiceau",
+     "nis": "25037",
+     "rent": 1095,
+     "range": [
+      695,
+      1350
+     ],
+     "leases": 195
+    },
+    {
+     "id": "helecine",
+     "name": "Hélécine",
+     "nis": "25118",
+     "rent": 920,
+     "range": [
+      750,
+      1200
+     ],
+     "leases": 39
+    },
+    {
+     "id": "incourt",
+     "name": "Incourt",
+     "nis": "25043",
+     "rent": 840,
+     "range": [
+      444,
+      1250
+     ],
+     "leases": 60
+    },
+    {
+     "id": "ittre",
+     "name": "Ittre",
+     "nis": "25044",
+     "rent": 1013,
+     "range": [
+      850,
+      1300
+     ],
+     "leases": 60
+    },
+    {
+     "id": "jodoigne",
+     "name": "Jodoigne",
+     "nis": "25048",
+     "rent": 900,
+     "range": [
+      750,
+      1150
+     ],
+     "leases": 269
     },
     {
      "id": "la-hulpe",
      "name": "La Hulpe",
-     "rent": 920
+     "nis": "25050",
+     "rent": 1250,
+     "range": [
+      960,
+      1650
+     ],
+     "leases": 144
+    },
+    {
+     "id": "lasne",
+     "name": "Lasne",
+     "nis": "25119",
+     "rent": 1480,
+     "range": [
+      1000,
+      2000
+     ],
+     "leases": 177
+    },
+    {
+     "id": "mont-saint-guibert",
+     "name": "Mont-Saint-Guibert",
+     "nis": "25068",
+     "rent": 950,
+     "range": [
+      780,
+      1150
+     ],
+     "leases": 193
+    },
+    {
+     "id": "nivelles",
+     "name": "Nivelles",
+     "nis": "25072",
+     "rent": 880,
+     "range": [
+      680,
+      1050
+     ],
+     "leases": 825
+    },
+    {
+     "id": "orp-jauche",
+     "name": "Orp-Jauche",
+     "nis": "25120",
+     "rent": 980,
+     "range": [
+      750,
+      1250
+     ],
+     "leases": 89
+    },
+    {
+     "id": "ottignies-louvain-la-neuve",
+     "name": "Ottignies-Louvain-la-Neuve",
+     "nis": "25121",
+     "rent": 289,
+     "range": [
+      229,
+      459
+     ],
+     "leases": 6319
     },
     {
      "id": "perwez",
      "name": "Perwez",
-     "rent": 970
+     "nis": "25084",
+     "rent": 900,
+     "range": [
+      772,
+      1140
+     ],
+     "leases": 166
+    },
+    {
+     "id": "ramillies",
+     "name": "Ramillies",
+     "nis": "25122",
+     "rent": 1000,
+     "range": [
+      850,
+      1300
+     ],
+     "leases": 41
+    },
+    {
+     "id": "rebecq",
+     "name": "Rebecq",
+     "nis": "25123",
+     "rent": 700,
+     "range": [
+      500,
+      950
+     ],
+     "leases": 155
+    },
+    {
+     "id": "rixensart",
+     "name": "Rixensart",
+     "nis": "25091",
+     "rent": 1022,
+     "range": [
+      745,
+      1450
+     ],
+     "leases": 340
+    },
+    {
+     "id": "tubize",
+     "name": "Tubize",
+     "nis": "25105",
+     "rent": 825,
+     "range": [
+      646,
+      965
+     ],
+     "leases": 415
+    },
+    {
+     "id": "villers-la-ville",
+     "name": "Villers-la-Ville",
+     "nis": "25107",
+     "rent": 955,
+     "range": [
+      822,
+      1200
+     ],
+     "leases": 126
+    },
+    {
+     "id": "walhain",
+     "name": "Walhain",
+     "nis": "25124",
+     "rent": 900,
+     "range": [
+      750,
+      1162
+     ],
+     "leases": 96
+    },
+    {
+     "id": "waterloo",
+     "name": "Waterloo",
+     "nis": "25110",
+     "rent": 1400,
+     "range": [
+      1122,
+      1950
+     ],
+     "leases": 510
+    },
+    {
+     "id": "wavre",
+     "name": "Wavre",
+     "nis": "25112",
+     "rent": 950,
+     "range": [
+      770,
+      1188
+     ],
+     "leases": 625
     }
    ]
   },
@@ -646,74 +3738,763 @@
    "deposit": 2,
    "cities": [
     {
-     "id": "charleroi",
-     "name": "Charleroi",
-     "rent": 720
+     "id": "aiseau-presles",
+     "name": "Aiseau-Presles",
+     "nis": "52074",
+     "rent": 618,
+     "range": [
+      450,
+      850
+     ],
+     "leases": 106
     },
     {
-     "id": "mons",
-     "name": "Mons",
-     "rent": 620
+     "id": "anderlues",
+     "name": "Anderlues",
+     "nis": "56001",
+     "rent": 850,
+     "range": [
+      750,
+      975
+     ],
+     "leases": 139
     },
     {
-     "id": "la-louviere",
-     "name": "La Louvière",
-     "rent": 590
-    },
-    {
-     "id": "tournai",
-     "name": "Tournai",
-     "rent": 630
-    },
-    {
-     "id": "mouscron",
-     "name": "Mouscron",
-     "rent": 690
-    },
-    {
-     "id": "binche",
-     "name": "Binche",
-     "rent": 630
+     "id": "antoing",
+     "name": "Antoing",
+     "nis": "57003",
+     "rent": 675,
+     "range": [
+      560,
+      775
+     ],
+     "leases": 125
     },
     {
      "id": "ath",
      "name": "Ath",
-     "rent": 630
+     "nis": "51004",
+     "rent": 768,
+     "range": [
+      620,
+      900
+     ],
+     "leases": 591
     },
     {
-     "id": "soignies",
-     "name": "Soignies",
-     "rent": 630
+     "id": "beaumont",
+     "name": "Beaumont",
+     "nis": "56005",
+     "rent": 645,
+     "range": [
+      550,
+      800
+     ],
+     "leases": 113
     },
     {
-     "id": "chatelet",
-     "name": "Châtelet",
-     "rent": 630
+     "id": "beloeil",
+     "name": "Beloeil",
+     "nis": "51008",
+     "rent": 728,
+     "range": [
+      650,
+      850
+     ],
+     "leases": 191
     },
     {
-     "id": "thuin",
-     "name": "Thuin",
-     "rent": 560
+     "id": "bernissart",
+     "name": "Bernissart",
+     "nis": "51009",
+     "rent": 700,
+     "range": [
+      600,
+      800
+     ],
+     "leases": 103
+    },
+    {
+     "id": "binche",
+     "name": "Binche",
+     "nis": "58002",
+     "rent": 750,
+     "range": [
+      610,
+      850
+     ],
+     "leases": 417
+    },
+    {
+     "id": "boussu",
+     "name": "Boussu",
+     "nis": "53014",
+     "rent": 564,
+     "range": [
+      339,
+      759
+     ],
+     "leases": 253
     },
     {
      "id": "braine-le-comte",
      "name": "Braine-le-Comte",
-     "rent": 590
+     "nis": "55004",
+     "rent": 850,
+     "range": [
+      750,
+      950
+     ],
+     "leases": 337
     },
     {
-     "id": "enghien",
-     "name": "Enghien",
-     "rent": 650
+     "id": "brugelette",
+     "name": "Brugelette",
+     "nis": "51012",
+     "rent": 795,
+     "range": [
+      670,
+      1100
+     ],
+     "leases": 67
     },
     {
-     "id": "fleurus",
-     "name": "Fleurus",
-     "rent": 570
+     "id": "brunehaut",
+     "name": "Brunehaut",
+     "nis": "57093",
+     "rent": 780,
+     "range": [
+      600,
+      920
+     ],
+     "leases": 83
+    },
+    {
+     "id": "celles",
+     "name": "Celles",
+     "nis": "57018",
+     "rent": 795,
+     "range": [
+      650,
+      875
+     ],
+     "leases": 59
+    },
+    {
+     "id": "chapelle-lez-herlaimont",
+     "name": "Chapelle-lez-Herlaimont",
+     "nis": "52010",
+     "rent": 650,
+     "range": [
+      419,
+      800
+     ],
+     "leases": 209
+    },
+    {
+     "id": "charleroi",
+     "name": "Charleroi",
+     "nis": "52011",
+     "rent": 650,
+     "range": [
+      500,
+      790
+     ],
+     "leases": 3583
     },
     {
      "id": "chimay",
      "name": "Chimay",
-     "rent": 700
+     "nis": "56016",
+     "rent": 650,
+     "range": [
+      550,
+      750
+     ],
+     "leases": 145
+    },
+    {
+     "id": "chievres",
+     "name": "Chièvres",
+     "nis": "51014",
+     "rent": 750,
+     "range": [
+      595,
+      938
+     ],
+     "leases": 96
+    },
+    {
+     "id": "chatelet",
+     "name": "Châtelet",
+     "nis": "52012",
+     "rent": 700,
+     "range": [
+      580,
+      800
+     ],
+     "leases": 310
+    },
+    {
+     "id": "colfontaine",
+     "name": "Colfontaine",
+     "nis": "53082",
+     "rent": 685,
+     "range": [
+      520,
+      800
+     ],
+     "leases": 214
+    },
+    {
+     "id": "comines-warneton",
+     "name": "Comines-Warneton",
+     "nis": "57097",
+     "rent": 672,
+     "range": [
+      560,
+      750
+     ],
+     "leases": 300
+    },
+    {
+     "id": "courcelles",
+     "name": "Courcelles",
+     "nis": "52015",
+     "rent": 670,
+     "range": [
+      535,
+      820
+     ],
+     "leases": 511
+    },
+    {
+     "id": "dour",
+     "name": "Dour",
+     "nis": "53020",
+     "rent": 650,
+     "range": [
+      500,
+      750
+     ],
+     "leases": 182
+    },
+    {
+     "id": "ecaussinnes",
+     "name": "Ecaussinnes",
+     "nis": "55050",
+     "rent": 875,
+     "range": [
+      711,
+      1000
+     ],
+     "leases": 131
+    },
+    {
+     "id": "ellezelles",
+     "name": "Ellezelles",
+     "nis": "51017",
+     "rent": 800,
+     "range": [
+      709,
+      918
+     ],
+     "leases": 32
+    },
+    {
+     "id": "enghien",
+     "name": "Enghien",
+     "nis": "51067",
+     "rent": 850,
+     "range": [
+      700,
+      980
+     ],
+     "leases": 259
+    },
+    {
+     "id": "erquelinnes",
+     "name": "Erquelinnes",
+     "nis": "56022",
+     "rent": 620,
+     "range": [
+      491,
+      720
+     ],
+     "leases": 113
+    },
+    {
+     "id": "estaimpuis",
+     "name": "Estaimpuis",
+     "nis": "57027",
+     "rent": 700,
+     "range": [
+      460,
+      890
+     ],
+     "leases": 147
+    },
+    {
+     "id": "estinnes",
+     "name": "Estinnes",
+     "nis": "58003",
+     "rent": 775,
+     "range": [
+      630,
+      900
+     ],
+     "leases": 90
+    },
+    {
+     "id": "farciennes",
+     "name": "Farciennes",
+     "nis": "52018",
+     "rent": 552,
+     "range": [
+      364,
+      750
+     ],
+     "leases": 121
+    },
+    {
+     "id": "fleurus",
+     "name": "Fleurus",
+     "nis": "52021",
+     "rent": 740,
+     "range": [
+      572,
+      850
+     ],
+     "leases": 291
+    },
+    {
+     "id": "flobecq",
+     "name": "Flobecq",
+     "nis": "51019",
+     "rent": 685,
+     "range": [
+      600,
+      800
+     ],
+     "leases": 48
+    },
+    {
+     "id": "fontaine-l-eveque",
+     "name": "Fontaine-l'Evêque",
+     "nis": "52022",
+     "rent": 672,
+     "range": [
+      458,
+      825
+     ],
+     "leases": 247
+    },
+    {
+     "id": "frameries",
+     "name": "Frameries",
+     "nis": "53028",
+     "rent": 700,
+     "range": [
+      570,
+      800
+     ],
+     "leases": 227
+    },
+    {
+     "id": "frasnes-lez-anvaing",
+     "name": "Frasnes-lez-Anvaing",
+     "nis": "51065",
+     "rent": 840,
+     "range": [
+      670,
+      920
+     ],
+     "leases": 134
+    },
+    {
+     "id": "froidchapelle",
+     "name": "Froidchapelle",
+     "nis": "56029",
+     "rent": 675,
+     "range": [
+      559,
+      825
+     ],
+     "leases": 40
+    },
+    {
+     "id": "gerpinnes",
+     "name": "Gerpinnes",
+     "nis": "52025",
+     "rent": 872,
+     "range": [
+      730,
+      1150
+     ],
+     "leases": 148
+    },
+    {
+     "id": "ham-sur-heure-nalinnes",
+     "name": "Ham-sur-Heure-Nalinnes",
+     "nis": "56086",
+     "rent": 893,
+     "range": [
+      730,
+      1150
+     ],
+     "leases": 112
+    },
+    {
+     "id": "hensies",
+     "name": "Hensies",
+     "nis": "53039",
+     "rent": 550,
+     "range": [
+      323,
+      800
+     ],
+     "leases": 61
+    },
+    {
+     "id": "honnelles",
+     "name": "Honnelles",
+     "nis": "53083",
+     "rent": 700,
+     "range": [
+      500,
+      890
+     ],
+     "leases": 35
+    },
+    {
+     "id": "jurbise",
+     "name": "Jurbise",
+     "nis": "53044",
+     "rent": 1095,
+     "range": [
+      851,
+      1800
+     ],
+     "leases": 153
+    },
+    {
+     "id": "la-louviere",
+     "name": "La Louvière",
+     "nis": "58001",
+     "rent": 650,
+     "range": [
+      528,
+      800
+     ],
+     "leases": 1339
+    },
+    {
+     "id": "le-roeulx",
+     "name": "Le Roeulx",
+     "nis": "55035",
+     "rent": 850,
+     "range": [
+      650,
+      992
+     ],
+     "leases": 140
+    },
+    {
+     "id": "lens",
+     "name": "Lens",
+     "nis": "53046",
+     "rent": 900,
+     "range": [
+      760,
+      1400
+     ],
+     "leases": 77
+    },
+    {
+     "id": "les-bons-villers",
+     "name": "Les Bons Villers",
+     "nis": "52075",
+     "rent": 850,
+     "range": [
+      661,
+      1050
+     ],
+     "leases": 131
+    },
+    {
+     "id": "lessines",
+     "name": "Lessines",
+     "nis": "51069",
+     "rent": 750,
+     "range": [
+      650,
+      850
+     ],
+     "leases": 211
+    },
+    {
+     "id": "leuze-en-hainaut",
+     "name": "Leuze-en-Hainaut",
+     "nis": "57094",
+     "rent": 710,
+     "range": [
+      595,
+      825
+     ],
+     "leases": 224
+    },
+    {
+     "id": "lobbes",
+     "name": "Lobbes",
+     "nis": "56044",
+     "rent": 650,
+     "range": [
+      530,
+      800
+     ],
+     "leases": 55
+    },
+    {
+     "id": "manage",
+     "name": "Manage",
+     "nis": "55086",
+     "rent": 609,
+     "range": [
+      442,
+      780
+     ],
+     "leases": 316
+    },
+    {
+     "id": "merbes-le-chateau",
+     "name": "Merbes-le-Château",
+     "nis": "56049",
+     "rent": 650,
+     "range": [
+      400,
+      830
+     ],
+     "leases": 52
+    },
+    {
+     "id": "momignies",
+     "name": "Momignies",
+     "nis": "56051",
+     "rent": 605,
+     "range": [
+      500,
+      662
+     ],
+     "leases": 64
+    },
+    {
+     "id": "mons",
+     "name": "Mons",
+     "nis": "53053",
+     "rent": 625,
+     "range": [
+      429,
+      870
+     ],
+     "leases": 3688
+    },
+    {
+     "id": "mont-de-l-enclus",
+     "name": "Mont-de-l'Enclus",
+     "nis": "57095",
+     "rent": 875,
+     "range": [
+      750,
+      950
+     ],
+     "leases": 19
+    },
+    {
+     "id": "montigny-le-tilleul",
+     "name": "Montigny-le-Tilleul",
+     "nis": "52048",
+     "rent": 700,
+     "range": [
+      560,
+      900
+     ],
+     "leases": 73
+    },
+    {
+     "id": "morlanwelz",
+     "name": "Morlanwelz",
+     "nis": "58004",
+     "rent": 700,
+     "range": [
+      590,
+      840
+     ],
+     "leases": 196
+    },
+    {
+     "id": "mouscron",
+     "name": "Mouscron",
+     "nis": "57096",
+     "rent": 700,
+     "range": [
+      590,
+      830
+     ],
+     "leases": 1314
+    },
+    {
+     "id": "pecq",
+     "name": "Pecq",
+     "nis": "57062",
+     "rent": 840,
+     "range": [
+      645,
+      1000
+     ],
+     "leases": 81
+    },
+    {
+     "id": "pont-a-celles",
+     "name": "Pont-à-celles",
+     "nis": "52055",
+     "rent": 802,
+     "range": [
+      638,
+      950
+     ],
+     "leases": 193
+    },
+    {
+     "id": "peruwelz",
+     "name": "Péruwelz",
+     "nis": "57064",
+     "rent": 700,
+     "range": [
+      582,
+      850
+     ],
+     "leases": 250
+    },
+    {
+     "id": "quaregnon",
+     "name": "Quaregnon",
+     "nis": "53065",
+     "rent": 700,
+     "range": [
+      475,
+      817
+     ],
+     "leases": 203
+    },
+    {
+     "id": "quievrain",
+     "name": "Quiévrain",
+     "nis": "53068",
+     "rent": 641,
+     "range": [
+      399,
+      738
+     ],
+     "leases": 77
+    },
+    {
+     "id": "quevy",
+     "name": "Quévy",
+     "nis": "53084",
+     "rent": 795,
+     "range": [
+      625,
+      950
+     ],
+     "leases": 65
+    },
+    {
+     "id": "rumes",
+     "name": "Rumes",
+     "nis": "57072",
+     "rent": 750,
+     "range": [
+      630,
+      890
+     ],
+     "leases": 60
+    },
+    {
+     "id": "saint-ghislain",
+     "name": "Saint-Ghislain",
+     "nis": "53070",
+     "rent": 750,
+     "range": [
+      600,
+      880
+     ],
+     "leases": 317
+    },
+    {
+     "id": "seneffe",
+     "name": "Seneffe",
+     "nis": "55085",
+     "rent": 895,
+     "range": [
+      685,
+      1110
+     ],
+     "leases": 160
+    },
+    {
+     "id": "silly",
+     "name": "Silly",
+     "nis": "51068",
+     "rent": 925,
+     "range": [
+      750,
+      1090
+     ],
+     "leases": 77
+    },
+    {
+     "id": "sivry-rance",
+     "name": "Sivry-Rance",
+     "nis": "56088",
+     "rent": 612,
+     "range": [
+      516,
+      745
+     ],
+     "leases": 58
+    },
+    {
+     "id": "soignies",
+     "name": "Soignies",
+     "nis": "55040",
+     "rent": 868,
+     "range": [
+      700,
+      1020
+     ],
+     "leases": 387
+    },
+    {
+     "id": "thuin",
+     "name": "Thuin",
+     "nis": "56078",
+     "rent": 750,
+     "range": [
+      540,
+      880
+     ],
+     "leases": 199
+    },
+    {
+     "id": "tournai",
+     "name": "Tournai",
+     "nis": "57081",
+     "rent": 666,
+     "range": [
+      525,
+      825
+     ],
+     "leases": 1966
     }
    ]
   },
@@ -723,69 +4504,928 @@
    "deposit": 2,
    "cities": [
     {
-     "id": "liege",
-     "name": "Liège",
-     "rent": 760
+     "id": "amay",
+     "name": "Amay",
+     "nis": "61003",
+     "rent": 700,
+     "range": [
+      555,
+      825
+     ],
+     "leases": 157
     },
     {
-     "id": "verviers",
-     "name": "Verviers",
-     "rent": 620
-    },
-    {
-     "id": "seraing",
-     "name": "Seraing",
-     "rent": 610
-    },
-    {
-     "id": "herstal",
-     "name": "Herstal",
-     "rent": 710
-    },
-    {
-     "id": "huy",
-     "name": "Huy",
-     "rent": 650
-    },
-    {
-     "id": "spa",
-     "name": "Spa",
-     "rent": 630
-    },
-    {
-     "id": "waremme",
-     "name": "Waremme",
-     "rent": 580
-    },
-    {
-     "id": "eupen",
-     "name": "Eupen",
-     "rent": 630
+     "id": "amel",
+     "name": "Amel",
+     "nis": "63001",
+     "rent": 650,
+     "range": [
+      590,
+      700
+     ],
+     "leases": 54
     },
     {
      "id": "ans",
      "name": "Ans",
-     "rent": 670
+     "nis": "62003",
+     "rent": 750,
+     "range": [
+      615,
+      930
+     ],
+     "leases": 405
     },
     {
-     "id": "vise",
-     "name": "Visé",
-     "rent": 590
+     "id": "anthisnes",
+     "name": "Anthisnes",
+     "nis": "61079",
+     "rent": 850,
+     "range": [
+      690,
+      1150
+     ],
+     "leases": 30
     },
     {
-     "id": "malmedy",
-     "name": "Malmedy",
-     "rent": 670
+     "id": "aubel",
+     "name": "Aubel",
+     "nis": "63003",
+     "rent": 850,
+     "range": [
+      750,
+      950
+     ],
+     "leases": 65
+    },
+    {
+     "id": "awans",
+     "name": "Awans",
+     "nis": "62006",
+     "rent": 850,
+     "range": [
+      660,
+      998
+     ],
+     "leases": 77
+    },
+    {
+     "id": "aywaille",
+     "name": "Aywaille",
+     "nis": "62009",
+     "rent": 778,
+     "range": [
+      625,
+      950
+     ],
+     "leases": 214
+    },
+    {
+     "id": "baelen",
+     "name": "Baelen",
+     "nis": "63004",
+     "rent": 725,
+     "range": [
+      630,
+      850
+     ],
+     "leases": 39
+    },
+    {
+     "id": "bassenge",
+     "name": "Bassenge",
+     "nis": "62011",
+     "rent": 770,
+     "range": [
+      695,
+      875
+     ],
+     "leases": 87
+    },
+    {
+     "id": "berloz",
+     "name": "Berloz",
+     "nis": "64008",
+     "rent": 840,
+     "range": [
+      680,
+      950
+     ],
+     "leases": 25
+    },
+    {
+     "id": "beyne-heusay",
+     "name": "Beyne-Heusay",
+     "nis": "62015",
+     "rent": 750,
+     "range": [
+      500,
+      850
+     ],
+     "leases": 107
+    },
+    {
+     "id": "blegny",
+     "name": "Blégny",
+     "nis": "62119",
+     "rent": 825,
+     "range": [
+      675,
+      970
+     ],
+     "leases": 173
+    },
+    {
+     "id": "braives",
+     "name": "Braives",
+     "nis": "64015",
+     "rent": 850,
+     "range": [
+      650,
+      1150
+     ],
+     "leases": 43
+    },
+    {
+     "id": "burdinne",
+     "name": "Burdinne",
+     "nis": "61010",
+     "rent": 1000,
+     "range": [
+      800,
+      1050
+     ],
+     "leases": 22
+    },
+    {
+     "id": "burg-reuland",
+     "name": "Burg-Reuland",
+     "nis": "63087",
+     "rent": 700,
+     "range": [
+      550,
+      850
+     ],
+     "leases": 25
+    },
+    {
+     "id": "bullingen",
+     "name": "Büllingen",
+     "nis": "63012",
+     "rent": 570,
+     "range": [
+      400,
+      750
+     ],
+     "leases": 40
+    },
+    {
+     "id": "butgenbach",
+     "name": "Bütgenbach",
+     "nis": "63013",
+     "rent": 650,
+     "range": [
+      528,
+      735
+     ],
+     "leases": 40
     },
     {
      "id": "chaudfontaine",
      "name": "Chaudfontaine",
-     "rent": 650
+     "nis": "62022",
+     "rent": 945,
+     "range": [
+      750,
+      1175
+     ],
+     "leases": 254
+    },
+    {
+     "id": "clavier",
+     "name": "Clavier",
+     "nis": "61012",
+     "rent": 785,
+     "range": [
+      500,
+      980
+     ],
+     "leases": 59
+    },
+    {
+     "id": "comblain-au-pont",
+     "name": "Comblain-au-Pont",
+     "nis": "62026",
+     "rent": 600,
+     "range": [
+      401,
+      785
+     ],
+     "leases": 65
+    },
+    {
+     "id": "crisnee",
+     "name": "Crisnée",
+     "nis": "64021",
+     "rent": 900,
+     "range": [
+      850,
+      1150
+     ],
+     "leases": 39
+    },
+    {
+     "id": "dalhem",
+     "name": "Dalhem",
+     "nis": "62027",
+     "rent": 900,
+     "range": [
+      730,
+      1000
+     ],
+     "leases": 88
+    },
+    {
+     "id": "dison",
+     "name": "Dison",
+     "nis": "63020",
+     "rent": 600,
+     "range": [
+      470,
+      750
+     ],
+     "leases": 197
+    },
+    {
+     "id": "donceel",
+     "name": "Donceel",
+     "nis": "64023",
+     "rent": 900,
+     "range": [
+      760,
+      1200
+     ],
+     "leases": 36
+    },
+    {
+     "id": "engis",
+     "name": "Engis",
+     "nis": "61080",
+     "rent": 788,
+     "range": [
+      575,
+      900
+     ],
+     "leases": 96
+    },
+    {
+     "id": "esneux",
+     "name": "Esneux",
+     "nis": "62032",
+     "rent": 800,
+     "range": [
+      650,
+      960
+     ],
+     "leases": 234
+    },
+    {
+     "id": "eupen",
+     "name": "Eupen",
+     "nis": "63023",
+     "rent": 708,
+     "range": [
+      550,
+      850
+     ],
+     "leases": 389
+    },
+    {
+     "id": "faimes",
+     "name": "Faimes",
+     "nis": "64076",
+     "rent": 860,
+     "range": [
+      600,
+      1075
+     ],
+     "leases": 29
+    },
+    {
+     "id": "ferrieres",
+     "name": "Ferrières",
+     "nis": "61019",
+     "rent": 750,
+     "range": [
+      640,
+      900
+     ],
+     "leases": 47
+    },
+    {
+     "id": "fexhe-le-haut-clocher",
+     "name": "Fexhe-le-Haut-Clocher",
+     "nis": "64025",
+     "rent": 950,
+     "range": [
+      750,
+      1100
+     ],
+     "leases": 30
     },
     {
      "id": "flemalle",
      "name": "Flémalle",
-     "rent": 720
+     "nis": "62120",
+     "rent": 700,
+     "range": [
+      398,
+      850
+     ],
+     "leases": 289
+    },
+    {
+     "id": "fleron",
+     "name": "Fléron",
+     "nis": "62038",
+     "rent": 730,
+     "range": [
+      600,
+      875
+     ],
+     "leases": 263
+    },
+    {
+     "id": "geer",
+     "name": "Geer",
+     "nis": "64029",
+     "rent": 885,
+     "range": [
+      750,
+      1100
+     ],
+     "leases": 26
+    },
+    {
+     "id": "grace-hollogne",
+     "name": "Grâce-Hollogne",
+     "nis": "62118",
+     "rent": 650,
+     "range": [
+      351,
+      850
+     ],
+     "leases": 249
+    },
+    {
+     "id": "hamoir",
+     "name": "Hamoir",
+     "nis": "61024",
+     "rent": 750,
+     "range": [
+      680,
+      950
+     ],
+     "leases": 42
+    },
+    {
+     "id": "hannut",
+     "name": "Hannut",
+     "nis": "64034",
+     "rent": 848,
+     "range": [
+      705,
+      950
+     ],
+     "leases": 256
+    },
+    {
+     "id": "herstal",
+     "name": "Herstal",
+     "nis": "62051",
+     "rent": 700,
+     "range": [
+      520,
+      850
+     ],
+     "leases": 462
+    },
+    {
+     "id": "herve",
+     "name": "Herve",
+     "nis": "63035",
+     "rent": 750,
+     "range": [
+      625,
+      880
+     ],
+     "leases": 243
+    },
+    {
+     "id": "huy",
+     "name": "Huy",
+     "nis": "61031",
+     "rent": 690,
+     "range": [
+      564,
+      800
+     ],
+     "leases": 597
+    },
+    {
+     "id": "heron",
+     "name": "Héron",
+     "nis": "61028",
+     "rent": 900,
+     "range": [
+      750,
+      1000
+     ],
+     "leases": 50
+    },
+    {
+     "id": "jalhay",
+     "name": "Jalhay",
+     "nis": "63038",
+     "rent": 850,
+     "range": [
+      735,
+      985
+     ],
+     "leases": 96
+    },
+    {
+     "id": "juprelle",
+     "name": "Juprelle",
+     "nis": "62060",
+     "rent": 950,
+     "range": [
+      778,
+      1080
+     ],
+     "leases": 104
+    },
+    {
+     "id": "kelmis",
+     "name": "Kelmis",
+     "nis": "63040",
+     "rent": 675,
+     "range": [
+      500,
+      850
+     ],
+     "leases": 157
+    },
+    {
+     "id": "lierneux",
+     "name": "Lierneux",
+     "nis": "63045",
+     "rent": 725,
+     "range": [
+      600,
+      880
+     ],
+     "leases": 45
+    },
+    {
+     "id": "limbourg",
+     "name": "Limbourg",
+     "nis": "63046",
+     "rent": 675,
+     "range": [
+      560,
+      850
+     ],
+     "leases": 71
+    },
+    {
+     "id": "lincent",
+     "name": "Lincent",
+     "nis": "64047",
+     "rent": 760,
+     "range": [
+      650,
+      990
+     ],
+     "leases": 39
+    },
+    {
+     "id": "liege",
+     "name": "Liège",
+     "nis": "62063",
+     "rent": 680,
+     "range": [
+      530,
+      850
+     ],
+     "leases": 5474
+    },
+    {
+     "id": "lontzen",
+     "name": "Lontzen",
+     "nis": "63048",
+     "rent": 700,
+     "range": [
+      575,
+      850
+     ],
+     "leases": 62
+    },
+    {
+     "id": "malmedy",
+     "name": "Malmedy",
+     "nis": "63049",
+     "rent": 725,
+     "range": [
+      583,
+      860
+     ],
+     "leases": 223
+    },
+    {
+     "id": "marchin",
+     "name": "Marchin",
+     "nis": "61039",
+     "rent": 850,
+     "range": [
+      730,
+      1020
+     ],
+     "leases": 45
+    },
+    {
+     "id": "modave",
+     "name": "Modave",
+     "nis": "61041",
+     "rent": 822,
+     "range": [
+      702,
+      950
+     ],
+     "leases": 44
+    },
+    {
+     "id": "nandrin",
+     "name": "Nandrin",
+     "nis": "61043",
+     "rent": 895,
+     "range": [
+      810,
+      990
+     ],
+     "leases": 36
+    },
+    {
+     "id": "neupre",
+     "name": "Neupré",
+     "nis": "62121",
+     "rent": 912,
+     "range": [
+      735,
+      990
+     ],
+     "leases": 98
+    },
+    {
+     "id": "olne",
+     "name": "Olne",
+     "nis": "63057",
+     "rent": 850,
+     "range": [
+      750,
+      925
+     ],
+     "leases": 30
+    },
+    {
+     "id": "oreye",
+     "name": "Oreye",
+     "nis": "64056",
+     "rent": 765,
+     "range": [
+      710,
+      950
+     ],
+     "leases": 42
+    },
+    {
+     "id": "ouffet",
+     "name": "Ouffet",
+     "nis": "61048",
+     "rent": 725,
+     "range": [
+      565,
+      950
+     ],
+     "leases": 36
+    },
+    {
+     "id": "oupeye",
+     "name": "Oupeye",
+     "nis": "62079",
+     "rent": 712,
+     "range": [
+      400,
+      895
+     ],
+     "leases": 281
+    },
+    {
+     "id": "pepinster",
+     "name": "Pepinster",
+     "nis": "63058",
+     "rent": 715,
+     "range": [
+      600,
+      850
+     ],
+     "leases": 147
+    },
+    {
+     "id": "plombieres",
+     "name": "Plombières",
+     "nis": "63088",
+     "rent": 745,
+     "range": [
+      570,
+      875
+     ],
+     "leases": 103
+    },
+    {
+     "id": "raeren",
+     "name": "Raeren",
+     "nis": "63061",
+     "rent": 732,
+     "range": [
+      500,
+      900
+     ],
+     "leases": 113
+    },
+    {
+     "id": "remicourt",
+     "name": "Remicourt",
+     "nis": "64063",
+     "rent": 838,
+     "range": [
+      650,
+      1000
+     ],
+     "leases": 50
+    },
+    {
+     "id": "saint-georges-sur-meuse",
+     "name": "Saint-Georges-sur-Meuse",
+     "nis": "64065",
+     "rent": 800,
+     "range": [
+      690,
+      950
+     ],
+     "leases": 98
+    },
+    {
+     "id": "saint-nicolas",
+     "name": "Saint-Nicolas",
+     "nis": "62093",
+     "rent": 700,
+     "range": [
+      475,
+      850
+     ],
+     "leases": 257
+    },
+    {
+     "id": "sankt-vith",
+     "name": "Sankt Vith",
+     "nis": "63067",
+     "rent": 650,
+     "range": [
+      540,
+      825
+     ],
+     "leases": 167
+    },
+    {
+     "id": "seraing",
+     "name": "Seraing",
+     "nis": "62096",
+     "rent": 630,
+     "range": [
+      348,
+      800
+     ],
+     "leases": 1047
+    },
+    {
+     "id": "soumagne",
+     "name": "Soumagne",
+     "nis": "62099",
+     "rent": 790,
+     "range": [
+      700,
+      900
+     ],
+     "leases": 207
+    },
+    {
+     "id": "spa",
+     "name": "Spa",
+     "nis": "63072",
+     "rent": 720,
+     "range": [
+      590,
+      850
+     ],
+     "leases": 279
+    },
+    {
+     "id": "sprimont",
+     "name": "Sprimont",
+     "nis": "62100",
+     "rent": 825,
+     "range": [
+      700,
+      950
+     ],
+     "leases": 172
+    },
+    {
+     "id": "stavelot",
+     "name": "Stavelot",
+     "nis": "63073",
+     "rent": 700,
+     "range": [
+      595,
+      800
+     ],
+     "leases": 99
+    },
+    {
+     "id": "stoumont",
+     "name": "Stoumont",
+     "nis": "63075",
+     "rent": 800,
+     "range": [
+      615,
+      915
+     ],
+     "leases": 28
+    },
+    {
+     "id": "theux",
+     "name": "Theux",
+     "nis": "63076",
+     "rent": 800,
+     "range": [
+      650,
+      950
+     ],
+     "leases": 157
+    },
+    {
+     "id": "thimister-clermont",
+     "name": "Thimister-Clermont",
+     "nis": "63089",
+     "rent": 918,
+     "range": [
+      840,
+      1150
+     ],
+     "leases": 56
+    },
+    {
+     "id": "tinlot",
+     "name": "Tinlot",
+     "nis": "61081",
+     "rent": 760,
+     "range": [
+      521,
+      975
+     ],
+     "leases": 24
+    },
+    {
+     "id": "trois-ponts",
+     "name": "Trois-Ponts",
+     "nis": "63086",
+     "rent": 700,
+     "range": [
+      600,
+      800
+     ],
+     "leases": 42
+    },
+    {
+     "id": "trooz",
+     "name": "Trooz",
+     "nis": "62122",
+     "rent": 700,
+     "range": [
+      600,
+      850
+     ],
+     "leases": 111
+    },
+    {
+     "id": "verlaine",
+     "name": "Verlaine",
+     "nis": "61063",
+     "rent": 950,
+     "range": [
+      780,
+      1070
+     ],
+     "leases": 27
+    },
+    {
+     "id": "verviers",
+     "name": "Verviers",
+     "nis": "63079",
+     "rent": 650,
+     "range": [
+      550,
+      775
+     ],
+     "leases": 1080
+    },
+    {
+     "id": "villers-le-bouillet",
+     "name": "Villers-le-Bouillet",
+     "nis": "61068",
+     "rent": 790,
+     "range": [
+      700,
+      900
+     ],
+     "leases": 66
+    },
+    {
+     "id": "vise",
+     "name": "Visé",
+     "nis": "62108",
+     "rent": 760,
+     "range": [
+      605,
+      900
+     ],
+     "leases": 240
+    },
+    {
+     "id": "waimes",
+     "name": "Waimes",
+     "nis": "63080",
+     "rent": 700,
+     "range": [
+      610,
+      850
+     ],
+     "leases": 82
+    },
+    {
+     "id": "wanze",
+     "name": "Wanze",
+     "nis": "61072",
+     "rent": 820,
+     "range": [
+      690,
+      950
+     ],
+     "leases": 175
+    },
+    {
+     "id": "waremme",
+     "name": "Waremme",
+     "nis": "64074",
+     "rent": 800,
+     "range": [
+      685,
+      925
+     ],
+     "leases": 289
+    },
+    {
+     "id": "wasseiges",
+     "name": "Wasseiges",
+     "nis": "64075",
+     "rent": 900,
+     "range": [
+      800,
+      1015
+     ],
+     "leases": 33
+    },
+    {
+     "id": "welkenraedt",
+     "name": "Welkenraedt",
+     "nis": "63084",
+     "rent": 725,
+     "range": [
+      600,
+      850
+     ],
+     "leases": 147
     }
    ]
   },
@@ -797,52 +5437,475 @@
     {
      "id": "arlon",
      "name": "Arlon",
-     "rent": 750
+     "nis": "81001",
+     "rent": 950,
+     "range": [
+      750,
+      1190
+     ],
+     "leases": 1058
     },
     {
-     "id": "bastogne",
-     "name": "Bastogne",
-     "rent": 710
-    },
-    {
-     "id": "marche-en-famenne",
-     "name": "Marche-en-Famenne",
-     "rent": 660
-    },
-    {
-     "id": "libramont-chevigny",
-     "name": "Libramont-Chevigny",
-     "rent": 610
-    },
-    {
-     "id": "virton",
-     "name": "Virton",
-     "rent": 650
-    },
-    {
-     "id": "neufchateau",
-     "name": "Neufchâteau",
-     "rent": 740
-    },
-    {
-     "id": "durbuy",
-     "name": "Durbuy",
-     "rent": 660
-    },
-    {
-     "id": "bouillon",
-     "name": "Bouillon",
-     "rent": 640
-    },
-    {
-     "id": "la-roche-en-ardenne",
-     "name": "La Roche-en-Ardenne",
-     "rent": 640
+     "id": "attert",
+     "name": "Attert",
+     "nis": "81003",
+     "rent": 1175,
+     "range": [
+      950,
+      1565
+     ],
+     "leases": 50
     },
     {
      "id": "aubange",
      "name": "Aubange",
-     "rent": 680
+     "nis": "81004",
+     "rent": 950,
+     "range": [
+      725,
+      1070
+     ],
+     "leases": 215
+    },
+    {
+     "id": "bastogne",
+     "name": "Bastogne",
+     "nis": "82039",
+     "rent": 750,
+     "range": [
+      560,
+      875
+     ],
+     "leases": 566
+    },
+    {
+     "id": "bertrix",
+     "name": "Bertrix",
+     "nis": "84009",
+     "rent": 750,
+     "range": [
+      600,
+      852
+     ],
+     "leases": 172
+    },
+    {
+     "id": "bouillon",
+     "name": "Bouillon",
+     "nis": "84010",
+     "rent": 600,
+     "range": [
+      438,
+      770
+     ],
+     "leases": 88
+    },
+    {
+     "id": "chiny",
+     "name": "Chiny",
+     "nis": "85007",
+     "rent": 662,
+     "range": [
+      600,
+      760
+     ],
+     "leases": 62
+    },
+    {
+     "id": "daverdisse",
+     "name": "Daverdisse",
+     "nis": "84016",
+     "rent": 700,
+     "range": [
+      600,
+      750
+     ],
+     "leases": 14
+    },
+    {
+     "id": "durbuy",
+     "name": "Durbuy",
+     "nis": "83012",
+     "rent": 730,
+     "range": [
+      600,
+      860
+     ],
+     "leases": 223
+    },
+    {
+     "id": "erezee",
+     "name": "Erezée",
+     "nis": "83013",
+     "rent": 675,
+     "range": [
+      525,
+      820
+     ],
+     "leases": 56
+    },
+    {
+     "id": "etalle",
+     "name": "Etalle",
+     "nis": "85009",
+     "rent": 910,
+     "range": [
+      800,
+      1100
+     ],
+     "leases": 90
+    },
+    {
+     "id": "fauvillers",
+     "name": "Fauvillers",
+     "nis": "82009",
+     "rent": 850,
+     "range": [
+      700,
+      950
+     ],
+     "leases": 18
+    },
+    {
+     "id": "florenville",
+     "name": "Florenville",
+     "nis": "85011",
+     "rent": 625,
+     "range": [
+      481,
+      800
+     ],
+     "leases": 109
+    },
+    {
+     "id": "gouvy",
+     "name": "Gouvy",
+     "nis": "82037",
+     "rent": 569,
+     "range": [
+      520,
+      800
+     ],
+     "leases": 61
+    },
+    {
+     "id": "habay",
+     "name": "Habay",
+     "nis": "85046",
+     "rent": 975,
+     "range": [
+      840,
+      1230
+     ],
+     "leases": 138
+    },
+    {
+     "id": "herbeumont",
+     "name": "Herbeumont",
+     "nis": "84029",
+     "rent": 670,
+     "range": [
+      550,
+      825
+     ],
+     "leases": 18
+    },
+    {
+     "id": "hotton",
+     "name": "Hotton",
+     "nis": "83028",
+     "rent": 714,
+     "range": [
+      596,
+      800
+     ],
+     "leases": 128
+    },
+    {
+     "id": "houffalize",
+     "name": "Houffalize",
+     "nis": "82014",
+     "rent": 700,
+     "range": [
+      610,
+      875
+     ],
+     "leases": 81
+    },
+    {
+     "id": "la-roche-en-ardenne",
+     "name": "La Roche-en-Ardenne",
+     "nis": "83031",
+     "rent": 712,
+     "range": [
+      600,
+      825
+     ],
+     "leases": 42
+    },
+    {
+     "id": "libin",
+     "name": "Libin",
+     "nis": "84035",
+     "rent": 700,
+     "range": [
+      650,
+      875
+     ],
+     "leases": 65
+    },
+    {
+     "id": "libramont-chevigny",
+     "name": "Libramont-Chevigny",
+     "nis": "84077",
+     "rent": 750,
+     "range": [
+      550,
+      880
+     ],
+     "leases": 323
+    },
+    {
+     "id": "leglise",
+     "name": "Léglise",
+     "nis": "84033",
+     "rent": 978,
+     "range": [
+      825,
+      1150
+     ],
+     "leases": 78
+    },
+    {
+     "id": "manhay",
+     "name": "Manhay",
+     "nis": "83055",
+     "rent": 758,
+     "range": [
+      654,
+      898
+     ],
+     "leases": 40
+    },
+    {
+     "id": "marche-en-famenne",
+     "name": "Marche-en-Famenne",
+     "nis": "83034",
+     "rent": 750,
+     "range": [
+      612,
+      895
+     ],
+     "leases": 487
+    },
+    {
+     "id": "martelange",
+     "name": "Martelange",
+     "nis": "81013",
+     "rent": 1004,
+     "range": [
+      750,
+      1095
+     ],
+     "leases": 47
+    },
+    {
+     "id": "meix-devant-virton",
+     "name": "Meix-devant-Virton",
+     "nis": "85024",
+     "rent": 800,
+     "range": [
+      650,
+      1000
+     ],
+     "leases": 21
+    },
+    {
+     "id": "messancy",
+     "name": "Messancy",
+     "nis": "81015",
+     "rent": 1000,
+     "range": [
+      805,
+      1276
+     ],
+     "leases": 116
+    },
+    {
+     "id": "musson",
+     "name": "Musson",
+     "nis": "85026",
+     "rent": 1000,
+     "range": [
+      750,
+      1200
+     ],
+     "leases": 37
+    },
+    {
+     "id": "nassogne",
+     "name": "Nassogne",
+     "nis": "83040",
+     "rent": 575,
+     "range": [
+      395,
+      750
+     ],
+     "leases": 79
+    },
+    {
+     "id": "neufchateau",
+     "name": "Neufchâteau",
+     "nis": "84043",
+     "rent": 795,
+     "range": [
+      650,
+      900
+     ],
+     "leases": 195
+    },
+    {
+     "id": "paliseul",
+     "name": "Paliseul",
+     "nis": "84050",
+     "rent": 675,
+     "range": [
+      550,
+      750
+     ],
+     "leases": 115
+    },
+    {
+     "id": "rendeux",
+     "name": "Rendeux",
+     "nis": "83044",
+     "rent": 750,
+     "range": [
+      695,
+      900
+     ],
+     "leases": 40
+    },
+    {
+     "id": "rouvroy",
+     "name": "Rouvroy",
+     "nis": "85047",
+     "rent": 720,
+     "range": [
+      603,
+      840
+     ],
+     "leases": 24
+    },
+    {
+     "id": "saint-hubert",
+     "name": "Saint-Hubert",
+     "nis": "84059",
+     "rent": 700,
+     "range": [
+      580,
+      900
+     ],
+     "leases": 86
+    },
+    {
+     "id": "saint-leger",
+     "name": "Saint-Léger",
+     "nis": "85034",
+     "rent": 870,
+     "range": [
+      690,
+      1200
+     ],
+     "leases": 42
+    },
+    {
+     "id": "sainte-ode",
+     "name": "Sainte-Ode",
+     "nis": "82038",
+     "rent": 620,
+     "range": [
+      455,
+      750
+     ],
+     "leases": 32
+    },
+    {
+     "id": "tellin",
+     "name": "Tellin",
+     "nis": "84068",
+     "rent": 730,
+     "range": [
+      600,
+      890
+     ],
+     "leases": 38
+    },
+    {
+     "id": "tenneville",
+     "name": "Tenneville",
+     "nis": "83049",
+     "rent": 750,
+     "range": [
+      690,
+      850
+     ],
+     "leases": 31
+    },
+    {
+     "id": "tintigny",
+     "name": "Tintigny",
+     "nis": "85039",
+     "rent": 850,
+     "range": [
+      750,
+      1050
+     ],
+     "leases": 58
+    },
+    {
+     "id": "vaux-sur-sure",
+     "name": "Vaux-sur-Sûre",
+     "nis": "82036",
+     "rent": 822,
+     "range": [
+      740,
+      990
+     ],
+     "leases": 119
+    },
+    {
+     "id": "vielsalm",
+     "name": "Vielsalm",
+     "nis": "82032",
+     "rent": 650,
+     "range": [
+      497,
+      780
+     ],
+     "leases": 118
+    },
+    {
+     "id": "virton",
+     "name": "Virton",
+     "nis": "85045",
+     "rent": 750,
+     "range": [
+      600,
+      900
+     ],
+     "leases": 189
+    },
+    {
+     "id": "wellin",
+     "name": "Wellin",
+     "nis": "84075",
+     "rent": 725,
+     "range": [
+      600,
+      830
+     ],
+     "leases": 57
     }
    ]
   },
@@ -852,64 +5915,437 @@
    "deposit": 2,
    "cities": [
     {
-     "id": "namur",
-     "name": "Namur",
-     "rent": 770
-    },
-    {
-     "id": "dinant",
-     "name": "Dinant",
-     "rent": 630
-    },
-    {
-     "id": "gembloux",
-     "name": "Gembloux",
-     "rent": 750
-    },
-    {
      "id": "andenne",
      "name": "Andenne",
-     "rent": 600
+     "nis": "92003",
+     "rent": 800,
+     "range": [
+      650,
+      950
+     ],
+     "leases": 590
+    },
+    {
+     "id": "anhee",
+     "name": "Anhée",
+     "nis": "91005",
+     "rent": 750,
+     "range": [
+      550,
+      900
+     ],
+     "leases": 80
+    },
+    {
+     "id": "assesse",
+     "name": "Assesse",
+     "nis": "92006",
+     "rent": 850,
+     "range": [
+      692,
+      1100
+     ],
+     "leases": 101
+    },
+    {
+     "id": "beauraing",
+     "name": "Beauraing",
+     "nis": "91013",
+     "rent": 728,
+     "range": [
+      595,
+      850
+     ],
+     "leases": 192
+    },
+    {
+     "id": "bievre",
+     "name": "Bièvre",
+     "nis": "91015",
+     "rent": 678,
+     "range": [
+      578,
+      795
+     ],
+     "leases": 48
+    },
+    {
+     "id": "cerfontaine",
+     "name": "Cerfontaine",
+     "nis": "93010",
+     "rent": 748,
+     "range": [
+      610,
+      822
+     ],
+     "leases": 48
     },
     {
      "id": "ciney",
      "name": "Ciney",
-     "rent": 750
-    },
-    {
-     "id": "sambreville",
-     "name": "Sambreville",
-     "rent": 700
-    },
-    {
-     "id": "philippeville",
-     "name": "Philippeville",
-     "rent": 720
+     "nis": "91030",
+     "rent": 750,
+     "range": [
+      600,
+      870
+     ],
+     "leases": 437
     },
     {
      "id": "couvin",
      "name": "Couvin",
-     "rent": 620
+     "nis": "93014",
+     "rent": 655,
+     "range": [
+      575,
+      780
+     ],
+     "leases": 195
     },
     {
-     "id": "rochefort",
-     "name": "Rochefort",
-     "rent": 710
+     "id": "dinant",
+     "name": "Dinant",
+     "nis": "91034",
+     "rent": 650,
+     "range": [
+      475,
+      799
+     ],
+     "leases": 308
     },
     {
-     "id": "fosses-la-ville",
-     "name": "Fosses-la-Ville",
-     "rent": 750
+     "id": "doische",
+     "name": "Doische",
+     "nis": "93018",
+     "rent": 690,
+     "range": [
+      573,
+      840
+     ],
+     "leases": 24
     },
     {
      "id": "eghezee",
      "name": "Eghezée",
-     "rent": 610
+     "nis": "92035",
+     "rent": 890,
+     "range": [
+      706,
+      1100
+     ],
+     "leases": 198
+    },
+    {
+     "id": "fernelmont",
+     "name": "Fernelmont",
+     "nis": "92138",
+     "rent": 875,
+     "range": [
+      750,
+      1050
+     ],
+     "leases": 133
+    },
+    {
+     "id": "floreffe",
+     "name": "Floreffe",
+     "nis": "92045",
+     "rent": 850,
+     "range": [
+      695,
+      1125
+     ],
+     "leases": 72
+    },
+    {
+     "id": "florennes",
+     "name": "Florennes",
+     "nis": "93022",
+     "rent": 722,
+     "range": [
+      595,
+      850
+     ],
+     "leases": 145
+    },
+    {
+     "id": "fosses-la-ville",
+     "name": "Fosses-la-Ville",
+     "nis": "92048",
+     "rent": 720,
+     "range": [
+      630,
+      850
+     ],
+     "leases": 126
+    },
+    {
+     "id": "gedinne",
+     "name": "Gedinne",
+     "nis": "91054",
+     "rent": 696,
+     "range": [
+      575,
+      900
+     ],
+     "leases": 82
+    },
+    {
+     "id": "gembloux",
+     "name": "Gembloux",
+     "nis": "92142",
+     "rent": 800,
+     "range": [
+      563,
+      970
+     ],
+     "leases": 563
+    },
+    {
+     "id": "gesves",
+     "name": "Gesves",
+     "nis": "92054",
+     "rent": 950,
+     "range": [
+      720,
+      1200
+     ],
+     "leases": 70
+    },
+    {
+     "id": "hamois",
+     "name": "Hamois",
+     "nis": "91059",
+     "rent": 775,
+     "range": [
+      650,
+      980
+     ],
+     "leases": 101
+    },
+    {
+     "id": "hastiere",
+     "name": "Hastière",
+     "nis": "91142",
+     "rent": 650,
+     "range": [
+      550,
+      800
+     ],
+     "leases": 70
+    },
+    {
+     "id": "havelange",
+     "name": "Havelange",
+     "nis": "91064",
+     "rent": 740,
+     "range": [
+      590,
+      880
+     ],
+     "leases": 63
+    },
+    {
+     "id": "houyet",
+     "name": "Houyet",
+     "nis": "91072",
+     "rent": 800,
+     "range": [
+      620,
+      950
+     ],
+     "leases": 67
+    },
+    {
+     "id": "jemeppe-sur-sambre",
+     "name": "Jemeppe-sur-Sambre",
+     "nis": "92140",
+     "rent": 800,
+     "range": [
+      700,
+      950
+     ],
+     "leases": 155
+    },
+    {
+     "id": "la-bruyere",
+     "name": "La Bruyère",
+     "nis": "92141",
+     "rent": 900,
+     "range": [
+      645,
+      1165
+     ],
+     "leases": 85
+    },
+    {
+     "id": "mettet",
+     "name": "Mettet",
+     "nis": "92087",
+     "rent": 820,
+     "range": [
+      680,
+      950
+     ],
+     "leases": 179
+    },
+    {
+     "id": "namur",
+     "name": "Namur",
+     "nis": "92094",
+     "rent": 720,
+     "range": [
+      525,
+      920
+     ],
+     "leases": 3306
+    },
+    {
+     "id": "ohey",
+     "name": "Ohey",
+     "nis": "92097",
+     "rent": 838,
+     "range": [
+      700,
+      965
+     ],
+     "leases": 58
+    },
+    {
+     "id": "onhaye",
+     "name": "Onhaye",
+     "nis": "91103",
+     "rent": 700,
+     "range": [
+      600,
+      825
+     ],
+     "leases": 21
+    },
+    {
+     "id": "philippeville",
+     "name": "Philippeville",
+     "nis": "93056",
+     "rent": 700,
+     "range": [
+      600,
+      840
+     ],
+     "leases": 99
+    },
+    {
+     "id": "profondeville",
+     "name": "Profondeville",
+     "nis": "92101",
+     "rent": 862,
+     "range": [
+      726,
+      1000
+     ],
+     "leases": 180
+    },
+    {
+     "id": "rochefort",
+     "name": "Rochefort",
+     "nis": "91114",
+     "rent": 700,
+     "range": [
+      550,
+      830
+     ],
+     "leases": 224
+    },
+    {
+     "id": "sambreville",
+     "name": "Sambreville",
+     "nis": "92137",
+     "rent": 750,
+     "range": [
+      650,
+      900
+     ],
+     "leases": 334
+    },
+    {
+     "id": "sombreffe",
+     "name": "Sombreffe",
+     "nis": "92114",
+     "rent": 900,
+     "range": [
+      760,
+      1080
+     ],
+     "leases": 70
+    },
+    {
+     "id": "somme-leuze",
+     "name": "Somme-Leuze",
+     "nis": "91120",
+     "rent": 840,
+     "range": [
+      700,
+      1000
+     ],
+     "leases": 66
+    },
+    {
+     "id": "viroinval",
+     "name": "Viroinval",
+     "nis": "93090",
+     "rent": 584,
+     "range": [
+      482,
+      650
+     ],
+     "leases": 68
+    },
+    {
+     "id": "vresse-sur-semois",
+     "name": "Vresse-sur-Semois",
+     "nis": "91143",
+     "rent": 550,
+     "range": [
+      405,
+      650
+     ],
+     "leases": 25
+    },
+    {
+     "id": "walcourt",
+     "name": "Walcourt",
+     "nis": "93088",
+     "rent": 750,
+     "range": [
+      620,
+      900
+     ],
+     "leases": 156
+    },
+    {
+     "id": "yvoir",
+     "name": "Yvoir",
+     "nis": "91141",
+     "rent": 750,
+     "range": [
+      640,
+      900
+     ],
+     "leases": 96
     }
    ]
   }
  ],
- "sample": true,
- "updated": "2026-12-19",
- "sources": []
+ "sample": false,
+ "updated": "2026-12-20",
+ "sources": [
+  {
+   "name": "FPS Finance open data: Real estate leases (annual)",
+   "url": "https://www.geo.be/catalog/details/fb6485c0-5ed8-11ee-b9b4-0050569393d1",
+   "covers": "Rent per municipality (reference date 20251231)"
+  }
+ ],
+ "rentNote": {
+  "en": "Median monthly rent of homes rented to private persons, registered leases, 2025",
+  "nl": "Mediane maandhuur van woningen verhuurd aan particulieren, geregistreerde huurcontracten, 2025"
+ }
 }
