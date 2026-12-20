@@ -215,6 +215,8 @@ def fies() -> dict[str, dict[str, float]]:
         total = next((v for k, v in row.items() if k.startswith(FIES_TOTAL)), None)
         food = row.get(gtext[groups[FIES_FOOD]])
         trans = row.get(gtext[groups[FIES_TRANSPORT]])
+        if rid == "ncr":
+            print(f"  FIES groups for NCR: {row}")
         if not (spend and total and food and trans):
             print(f"  FIES: incomplete for {rid}: {spend} {total} {food} {trans}", file=sys.stderr)
             continue
