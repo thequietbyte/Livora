@@ -9,23 +9,24 @@ jobs:
   explore:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - name: Try Canada cost script
-        continue-on-error: true
-        run: python3 scripts/fetch_ca.py && python3 scripts/fetch_ca_costs.py && python3 -c "import json;d=json.load(open('public/data/ca.json'));print(d['costs']['transport'], [(c['name'],c.get('costs')) for r in d['regions'] for c in r['cities'] if c['name'] in ('Toronto','Montréal','Vancouver','Whitehorse','Iqaluit','Timmins')])"
-      - name: Statbel HBS and Statistics Korea files
-        continue-on-error: true
+      - name: Eurostat household budget and prices for Belgium
         run: |
-          set +e
-          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36"
-          for u in https://statbel.fgov.be/en/themes/housing/household-budget-survey-hbs https://statbel.fgov.be/nl/themas/huishoudens/huishoudbudgetonderzoek-hbo 'https://statbel.fgov.be/en/open-data?category=All&search_api_fulltext=budget'; do
-            echo "===== $u"
-            curl -sS -L --max-time 60 -A "$UA" -o page.html -w "HTTP %{http_code} %{size_download}\n" "$u"
-            grep -o 'href="[^"]*\.\(xlsx\|xls\|csv\|zip\)"' page.html | sort -u | head -40
-            grep -o 'href="[^"]*open-data[^"]*"' page.html | sort -u | head -20
-            grep -io 'captcha\|challenge' page.html | head -2
-          done
-          echo "===== KOSIS household survey by size (public statHtml)"
-          curl -sS -L --max-time 60 -A "$UA" -o k.html -w "HTTP %{http_code} %{size_download}\n" "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1L9U019&conn_path=I2"
-          grep -o '<title>[^<]*' k.html | head -2
-
+          python3 - <<'PY'
+          import json, urllib.request
+          base = 'https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/'
+          def get(q):
+              with urllib.request.urlopen(base + q, timeout=120) as r:
+                  return json.load(r)
+          for ds in ('hbs_exp_t133?geo=BE&lang=en', 'hbs_exp_t135?geo=BE&lang=en', 'nrg_pc_204?geo=BE&lang=en', 'nrg_pc_202?geo=BE&lang=en', 'prc_hicp_midx?geo=BE&lang=en&unit=I15&sinceTimePeriod=2025-01'):
+              try:
+                  d = get(ds)
+              except Exception as e:
+                  print('=====', ds, 'ERR', e); continue
+              print('=====', ds, d.get('label'))
+              for dim in d['id']:
+                  cat = d['dimension'][dim]['category']
+                  labels = cat.get('label', {})
+                  idx = cat['index']
+                  keys = sorted(idx, key=lambda k: idx[k])
+                  print('  ', dim, len(keys), [(k, labels.get(k)) for k in keys[:70]])
+          PY
