@@ -9,24 +9,46 @@ jobs:
   explore:
     runs-on: ubuntu-latest
     steps:
-      - name: Eurostat household budget and prices for Belgium
+      - name: Philippines, PSA OpenSTAT tables
         run: |
           python3 - <<'PY'
           import json, urllib.request
-          base = 'https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/'
-          def get(q):
-              with urllib.request.urlopen(base + q, timeout=120) as r:
+          base = 'https://openstat.psa.gov.ph/PXWeb/api/v1/en/DB/'
+          def get(p):
+              req = urllib.request.Request(base + p, headers={'User-Agent': 'livora-data'})
+              with urllib.request.urlopen(req, timeout=60) as r:
                   return json.load(r)
-          for ds in ('hbs_exp_t133?geo=BE&lang=en', 'hbs_exp_t135?geo=BE&lang=en', 'nrg_pc_204?geo=BE&lang=en', 'nrg_pc_202?geo=BE&lang=en', 'prc_hicp_midx?geo=BE&lang=en&unit=I15&sinceTimePeriod=2025-01'):
+          def walk(p, depth=0):
               try:
-                  d = get(ds)
+                  items = get(p)
               except Exception as e:
-                  print('=====', ds, 'ERR', e); continue
-              print('=====', ds, d.get('label'))
-              for dim in d['id']:
-                  cat = d['dimension'][dim]['category']
-                  labels = cat.get('label', {})
-                  idx = cat['index']
-                  keys = sorted(idx, key=lambda k: idx[k])
-                  print('  ', dim, len(keys), [(k, labels.get(k)) for k in keys[:70]])
+                  print('  ' * depth, p, 'ERR', e); return
+              for it in items:
+                  if it.get('type') == 'l':
+                      print('  ' * depth, '[', it['id'], ']', it['text'])
+                      if depth < 3: walk(p + it['id'] + '/', depth + 1)
+                  else:
+                      print('  ' * depth, '-', p + it['id'], '|', it['text'])
+          for p in ('1E/', '2M/PI/', '2M/NRP/', '3G/', '3M/', '1F/', '1G/', '3S/'):
+              print('=====', p); walk(p)
           PY
+      - name: Philippines, CPI table variables
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request
+          url = 'https://openstat.psa.gov.ph/PXWeb/api/v1/en/DB/2M/PI/CPI/2018/0012M4ACP09.px'
+          for u in (url, url.replace('/2M/PI/CPI/2018/', '/2M/PI/CPI/2018NEW/')):
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'livora-data'}), timeout=60) as r:
+                      d = json.load(r)
+              except Exception as e:
+                  print(u, 'ERR', e); continue
+              print('=====', u, d.get('title'))
+              for v in d['variables']:
+                  print('  ', v['code'], len(v['values']), list(zip(v['values'], v['valueTexts']))[:130])
+          PY
+      - name: Philippines, other sites reachable?
+        run: |
+          for u in https://company.meralco.com.ph/news-and-advisories/rates-archives https://psa.gov.ph/statistics/income-expenditure/fies https://www.bsp.gov.ph/statistics/external/day99_data.aspx https://www.erc.gov.ph; do
+            echo "$u -> $(curl -s -o /dev/null -m 30 -A 'Mozilla/5.0 livora-data' -w '%{http_code}' "$u")"
+          done
