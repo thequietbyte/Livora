@@ -4,6 +4,7 @@ import { convertTyped, rate, type Rates } from './fx';
 import { BENEFIT_EFFECT, costFor, evaluate, homeTypeOf, moneyIn, moveIn, num, withHomeType, type RowKey, type RowTag } from './calc';
 import { dict, initialLang } from './i18n';
 import { buildReport, markShared, sendReport, sharedOn } from './share';
+import { BuyForm, BuyResults, evaluateBuy, freshBuy, type BuyInputs } from './BuyView';
 
 /** The three places with the most leases (the main towns), else the first three. */
 // Start with the places that have the most data behind them: most leases, or
@@ -68,6 +69,9 @@ export default function App() {
   const [query, setQuery] = useState('');
   const [inputs, setInputs] = useState<Inputs | null>(null);
   const [nextKey, setNextKey] = useState(2);
+  // Rent or buy. Buying is only offered where the data has sale prices.
+  const [mode, setMode] = useState<'rent' | 'buy'>('rent');
+  const [buyInputs, setBuyInputs] = useState<BuyInputs | null>(null);
   // Opt-in sharing: unticked by default, and reset whenever the city changes.
   const [shareAgree, setShareAgree] = useState(false);
   const [shareState, setShareState] = useState<'idle' | 'sending' | 'done' | 'error'>('idle');
@@ -102,6 +106,8 @@ export default function App() {
     const data = rawData;
     if (!data) return;
     setHomeTypeId(data.homeTypes?.[0]?.id ?? '');
+    setBuyInputs(data.buy ? freshBuy(data) : null);
+    if (!data.buy) setMode('rent');
     const region = data.regions[0];
     setRegionId(region.id);
     const picks = defaultPicks(region.cities);
@@ -165,6 +171,7 @@ export default function App() {
   if (!data || !region || !inputs || !fmt) return <Shell lang={lang} setLang={setLang}><p className="card notice">{t.loading}</p></Shell>;
 
   const money = fmt.money;
+  const buying = mode === 'buy' && !!data.buy && !!buyInputs;
   const homeType = homeTypeOf(data, homeTypeId);
   // Whether the source has figures for this home type anywhere in the country.
   const typedAnywhere = !!homeType && !!rawData?.regions.some((r) => r.cities.some((c) => c.types?.[homeType.id]));
@@ -212,7 +219,15 @@ export default function App() {
   return (
     <Shell lang={lang} setLang={setLang}>
       <h1 className="title">{t.title1}<span className="accent">{t.title2}</span>{t.title3}</h1>
-      <p className="intro">{t.intro}</p>
+      <p className="intro">{buying ? t.buy.intro : t.intro}</p>
+      {data.buy && (
+        <div className="mode" role="group" aria-label={t.buy.modeLabel}>
+          <span className="mode-lbl">{t.buy.modeLabel}</span>
+          {(['rent', 'buy'] as const).map((m) => (
+            <button key={m} type="button" aria-pressed={mode === m} className={mode === m ? 'on' : ''} onClick={() => setMode(m)}>{t.buy[m]}</button>
+          ))}
+        </div>
+      )}
       {data.sample && <p className="sample">{t.sampleNotice}</p>}
 
       <div className="layout">
@@ -262,7 +277,7 @@ export default function App() {
                   <label key={c.id} className="chk">
                     <input type="checkbox" checked={selected.includes(c.id)} onChange={() => toggleCity(c.id)} />
                     <span className="grow">{c.name}{c.local && <span className="muted"> {c.local}</span>}</span>
-                    <span className="num muted small">{money(c.rent)}</span>
+                    <span className="num muted small">{buying ? (c.buy?.[buyInputs!.typeId] ? money(c.buy[buyInputs!.typeId].price) : '–') : money(c.rent)}</span>
                   </label>
                 ))}
                 {!visible.length && <p className="muted small pad">{t.noMatch}</p>}
@@ -300,15 +315,15 @@ export default function App() {
                 {BENEFIT_TYPES.map((b) => <option key={b} value={b}>{t.benefitNames[b][0]}</option>)}
               </select>
             </div>
-            <label>
+            {!buying && <label>
               <span className="lbl">{t.living}</span>
               <select className="in" value={inputs.share} onChange={(e) => set({ share: e.target.value as Inputs['share'] })}>
                 <option value="alone">{t.alone}</option>
                 <option value="two">{t.shared}</option>
               </select>
-            </label>
+            </label>}
             <label>
-              <span className="lbl">{t.savings} <span className="cur">{t.inCurrency(fmt.currencyName, fmt.symbol)}</span></span>
+              <span className="lbl">{buying ? t.buy.savings : t.savings} <span className="cur">{t.inCurrency(fmt.currencyName, fmt.symbol)}</span></span>
               <input className="in num" type="number" inputMode="decimal" min="0" value={inputs.savings}
                 onChange={(e) => { set({ savings: e.target.value }); setConv(({ savings: _s, ...rest }) => rest); }} />
             </label>
@@ -316,11 +331,17 @@ export default function App() {
               <p className="fx-small">{t.fx.savingsFrom(fmtAny(num(conv.savings.value), conv.savings.currency), money(num(inputs.savings)))}</p>
             )}
           </section>
+          {buying && (
+            <BuyForm data={data} region={region} focus={(chosen.find((c) => c.id === focusId) ?? chosen[0])} b={buyInputs!} set={setBuyInputs}
+              lang={lang} symbol={fmt.symbol} money={money} />
+          )}
         </form>
 
         <section className="results" aria-label="Results" aria-live="polite">
           {!focus ? (
             <div className="card notice">{t.pickCity}</div>
+          ) : buying ? (
+            renderBuy()
           ) : (
             renderResults()
           )}
@@ -328,6 +349,34 @@ export default function App() {
       </div>
     </Shell>
   );
+
+  function renderBuy() {
+    const alone = { ...inputs!, share: 'alone' as const };
+    const ctx = {
+      data: data!, region: region!, b: buyInputs!,
+      salary: num(inputs!.salary), income: income.total, savings: num(inputs!.savings),
+      living: (c: City) => evaluate(data!, region!, c, alone).rows.filter((r) => r.key !== 'rent').reduce((s, r) => s + r.value, 0),
+    };
+    const places = chosen.map((c) => evaluateBuy(ctx, c));
+    const f = places.find((p) => p.city.id === focusId) ?? places[0];
+    return (
+      <>
+        <BuyResults ctx={ctx} places={places} focus={f} rent={(c) => evaluate(data!, region!, c, alone).rows[0].value}
+          set={setBuyInputs} setFocus={setFocusId} lang={lang} symbol={fmt!.symbol} money={money} />
+        {renderSources()}
+      </>
+    );
+  }
+
+  function renderSources() {
+    if (!data!.sources.length) return null;
+    return (
+      <div className="sources">
+        <h2 className="h3">{t.sources}</h2>
+        <ul>{data!.sources.map((s) => <li key={s.url}><a href={s.url} target="_blank" rel="noreferrer">{s.name}</a>: {s.covers}</li>)}</ul>
+      </div>
+    );
+  }
 
   /** The box under the salary that says the amount was converted, and how. */
   function renderConversion() {
@@ -533,12 +582,7 @@ export default function App() {
           </div>
         )}
 
-        {data.sources.length > 0 && (
-          <div className="sources">
-            <h2 className="h3">{t.sources}</h2>
-            <ul>{data.sources.map((s) => <li key={s.url}><a href={s.url} target="_blank" rel="noreferrer">{s.name}</a>: {s.covers}</li>)}</ul>
-          </div>
-        )}
+        {renderSources()}
       </>
     );
   }
