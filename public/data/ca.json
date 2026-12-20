@@ -81,6 +81,23 @@
      "rent": 1150,
      "official": 1176,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 960,
+       "official": 1003,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1380,
+       "official": 1406,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1730,
+       "official": 1638,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 235
      }
@@ -90,6 +107,29 @@
      "name": "Calgary",
      "rent": 1550,
      "official": 1581,
+     "types": {
+      "room": {
+       "rent": 720
+      },
+      "studio": {
+       "rent": 1350,
+       "official": 1438
+      },
+      "2br": {
+       "rent": 1850,
+       "official": 1908
+      },
+      "3br": {
+       "rent": 2130,
+       "official": 2118
+      },
+      "house-2br": {
+       "rent": 1910
+      },
+      "house-3br": {
+       "rent": 2430
+      }
+     },
      "costs": {
       "transport": 263
      }
@@ -100,6 +140,18 @@
      "rent": 1200,
      "official": 1228,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1320,
+       "official": 1346,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1310,
+       "official": 1244,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 235
      }
@@ -110,6 +162,18 @@
      "rent": 1820,
      "official": 1858,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 2390,
+       "official": 2438,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 3880,
+       "official": 3676,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 235
      }
@@ -120,6 +184,18 @@
      "rent": 1070,
      "official": 1092,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1300,
+       "official": 1328,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1550,
+       "official": 1472,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 235
      }
@@ -129,6 +205,29 @@
      "name": "Edmonton",
      "rent": 1270,
      "official": 1301,
+     "types": {
+      "room": {
+       "rent": 680
+      },
+      "studio": {
+       "rent": 1080,
+       "official": 1108
+      },
+      "2br": {
+       "rent": 1590,
+       "official": 1598
+      },
+      "3br": {
+       "rent": 1920,
+       "official": 1802
+      },
+      "house-2br": {
+       "rent": 1620
+      },
+      "house-3br": {
+       "rent": 2130
+      }
+     },
      "costs": {
       "transport": 259
      }
@@ -139,6 +238,23 @@
      "rent": 1200,
      "official": 1223,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 1020,
+       "official": 1069,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1400,
+       "official": 1427,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1690,
+       "official": 1604,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 235
      }
@@ -149,6 +265,18 @@
      "rent": 1080,
      "official": 1106,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1260,
+       "official": 1286,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1620,
+       "official": 1538,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 235
      }
@@ -159,6 +287,18 @@
      "rent": 1130,
      "official": 1157,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1430,
+       "official": 1451,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1650,
+       "official": 1561,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 235
      }
@@ -168,6 +308,25 @@
      "name": "Lethbridge",
      "rent": 1280,
      "official": 1370,
+     "types": {
+      "room": {
+       "rent": 720
+      },
+      "2br": {
+       "rent": 1500,
+       "official": 1593
+      },
+      "3br": {
+       "rent": 1960,
+       "official": 1683
+      },
+      "house-2br": {
+       "rent": 1570
+      },
+      "house-3br": {
+       "rent": 2010
+      }
+     },
      "costs": {
       "transport": 238
      }
@@ -178,6 +337,23 @@
      "rent": 1110,
      "official": 1130,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 850,
+       "official": 886,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1280,
+       "official": 1301,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1510,
+       "official": 1432,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 235
      }
@@ -188,6 +364,23 @@
      "rent": 1100,
      "official": 1120,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 970,
+       "official": 1011,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1200,
+       "official": 1217,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1550,
+       "official": 1468,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 235
      }
@@ -197,6 +390,30 @@
      "name": "Red Deer",
      "rent": 1230,
      "official": 1220,
+     "types": {
+      "room": {
+       "rent": 680
+      },
+      "studio": {
+       "rent": 990,
+       "official": 1036,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1440,
+       "official": 1418
+      },
+      "3br": {
+       "rent": 1750,
+       "official": 1677
+      },
+      "house-2br": {
+       "rent": 1540
+      },
+      "house-3br": {
+       "rent": 1970
+      }
+     },
      "costs": {
       "transport": 238
      }
@@ -207,6 +424,18 @@
      "rent": 1260,
      "official": 1283,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1490,
+       "official": 1520,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1540,
+       "official": 1463,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 235
      }
@@ -217,6 +446,18 @@
      "rent": 1330,
      "official": 1355,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1440,
+       "official": 1467,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1590,
+       "official": 1505,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 235
      }
@@ -227,6 +468,18 @@
      "rent": 960,
      "official": 984,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1270,
+       "official": 1294,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1690,
+       "official": 1605,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 235
      }
@@ -237,6 +490,23 @@
      "rent": 1170,
      "official": 1199,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 970,
+       "official": 1010,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1430,
+       "official": 1457,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 2140,
+       "official": 2026,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 235
      }
@@ -303,6 +573,25 @@
      "name": "Abbotsford-Mission",
      "rent": 1570,
      "official": 1278,
+     "types": {
+      "studio": {
+       "rent": 1300,
+       "official": 1077,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1950,
+       "official": 1623
+      },
+      "3br": {
+       "rent": 3180,
+       "official": 2294,
+       "estimated": "adjusted"
+      },
+      "house-3br": {
+       "rent": 3000
+      }
+     },
      "costs": {
       "transport": 227
      }
@@ -313,6 +602,23 @@
      "rent": 1530,
      "official": 1282,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 1520,
+       "official": 1258,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1940,
+       "official": 1656,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 2740,
+       "official": 1979,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 227
      }
@@ -322,6 +628,25 @@
      "name": "Chilliwack",
      "rent": 1410,
      "official": 1222,
+     "types": {
+      "studio": {
+       "rent": 1070,
+       "official": 885,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1780,
+       "official": 1523
+      },
+      "3br": {
+       "rent": 3120,
+       "official": 2250,
+       "estimated": "adjusted"
+      },
+      "house-3br": {
+       "rent": 2840
+      }
+     },
      "costs": {
       "transport": 227
      }
@@ -332,6 +657,23 @@
      "rent": 1740,
      "official": 1459,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 1600,
+       "official": 1328,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1980,
+       "official": 1691,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 2580,
+       "official": 1860,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 227
      }
@@ -342,6 +684,23 @@
      "rent": 1250,
      "official": 1052,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 1000,
+       "official": 828,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1720,
+       "official": 1472,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 2500,
+       "official": 1805,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 227
      }
@@ -352,6 +711,23 @@
      "rent": 1140,
      "official": 959,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 1010,
+       "official": 835,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1400,
+       "official": 1202,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1840,
+       "official": 1331,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 227
      }
@@ -362,6 +738,23 @@
      "rent": 1530,
      "official": 1283,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 1060,
+       "official": 876,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1900,
+       "official": 1624,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 2480,
+       "official": 1787,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 227
      }
@@ -372,6 +765,23 @@
      "rent": 1090,
      "official": 917,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 970,
+       "official": 805,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1400,
+       "official": 1196,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1870,
+       "official": 1351,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 227
      }
@@ -381,6 +791,27 @@
      "name": "Kamloops",
      "rent": 1550,
      "official": 1345,
+     "types": {
+      "room": {
+       "rent": 850
+      },
+      "studio": {
+       "rent": 1600,
+       "official": 1328,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1900,
+       "official": 1673
+      },
+      "3br": {
+       "rent": 2650,
+       "official": 1913
+      },
+      "house-3br": {
+       "rent": 2920
+      }
+     },
      "costs": {
       "transport": 227
      }
@@ -390,6 +821,28 @@
      "name": "Kelowna",
      "rent": 1900,
      "official": 1597,
+     "types": {
+      "room": {
+       "rent": 900
+      },
+      "studio": {
+       "rent": 1680,
+       "official": 1394,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 2320,
+       "official": 2098
+      },
+      "3br": {
+       "rent": 3760,
+       "official": 2713,
+       "estimated": "adjusted"
+      },
+      "house-3br": {
+       "rent": 3570
+      }
+     },
      "costs": {
       "transport": 227
      }
@@ -399,6 +852,25 @@
      "name": "Nanaimo",
      "rent": 1750,
      "official": 1527,
+     "types": {
+      "room": {
+       "rent": 870
+      },
+      "studio": {
+       "rent": 1500,
+       "official": 1244,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 2130,
+       "official": 1895
+      },
+      "3br": {
+       "rent": 2850,
+       "official": 2057,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 227
      }
@@ -409,6 +881,23 @@
      "rent": 1840,
      "official": 1546,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 1370,
+       "official": 1133,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1830,
+       "official": 1563,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 2970,
+       "official": 2143,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 227
      }
@@ -419,6 +908,23 @@
      "rent": 1420,
      "official": 1197,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 1120,
+       "official": 933,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1770,
+       "official": 1511,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 2930,
+       "official": 2117,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 227
      }
@@ -429,6 +935,23 @@
      "rent": 1180,
      "official": 994,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 1070,
+       "official": 886,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1490,
+       "official": 1279,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 2220,
+       "official": 1601,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 227
      }
@@ -439,6 +962,18 @@
      "rent": 1140,
      "official": 957,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1380,
+       "official": 1182,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1700,
+       "official": 1225,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 227
      }
@@ -449,6 +984,23 @@
      "rent": 1440,
      "official": 1214,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 1130,
+       "official": 940,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1660,
+       "official": 1422,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 2150,
+       "official": 1553,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 227
      }
@@ -459,6 +1011,23 @@
      "rent": 1360,
      "official": 1143,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 920,
+       "official": 766,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1350,
+       "official": 1154,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1670,
+       "official": 1207,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 227
      }
@@ -469,6 +1038,18 @@
      "rent": 1060,
      "official": 889,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1430,
+       "official": 1226,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1570,
+       "official": 1130,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 227
      }
@@ -479,6 +1060,13 @@
      "rent": 1370,
      "official": 1151,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1560,
+       "official": 1336,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 227
      }
@@ -489,6 +1077,23 @@
      "rent": 1930,
      "official": 1626,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 1830,
+       "official": 1516,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 2550,
+       "official": 2179,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 2890,
+       "official": 2086,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 227
      }
@@ -499,6 +1104,13 @@
      "rent": 1600,
      "official": 1349,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1950,
+       "official": 1671,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 227
      }
@@ -508,6 +1120,29 @@
      "name": "Vancouver",
      "rent": 2260,
      "official": 1807,
+     "types": {
+      "room": {
+       "rent": 1020
+      },
+      "studio": {
+       "rent": 1980,
+       "official": 1667
+      },
+      "2br": {
+       "rent": 3050,
+       "official": 2364
+      },
+      "3br": {
+       "rent": 4160,
+       "official": 2820
+      },
+      "house-2br": {
+       "rent": 2900
+      },
+      "house-3br": {
+       "rent": 4890
+      }
+     },
      "costs": {
       "transport": 227
      }
@@ -518,6 +1153,23 @@
      "rent": 1470,
      "official": 1234,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 1020,
+       "official": 846,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1880,
+       "official": 1607,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 2530,
+       "official": 1826,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 227
      }
@@ -527,6 +1179,23 @@
      "name": "Victoria",
      "rent": 2040,
      "official": 1624,
+     "types": {
+      "room": {
+       "rent": 930
+      },
+      "studio": {
+       "rent": 1650,
+       "official": 1349
+      },
+      "2br": {
+       "rent": 2630,
+       "official": 2121
+      },
+      "3br": {
+       "rent": 3240,
+       "official": 2742
+      }
+     },
      "costs": {
       "transport": 227
      }
@@ -537,6 +1206,18 @@
      "rent": 1290,
      "official": 1082,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1700,
+       "official": 1455,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 2640,
+       "official": 1906,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 227
      }
@@ -604,6 +1285,23 @@
      "rent": 860,
      "official": 810,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 750,
+       "official": 652,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1140,
+       "official": 1096,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1440,
+       "official": 1327,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 239
      }
@@ -614,6 +1312,23 @@
      "rent": 880,
      "official": 829,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 750,
+       "official": 656,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1310,
+       "official": 1257,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1480,
+       "official": 1359,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 303
      }
@@ -624,6 +1339,23 @@
      "rent": 1000,
      "official": 944,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 910,
+       "official": 792,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1030,
+       "official": 991,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1520,
+       "official": 1402,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 303
      }
@@ -634,6 +1366,23 @@
      "rent": 1070,
      "official": 1007,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 990,
+       "official": 866,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1180,
+       "official": 1136,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1260,
+       "official": 1163,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 303
      }
@@ -643,6 +1392,29 @@
      "name": "Winnipeg",
      "rent": 1310,
      "official": 1232,
+     "types": {
+      "room": {
+       "rent": 610
+      },
+      "studio": {
+       "rent": 1050,
+       "official": 914
+      },
+      "2br": {
+       "rent": 1630,
+       "official": 1570
+      },
+      "3br": {
+       "rent": 2010,
+       "official": 1849
+      },
+      "house-2br": {
+       "rent": 1710
+      },
+      "house-3br": {
+       "rent": 2170
+      }
+     },
      "costs": {
       "transport": 237
      }
@@ -710,6 +1482,23 @@
      "rent": 940,
      "official": 776,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 670,
+       "official": 580,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1290,
+       "official": 1108,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1610,
+       "official": 1346,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 288
      }
@@ -720,6 +1509,18 @@
      "rent": 1040,
      "official": 851,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1080,
+       "official": 922,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1500,
+       "official": 1253,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 288
      }
@@ -730,6 +1531,23 @@
      "rent": 870,
      "official": 716,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 710,
+       "official": 618,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1160,
+       "official": 995,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1200,
+       "official": 1005,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 288
      }
@@ -739,6 +1557,24 @@
      "name": "Fredericton",
      "rent": 1470,
      "official": 1208,
+     "types": {
+      "room": {
+       "rent": 670
+      },
+      "studio": {
+       "rent": 1200,
+       "official": 1046,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1670,
+       "official": 1431
+      },
+      "3br": {
+       "rent": 2120,
+       "official": 1774
+      }
+     },
      "costs": {
       "transport": 254
      }
@@ -749,6 +1585,13 @@
      "rent": 810,
      "official": 662,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1320,
+       "official": 1132,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 288
      }
@@ -758,6 +1601,27 @@
      "name": "Moncton",
      "rent": 1310,
      "official": 1164,
+     "types": {
+      "room": {
+       "rent": 690
+      },
+      "studio": {
+       "rent": 1180,
+       "official": 1028,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1490,
+       "official": 1452
+      },
+      "3br": {
+       "rent": 1880,
+       "official": 1607
+      },
+      "house-3br": {
+       "rent": 2070
+      }
+     },
      "costs": {
       "transport": 230
      }
@@ -767,6 +1631,24 @@
      "name": "Saint John",
      "rent": 1230,
      "official": 1001,
+     "types": {
+      "room": {
+       "rent": 690
+      },
+      "studio": {
+       "rent": 960,
+       "official": 838,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1830,
+       "official": 1290
+      },
+      "3br": {
+       "rent": 1720,
+       "official": 1283
+      }
+     },
      "costs": {
       "transport": 249
      }
@@ -834,6 +1716,23 @@
      "rent": 1020,
      "official": 776,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 650,
+       "official": 562,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1210,
+       "official": 949,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1720,
+       "official": 1071,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 275
      }
@@ -844,6 +1743,18 @@
      "rent": 1120,
      "official": 849,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1280,
+       "official": 1005,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1600,
+       "official": 999,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 275
      }
@@ -854,6 +1765,13 @@
      "rent": 820,
      "official": 620,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1210,
+       "official": 945,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 275
      }
@@ -863,6 +1781,24 @@
      "name": "St. John's",
      "rent": 1400,
      "official": 1064,
+     "types": {
+      "room": {
+       "rent": 710
+      },
+      "studio": {
+       "rent": 1090,
+       "official": 945,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1720,
+       "official": 1348
+      },
+      "3br": {
+       "rent": 2130,
+       "official": 1327
+      }
+     },
      "costs": {
       "transport": 246
      }
@@ -930,6 +1866,23 @@
      "rent": 1020,
      "official": 840,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 930,
+       "official": 830,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1450,
+       "official": 1134,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1880,
+       "official": 1432,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 251
      }
@@ -939,6 +1892,29 @@
      "name": "Halifax",
      "rent": 1870,
      "official": 1539,
+     "types": {
+      "room": {
+       "rent": 860
+      },
+      "studio": {
+       "rent": 1520,
+       "official": 1362
+      },
+      "2br": {
+       "rent": 2330,
+       "official": 1828
+      },
+      "3br": {
+       "rent": 2960,
+       "official": 2254
+      },
+      "house-2br": {
+       "rent": 2450
+      },
+      "house-3br": {
+       "rent": 2870
+      }
+     },
      "costs": {
       "transport": 240
      }
@@ -949,6 +1925,23 @@
      "rent": 1270,
      "official": 1044,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 740,
+       "official": 667,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1440,
+       "official": 1128,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1480,
+       "official": 1129,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 240
      }
@@ -959,6 +1952,18 @@
      "rent": 1020,
      "official": 842,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1360,
+       "official": 1070,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1700,
+       "official": 1291,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 240
      }
@@ -969,6 +1974,23 @@
      "rent": 1230,
      "official": 1011,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 890,
+       "official": 796,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1620,
+       "official": 1273,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 2300,
+       "official": 1753,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 240
      }
@@ -1035,6 +2057,30 @@
      "name": "Barrie",
      "rent": 1840,
      "official": 1583,
+     "types": {
+      "room": {
+       "rent": 790
+      },
+      "studio": {
+       "rent": 1290,
+       "official": 1111,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 2110,
+       "official": 1749
+      },
+      "3br": {
+       "rent": 2450,
+       "official": 1953
+      },
+      "house-2br": {
+       "rent": 2230
+      },
+      "house-3br": {
+       "rent": 2740
+      }
+     },
      "costs": {
       "transport": 254
      }
@@ -1043,6 +2089,17 @@
      "id": "belleville",
      "name": "Belleville",
      "rent": 1690,
+     "types": {
+      "room": {
+       "rent": 780
+      },
+      "2br": {
+       "rent": 1970
+      },
+      "house-3br": {
+       "rent": 2550
+      }
+     },
      "costs": {
       "transport": 254
      }
@@ -1053,6 +2110,18 @@
      "rent": 1390,
      "official": 1165,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1850,
+       "official": 1513,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 2060,
+       "official": 1584,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1062,6 +2131,27 @@
      "name": "Brantford",
      "rent": 1600,
      "official": 1448,
+     "types": {
+      "room": {
+       "rent": 760
+      },
+      "studio": {
+       "rent": 1400,
+       "official": 1204,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1870,
+       "official": 1604
+      },
+      "3br": {
+       "rent": 2180,
+       "official": 1618
+      },
+      "house-3br": {
+       "rent": 2550
+      }
+     },
      "costs": {
       "transport": 254
      }
@@ -1072,6 +2162,13 @@
      "rent": 1230,
      "official": 1030,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1590,
+       "official": 1296,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1082,6 +2179,23 @@
      "rent": 1360,
      "official": 1140,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 1140,
+       "official": 976,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1640,
+       "official": 1339,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1620,
+       "official": 1247,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1092,6 +2206,18 @@
      "rent": 1550,
      "official": 1298,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1910,
+       "official": 1562,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 2130,
+       "official": 1637,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1102,6 +2228,23 @@
      "rent": 1430,
      "official": 1203,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 1380,
+       "official": 1188,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1670,
+       "official": 1365,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1560,
+       "official": 1199,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1112,6 +2255,18 @@
      "rent": 1570,
      "official": 1320,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1970,
+       "official": 1610,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 2460,
+       "official": 1885,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1122,6 +2277,13 @@
      "rent": 1690,
      "official": 1418,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 2000,
+       "official": 1634,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1132,6 +2294,23 @@
      "rent": 1290,
      "official": 1082,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 1110,
+       "official": 956,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1560,
+       "official": 1276,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1760,
+       "official": 1352,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1142,6 +2321,23 @@
      "rent": 940,
      "official": 789,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 890,
+       "official": 769,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1070,
+       "official": 871,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1360,
+       "official": 1044,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1152,6 +2348,18 @@
      "rent": 1510,
      "official": 1269,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1900,
+       "official": 1555,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 3110,
+       "official": 2386,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1162,6 +2370,18 @@
      "rent": 1270,
      "official": 1066,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 1110,
+       "official": 955,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1520,
+       "official": 1244,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1171,6 +2391,27 @@
      "name": "Greater Sudbury",
      "rent": 1640,
      "official": 1244,
+     "types": {
+      "room": {
+       "rent": 690
+      },
+      "studio": {
+       "rent": 1050,
+       "official": 904,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 2030,
+       "official": 1555
+      },
+      "3br": {
+       "rent": 2580,
+       "official": 1839
+      },
+      "house-3br": {
+       "rent": 2920
+      }
+     },
      "costs": {
       "transport": 254
      }
@@ -1180,6 +2421,27 @@
      "name": "Guelph",
      "rent": 1900,
      "official": 1627,
+     "types": {
+      "room": {
+       "rent": 860
+      },
+      "studio": {
+       "rent": 1550,
+       "official": 1331,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 2200,
+       "official": 1803
+      },
+      "3br": {
+       "rent": 2630,
+       "official": 2099
+      },
+      "house-3br": {
+       "rent": 2990
+      }
+     },
      "costs": {
       "transport": 254
      }
@@ -1190,6 +2452,13 @@
      "rent": 1350,
      "official": 1132,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1390,
+       "official": 1137,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1199,6 +2468,29 @@
      "name": "Hamilton",
      "rent": 1690,
      "official": 1402,
+     "types": {
+      "room": {
+       "rent": 790
+      },
+      "studio": {
+       "rent": 1410,
+       "official": 1078
+      },
+      "2br": {
+       "rent": 2110,
+       "official": 1659
+      },
+      "3br": {
+       "rent": 2530,
+       "official": 1866
+      },
+      "house-2br": {
+       "rent": 2270
+      },
+      "house-3br": {
+       "rent": 2930
+      }
+     },
      "costs": {
       "transport": 289
      }
@@ -1209,6 +2501,23 @@
      "rent": 910,
      "official": 764,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 760,
+       "official": 651,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1360,
+       "official": 1108,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1810,
+       "official": 1389,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1219,6 +2528,13 @@
      "rent": 1800,
      "official": 1514,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1940,
+       "official": 1581,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1229,6 +2545,13 @@
      "rent": 1340,
      "official": 1124,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1460,
+       "official": 1194,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1239,6 +2562,13 @@
      "rent": 1560,
      "official": 1311,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1950,
+       "official": 1591,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1259,6 +2589,13 @@
      "rent": 980,
      "official": 823,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1250,
+       "official": 1020,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1268,6 +2605,24 @@
      "name": "Kingston",
      "rent": 1720,
      "official": 1503,
+     "types": {
+      "room": {
+       "rent": 820
+      },
+      "studio": {
+       "rent": 1360,
+       "official": 1198
+      },
+      "2br": {
+       "rent": 1970,
+       "official": 1763
+      },
+      "3br": {
+       "rent": 3380,
+       "official": 2593,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 254
      }
@@ -1277,6 +2632,29 @@
      "name": "Kitchener-Cambridge-Waterloo",
      "rent": 1730,
      "official": 1546,
+     "types": {
+      "room": {
+       "rent": 790
+      },
+      "studio": {
+       "rent": 1430,
+       "official": 1255
+      },
+      "2br": {
+       "rent": 2090,
+       "official": 1816
+      },
+      "3br": {
+       "rent": 2350,
+       "official": 1861
+      },
+      "house-2br": {
+       "rent": 2160
+      },
+      "house-3br": {
+       "rent": 2890
+      }
+     },
      "costs": {
       "transport": 254
      }
@@ -1286,6 +2664,29 @@
      "name": "London",
      "rent": 1550,
      "official": 1371,
+     "types": {
+      "room": {
+       "rent": 760
+      },
+      "studio": {
+       "rent": 1300,
+       "official": 1066
+      },
+      "2br": {
+       "rent": 1880,
+       "official": 1645
+      },
+      "3br": {
+       "rent": 2350,
+       "official": 1872
+      },
+      "house-2br": {
+       "rent": 2110
+      },
+      "house-3br": {
+       "rent": 2540
+      }
+     },
      "costs": {
       "transport": 254
      }
@@ -1296,6 +2697,13 @@
      "rent": 1090,
      "official": 919,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1460,
+       "official": 1192,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1306,6 +2714,13 @@
      "rent": 1540,
      "official": 1290,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1890,
+       "official": 1541,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1316,6 +2731,18 @@
      "rent": 1200,
      "official": 1004,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 780,
+       "official": 667,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1210,
+       "official": 988,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1326,6 +2753,23 @@
      "rent": 1280,
      "official": 1078,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 960,
+       "official": 827,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1720,
+       "official": 1404,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1940,
+       "official": 1491,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1336,6 +2780,23 @@
      "rent": 1670,
      "official": 1398,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 1300,
+       "official": 1117,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1570,
+       "official": 1282,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1870,
+       "official": 1434,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1346,6 +2807,23 @@
      "rent": 1760,
      "official": 1475,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 1070,
+       "official": 923,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1900,
+       "official": 1553,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 2150,
+       "official": 1648,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1355,6 +2833,29 @@
      "name": "Oshawa",
      "rent": 1690,
      "official": 1586,
+     "types": {
+      "room": {
+       "rent": 750
+      },
+      "studio": {
+       "rent": 1440,
+       "official": 1334
+      },
+      "2br": {
+       "rent": 1970,
+       "official": 1762
+      },
+      "3br": {
+       "rent": 2440,
+       "official": 2131
+      },
+      "house-2br": {
+       "rent": 2260
+      },
+      "house-3br": {
+       "rent": 3000
+      }
+     },
      "costs": {
       "transport": 254
      }
@@ -1364,6 +2865,29 @@
      "name": "Ottawa",
      "rent": 1900,
      "official": 1593,
+     "types": {
+      "room": {
+       "rent": 860
+      },
+      "studio": {
+       "rent": 1550,
+       "official": 1332
+      },
+      "2br": {
+       "rent": 2380,
+       "official": 1916
+      },
+      "3br": {
+       "rent": 2690,
+       "official": 2090
+      },
+      "house-2br": {
+       "rent": 2570
+      },
+      "house-3br": {
+       "rent": 3080
+      }
+     },
      "costs": {
       "transport": 256
      }
@@ -1374,6 +2898,23 @@
      "rent": 1350,
      "official": 1130,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 1090,
+       "official": 935,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1670,
+       "official": 1361,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1790,
+       "official": 1376,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1384,6 +2925,23 @@
      "rent": 1140,
      "official": 953,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 990,
+       "official": 855,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1470,
+       "official": 1200,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 2300,
+       "official": 1766,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1394,6 +2952,18 @@
      "rent": 1290,
      "official": 1079,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1500,
+       "official": 1225,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1440,
+       "official": 1104,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1403,6 +2973,24 @@
      "name": "Peterborough",
      "rent": 1570,
      "official": 1232,
+     "types": {
+      "room": {
+       "rent": 750
+      },
+      "studio": {
+       "rent": 1150,
+       "official": 990,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1920,
+       "official": 1513
+      },
+      "3br": {
+       "rent": 2290,
+       "official": 1736
+      }
+     },
      "costs": {
       "transport": 254
      }
@@ -1413,6 +3001,13 @@
      "rent": 1830,
      "official": 1536,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1940,
+       "official": 1588,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1423,6 +3018,13 @@
      "rent": 1590,
      "official": 1337,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1720,
+       "official": 1405,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1433,6 +3035,23 @@
      "rent": 1470,
      "official": 1235,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 1130,
+       "official": 971,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1840,
+       "official": 1502,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 2120,
+       "official": 1626,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1443,6 +3062,18 @@
      "rent": 1400,
      "official": 1177,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 2190,
+       "official": 1790,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 2380,
+       "official": 1828,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1453,6 +3084,23 @@
      "rent": 1390,
      "official": 1167,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 1100,
+       "official": 942,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1710,
+       "official": 1394,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 2090,
+       "official": 1604,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1463,6 +3111,13 @@
      "rent": 1330,
      "official": 1117,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1780,
+       "official": 1452,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1472,6 +3127,29 @@
      "name": "St. Catharines-Niagara",
      "rent": 1570,
      "official": 1318,
+     "types": {
+      "room": {
+       "rent": 700
+      },
+      "studio": {
+       "rent": 1310,
+       "official": 1189
+      },
+      "2br": {
+       "rent": 1870,
+       "official": 1527
+      },
+      "3br": {
+       "rent": 2230,
+       "official": 1567
+      },
+      "house-2br": {
+       "rent": 2060
+      },
+      "house-3br": {
+       "rent": 2540
+      }
+     },
      "costs": {
       "transport": 254
      }
@@ -1482,6 +3160,23 @@
      "rent": 1800,
      "official": 1508,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 1250,
+       "official": 1074,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 2040,
+       "official": 1663,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 2310,
+       "official": 1776,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1492,6 +3187,13 @@
      "rent": 1270,
      "official": 1062,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 2070,
+       "official": 1692,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1501,6 +3203,28 @@
      "name": "Thunder Bay",
      "rent": 1560,
      "official": 1173,
+     "types": {
+      "room": {
+       "rent": 710
+      },
+      "studio": {
+       "rent": 1140,
+       "official": 976,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1990,
+       "official": 1493
+      },
+      "3br": {
+       "rent": 2340,
+       "official": 1794,
+       "estimated": "adjusted"
+      },
+      "house-3br": {
+       "rent": 2530
+      }
+     },
      "costs": {
       "transport": 254
      }
@@ -1511,6 +3235,18 @@
      "rent": 1420,
      "official": 1195,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 1380,
+       "official": 1184,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1600,
+       "official": 1308,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1521,6 +3257,23 @@
      "rent": 1400,
      "official": 1177,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 1000,
+       "official": 859,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1580,
+       "official": 1291,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1990,
+       "official": 1528,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1530,6 +3283,29 @@
      "name": "Toronto",
      "rent": 2100,
      "official": 1761,
+     "types": {
+      "room": {
+       "rent": 850
+      },
+      "studio": {
+       "rent": 1750,
+       "official": 1491
+      },
+      "2br": {
+       "rent": 2680,
+       "official": 2045
+      },
+      "3br": {
+       "rent": 3360,
+       "official": 2294
+      },
+      "house-2br": {
+       "rent": 2850
+      },
+      "house-3br": {
+       "rent": 3700
+      }
+     },
      "costs": {
       "transport": 321
      }
@@ -1540,6 +3316,18 @@
      "rent": 1010,
      "official": 852,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 760,
+       "official": 657,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1410,
+       "official": 1151,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1549,6 +3337,28 @@
      "name": "Windsor",
      "rent": 1480,
      "official": 1193,
+     "types": {
+      "room": {
+       "rent": 630
+      },
+      "studio": {
+       "rent": 1140,
+       "official": 948
+      },
+      "2br": {
+       "rent": 1840,
+       "official": 1451
+      },
+      "3br": {
+       "rent": 2110
+      },
+      "house-2br": {
+       "rent": 1890
+      },
+      "house-3br": {
+       "rent": 2300
+      }
+     },
      "costs": {
       "transport": 254
      }
@@ -1559,6 +3369,18 @@
      "rent": 1680,
      "official": 1409,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 2010,
+       "official": 1645,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 2090,
+       "official": 1604,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 236
      }
@@ -1626,6 +3448,23 @@
      "rent": 1230,
      "official": 1066,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 1130,
+       "official": 984,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1580,
+       "official": 1354,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1950,
+       "official": 1548,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 229
      }
@@ -1636,6 +3475,18 @@
      "rent": 1110,
      "official": 963,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1450,
+       "official": 1241,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1330,
+       "official": 1057,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 286
      }
@@ -1703,6 +3554,23 @@
      "rent": 660,
      "official": 583,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 700,
+       "official": 597,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 970,
+       "official": 828,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 970,
+       "official": 771,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -1713,6 +3581,18 @@
      "rent": 1060,
      "official": 930,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1180,
+       "official": 1002,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1270,
+       "official": 1011,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -1723,6 +3603,23 @@
      "rent": 830,
      "official": 728,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 660,
+       "official": 566,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1010,
+       "official": 855,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1140,
+       "official": 904,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -1733,6 +3630,23 @@
      "rent": 900,
      "official": 796,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 720,
+       "official": 614,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1350,
+       "official": 1147,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1540,
+       "official": 1224,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -1743,6 +3657,23 @@
      "rent": 550,
      "official": 484,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 490,
+       "official": 424,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 800,
+       "official": 677,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 860,
+       "official": 681,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -1753,6 +3684,23 @@
      "rent": 1030,
      "official": 904,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 830,
+       "official": 712,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1230,
+       "official": 1044,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1650,
+       "official": 1306,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -1763,6 +3711,23 @@
      "rent": 780,
      "official": 688,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 610,
+       "official": 526,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1080,
+       "official": 918,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1080,
+       "official": 859,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -1772,6 +3737,26 @@
      "name": "Gatineau",
      "rent": 1450,
      "official": 1362,
+     "types": {
+      "room": {
+       "rent": 720
+      },
+      "studio": {
+       "rent": 1180,
+       "official": 1046
+      },
+      "2br": {
+       "rent": 1730,
+       "official": 1451
+      },
+      "3br": {
+       "rent": 1900,
+       "official": 1508
+      },
+      "house-3br": {
+       "rent": 2300
+      }
+     },
      "costs": {
       "transport": 226
      }
@@ -1782,6 +3767,23 @@
      "rent": 1000,
      "official": 884,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 1060,
+       "official": 905,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1360,
+       "official": 1154,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1760,
+       "official": 1393,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -1792,6 +3794,23 @@
      "rent": 900,
      "official": 796,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 770,
+       "official": 662,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1310,
+       "official": 1114,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1360,
+       "official": 1080,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -1802,6 +3821,23 @@
      "rent": 590,
      "official": 523,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 650,
+       "official": 554,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 710,
+       "official": 600,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 890,
+       "official": 703,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -1812,6 +3848,23 @@
      "rent": 920,
      "official": 806,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 730,
+       "official": 627,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1330,
+       "official": 1134,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1480,
+       "official": 1171,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -1822,6 +3875,18 @@
      "rent": 890,
      "official": 780,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1080,
+       "official": 921,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1350,
+       "official": 1073,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -1832,6 +3897,23 @@
      "rent": 700,
      "official": 613,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 610,
+       "official": 524,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 920,
+       "official": 786,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1210,
+       "official": 962,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -1842,6 +3924,23 @@
      "rent": 680,
      "official": 598,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 650,
+       "official": 560,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 930,
+       "official": 788,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1070,
+       "official": 849,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -1852,6 +3951,23 @@
      "rent": 740,
      "official": 654,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 690,
+       "official": 589,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1020,
+       "official": 865,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1150,
+       "official": 911,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -1861,6 +3977,26 @@
      "name": "Montréal",
      "rent": 1490,
      "official": 1131,
+     "types": {
+      "room": {
+       "rent": 710
+      },
+      "studio": {
+       "rent": 1240,
+       "official": 1005
+      },
+      "2br": {
+       "rent": 1830,
+       "official": 1346
+      },
+      "3br": {
+       "rent": 2220,
+       "official": 1625
+      },
+      "house-3br": {
+       "rent": 2790
+      }
+     },
      "costs": {
       "transport": 211
      }
@@ -1871,6 +4007,18 @@
      "rent": 850,
      "official": 747,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1550,
+       "official": 1322,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1950,
+       "official": 1549,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -1880,6 +4028,24 @@
      "name": "Québec City",
      "rent": 1220,
      "official": 1107,
+     "types": {
+      "room": {
+       "rent": 580
+      },
+      "studio": {
+       "rent": 1030,
+       "official": 855
+      },
+      "2br": {
+       "rent": 1480,
+       "official": 1276
+      },
+      "3br": {
+       "rent": 1840,
+       "official": 1464,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 220
      }
@@ -1890,6 +4056,18 @@
      "rent": 840,
      "official": 743,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1260,
+       "official": 1069,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1920,
+       "official": 1522,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -1900,6 +4078,23 @@
      "rent": 860,
      "official": 756,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 790,
+       "official": 681,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1100,
+       "official": 935,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1370,
+       "official": 1091,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -1910,6 +4105,23 @@
      "rent": 790,
      "official": 693,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 700,
+       "official": 598,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1010,
+       "official": 857,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1330,
+       "official": 1057,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -1920,6 +4132,23 @@
      "rent": 770,
      "official": 681,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 650,
+       "official": 559,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1180,
+       "official": 1007,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1150,
+       "official": 911,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -1930,6 +4159,23 @@
      "rent": 870,
      "official": 762,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 770,
+       "official": 658,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1160,
+       "official": 986,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1260,
+       "official": 997,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -1940,6 +4186,23 @@
      "rent": 620,
      "official": 542,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 530,
+       "official": 454,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 950,
+       "official": 812,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1080,
+       "official": 860,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -1950,6 +4213,23 @@
      "rent": 700,
      "official": 617,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 560,
+       "official": 482,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 940,
+       "official": 798,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1110,
+       "official": 882,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -1960,6 +4240,23 @@
      "rent": 1090,
      "official": 964,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 890,
+       "official": 762,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1410,
+       "official": 1203,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1870,
+       "official": 1484,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -1970,6 +4267,18 @@
      "rent": 880,
      "official": 773,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1220,
+       "official": 1034,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1780,
+       "official": 1414,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -1980,6 +4289,23 @@
      "rent": 970,
      "official": 851,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 770,
+       "official": 664,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1130,
+       "official": 965,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1370,
+       "official": 1084,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -1990,6 +4316,18 @@
      "rent": 1130,
      "official": 997,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1410,
+       "official": 1198,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1860,
+       "official": 1473,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -2000,6 +4338,23 @@
      "rent": 880,
      "official": 773,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 790,
+       "official": 677,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1320,
+       "official": 1125,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1420,
+       "official": 1130,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -2010,6 +4365,23 @@
      "rent": 930,
      "official": 819,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 850,
+       "official": 727,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1120,
+       "official": 956,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1370,
+       "official": 1088,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -2020,6 +4392,23 @@
      "rent": 750,
      "official": 658,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 550,
+       "official": 474,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 980,
+       "official": 830,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1140,
+       "official": 904,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -2029,6 +4418,23 @@
      "name": "Sherbrooke",
      "rent": 1040,
      "official": 905,
+     "types": {
+      "room": {
+       "rent": 500
+      },
+      "studio": {
+       "rent": 780,
+       "official": 712
+      },
+      "2br": {
+       "rent": 1160,
+       "official": 1062
+      },
+      "3br": {
+       "rent": 1490,
+       "official": 1375
+      }
+     },
      "costs": {
       "transport": 226
      }
@@ -2039,6 +4445,23 @@
      "rent": 770,
      "official": 677,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 580,
+       "official": 500,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1110,
+       "official": 943,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1470,
+       "official": 1165,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -2049,6 +4472,23 @@
      "rent": 750,
      "official": 663,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 680,
+       "official": 585,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 960,
+       "official": 819,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1170,
+       "official": 927,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -2058,6 +4498,26 @@
      "name": "Trois-Rivières",
      "rent": 940,
      "official": 828,
+     "types": {
+      "room": {
+       "rent": 560
+      },
+      "studio": {
+       "rent": 820,
+       "official": 699,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1200,
+       "official": 1017,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1400,
+       "official": 1111,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 226
      }
@@ -2068,6 +4528,23 @@
      "rent": 900,
      "official": 793,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 750,
+       "official": 647,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1260,
+       "official": 1071,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1270,
+       "official": 1011,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -2078,6 +4555,23 @@
      "rent": 930,
      "official": 817,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 680,
+       "official": 587,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1170,
+       "official": 991,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1240,
+       "official": 987,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 216
      }
@@ -2145,6 +4639,23 @@
      "rent": 870,
      "official": 863,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 710,
+       "official": 625,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1010,
+       "official": 1005,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1150,
+       "official": 1090,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 225
      }
@@ -2155,6 +4666,18 @@
      "rent": 1140,
      "official": 1123,
      "estimated": "adjusted",
+     "types": {
+      "2br": {
+       "rent": 1350,
+       "official": 1345,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1570,
+       "official": 1487,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 225
      }
@@ -2165,6 +4688,23 @@
      "rent": 1010,
      "official": 997,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 900,
+       "official": 792,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1340,
+       "official": 1337,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1970,
+       "official": 1863,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 225
      }
@@ -2175,6 +4715,23 @@
      "rent": 930,
      "official": 924,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 800,
+       "official": 706,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1160,
+       "official": 1159,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1320,
+       "official": 1247,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 225
      }
@@ -2185,6 +4742,23 @@
      "rent": 1090,
      "official": 1073,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 860,
+       "official": 759,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1220,
+       "official": 1213,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1370,
+       "official": 1300,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 225
      }
@@ -2194,6 +4768,29 @@
      "name": "Regina",
      "rent": 1230,
      "official": 1240,
+     "types": {
+      "room": {
+       "rent": 610
+      },
+      "studio": {
+       "rent": 990,
+       "official": 901
+      },
+      "2br": {
+       "rent": 1470,
+       "official": 1478
+      },
+      "3br": {
+       "rent": 1820,
+       "official": 1900
+      },
+      "house-2br": {
+       "rent": 1520
+      },
+      "house-3br": {
+       "rent": 2200
+      }
+     },
      "costs": {
       "transport": 238
      }
@@ -2203,6 +4800,29 @@
      "name": "Saskatoon",
      "rent": 1320,
      "official": 1281,
+     "types": {
+      "room": {
+       "rent": 700
+      },
+      "studio": {
+       "rent": 1140,
+       "official": 981
+      },
+      "2br": {
+       "rent": 1580,
+       "official": 1559
+      },
+      "3br": {
+       "rent": 2070,
+       "official": 1792
+      },
+      "house-2br": {
+       "rent": 1770
+      },
+      "house-3br": {
+       "rent": 2320
+      }
+     },
      "costs": {
       "transport": 234
      }
@@ -2213,6 +4833,23 @@
      "rent": 840,
      "official": 830,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 770,
+       "official": 685,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1000,
+       "official": 999,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1340,
+       "official": 1273,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 225
      }
@@ -2223,6 +4860,23 @@
      "rent": 1090,
      "official": 1076,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 1020,
+       "official": 903,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 1220,
+       "official": 1217,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 1530,
+       "official": 1444,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 225
      }
@@ -2308,6 +4962,23 @@
      "rent": 2030,
      "official": 1757,
      "estimated": "adjusted",
+     "types": {
+      "studio": {
+       "rent": 1840,
+       "official": 1606,
+       "estimated": "adjusted"
+      },
+      "2br": {
+       "rent": 2460,
+       "official": 2109,
+       "estimated": "adjusted"
+      },
+      "3br": {
+       "rent": 3080,
+       "official": 2449,
+       "estimated": "adjusted"
+      }
+     },
      "costs": {
       "transport": 289
      }
@@ -2530,12 +5201,12 @@
   {
    "name": "Statistics Canada, table 46-10-0092-01: Quarterly rent statistics",
    "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4610009201",
-   "covers": "Asking rent in big cities (Q3 2026)"
+   "covers": "Asking rent in big cities by home type: rooms, studios, apartments and houses (Q3 2026)"
   },
   {
    "name": "Statistics Canada, table 34-10-0133-01: CMHC average rents",
    "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3410013301",
-   "covers": "Average rent in smaller centres (October 2025)"
+   "covers": "Average rent in smaller centres, studios and 1 to 3 bedroom apartments (October 2025)"
   },
   {
    "name": "Statistics Canada, Survey of Household Spending (tables 11-10-0222, 11-10-0224, 11-10-0233)",
@@ -2551,5 +5222,139 @@
  "rentNote": {
   "en": "Average asking rent of a one-bedroom apartment, Q3 2026",
   "nl": "Gemiddelde vraaghuur van een appartement met één slaapkamer, Q3 2026"
- }
+ },
+ "homeTypes": [
+  {
+   "id": "1br",
+   "name": {
+    "en": "Apartment, 1 bedroom",
+    "nl": "Appartement, 1 slaapkamer"
+   },
+   "ratio": 1.0,
+   "note": {
+    "en": "Average asking rent: apartment, 1 bedroom, Q3 2026; smaller places: CMHC average rent (October 2025) raised to new-lease level",
+    "nl": "Gemiddelde vraaghuur: appartement, 1 slaapkamer, Q3 2026; kleinere plaatsen: gemiddelde CMHC-huur (oktober 2025) opgetrokken tot het niveau van nieuwe huurcontracten"
+   },
+   "ratioNote": {
+    "en": "In Canada's big cities this costs 1.00 times a one-bedroom apartment (asking rents, Q3 2026)",
+    "nl": "In de grote Canadese steden kost dit 1.00 keer een appartement met één slaapkamer (vraaghuren, Q3 2026)"
+   },
+   "hint": {
+    "en": "A flat with a separate bedroom",
+    "nl": "Een appartement met een aparte slaapkamer"
+   }
+  },
+  {
+   "id": "room",
+   "name": {
+    "en": "Room in a shared home",
+    "nl": "Kamer in een gedeelde woning"
+   },
+   "ratio": 0.474,
+   "note": {
+    "en": "Average asking rent: room in a shared home, Q3 2026",
+    "nl": "Gemiddelde vraaghuur: kamer in een gedeelde woning, Q3 2026"
+   },
+   "ratioNote": {
+    "en": "In Canada's big cities this costs 0.47 times a one-bedroom apartment (asking rents, Q3 2026)",
+    "nl": "In de grote Canadese steden kost dit 0.47 keer een appartement met één slaapkamer (vraaghuren, Q3 2026)"
+   },
+   "hint": {
+    "en": "Your own bedroom; kitchen and bathroom shared",
+    "nl": "Een eigen slaapkamer; keuken en badkamer gedeeld"
+   }
+  },
+  {
+   "id": "studio",
+   "name": {
+    "en": "Studio (bachelor)",
+    "nl": "Studio"
+   },
+   "ratio": 0.832,
+   "note": {
+    "en": "Average asking rent: studio (bachelor), Q3 2026; smaller places: CMHC average rent (October 2025) raised to new-lease level",
+    "nl": "Gemiddelde vraaghuur: studio, Q3 2026; kleinere plaatsen: gemiddelde CMHC-huur (oktober 2025) opgetrokken tot het niveau van nieuwe huurcontracten"
+   },
+   "ratioNote": {
+    "en": "In Canada's big cities this costs 0.83 times a one-bedroom apartment (asking rents, Q3 2026)",
+    "nl": "In de grote Canadese steden kost dit 0.83 keer een appartement met één slaapkamer (vraaghuren, Q3 2026)"
+   },
+   "hint": {
+    "en": "One room with a kitchen corner and own bathroom",
+    "nl": "Eén ruimte met kitchenette en eigen badkamer"
+   }
+  },
+  {
+   "id": "2br",
+   "name": {
+    "en": "Apartment, 2 bedrooms",
+    "nl": "Appartement, 2 slaapkamers"
+   },
+   "ratio": 1.217,
+   "note": {
+    "en": "Average asking rent: apartment, 2 bedrooms, Q3 2026; smaller places: CMHC average rent (October 2025) raised to new-lease level",
+    "nl": "Gemiddelde vraaghuur: appartement, 2 slaapkamers, Q3 2026; kleinere plaatsen: gemiddelde CMHC-huur (oktober 2025) opgetrokken tot het niveau van nieuwe huurcontracten"
+   },
+   "ratioNote": {
+    "en": "In Canada's big cities this costs 1.22 times a one-bedroom apartment (asking rents, Q3 2026)",
+    "nl": "In de grote Canadese steden kost dit 1.22 keer een appartement met één slaapkamer (vraaghuren, Q3 2026)"
+   }
+  },
+  {
+   "id": "3br",
+   "name": {
+    "en": "Apartment, 3+ bedrooms",
+    "nl": "Appartement, 3+ slaapkamers"
+   },
+   "ratio": 1.459,
+   "note": {
+    "en": "Average asking rent: apartment, 3+ bedrooms, Q3 2026; smaller places: CMHC average rent (October 2025) raised to new-lease level",
+    "nl": "Gemiddelde vraaghuur: appartement, 3+ slaapkamers, Q3 2026; kleinere plaatsen: gemiddelde CMHC-huur (oktober 2025) opgetrokken tot het niveau van nieuwe huurcontracten"
+   },
+   "ratioNote": {
+    "en": "In Canada's big cities this costs 1.46 times a one-bedroom apartment (asking rents, Q3 2026)",
+    "nl": "In de grote Canadese steden kost dit 1.46 keer een appartement met één slaapkamer (vraaghuren, Q3 2026)"
+   }
+  },
+  {
+   "id": "house-2br",
+   "name": {
+    "en": "House, 2 bedrooms",
+    "nl": "Huis, 2 slaapkamers"
+   },
+   "ratio": 1.294,
+   "note": {
+    "en": "Average asking rent: house, 2 bedrooms, Q3 2026",
+    "nl": "Gemiddelde vraaghuur: huis, 2 slaapkamers, Q3 2026"
+   },
+   "ratioNote": {
+    "en": "In Canada's big cities this costs 1.29 times a one-bedroom apartment (asking rents, Q3 2026)",
+    "nl": "In de grote Canadese steden kost dit 1.29 keer een appartement met één slaapkamer (vraaghuren, Q3 2026)"
+   },
+   "hint": {
+    "en": "A whole house, including townhouses",
+    "nl": "Een volledig huis, ook rijwoningen"
+   }
+  },
+  {
+   "id": "house-3br",
+   "name": {
+    "en": "House, 3+ bedrooms",
+    "nl": "Huis, 3+ slaapkamers"
+   },
+   "ratio": 1.648,
+   "note": {
+    "en": "Average asking rent: house, 3+ bedrooms, Q3 2026",
+    "nl": "Gemiddelde vraaghuur: huis, 3+ slaapkamers, Q3 2026"
+   },
+   "ratioNote": {
+    "en": "In Canada's big cities this costs 1.65 times a one-bedroom apartment (asking rents, Q3 2026)",
+    "nl": "In de grote Canadese steden kost dit 1.65 keer een appartement met één slaapkamer (vraaghuren, Q3 2026)"
+   },
+   "hint": {
+    "en": "A whole house, including townhouses",
+    "nl": "Een volledig huis, ook rijwoningen"
+   }
+  }
+ ]
 }
