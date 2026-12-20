@@ -369,11 +369,11 @@ def main() -> None:
             when = f" at {month_en(cpi_month)} prices" if cpi_month else ""
             when_nl = f" aan prijzen van {month_nl(cpi_month)}" if cpi_month else ""
             costs["food"] = {"value": food, "type": "yearly", "note": {
-                "en": f"What people living alone in {name} spend on food eaten at home: {fr['food']:.1%} of PHP {fr['spend']:,.0f} a year (PSA Family Income and Expenditure Survey 2023){when}",
-                "nl": f"Wat alleenwonenden in {name} uitgeven aan voeding thuis: {num_nl(f"{fr['food']:.1%}")} van PHP {num_nl(f"{fr['spend']:,.0f}")} per jaar (PSA-gezinsbudgetonderzoek 2023){when_nl}"}}
+                "en": f"People living alone in {name} spend PHP {fr['spend']:,.0f} a year; families there spend {fr['food']:.1%} of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023){when}",
+                "nl": f"Alleenwonenden in {name} geven PHP {num_nl(f"{fr['spend']:,.0f}")} per jaar uit; gezinnen daar besteden {num_nl(f"{fr['food']:.1%}")} van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023){when_nl}"}}
             costs["transport"] = {"value": trans, "type": "yearly", "note": {
-                "en": f"What people living alone in {name} spend on transport: {fr['transport']:.1%} of their spending (PSA Family Income and Expenditure Survey 2023){when}",
-                "nl": f"Wat alleenwonenden in {name} uitgeven aan vervoer: {num_nl(f"{fr['transport']:.1%}")} van hun uitgaven (PSA-gezinsbudgetonderzoek 2023){when_nl}"}}
+                "en": f"People living alone in {name} spend PHP {fr['spend']:,.0f} a year; families there spend {fr['transport']:.1%} of their budget on transport (PSA Family Income and Expenditure Survey 2023){when}",
+                "nl": f"Alleenwonenden in {name} geven PHP {num_nl(f"{fr['spend']:,.0f}")} per jaar uit; gezinnen daar besteden {num_nl(f"{fr['transport']:.1%}")} van hun budget aan vervoer (PSA-gezinsbudgetonderzoek 2023){when_nl}"}}
         elif rid in old_regions:
             costs.update({k: v for k, v in old_regions[rid].get("costs", {}).items() if k in ("food", "transport")})
         # Electricity: Meralco's published rate, or our rate kept in step with the index.
