@@ -60,7 +60,8 @@
       850,
       1162
      ],
-     "leases": 165
+     "leases": 165,
+     "official": 950
     },
     {
      "id": "antwerpen",
@@ -71,7 +72,8 @@
       595,
       999
      ],
-     "leases": 16360
+     "leases": 16360,
+     "official": 820
     },
     {
      "id": "arendonk",
@@ -82,7 +84,8 @@
       725,
       995
      ],
-     "leases": 183
+     "leases": 183,
+     "official": 860
     },
     {
      "id": "baarle-hertog",
@@ -93,7 +96,8 @@
       536,
       990
      ],
-     "leases": 77
+     "leases": 77,
+     "official": 847
     },
     {
      "id": "balen",
@@ -104,7 +108,8 @@
       705,
       1100
      ],
-     "leases": 202
+     "leases": 202,
+     "official": 850
     },
     {
      "id": "beerse",
@@ -115,7 +120,8 @@
       690,
       1070
      ],
-     "leases": 218
+     "leases": 218,
+     "official": 848
     },
     {
      "id": "berlaar",
@@ -126,7 +132,8 @@
       700,
       1000
      ],
-     "leases": 159
+     "leases": 159,
+     "official": 870
     },
     {
      "id": "boechout",
@@ -137,7 +144,8 @@
       845,
       1075
      ],
-     "leases": 151
+     "leases": 151,
+     "official": 900
     },
     {
      "id": "bonheiden",
@@ -148,7 +156,8 @@
       900,
       1250
      ],
-     "leases": 135
+     "leases": 135,
+     "official": 1075
     },
     {
      "id": "boom",
@@ -159,7 +168,8 @@
       721,
       990
      ],
-     "leases": 298
+     "leases": 298,
+     "official": 860
     },
     {
      "id": "bornem",
@@ -170,7 +180,8 @@
       728,
       975
      ],
-     "leases": 261
+     "leases": 261,
+     "official": 872
     },
     {
      "id": "brasschaat",
@@ -181,7 +192,8 @@
       820,
       1200
      ],
-     "leases": 530
+     "leases": 530,
+     "official": 950
     },
     {
      "id": "brecht",
@@ -192,7 +204,8 @@
       790,
       1110
      ],
-     "leases": 268
+     "leases": 268,
+     "official": 925
     },
     {
      "id": "dessel",
@@ -203,7 +216,8 @@
       751,
       1095
      ],
-     "leases": 120
+     "leases": 120,
+     "official": 885
     },
     {
      "id": "duffel",
@@ -214,7 +228,8 @@
       615,
       975
      ],
-     "leases": 276
+     "leases": 276,
+     "official": 850
     },
     {
      "id": "edegem",
@@ -225,7 +240,8 @@
       850,
       1100
      ],
-     "leases": 329
+     "leases": 329,
+     "official": 950
     },
     {
      "id": "essen",
@@ -236,7 +252,8 @@
       788,
       1075
      ],
-     "leases": 165
+     "leases": 165,
+     "official": 875
     },
     {
      "id": "geel",
@@ -247,7 +264,8 @@
       410,
       870
      ],
-     "leases": 1063
+     "leases": 1063,
+     "official": 725
     },
     {
      "id": "grobbendonk",
@@ -258,7 +276,8 @@
       730,
       950
      ],
-     "leases": 117
+     "leases": 117,
+     "official": 850
     },
     {
      "id": "heist-op-den-berg",
@@ -269,7 +288,8 @@
       750,
       1050
      ],
-     "leases": 543
+     "leases": 543,
+     "official": 855
     },
     {
      "id": "hemiksem",
@@ -280,7 +300,8 @@
       750,
       1050
      ],
-     "leases": 99
+     "leases": 99,
+     "official": 875
     },
     {
      "id": "herentals",
@@ -291,7 +312,8 @@
       690,
       945
      ],
-     "leases": 494
+     "leases": 494,
+     "official": 820
     },
     {
      "id": "herenthout",
@@ -302,7 +324,8 @@
       768,
       985
      ],
-     "leases": 88
+     "leases": 88,
+     "official": 825
     },
     {
      "id": "herselt",
@@ -313,7 +336,8 @@
       700,
       995
      ],
-     "leases": 99
+     "leases": 99,
+     "official": 870
     },
     {
      "id": "hoogstraten",
@@ -324,7 +348,8 @@
       750,
       1135
      ],
-     "leases": 365
+     "leases": 365,
+     "official": 920
     },
     {
      "id": "hove",
@@ -335,7 +360,8 @@
       880,
       1350
      ],
-     "leases": 51
+     "leases": 51,
+     "official": 1000
     },
     {
      "id": "hulshout",
@@ -346,7 +372,8 @@
       755,
       960
      ],
-     "leases": 87
+     "leases": 87,
+     "official": 875
     },
     {
      "id": "kalmthout",
@@ -357,7 +384,8 @@
       715,
       1150
      ],
-     "leases": 277
+     "leases": 277,
+     "official": 880
     },
     {
      "id": "kapellen",
@@ -368,7 +396,8 @@
       850,
       1200
      ],
-     "leases": 293
+     "leases": 293,
+     "official": 975
     },
     {
      "id": "kasterlee",
@@ -379,7 +408,8 @@
       752,
       1098
      ],
-     "leases": 254
+     "leases": 254,
+     "official": 885
     },
     {
      "id": "kontich",
@@ -390,7 +420,8 @@
       835,
       1200
      ],
-     "leases": 218
+     "leases": 218,
+     "official": 975
     },
     {
      "id": "laakdal",
@@ -401,7 +432,8 @@
       695,
       900
      ],
-     "leases": 182
+     "leases": 182,
+     "official": 822
     },
     {
      "id": "lier",
@@ -412,7 +444,8 @@
       768,
       982
      ],
-     "leases": 750
+     "leases": 750,
+     "official": 875
     },
     {
      "id": "lille",
@@ -423,7 +456,8 @@
       785,
       995
      ],
-     "leases": 186
+     "leases": 186,
+     "official": 850
     },
     {
      "id": "lint",
@@ -434,7 +468,8 @@
       798,
       1010
      ],
-     "leases": 88
+     "leases": 88,
+     "official": 895
     },
     {
      "id": "malle",
@@ -445,7 +480,8 @@
       760,
       1100
      ],
-     "leases": 223
+     "leases": 223,
+     "official": 880
     },
     {
      "id": "mechelen",
@@ -456,7 +492,8 @@
       700,
       1100
      ],
-     "leases": 1927
+     "leases": 1927,
+     "official": 900
     },
     {
      "id": "meerhout",
@@ -467,7 +504,8 @@
       725,
       999
      ],
-     "leases": 99
+     "leases": 99,
+     "official": 850
     },
     {
      "id": "merksplas",
@@ -478,7 +516,8 @@
       720,
       1100
      ],
-     "leases": 134
+     "leases": 134,
+     "official": 875
     },
     {
      "id": "mol",
@@ -489,7 +528,8 @@
       620,
       950
      ],
-     "leases": 703
+     "leases": 703,
+     "official": 800
     },
     {
      "id": "mortsel",
@@ -500,7 +540,8 @@
       760,
       1020
      ],
-     "leases": 445
+     "leases": 445,
+     "official": 880
     },
     {
      "id": "niel",
@@ -511,7 +552,8 @@
       800,
       1028
      ],
-     "leases": 88
+     "leases": 88,
+     "official": 900
     },
     {
      "id": "nijlen",
@@ -522,7 +564,8 @@
       780,
       980
      ],
-     "leases": 198
+     "leases": 198,
+     "official": 860
     },
     {
      "id": "olen",
@@ -533,7 +576,8 @@
       675,
       1000
      ],
-     "leases": 147
+     "leases": 147,
+     "official": 830
     },
     {
      "id": "oud-turnhout",
@@ -544,7 +588,8 @@
       800,
       1185
      ],
-     "leases": 167
+     "leases": 167,
+     "official": 900
     },
     {
      "id": "putte",
@@ -555,7 +600,8 @@
       800,
       980
      ],
-     "leases": 266
+     "leases": 266,
+     "official": 890
     },
     {
      "id": "puurs-sint-amands",
@@ -566,7 +612,8 @@
       750,
       975
      ],
-     "leases": 355
+     "leases": 355,
+     "official": 875
     },
     {
      "id": "ranst",
@@ -577,7 +624,8 @@
       805,
       1100
      ],
-     "leases": 201
+     "leases": 201,
+     "official": 925
     },
     {
      "id": "ravels",
@@ -588,7 +636,8 @@
       800,
       1162
      ],
-     "leases": 264
+     "leases": 264,
+     "official": 950
     },
     {
      "id": "retie",
@@ -599,7 +648,8 @@
       650,
       975
      ],
-     "leases": 167
+     "leases": 167,
+     "official": 825
     },
     {
      "id": "rijkevorsel",
@@ -610,7 +660,8 @@
       680,
       990
      ],
-     "leases": 149
+     "leases": 149,
+     "official": 841
     },
     {
      "id": "rumst",
@@ -621,7 +672,8 @@
       778,
       1088
      ],
-     "leases": 132
+     "leases": 132,
+     "official": 875
     },
     {
      "id": "schelle",
@@ -632,7 +684,8 @@
       668,
       995
      ],
-     "leases": 69
+     "leases": 69,
+     "official": 880
     },
     {
      "id": "schilde",
@@ -643,7 +696,8 @@
       995,
       1500
      ],
-     "leases": 194
+     "leases": 194,
+     "official": 1200
     },
     {
      "id": "schoten",
@@ -654,7 +708,8 @@
       790,
       1050
      ],
-     "leases": 383
+     "leases": 383,
+     "official": 910
     },
     {
      "id": "sint-katelijne-waver",
@@ -665,7 +720,8 @@
       575,
       1075
      ],
-     "leases": 230
+     "leases": 230,
+     "official": 900
     },
     {
      "id": "stabroek",
@@ -676,7 +732,8 @@
       750,
       985
      ],
-     "leases": 283
+     "leases": 283,
+     "official": 875
     },
     {
      "id": "turnhout",
@@ -687,7 +744,8 @@
       650,
       920
      ],
-     "leases": 1376
+     "leases": 1376,
+     "official": 800
     },
     {
      "id": "vorselaar",
@@ -698,7 +756,8 @@
       685,
       950
      ],
-     "leases": 86
+     "leases": 86,
+     "official": 800
     },
     {
      "id": "vosselaar",
@@ -709,7 +768,8 @@
       798,
       1080
      ],
-     "leases": 139
+     "leases": 139,
+     "official": 863
     },
     {
      "id": "westerlo",
@@ -720,7 +780,8 @@
       725,
       955
      ],
-     "leases": 264
+     "leases": 264,
+     "official": 830
     },
     {
      "id": "wijnegem",
@@ -731,7 +792,8 @@
       850,
       1200
      ],
-     "leases": 99
+     "leases": 99,
+     "official": 975
     },
     {
      "id": "willebroek",
@@ -742,7 +804,8 @@
       839,
       1095
      ],
-     "leases": 240
+     "leases": 240,
+     "official": 950
     },
     {
      "id": "wommelgem",
@@ -753,7 +816,8 @@
       845,
       1050
      ],
-     "leases": 133
+     "leases": 133,
+     "official": 950
     },
     {
      "id": "wuustwezel",
@@ -764,7 +828,8 @@
       755,
       1150
      ],
-     "leases": 290
+     "leases": 290,
+     "official": 898
     },
     {
      "id": "zandhoven",
@@ -775,7 +840,8 @@
       835,
       1100
      ],
-     "leases": 158
+     "leases": 158,
+     "official": 950
     },
     {
      "id": "zoersel",
@@ -786,7 +852,8 @@
       800,
       1198
      ],
-     "leases": 250
+     "leases": 250,
+     "official": 960
     }
    ]
   },
@@ -804,7 +871,8 @@
       665,
       925
      ],
-     "leases": 1679
+     "leases": 1679,
+     "official": 800
     },
     {
      "id": "aalter",
@@ -815,7 +883,8 @@
       700,
       975
      ],
-     "leases": 512
+     "leases": 512,
+     "official": 840
     },
     {
      "id": "assenede",
@@ -826,7 +895,8 @@
       750,
       970
      ],
-     "leases": 198
+     "leases": 198,
+     "official": 882
     },
     {
      "id": "berlare",
@@ -837,7 +907,8 @@
       730,
       1000
      ],
-     "leases": 195
+     "leases": 195,
+     "official": 850
     },
     {
      "id": "beveren-kruibeke-zwijndrecht",
@@ -848,7 +919,8 @@
       760,
       975
      ],
-     "leases": 1169
+     "leases": 1169,
+     "official": 870
     },
     {
      "id": "brakel",
@@ -859,7 +931,8 @@
       650,
       900
      ],
-     "leases": 132
+     "leases": 132,
+     "official": 750
     },
     {
      "id": "buggenhout",
@@ -870,7 +943,8 @@
       788,
       1050
      ],
-     "leases": 149
+     "leases": 149,
+     "official": 928
     },
     {
      "id": "deinze",
@@ -881,7 +955,8 @@
       745,
       1060
      ],
-     "leases": 761
+     "leases": 761,
+     "official": 872
     },
     {
      "id": "denderleeuw",
@@ -892,7 +967,8 @@
       662,
       950
      ],
-     "leases": 211
+     "leases": 211,
+     "official": 800
     },
     {
      "id": "dendermonde",
@@ -903,7 +979,8 @@
       650,
       925
      ],
-     "leases": 783
+     "leases": 783,
+     "official": 795
     },
     {
      "id": "destelbergen",
@@ -914,7 +991,8 @@
       895,
       1255
      ],
-     "leases": 191
+     "leases": 191,
+     "official": 1050
     },
     {
      "id": "eeklo",
@@ -925,7 +1003,8 @@
       688,
       890
      ],
-     "leases": 533
+     "leases": 533,
+     "official": 795
     },
     {
      "id": "erpe-mere",
@@ -936,7 +1015,8 @@
       700,
       940
      ],
-     "leases": 239
+     "leases": 239,
+     "official": 820
     },
     {
      "id": "evergem",
@@ -947,7 +1027,8 @@
       825,
       1115
      ],
-     "leases": 487
+     "leases": 487,
+     "official": 950
     },
     {
      "id": "gavere",
@@ -958,7 +1039,8 @@
       800,
       1125
      ],
-     "leases": 169
+     "leases": 169,
+     "official": 900
     },
     {
      "id": "gent",
@@ -969,7 +1051,8 @@
       521,
       950
      ],
-     "leases": 14040
+     "leases": 14040,
+     "official": 698
     },
     {
      "id": "geraardsbergen",
@@ -980,7 +1063,8 @@
       650,
       900
      ],
-     "leases": 468
+     "leases": 468,
+     "official": 790
     },
     {
      "id": "haaltert",
@@ -991,7 +1075,8 @@
       800,
       1050
      ],
-     "leases": 211
+     "leases": 211,
+     "official": 875
     },
     {
      "id": "hamme",
@@ -1002,7 +1087,8 @@
       618,
       900
      ],
-     "leases": 412
+     "leases": 412,
+     "official": 785
     },
     {
      "id": "herzele",
@@ -1013,7 +1099,8 @@
       690,
       920
      ],
-     "leases": 237
+     "leases": 237,
+     "official": 820
     },
     {
      "id": "horebeke",
@@ -1024,7 +1111,8 @@
       835,
       925
      ],
-     "leases": 8
+     "leases": 8,
+     "official": 900
     },
     {
      "id": "kaprijke",
@@ -1035,7 +1123,8 @@
       770,
       1075
      ],
-     "leases": 107
+     "leases": 107,
+     "official": 895
     },
     {
      "id": "kluisbergen",
@@ -1046,7 +1135,8 @@
       662,
       900
      ],
-     "leases": 71
+     "leases": 71,
+     "official": 800
     },
     {
      "id": "kruisem",
@@ -1057,7 +1147,8 @@
       758,
       995
      ],
-     "leases": 194
+     "leases": 194,
+     "official": 875
     },
     {
      "id": "laarne",
@@ -1068,7 +1159,8 @@
       800,
       1050
      ],
-     "leases": 173
+     "leases": 173,
+     "official": 900
     },
     {
      "id": "lebbeke",
@@ -1079,7 +1171,8 @@
       720,
       950
      ],
-     "leases": 283
+     "leases": 283,
+     "official": 845
     },
     {
      "id": "lede",
@@ -1090,7 +1183,8 @@
       750,
       950
      ],
-     "leases": 218
+     "leases": 218,
+     "official": 835
     },
     {
      "id": "lierde",
@@ -1101,7 +1195,8 @@
       700,
       985
      ],
-     "leases": 45
+     "leases": 45,
+     "official": 860
     },
     {
      "id": "lievegem",
@@ -1112,7 +1207,8 @@
       760,
       1050
      ],
-     "leases": 366
+     "leases": 366,
+     "official": 900
     },
     {
      "id": "lochristi",
@@ -1123,7 +1219,8 @@
       800,
       1190
      ],
-     "leases": 387
+     "leases": 387,
+     "official": 950
     },
     {
      "id": "lokeren",
@@ -1134,7 +1231,8 @@
       665,
       930
      ],
-     "leases": 772
+     "leases": 772,
+     "official": 800
     },
     {
      "id": "maarkedal",
@@ -1145,7 +1243,8 @@
       795,
       1100
      ],
-     "leases": 54
+     "leases": 54,
+     "official": 935
     },
     {
      "id": "maldegem",
@@ -1156,7 +1255,8 @@
       735,
       960
      ],
-     "leases": 389
+     "leases": 389,
+     "official": 850
     },
     {
      "id": "merelbeke-melle",
@@ -1167,7 +1267,8 @@
       583,
       1075
      ],
-     "leases": 635
+     "leases": 635,
+     "official": 865
     },
     {
      "id": "nazareth-de-pinte",
@@ -1178,7 +1279,8 @@
       880,
       1250
      ],
-     "leases": 294
+     "leases": 294,
+     "official": 1050
     },
     {
      "id": "ninove",
@@ -1189,7 +1291,8 @@
       654,
       935
      ],
-     "leases": 590
+     "leases": 590,
+     "official": 809
     },
     {
      "id": "oosterzele",
@@ -1200,7 +1303,8 @@
       850,
       1100
      ],
-     "leases": 126
+     "leases": 126,
+     "official": 950
     },
     {
      "id": "oudenaarde",
@@ -1211,7 +1315,8 @@
       695,
       935
      ],
-     "leases": 649
+     "leases": 649,
+     "official": 800
     },
     {
      "id": "ronse",
@@ -1222,7 +1327,8 @@
       449,
       825
      ],
-     "leases": 503
+     "leases": 503,
+     "official": 700
     },
     {
      "id": "sint-gillis-waas",
@@ -1233,7 +1339,8 @@
       730,
       1015
      ],
-     "leases": 268
+     "leases": 268,
+     "official": 860
     },
     {
      "id": "sint-laureins",
@@ -1244,7 +1351,8 @@
       750,
       1075
      ],
-     "leases": 85
+     "leases": 85,
+     "official": 850
     },
     {
      "id": "sint-lievens-houtem",
@@ -1255,7 +1363,8 @@
       780,
       1018
      ],
-     "leases": 108
+     "leases": 108,
+     "official": 900
     },
     {
      "id": "sint-martens-latem",
@@ -1266,7 +1375,8 @@
       1200,
       1940
      ],
-     "leases": 82
+     "leases": 82,
+     "official": 1350
     },
     {
      "id": "sint-niklaas",
@@ -1277,7 +1387,8 @@
       678,
       950
      ],
-     "leases": 1534
+     "leases": 1534,
+     "official": 800
     },
     {
      "id": "stekene",
@@ -1288,7 +1399,8 @@
       745,
       950
      ],
-     "leases": 283
+     "leases": 283,
+     "official": 830
     },
     {
      "id": "temse",
@@ -1299,7 +1411,8 @@
       696,
       955
      ],
-     "leases": 496
+     "leases": 496,
+     "official": 850
     },
     {
      "id": "waasmunster",
@@ -1310,7 +1423,8 @@
       785,
       1025
      ],
-     "leases": 162
+     "leases": 162,
+     "official": 950
     },
     {
      "id": "wetteren",
@@ -1321,7 +1435,8 @@
       750,
       950
      ],
-     "leases": 437
+     "leases": 437,
+     "official": 850
     },
     {
      "id": "wichelen",
@@ -1332,7 +1447,8 @@
       775,
       950
      ],
-     "leases": 126
+     "leases": 126,
+     "official": 850
     },
     {
      "id": "wortegem-petegem",
@@ -1343,7 +1459,8 @@
       765,
       1100
      ],
-     "leases": 47
+     "leases": 47,
+     "official": 875
     },
     {
      "id": "zele",
@@ -1354,7 +1471,8 @@
       650,
       950
      ],
-     "leases": 261
+     "leases": 261,
+     "official": 825
     },
     {
      "id": "zelzate",
@@ -1365,7 +1483,8 @@
       650,
       900
      ],
-     "leases": 165
+     "leases": 165,
+     "official": 790
     },
     {
      "id": "zottegem",
@@ -1376,7 +1495,8 @@
       650,
       875
      ],
-     "leases": 485
+     "leases": 485,
+     "official": 750
     },
     {
      "id": "zulte",
@@ -1387,7 +1507,8 @@
       690,
       925
      ],
-     "leases": 246
+     "leases": 246,
+     "official": 798
     },
     {
      "id": "zwalm",
@@ -1398,7 +1519,8 @@
       800,
       1200
      ],
-     "leases": 64
+     "leases": 64,
+     "official": 938
     }
    ]
   },
@@ -1416,7 +1538,8 @@
       550,
       890
      ],
-     "leases": 39
+     "leases": 39,
+     "official": 740
     },
     {
      "id": "anzegem",
@@ -1427,7 +1550,8 @@
       650,
       955
      ],
-     "leases": 198
+     "leases": 198,
+     "official": 800
     },
     {
      "id": "ardooie",
@@ -1438,7 +1562,8 @@
       685,
       900
      ],
-     "leases": 156
+     "leases": 156,
+     "official": 815
     },
     {
      "id": "avelgem",
@@ -1449,7 +1574,8 @@
       575,
       850
      ],
-     "leases": 139
+     "leases": 139,
+     "official": 700
     },
     {
      "id": "beernem",
@@ -1460,7 +1586,8 @@
       718,
       950
      ],
-     "leases": 249
+     "leases": 249,
+     "official": 806
     },
     {
      "id": "blankenberge",
@@ -1471,7 +1598,8 @@
       640,
       872
      ],
-     "leases": 630
+     "leases": 630,
+     "official": 750
     },
     {
      "id": "bredene",
@@ -1482,7 +1610,8 @@
       650,
       900
      ],
-     "leases": 246
+     "leases": 246,
+     "official": 752
     },
     {
      "id": "brugge",
@@ -1493,7 +1622,8 @@
       470,
       935
      ],
-     "leases": 3071
+     "leases": 3071,
+     "official": 753
     },
     {
      "id": "damme",
@@ -1504,7 +1634,8 @@
       700,
       1200
      ],
-     "leases": 132
+     "leases": 132,
+     "official": 875
     },
     {
      "id": "de-haan",
@@ -1515,7 +1646,8 @@
       650,
       990
      ],
-     "leases": 256
+     "leases": 256,
+     "official": 775
     },
     {
      "id": "de-panne",
@@ -1526,7 +1658,8 @@
       625,
       850
      ],
-     "leases": 199
+     "leases": 199,
+     "official": 745
     },
     {
      "id": "deerlijk",
@@ -1537,7 +1670,8 @@
       725,
       900
      ],
-     "leases": 161
+     "leases": 161,
+     "official": 825
     },
     {
      "id": "dentergem",
@@ -1548,7 +1682,8 @@
       700,
       985
      ],
-     "leases": 108
+     "leases": 108,
+     "official": 830
     },
     {
      "id": "diksmuide",
@@ -1559,7 +1694,8 @@
       625,
       850
      ],
-     "leases": 292
+     "leases": 292,
+     "official": 750
     },
     {
      "id": "gistel",
@@ -1570,7 +1706,8 @@
       650,
       950
      ],
-     "leases": 157
+     "leases": 157,
+     "official": 790
     },
     {
      "id": "harelbeke",
@@ -1581,7 +1718,8 @@
       650,
       850
      ],
-     "leases": 428
+     "leases": 428,
+     "official": 750
     },
     {
      "id": "heuvelland",
@@ -1592,7 +1730,8 @@
       668,
       840
      ],
-     "leases": 69
+     "leases": 69,
+     "official": 750
     },
     {
      "id": "hooglede",
@@ -1603,7 +1742,8 @@
       551,
       890
      ],
-     "leases": 147
+     "leases": 147,
+     "official": 730
     },
     {
      "id": "houthulst",
@@ -1614,7 +1754,8 @@
       665,
       895
      ],
-     "leases": 123
+     "leases": 123,
+     "official": 790
     },
     {
      "id": "ichtegem",
@@ -1625,7 +1766,8 @@
       630,
       900
      ],
-     "leases": 176
+     "leases": 176,
+     "official": 771
     },
     {
      "id": "ieper",
@@ -1636,7 +1778,8 @@
       628,
       815
      ],
-     "leases": 712
+     "leases": 712,
+     "official": 710
     },
     {
      "id": "ingelmunster",
@@ -1647,7 +1790,8 @@
       650,
       892
      ],
-     "leases": 140
+     "leases": 140,
+     "official": 775
     },
     {
      "id": "izegem",
@@ -1658,7 +1802,8 @@
       620,
       820
      ],
-     "leases": 442
+     "leases": 442,
+     "official": 728
     },
     {
      "id": "jabbeke",
@@ -1669,7 +1814,8 @@
       850,
       1170
      ],
-     "leases": 188
+     "leases": 188,
+     "official": 932
     },
     {
      "id": "knokke-heist",
@@ -1680,7 +1826,8 @@
       800,
       1500
      ],
-     "leases": 1055
+     "leases": 1055,
+     "official": 1032
     },
     {
      "id": "koekelare",
@@ -1691,7 +1838,8 @@
       625,
       875
      ],
-     "leases": 123
+     "leases": 123,
+     "official": 785
     },
     {
      "id": "koksijde",
@@ -1702,7 +1850,8 @@
       632,
       960
      ],
-     "leases": 412
+     "leases": 412,
+     "official": 800
     },
     {
      "id": "kortemark",
@@ -1713,7 +1862,8 @@
       675,
       900
      ],
-     "leases": 183
+     "leases": 183,
+     "official": 790
     },
     {
      "id": "kortrijk",
@@ -1724,7 +1874,8 @@
       470,
       825
      ],
-     "leases": 2152
+     "leases": 2152,
+     "official": 620
     },
     {
      "id": "kuurne",
@@ -1735,7 +1886,8 @@
       520,
       875
      ],
-     "leases": 158
+     "leases": 158,
+     "official": 750
     },
     {
      "id": "langemark-poelkapelle",
@@ -1746,7 +1898,8 @@
       582,
       850
      ],
-     "leases": 116
+     "leases": 116,
+     "official": 728
     },
     {
      "id": "ledegem",
@@ -1757,7 +1910,8 @@
       561,
       878
      ],
-     "leases": 124
+     "leases": 124,
+     "official": 772
     },
     {
      "id": "lendelede",
@@ -1768,7 +1922,8 @@
       615,
       878
      ],
-     "leases": 68
+     "leases": 68,
+     "official": 734
     },
     {
      "id": "lichtervelde",
@@ -1779,7 +1934,8 @@
       690,
       895
      ],
-     "leases": 91
+     "leases": 91,
+     "official": 795
     },
     {
      "id": "lo-reninge",
@@ -1790,7 +1946,8 @@
       650,
       900
      ],
-     "leases": 22
+     "leases": 22,
+     "official": 795
     },
     {
      "id": "menen",
@@ -1801,7 +1958,8 @@
       500,
       750
      ],
-     "leases": 542
+     "leases": 542,
+     "official": 650
     },
     {
      "id": "mesen",
@@ -1812,7 +1970,8 @@
       630,
       725
      ],
-     "leases": 15
+     "leases": 15,
+     "official": 656
     },
     {
      "id": "middelkerke",
@@ -1823,7 +1982,8 @@
       566,
       832
      ],
-     "leases": 552
+     "leases": 552,
+     "official": 700
     },
     {
      "id": "moorslede",
@@ -1834,7 +1994,8 @@
       650,
       850
      ],
-     "leases": 184
+     "leases": 184,
+     "official": 798
     },
     {
      "id": "nieuwpoort",
@@ -1845,7 +2006,8 @@
       625,
       945
      ],
-     "leases": 372
+     "leases": 372,
+     "official": 750
     },
     {
      "id": "oostende",
@@ -1856,7 +2018,8 @@
       625,
       850
      ],
-     "leases": 1832
+     "leases": 1832,
+     "official": 725
     },
     {
      "id": "oostkamp",
@@ -1867,7 +2030,8 @@
       657,
       950
      ],
-     "leases": 364
+     "leases": 364,
+     "official": 820
     },
     {
      "id": "oostrozebeke",
@@ -1878,7 +2042,8 @@
       670,
       875
      ],
-     "leases": 81
+     "leases": 81,
+     "official": 745
     },
     {
      "id": "oudenburg",
@@ -1889,7 +2054,8 @@
       568,
       940
      ],
-     "leases": 161
+     "leases": 161,
+     "official": 770
     },
     {
      "id": "pittem",
@@ -1900,7 +2066,8 @@
       705,
       950
      ],
-     "leases": 104
+     "leases": 104,
+     "official": 820
     },
     {
      "id": "poperinge",
@@ -1911,7 +2078,8 @@
       550,
       790
      ],
-     "leases": 311
+     "leases": 311,
+     "official": 675
     },
     {
      "id": "roeselare",
@@ -1922,7 +2090,8 @@
       585,
       850
      ],
-     "leases": 1414
+     "leases": 1414,
+     "official": 725
     },
     {
      "id": "spiere-helkijn",
@@ -1933,7 +2102,8 @@
       368,
       825
      ],
-     "leases": 48
+     "leases": 48,
+     "official": 664
     },
     {
      "id": "staden",
@@ -1944,7 +2114,8 @@
       675,
       850
      ],
-     "leases": 158
+     "leases": 158,
+     "official": 770
     },
     {
      "id": "tielt",
@@ -1955,7 +2126,8 @@
       625,
       865
      ],
-     "leases": 497
+     "leases": 497,
+     "official": 735
     },
     {
      "id": "torhout",
@@ -1966,7 +2138,8 @@
       650,
       890
      ],
-     "leases": 333
+     "leases": 333,
+     "official": 750
     },
     {
      "id": "veurne",
@@ -1977,7 +2150,8 @@
       672,
       900
      ],
-     "leases": 240
+     "leases": 240,
+     "official": 800
     },
     {
      "id": "vleteren",
@@ -1988,7 +2162,8 @@
       566,
       850
      ],
-     "leases": 30
+     "leases": 30,
+     "official": 668
     },
     {
      "id": "waregem",
@@ -1999,7 +2174,8 @@
       675,
       925
      ],
-     "leases": 782
+     "leases": 782,
+     "official": 800
     },
     {
      "id": "wervik",
@@ -2010,7 +2186,8 @@
       336,
       750
      ],
-     "leases": 354
+     "leases": 354,
+     "official": 620
     },
     {
      "id": "wevelgem",
@@ -2021,7 +2198,8 @@
       600,
       860
      ],
-     "leases": 408
+     "leases": 408,
+     "official": 730
     },
     {
      "id": "wielsbeke",
@@ -2032,7 +2210,8 @@
       650,
       925
      ],
-     "leases": 129
+     "leases": 129,
+     "official": 780
     },
     {
      "id": "wingene",
@@ -2043,7 +2222,8 @@
       700,
       920
      ],
-     "leases": 334
+     "leases": 334,
+     "official": 790
     },
     {
      "id": "zedelgem",
@@ -2054,7 +2234,8 @@
       595,
       935
      ],
-     "leases": 260
+     "leases": 260,
+     "official": 775
     },
     {
      "id": "zonnebeke",
@@ -2065,7 +2246,8 @@
       668,
       850
      ],
-     "leases": 123
+     "leases": 123,
+     "official": 770
     },
     {
      "id": "zuienkerke",
@@ -2076,7 +2258,8 @@
       725,
       1150
      ],
-     "leases": 25
+     "leases": 25,
+     "official": 895
     },
     {
      "id": "zwevegem",
@@ -2087,7 +2270,8 @@
       479,
       900
      ],
-     "leases": 319
+     "leases": 319,
+     "official": 738
     }
    ]
   },
@@ -2105,7 +2289,8 @@
       782,
       998
      ],
-     "leases": 548
+     "leases": 548,
+     "official": 895
     },
     {
      "id": "affligem",
@@ -2116,7 +2301,8 @@
       825,
       1100
      ],
-     "leases": 98
+     "leases": 98,
+     "official": 950
     },
     {
      "id": "asse",
@@ -2127,7 +2313,8 @@
       830,
       1170
      ],
-     "leases": 371
+     "leases": 371,
+     "official": 961
     },
     {
      "id": "beersel",
@@ -2138,7 +2325,8 @@
       895,
       1500
      ],
-     "leases": 201
+     "leases": 201,
+     "official": 1100
     },
     {
      "id": "begijnendijk",
@@ -2149,7 +2337,8 @@
       850,
       1100
      ],
-     "leases": 82
+     "leases": 82,
+     "official": 950
     },
     {
      "id": "bekkevoort",
@@ -2160,7 +2349,8 @@
       855,
       1100
      ],
-     "leases": 48
+     "leases": 48,
+     "official": 962
     },
     {
      "id": "bertem",
@@ -2171,7 +2361,8 @@
       985,
       1495
      ],
-     "leases": 129
+     "leases": 129,
+     "official": 1170
     },
     {
      "id": "bever",
@@ -2182,7 +2373,8 @@
       812,
       900
      ],
-     "leases": 8
+     "leases": 8,
+     "official": 875
     },
     {
      "id": "bierbeek",
@@ -2193,7 +2385,8 @@
       845,
       1300
      ],
-     "leases": 127
+     "leases": 127,
+     "official": 1050
     },
     {
      "id": "boortmeerbeek",
@@ -2204,7 +2397,8 @@
       925,
       1275
      ],
-     "leases": 125
+     "leases": 125,
+     "official": 1075
     },
     {
      "id": "boutersem",
@@ -2215,7 +2409,8 @@
       900,
       1250
      ],
-     "leases": 43
+     "leases": 43,
+     "official": 1095
     },
     {
      "id": "diest",
@@ -2226,7 +2421,8 @@
       650,
       925
      ],
-     "leases": 391
+     "leases": 391,
+     "official": 800
     },
     {
      "id": "dilbeek",
@@ -2237,7 +2433,8 @@
       850,
       1225
      ],
-     "leases": 419
+     "leases": 419,
+     "official": 1035
     },
     {
      "id": "drogenbos",
@@ -2248,7 +2445,8 @@
       860,
       1300
      ],
-     "leases": 89
+     "leases": 89,
+     "official": 1100
     },
     {
      "id": "geetbets",
@@ -2259,7 +2457,8 @@
       640,
       938
      ],
-     "leases": 36
+     "leases": 36,
+     "official": 788
     },
     {
      "id": "glabbeek",
@@ -2270,7 +2469,8 @@
       950,
       1200
      ],
-     "leases": 27
+     "leases": 27,
+     "official": 1000
     },
     {
      "id": "grimbergen",
@@ -2281,7 +2481,8 @@
       925,
       1270
      ],
-     "leases": 460
+     "leases": 460,
+     "official": 1050
     },
     {
      "id": "haacht",
@@ -2292,7 +2493,8 @@
       900,
       1200
      ],
-     "leases": 124
+     "leases": 124,
+     "official": 1050
     },
     {
      "id": "halle",
@@ -2303,7 +2505,8 @@
       800,
       1100
      ],
-     "leases": 595
+     "leases": 595,
+     "official": 910
     },
     {
      "id": "herent",
@@ -2314,7 +2517,8 @@
       860,
       1225
      ],
-     "leases": 349
+     "leases": 349,
+     "official": 1050
     },
     {
      "id": "hoegaarden",
@@ -2325,7 +2529,8 @@
       800,
       1000
      ],
-     "leases": 93
+     "leases": 93,
+     "official": 895
     },
     {
      "id": "hoeilaart",
@@ -2336,7 +2541,8 @@
       990,
       1600
      ],
-     "leases": 158
+     "leases": 158,
+     "official": 1250
     },
     {
      "id": "holsbeek",
@@ -2347,7 +2553,8 @@
       918,
       1262
      ],
-     "leases": 76
+     "leases": 76,
+     "official": 1050
     },
     {
      "id": "huldenberg",
@@ -2358,7 +2565,8 @@
       825,
       1690
      ],
-     "leases": 109
+     "leases": 109,
+     "official": 1250
     },
     {
      "id": "kampenhout",
@@ -2369,7 +2577,8 @@
       995,
       1495
      ],
-     "leases": 116
+     "leases": 116,
+     "official": 1250
     },
     {
      "id": "kapelle-op-den-bos",
@@ -2380,7 +2589,8 @@
       800,
       1100
      ],
-     "leases": 114
+     "leases": 114,
+     "official": 915
     },
     {
      "id": "keerbergen",
@@ -2391,7 +2601,8 @@
       880,
       1350
      ],
-     "leases": 93
+     "leases": 93,
+     "official": 1100
     },
     {
      "id": "kortenaken",
@@ -2402,7 +2613,8 @@
       820,
       1150
      ],
-     "leases": 43
+     "leases": 43,
+     "official": 950
     },
     {
      "id": "kortenberg",
@@ -2413,7 +2625,8 @@
       865,
       1300
      ],
-     "leases": 235
+     "leases": 235,
+     "official": 1050
     },
     {
      "id": "kraainem",
@@ -2424,7 +2637,8 @@
       1050,
       2100
      ],
-     "leases": 238
+     "leases": 238,
+     "official": 1475
     },
     {
      "id": "landen",
@@ -2435,7 +2649,8 @@
       700,
       975
      ],
-     "leases": 121
+     "leases": 121,
+     "official": 850
     },
     {
      "id": "lennik",
@@ -2446,18 +2661,21 @@
       850,
       1142
      ],
-     "leases": 84
+     "leases": 84,
+     "official": 960
     },
     {
      "id": "leuven",
      "name": "Leuven",
      "nis": "24062",
-     "rent": 625,
+     "rent": 1011,
      "range": [
       493,
       890
      ],
-     "leases": 10830
+     "leases": 10830,
+     "official": 625,
+     "estimated": "rooms"
     },
     {
      "id": "liedekerke",
@@ -2468,7 +2686,8 @@
       750,
       1012
      ],
-     "leases": 132
+     "leases": 132,
+     "official": 900
     },
     {
      "id": "linkebeek",
@@ -2479,7 +2698,8 @@
       867,
       1875
      ],
-     "leases": 40
+     "leases": 40,
+     "official": 1195
     },
     {
      "id": "linter",
@@ -2490,7 +2710,8 @@
       800,
       975
      ],
-     "leases": 54
+     "leases": 54,
+     "official": 878
     },
     {
      "id": "londerzeel",
@@ -2501,7 +2722,8 @@
       850,
       1249
      ],
-     "leases": 237
+     "leases": 237,
+     "official": 1040
     },
     {
      "id": "lubbeek",
@@ -2512,7 +2734,8 @@
       888,
       1188
      ],
-     "leases": 128
+     "leases": 128,
+     "official": 1000
     },
     {
      "id": "machelen",
@@ -2523,7 +2746,8 @@
       850,
       1200
      ],
-     "leases": 188
+     "leases": 188,
+     "official": 1011
     },
     {
      "id": "meise",
@@ -2534,7 +2758,8 @@
       860,
       1550
      ],
-     "leases": 224
+     "leases": 224,
+     "official": 1100
     },
     {
      "id": "merchtem",
@@ -2545,7 +2770,8 @@
       800,
       1170
      ],
-     "leases": 306
+     "leases": 306,
+     "official": 930
     },
     {
      "id": "opwijk",
@@ -2556,7 +2782,8 @@
       775,
       1075
      ],
-     "leases": 180
+     "leases": 180,
+     "official": 880
     },
     {
      "id": "oud-heverlee",
@@ -2567,7 +2794,8 @@
       900,
       1450
      ],
-     "leases": 134
+     "leases": 134,
+     "official": 1150
     },
     {
      "id": "overijse",
@@ -2578,7 +2806,8 @@
       890,
       1595
      ],
-     "leases": 322
+     "leases": 322,
+     "official": 1200
     },
     {
      "id": "pajottegem",
@@ -2589,7 +2818,8 @@
       800,
       1100
      ],
-     "leases": 194
+     "leases": 194,
+     "official": 945
     },
     {
      "id": "pepingen",
@@ -2600,7 +2830,8 @@
       900,
       1450
      ],
-     "leases": 23
+     "leases": 23,
+     "official": 1150
     },
     {
      "id": "roosdaal",
@@ -2611,7 +2842,8 @@
       825,
       1100
      ],
-     "leases": 82
+     "leases": 82,
+     "official": 927
     },
     {
      "id": "rotselaar",
@@ -2622,7 +2854,8 @@
       875,
       1175
      ],
-     "leases": 142
+     "leases": 142,
+     "official": 1025
     },
     {
      "id": "scherpenheuvel-zichem",
@@ -2633,7 +2866,8 @@
       780,
       980
      ],
-     "leases": 301
+     "leases": 301,
+     "official": 875
     },
     {
      "id": "sint-genesius-rode",
@@ -2644,7 +2878,8 @@
       975,
       1850
      ],
-     "leases": 169
+     "leases": 169,
+     "official": 1250
     },
     {
      "id": "sint-pieters-leeuw",
@@ -2655,7 +2890,8 @@
       815,
       1250
      ],
-     "leases": 302
+     "leases": 302,
+     "official": 1000
     },
     {
      "id": "steenokkerzeel",
@@ -2666,7 +2902,8 @@
       850,
       1415
      ],
-     "leases": 92
+     "leases": 92,
+     "official": 1100
     },
     {
      "id": "ternat",
@@ -2677,7 +2914,8 @@
       668,
       1045
      ],
-     "leases": 148
+     "leases": 148,
+     "official": 897
     },
     {
      "id": "tervuren",
@@ -2688,7 +2926,8 @@
       975,
       2150
      ],
-     "leases": 373
+     "leases": 373,
+     "official": 1350
     },
     {
      "id": "tielt-winge",
@@ -2699,7 +2938,8 @@
       798,
       1030
      ],
-     "leases": 90
+     "leases": 90,
+     "official": 925
     },
     {
      "id": "tienen",
@@ -2710,7 +2950,8 @@
       731,
       940
      ],
-     "leases": 534
+     "leases": 534,
+     "official": 850
     },
     {
      "id": "tremelo",
@@ -2721,7 +2962,8 @@
       850,
       1200
      ],
-     "leases": 155
+     "leases": 155,
+     "official": 990
     },
     {
      "id": "vilvoorde",
@@ -2732,7 +2974,8 @@
       825,
       1190
      ],
-     "leases": 529
+     "leases": 529,
+     "official": 950
     },
     {
      "id": "wemmel",
@@ -2743,7 +2986,8 @@
       850,
       1300
      ],
-     "leases": 257
+     "leases": 257,
+     "official": 1090
     },
     {
      "id": "wezembeek-oppem",
@@ -2754,7 +2998,8 @@
       767,
       1950
      ],
-     "leases": 254
+     "leases": 254,
+     "official": 1365
     },
     {
      "id": "zaventem",
@@ -2765,7 +3010,8 @@
       870,
       1450
      ],
-     "leases": 669
+     "leases": 669,
+     "official": 1150
     },
     {
      "id": "zemst",
@@ -2776,7 +3022,8 @@
       950,
       1290
      ],
-     "leases": 127
+     "leases": 127,
+     "official": 1100
     },
     {
      "id": "zoutleeuw",
@@ -2787,7 +3034,8 @@
       795,
       975
      ],
-     "leases": 88
+     "leases": 88,
+     "official": 895
     }
    ]
   },
@@ -2805,7 +3053,8 @@
       750,
       960
      ],
-     "leases": 107
+     "leases": 107,
+     "official": 850
     },
     {
      "id": "as",
@@ -2816,7 +3065,8 @@
       750,
       980
      ],
-     "leases": 71
+     "leases": 71,
+     "official": 825
     },
     {
      "id": "beringen",
@@ -2827,7 +3077,8 @@
       650,
       950
      ],
-     "leases": 512
+     "leases": 512,
+     "official": 840
     },
     {
      "id": "bilzen-hoeselt",
@@ -2838,7 +3089,8 @@
       650,
       950
      ],
-     "leases": 552
+     "leases": 552,
+     "official": 818
     },
     {
      "id": "bocholt",
@@ -2849,7 +3101,8 @@
       750,
       972
      ],
-     "leases": 136
+     "leases": 136,
+     "official": 835
     },
     {
      "id": "bree",
@@ -2860,18 +3113,21 @@
       728,
       925
      ],
-     "leases": 316
+     "leases": 316,
+     "official": 830
     },
     {
      "id": "diepenbeek",
      "name": "Diepenbeek",
      "nis": "71011",
-     "rent": 466,
+     "rent": 850,
      "range": [
       365,
       590
      ],
-     "leases": 871
+     "leases": 871,
+     "official": 466,
+     "estimated": "rooms"
     },
     {
      "id": "dilsen-stokkem",
@@ -2882,7 +3138,8 @@
       696,
       1000
      ],
-     "leases": 232
+     "leases": 232,
+     "official": 875
     },
     {
      "id": "genk",
@@ -2893,7 +3150,8 @@
       647,
       950
      ],
-     "leases": 903
+     "leases": 903,
+     "official": 800
     },
     {
      "id": "gingelom",
@@ -2904,7 +3162,8 @@
       650,
       990
      ],
-     "leases": 38
+     "leases": 38,
+     "official": 868
     },
     {
      "id": "halen",
@@ -2915,7 +3174,8 @@
       778,
       950
      ],
-     "leases": 108
+     "leases": 108,
+     "official": 842
     },
     {
      "id": "hamont-achel",
@@ -2926,7 +3186,8 @@
       700,
       1050
      ],
-     "leases": 139
+     "leases": 139,
+     "official": 885
     },
     {
      "id": "hasselt",
@@ -2937,7 +3198,8 @@
       459,
       900
      ],
-     "leases": 2639
+     "leases": 2639,
+     "official": 700
     },
     {
      "id": "hechtel-eksel",
@@ -2948,7 +3210,8 @@
       695,
       950
      ],
-     "leases": 115
+     "leases": 115,
+     "official": 800
     },
     {
      "id": "heers",
@@ -2959,7 +3222,8 @@
       800,
       950
      ],
-     "leases": 60
+     "leases": 60,
+     "official": 878
     },
     {
      "id": "herk-de-stad",
@@ -2970,14 +3234,15 @@
       770,
       1124
      ],
-     "leases": 123
+     "leases": 123,
+     "official": 850
     },
     {
      "id": "herstappe",
      "name": "Herstappe",
      "nis": "73028",
      "rent": 850,
-     "estimated": true
+     "estimated": "few"
     },
     {
      "id": "heusden-zolder",
@@ -2988,7 +3253,8 @@
       775,
       1000
      ],
-     "leases": 326
+     "leases": 326,
+     "official": 875
     },
     {
      "id": "houthalen-helchteren",
@@ -2999,7 +3265,8 @@
       750,
       1000
      ],
-     "leases": 233
+     "leases": 233,
+     "official": 875
     },
     {
      "id": "kinrooi",
@@ -3010,7 +3277,8 @@
       658,
       1100
      ],
-     "leases": 137
+     "leases": 137,
+     "official": 900
     },
     {
      "id": "lanaken",
@@ -3021,7 +3289,8 @@
       690,
       1025
      ],
-     "leases": 410
+     "leases": 410,
+     "official": 850
     },
     {
      "id": "leopoldsburg",
@@ -3032,7 +3301,8 @@
       682,
       900
      ],
-     "leases": 233
+     "leases": 233,
+     "official": 800
     },
     {
      "id": "lommel",
@@ -3043,7 +3313,8 @@
       775,
       1075
      ],
-     "leases": 474
+     "leases": 474,
+     "official": 900
     },
     {
      "id": "lummen",
@@ -3054,7 +3325,8 @@
       795,
       1100
      ],
-     "leases": 153
+     "leases": 153,
+     "official": 910
     },
     {
      "id": "maaseik",
@@ -3065,7 +3337,8 @@
       650,
       950
      ],
-     "leases": 322
+     "leases": 322,
+     "official": 800
     },
     {
      "id": "maasmechelen",
@@ -3076,7 +3349,8 @@
       690,
       950
      ],
-     "leases": 454
+     "leases": 454,
+     "official": 810
     },
     {
      "id": "nieuwerkerken",
@@ -3087,7 +3361,8 @@
       850,
       1050
      ],
-     "leases": 46
+     "leases": 46,
+     "official": 900
     },
     {
      "id": "oudsbergen",
@@ -3098,7 +3373,8 @@
       780,
       1000
      ],
-     "leases": 216
+     "leases": 216,
+     "official": 895
     },
     {
      "id": "peer",
@@ -3109,7 +3385,8 @@
       720,
       980
      ],
-     "leases": 206
+     "leases": 206,
+     "official": 850
     },
     {
      "id": "pelt",
@@ -3120,7 +3397,8 @@
       730,
       1000
      ],
-     "leases": 434
+     "leases": 434,
+     "official": 850
     },
     {
      "id": "riemst",
@@ -3131,7 +3409,8 @@
       700,
       1040
      ],
-     "leases": 133
+     "leases": 133,
+     "official": 850
     },
     {
      "id": "sint-truiden",
@@ -3142,7 +3421,8 @@
       625,
       900
      ],
-     "leases": 652
+     "leases": 652,
+     "official": 775
     },
     {
      "id": "tessenderlo-ham",
@@ -3153,7 +3433,8 @@
       750,
       945
      ],
-     "leases": 341
+     "leases": 341,
+     "official": 850
     },
     {
      "id": "tongeren-borgloon",
@@ -3164,7 +3445,8 @@
       695,
       950
      ],
-     "leases": 617
+     "leases": 617,
+     "official": 800
     },
     {
      "id": "voeren",
@@ -3175,7 +3457,8 @@
       800,
       1250
      ],
-     "leases": 38
+     "leases": 38,
+     "official": 950
     },
     {
      "id": "wellen",
@@ -3186,7 +3469,8 @@
       708,
       955
      ],
-     "leases": 60
+     "leases": 60,
+     "official": 850
     },
     {
      "id": "zonhoven",
@@ -3197,7 +3481,8 @@
       780,
       1110
      ],
-     "leases": 224
+     "leases": 224,
+     "official": 925
     },
     {
      "id": "zutendaal",
@@ -3208,7 +3493,8 @@
       800,
       1050
      ],
-     "leases": 99
+     "leases": 99,
+     "official": 900
     }
    ]
   },
@@ -3226,7 +3512,8 @@
       511,
       970
      ],
-     "leases": 2539
+     "leases": 2539,
+     "official": 735
     },
     {
      "id": "auderghem-oudergem",
@@ -3237,7 +3524,8 @@
       780,
       1550
      ],
-     "leases": 1085
+     "leases": 1085,
+     "official": 1100
     },
     {
      "id": "berchem-sainte-agathe-sint-agatha-berchem",
@@ -3248,7 +3536,8 @@
       697,
       1100
      ],
-     "leases": 333
+     "leases": 333,
+     "official": 900
     },
     {
      "id": "bruxelles-brussel",
@@ -3259,7 +3548,8 @@
       690,
       1250
      ],
-     "leases": 5760
+     "leases": 5760,
+     "official": 930
     },
     {
      "id": "etterbeek",
@@ -3270,7 +3560,8 @@
       850,
       1400
      ],
-     "leases": 2075
+     "leases": 2075,
+     "official": 1100
     },
     {
      "id": "evere",
@@ -3281,7 +3572,8 @@
       641,
       1200
      ],
-     "leases": 1055
+     "leases": 1055,
+     "official": 950
     },
     {
      "id": "forest-vorst",
@@ -3292,7 +3584,8 @@
       765,
       1242
      ],
-     "leases": 1134
+     "leases": 1134,
+     "official": 956
     },
     {
      "id": "ganshoren",
@@ -3303,7 +3596,8 @@
       550,
       1100
      ],
-     "leases": 369
+     "leases": 369,
+     "official": 850
     },
     {
      "id": "ixelles-elsene",
@@ -3314,7 +3608,8 @@
       785,
       1450
      ],
-     "leases": 4241
+     "leases": 4241,
+     "official": 1090
     },
     {
      "id": "jette",
@@ -3325,7 +3620,8 @@
       536,
       1038
      ],
-     "leases": 1071
+     "leases": 1071,
+     "official": 819
     },
     {
      "id": "koekelberg",
@@ -3336,7 +3632,8 @@
       725,
       1200
      ],
-     "leases": 324
+     "leases": 324,
+     "official": 950
     },
     {
      "id": "molenbeek-saint-jean-sint-jans-molenbeek",
@@ -3347,7 +3644,8 @@
       576,
       1100
      ],
-     "leases": 1412
+     "leases": 1412,
+     "official": 825
     },
     {
      "id": "saint-gilles-sint-gillis",
@@ -3358,7 +3656,8 @@
       725,
       1300
      ],
-     "leases": 1588
+     "leases": 1588,
+     "official": 950
     },
     {
      "id": "saint-josse-ten-noode-sint-joost-ten-node",
@@ -3369,7 +3668,8 @@
       620,
       1225
      ],
-     "leases": 528
+     "leases": 528,
+     "official": 850
     },
     {
      "id": "schaerbeek-schaarbeek",
@@ -3380,7 +3680,8 @@
       706,
       1217
      ],
-     "leases": 2579
+     "leases": 2579,
+     "official": 950
     },
     {
      "id": "uccle-ukkel",
@@ -3391,7 +3692,8 @@
       900,
       1650
      ],
-     "leases": 2159
+     "leases": 2159,
+     "official": 1200
     },
     {
      "id": "watermael-boitsfort-watermaal-bosvoorde",
@@ -3402,7 +3704,8 @@
       775,
       1475
      ],
-     "leases": 609
+     "leases": 609,
+     "official": 1100
     },
     {
      "id": "woluwe-saint-lambert-sint-lambrechts-woluwe",
@@ -3413,7 +3716,8 @@
       260,
       1280
      ],
-     "leases": 3646
+     "leases": 3646,
+     "official": 768
     },
     {
      "id": "woluwe-saint-pierre-sint-pieters-woluwe",
@@ -3424,7 +3728,8 @@
       1050,
       1900
      ],
-     "leases": 1034
+     "leases": 1034,
+     "official": 1350
     }
    ]
   },
@@ -3442,7 +3747,8 @@
       725,
       1375
      ],
-     "leases": 69
+     "leases": 69,
+     "official": 1010
     },
     {
      "id": "braine-l-alleud",
@@ -3453,7 +3759,8 @@
       875,
       1390
      ],
-     "leases": 607
+     "leases": 607,
+     "official": 1100
     },
     {
      "id": "braine-le-chateau",
@@ -3464,7 +3771,8 @@
       850,
       1200
      ],
-     "leases": 98
+     "leases": 98,
+     "official": 1000
     },
     {
      "id": "chastre",
@@ -3475,7 +3783,8 @@
       635,
       1200
      ],
-     "leases": 76
+     "leases": 76,
+     "official": 800
     },
     {
      "id": "chaumont-gistoux",
@@ -3486,7 +3795,8 @@
       750,
       1450
      ],
-     "leases": 135
+     "leases": 135,
+     "official": 998
     },
     {
      "id": "court-saint-etienne",
@@ -3497,7 +3807,8 @@
       810,
       1150
      ],
-     "leases": 234
+     "leases": 234,
+     "official": 925
     },
     {
      "id": "genappe",
@@ -3508,7 +3819,8 @@
       730,
       1215
      ],
-     "leases": 190
+     "leases": 190,
+     "official": 994
     },
     {
      "id": "grez-doiceau",
@@ -3519,7 +3831,8 @@
       695,
       1350
      ],
-     "leases": 195
+     "leases": 195,
+     "official": 1095
     },
     {
      "id": "helecine",
@@ -3530,7 +3843,8 @@
       750,
       1200
      ],
-     "leases": 39
+     "leases": 39,
+     "official": 920
     },
     {
      "id": "incourt",
@@ -3541,7 +3855,8 @@
       444,
       1250
      ],
-     "leases": 60
+     "leases": 60,
+     "official": 840
     },
     {
      "id": "ittre",
@@ -3552,7 +3867,8 @@
       850,
       1300
      ],
-     "leases": 60
+     "leases": 60,
+     "official": 1013
     },
     {
      "id": "jodoigne",
@@ -3563,7 +3879,8 @@
       750,
       1150
      ],
-     "leases": 269
+     "leases": 269,
+     "official": 900
     },
     {
      "id": "la-hulpe",
@@ -3574,7 +3891,8 @@
       960,
       1650
      ],
-     "leases": 144
+     "leases": 144,
+     "official": 1250
     },
     {
      "id": "lasne",
@@ -3585,7 +3903,8 @@
       1000,
       2000
      ],
-     "leases": 177
+     "leases": 177,
+     "official": 1480
     },
     {
      "id": "mont-saint-guibert",
@@ -3596,7 +3915,8 @@
       780,
       1150
      ],
-     "leases": 193
+     "leases": 193,
+     "official": 950
     },
     {
      "id": "nivelles",
@@ -3607,7 +3927,8 @@
       680,
       1050
      ],
-     "leases": 825
+     "leases": 825,
+     "official": 880
     },
     {
      "id": "orp-jauche",
@@ -3618,18 +3939,21 @@
       750,
       1250
      ],
-     "leases": 89
+     "leases": 89,
+     "official": 980
     },
     {
      "id": "ottignies-louvain-la-neuve",
      "name": "Ottignies-Louvain-la-Neuve",
      "nis": "25121",
-     "rent": 289,
+     "rent": 955,
      "range": [
       229,
       459
      ],
-     "leases": 6319
+     "leases": 6319,
+     "official": 289,
+     "estimated": "rooms"
     },
     {
      "id": "perwez",
@@ -3640,7 +3964,8 @@
       772,
       1140
      ],
-     "leases": 166
+     "leases": 166,
+     "official": 900
     },
     {
      "id": "ramillies",
@@ -3651,18 +3976,21 @@
       850,
       1300
      ],
-     "leases": 41
+     "leases": 41,
+     "official": 1000
     },
     {
      "id": "rebecq",
      "name": "Rebecq",
      "nis": "25123",
-     "rent": 700,
+     "rent": 955,
      "range": [
       500,
       950
      ],
-     "leases": 155
+     "leases": 155,
+     "official": 700,
+     "estimated": "rooms"
     },
     {
      "id": "rixensart",
@@ -3673,7 +4001,8 @@
       745,
       1450
      ],
-     "leases": 340
+     "leases": 340,
+     "official": 1022
     },
     {
      "id": "tubize",
@@ -3684,7 +4013,8 @@
       646,
       965
      ],
-     "leases": 415
+     "leases": 415,
+     "official": 825
     },
     {
      "id": "villers-la-ville",
@@ -3695,7 +4025,8 @@
       822,
       1200
      ],
-     "leases": 126
+     "leases": 126,
+     "official": 955
     },
     {
      "id": "walhain",
@@ -3706,7 +4037,8 @@
       750,
       1162
      ],
-     "leases": 96
+     "leases": 96,
+     "official": 900
     },
     {
      "id": "waterloo",
@@ -3717,7 +4049,8 @@
       1122,
       1950
      ],
-     "leases": 510
+     "leases": 510,
+     "official": 1400
     },
     {
      "id": "wavre",
@@ -3728,7 +4061,8 @@
       770,
       1188
      ],
-     "leases": 625
+     "leases": 625,
+     "official": 950
     }
    ]
   },
@@ -3746,7 +4080,8 @@
       450,
       850
      ],
-     "leases": 106
+     "leases": 106,
+     "official": 618
     },
     {
      "id": "anderlues",
@@ -3757,7 +4092,8 @@
       750,
       975
      ],
-     "leases": 139
+     "leases": 139,
+     "official": 850
     },
     {
      "id": "antoing",
@@ -3768,7 +4104,8 @@
       560,
       775
      ],
-     "leases": 125
+     "leases": 125,
+     "official": 675
     },
     {
      "id": "ath",
@@ -3779,7 +4116,8 @@
       620,
       900
      ],
-     "leases": 591
+     "leases": 591,
+     "official": 768
     },
     {
      "id": "beaumont",
@@ -3790,7 +4128,8 @@
       550,
       800
      ],
-     "leases": 113
+     "leases": 113,
+     "official": 645
     },
     {
      "id": "beloeil",
@@ -3801,7 +4140,8 @@
       650,
       850
      ],
-     "leases": 191
+     "leases": 191,
+     "official": 728
     },
     {
      "id": "bernissart",
@@ -3812,7 +4152,8 @@
       600,
       800
      ],
-     "leases": 103
+     "leases": 103,
+     "official": 700
     },
     {
      "id": "binche",
@@ -3823,7 +4164,8 @@
       610,
       850
      ],
-     "leases": 417
+     "leases": 417,
+     "official": 750
     },
     {
      "id": "boussu",
@@ -3834,7 +4176,8 @@
       339,
       759
      ],
-     "leases": 253
+     "leases": 253,
+     "official": 564
     },
     {
      "id": "braine-le-comte",
@@ -3845,7 +4188,8 @@
       750,
       950
      ],
-     "leases": 337
+     "leases": 337,
+     "official": 850
     },
     {
      "id": "brugelette",
@@ -3856,7 +4200,8 @@
       670,
       1100
      ],
-     "leases": 67
+     "leases": 67,
+     "official": 795
     },
     {
      "id": "brunehaut",
@@ -3867,7 +4212,8 @@
       600,
       920
      ],
-     "leases": 83
+     "leases": 83,
+     "official": 780
     },
     {
      "id": "celles",
@@ -3878,7 +4224,8 @@
       650,
       875
      ],
-     "leases": 59
+     "leases": 59,
+     "official": 795
     },
     {
      "id": "chapelle-lez-herlaimont",
@@ -3889,7 +4236,8 @@
       419,
       800
      ],
-     "leases": 209
+     "leases": 209,
+     "official": 650
     },
     {
      "id": "charleroi",
@@ -3900,7 +4248,8 @@
       500,
       790
      ],
-     "leases": 3583
+     "leases": 3583,
+     "official": 650
     },
     {
      "id": "chimay",
@@ -3911,7 +4260,8 @@
       550,
       750
      ],
-     "leases": 145
+     "leases": 145,
+     "official": 650
     },
     {
      "id": "chievres",
@@ -3922,7 +4272,8 @@
       595,
       938
      ],
-     "leases": 96
+     "leases": 96,
+     "official": 750
     },
     {
      "id": "chatelet",
@@ -3933,7 +4284,8 @@
       580,
       800
      ],
-     "leases": 310
+     "leases": 310,
+     "official": 700
     },
     {
      "id": "colfontaine",
@@ -3944,7 +4296,8 @@
       520,
       800
      ],
-     "leases": 214
+     "leases": 214,
+     "official": 685
     },
     {
      "id": "comines-warneton",
@@ -3955,7 +4308,8 @@
       560,
       750
      ],
-     "leases": 300
+     "leases": 300,
+     "official": 672
     },
     {
      "id": "courcelles",
@@ -3966,7 +4320,8 @@
       535,
       820
      ],
-     "leases": 511
+     "leases": 511,
+     "official": 670
     },
     {
      "id": "dour",
@@ -3977,7 +4332,8 @@
       500,
       750
      ],
-     "leases": 182
+     "leases": 182,
+     "official": 650
     },
     {
      "id": "ecaussinnes",
@@ -3988,7 +4344,8 @@
       711,
       1000
      ],
-     "leases": 131
+     "leases": 131,
+     "official": 875
     },
     {
      "id": "ellezelles",
@@ -3999,7 +4356,8 @@
       709,
       918
      ],
-     "leases": 32
+     "leases": 32,
+     "official": 800
     },
     {
      "id": "enghien",
@@ -4010,7 +4368,8 @@
       700,
       980
      ],
-     "leases": 259
+     "leases": 259,
+     "official": 850
     },
     {
      "id": "erquelinnes",
@@ -4021,7 +4380,8 @@
       491,
       720
      ],
-     "leases": 113
+     "leases": 113,
+     "official": 620
     },
     {
      "id": "estaimpuis",
@@ -4032,7 +4392,8 @@
       460,
       890
      ],
-     "leases": 147
+     "leases": 147,
+     "official": 700
     },
     {
      "id": "estinnes",
@@ -4043,7 +4404,8 @@
       630,
       900
      ],
-     "leases": 90
+     "leases": 90,
+     "official": 775
     },
     {
      "id": "farciennes",
@@ -4054,7 +4416,8 @@
       364,
       750
      ],
-     "leases": 121
+     "leases": 121,
+     "official": 552
     },
     {
      "id": "fleurus",
@@ -4065,7 +4428,8 @@
       572,
       850
      ],
-     "leases": 291
+     "leases": 291,
+     "official": 740
     },
     {
      "id": "flobecq",
@@ -4076,7 +4440,8 @@
       600,
       800
      ],
-     "leases": 48
+     "leases": 48,
+     "official": 685
     },
     {
      "id": "fontaine-l-eveque",
@@ -4087,7 +4452,8 @@
       458,
       825
      ],
-     "leases": 247
+     "leases": 247,
+     "official": 672
     },
     {
      "id": "frameries",
@@ -4098,7 +4464,8 @@
       570,
       800
      ],
-     "leases": 227
+     "leases": 227,
+     "official": 700
     },
     {
      "id": "frasnes-lez-anvaing",
@@ -4109,7 +4476,8 @@
       670,
       920
      ],
-     "leases": 134
+     "leases": 134,
+     "official": 840
     },
     {
      "id": "froidchapelle",
@@ -4120,7 +4488,8 @@
       559,
       825
      ],
-     "leases": 40
+     "leases": 40,
+     "official": 675
     },
     {
      "id": "gerpinnes",
@@ -4131,7 +4500,8 @@
       730,
       1150
      ],
-     "leases": 148
+     "leases": 148,
+     "official": 872
     },
     {
      "id": "ham-sur-heure-nalinnes",
@@ -4142,7 +4512,8 @@
       730,
       1150
      ],
-     "leases": 112
+     "leases": 112,
+     "official": 893
     },
     {
      "id": "hensies",
@@ -4153,7 +4524,8 @@
       323,
       800
      ],
-     "leases": 61
+     "leases": 61,
+     "official": 550
     },
     {
      "id": "honnelles",
@@ -4164,7 +4536,8 @@
       500,
       890
      ],
-     "leases": 35
+     "leases": 35,
+     "official": 700
     },
     {
      "id": "jurbise",
@@ -4175,7 +4548,8 @@
       851,
       1800
      ],
-     "leases": 153
+     "leases": 153,
+     "official": 1095
     },
     {
      "id": "la-louviere",
@@ -4186,7 +4560,8 @@
       528,
       800
      ],
-     "leases": 1339
+     "leases": 1339,
+     "official": 650
     },
     {
      "id": "le-roeulx",
@@ -4197,7 +4572,8 @@
       650,
       992
      ],
-     "leases": 140
+     "leases": 140,
+     "official": 850
     },
     {
      "id": "lens",
@@ -4208,7 +4584,8 @@
       760,
       1400
      ],
-     "leases": 77
+     "leases": 77,
+     "official": 900
     },
     {
      "id": "les-bons-villers",
@@ -4219,7 +4596,8 @@
       661,
       1050
      ],
-     "leases": 131
+     "leases": 131,
+     "official": 850
     },
     {
      "id": "lessines",
@@ -4230,7 +4608,8 @@
       650,
       850
      ],
-     "leases": 211
+     "leases": 211,
+     "official": 750
     },
     {
      "id": "leuze-en-hainaut",
@@ -4241,7 +4620,8 @@
       595,
       825
      ],
-     "leases": 224
+     "leases": 224,
+     "official": 710
     },
     {
      "id": "lobbes",
@@ -4252,7 +4632,8 @@
       530,
       800
      ],
-     "leases": 55
+     "leases": 55,
+     "official": 650
     },
     {
      "id": "manage",
@@ -4263,7 +4644,8 @@
       442,
       780
      ],
-     "leases": 316
+     "leases": 316,
+     "official": 609
     },
     {
      "id": "merbes-le-chateau",
@@ -4274,7 +4656,8 @@
       400,
       830
      ],
-     "leases": 52
+     "leases": 52,
+     "official": 650
     },
     {
      "id": "momignies",
@@ -4285,7 +4668,8 @@
       500,
       662
      ],
-     "leases": 64
+     "leases": 64,
+     "official": 605
     },
     {
      "id": "mons",
@@ -4296,7 +4680,8 @@
       429,
       870
      ],
-     "leases": 3688
+     "leases": 3688,
+     "official": 625
     },
     {
      "id": "mont-de-l-enclus",
@@ -4307,7 +4692,8 @@
       750,
       950
      ],
-     "leases": 19
+     "leases": 19,
+     "official": 875
     },
     {
      "id": "montigny-le-tilleul",
@@ -4318,7 +4704,8 @@
       560,
       900
      ],
-     "leases": 73
+     "leases": 73,
+     "official": 700
     },
     {
      "id": "morlanwelz",
@@ -4329,7 +4716,8 @@
       590,
       840
      ],
-     "leases": 196
+     "leases": 196,
+     "official": 700
     },
     {
      "id": "mouscron",
@@ -4340,7 +4728,8 @@
       590,
       830
      ],
-     "leases": 1314
+     "leases": 1314,
+     "official": 700
     },
     {
      "id": "pecq",
@@ -4351,7 +4740,8 @@
       645,
       1000
      ],
-     "leases": 81
+     "leases": 81,
+     "official": 840
     },
     {
      "id": "pont-a-celles",
@@ -4362,7 +4752,8 @@
       638,
       950
      ],
-     "leases": 193
+     "leases": 193,
+     "official": 802
     },
     {
      "id": "peruwelz",
@@ -4373,7 +4764,8 @@
       582,
       850
      ],
-     "leases": 250
+     "leases": 250,
+     "official": 700
     },
     {
      "id": "quaregnon",
@@ -4384,7 +4776,8 @@
       475,
       817
      ],
-     "leases": 203
+     "leases": 203,
+     "official": 700
     },
     {
      "id": "quievrain",
@@ -4395,7 +4788,8 @@
       399,
       738
      ],
-     "leases": 77
+     "leases": 77,
+     "official": 641
     },
     {
      "id": "quevy",
@@ -4406,7 +4800,8 @@
       625,
       950
      ],
-     "leases": 65
+     "leases": 65,
+     "official": 795
     },
     {
      "id": "rumes",
@@ -4417,7 +4812,8 @@
       630,
       890
      ],
-     "leases": 60
+     "leases": 60,
+     "official": 750
     },
     {
      "id": "saint-ghislain",
@@ -4428,7 +4824,8 @@
       600,
       880
      ],
-     "leases": 317
+     "leases": 317,
+     "official": 750
     },
     {
      "id": "seneffe",
@@ -4439,7 +4836,8 @@
       685,
       1110
      ],
-     "leases": 160
+     "leases": 160,
+     "official": 895
     },
     {
      "id": "silly",
@@ -4450,7 +4848,8 @@
       750,
       1090
      ],
-     "leases": 77
+     "leases": 77,
+     "official": 925
     },
     {
      "id": "sivry-rance",
@@ -4461,7 +4860,8 @@
       516,
       745
      ],
-     "leases": 58
+     "leases": 58,
+     "official": 612
     },
     {
      "id": "soignies",
@@ -4472,7 +4872,8 @@
       700,
       1020
      ],
-     "leases": 387
+     "leases": 387,
+     "official": 868
     },
     {
      "id": "thuin",
@@ -4483,7 +4884,8 @@
       540,
       880
      ],
-     "leases": 199
+     "leases": 199,
+     "official": 750
     },
     {
      "id": "tournai",
@@ -4494,7 +4896,8 @@
       525,
       825
      ],
-     "leases": 1966
+     "leases": 1966,
+     "official": 666
     }
    ]
   },
@@ -4512,7 +4915,8 @@
       555,
       825
      ],
-     "leases": 157
+     "leases": 157,
+     "official": 700
     },
     {
      "id": "amel",
@@ -4523,7 +4927,8 @@
       590,
       700
      ],
-     "leases": 54
+     "leases": 54,
+     "official": 650
     },
     {
      "id": "ans",
@@ -4534,7 +4939,8 @@
       615,
       930
      ],
-     "leases": 405
+     "leases": 405,
+     "official": 750
     },
     {
      "id": "anthisnes",
@@ -4545,7 +4951,8 @@
       690,
       1150
      ],
-     "leases": 30
+     "leases": 30,
+     "official": 850
     },
     {
      "id": "aubel",
@@ -4556,7 +4963,8 @@
       750,
       950
      ],
-     "leases": 65
+     "leases": 65,
+     "official": 850
     },
     {
      "id": "awans",
@@ -4567,7 +4975,8 @@
       660,
       998
      ],
-     "leases": 77
+     "leases": 77,
+     "official": 850
     },
     {
      "id": "aywaille",
@@ -4578,7 +4987,8 @@
       625,
       950
      ],
-     "leases": 214
+     "leases": 214,
+     "official": 778
     },
     {
      "id": "baelen",
@@ -4589,7 +4999,8 @@
       630,
       850
      ],
-     "leases": 39
+     "leases": 39,
+     "official": 725
     },
     {
      "id": "bassenge",
@@ -4600,7 +5011,8 @@
       695,
       875
      ],
-     "leases": 87
+     "leases": 87,
+     "official": 770
     },
     {
      "id": "berloz",
@@ -4611,7 +5023,8 @@
       680,
       950
      ],
-     "leases": 25
+     "leases": 25,
+     "official": 840
     },
     {
      "id": "beyne-heusay",
@@ -4622,7 +5035,8 @@
       500,
       850
      ],
-     "leases": 107
+     "leases": 107,
+     "official": 750
     },
     {
      "id": "blegny",
@@ -4633,7 +5047,8 @@
       675,
       970
      ],
-     "leases": 173
+     "leases": 173,
+     "official": 825
     },
     {
      "id": "braives",
@@ -4644,7 +5059,8 @@
       650,
       1150
      ],
-     "leases": 43
+     "leases": 43,
+     "official": 850
     },
     {
      "id": "burdinne",
@@ -4655,7 +5071,8 @@
       800,
       1050
      ],
-     "leases": 22
+     "leases": 22,
+     "official": 1000
     },
     {
      "id": "burg-reuland",
@@ -4666,7 +5083,8 @@
       550,
       850
      ],
-     "leases": 25
+     "leases": 25,
+     "official": 700
     },
     {
      "id": "bullingen",
@@ -4677,7 +5095,8 @@
       400,
       750
      ],
-     "leases": 40
+     "leases": 40,
+     "official": 570
     },
     {
      "id": "butgenbach",
@@ -4688,7 +5107,8 @@
       528,
       735
      ],
-     "leases": 40
+     "leases": 40,
+     "official": 650
     },
     {
      "id": "chaudfontaine",
@@ -4699,7 +5119,8 @@
       750,
       1175
      ],
-     "leases": 254
+     "leases": 254,
+     "official": 945
     },
     {
      "id": "clavier",
@@ -4710,7 +5131,8 @@
       500,
       980
      ],
-     "leases": 59
+     "leases": 59,
+     "official": 785
     },
     {
      "id": "comblain-au-pont",
@@ -4721,7 +5143,8 @@
       401,
       785
      ],
-     "leases": 65
+     "leases": 65,
+     "official": 600
     },
     {
      "id": "crisnee",
@@ -4732,7 +5155,8 @@
       850,
       1150
      ],
-     "leases": 39
+     "leases": 39,
+     "official": 900
     },
     {
      "id": "dalhem",
@@ -4743,7 +5167,8 @@
       730,
       1000
      ],
-     "leases": 88
+     "leases": 88,
+     "official": 900
     },
     {
      "id": "dison",
@@ -4754,7 +5179,8 @@
       470,
       750
      ],
-     "leases": 197
+     "leases": 197,
+     "official": 600
     },
     {
      "id": "donceel",
@@ -4765,7 +5191,8 @@
       760,
       1200
      ],
-     "leases": 36
+     "leases": 36,
+     "official": 900
     },
     {
      "id": "engis",
@@ -4776,7 +5203,8 @@
       575,
       900
      ],
-     "leases": 96
+     "leases": 96,
+     "official": 788
     },
     {
      "id": "esneux",
@@ -4787,7 +5215,8 @@
       650,
       960
      ],
-     "leases": 234
+     "leases": 234,
+     "official": 800
     },
     {
      "id": "eupen",
@@ -4798,7 +5227,8 @@
       550,
       850
      ],
-     "leases": 389
+     "leases": 389,
+     "official": 708
     },
     {
      "id": "faimes",
@@ -4809,7 +5239,8 @@
       600,
       1075
      ],
-     "leases": 29
+     "leases": 29,
+     "official": 860
     },
     {
      "id": "ferrieres",
@@ -4820,7 +5251,8 @@
       640,
       900
      ],
-     "leases": 47
+     "leases": 47,
+     "official": 750
     },
     {
      "id": "fexhe-le-haut-clocher",
@@ -4831,7 +5263,8 @@
       750,
       1100
      ],
-     "leases": 30
+     "leases": 30,
+     "official": 950
     },
     {
      "id": "flemalle",
@@ -4842,7 +5275,8 @@
       398,
       850
      ],
-     "leases": 289
+     "leases": 289,
+     "official": 700
     },
     {
      "id": "fleron",
@@ -4853,7 +5287,8 @@
       600,
       875
      ],
-     "leases": 263
+     "leases": 263,
+     "official": 730
     },
     {
      "id": "geer",
@@ -4864,7 +5299,8 @@
       750,
       1100
      ],
-     "leases": 26
+     "leases": 26,
+     "official": 885
     },
     {
      "id": "grace-hollogne",
@@ -4875,7 +5311,8 @@
       351,
       850
      ],
-     "leases": 249
+     "leases": 249,
+     "official": 650
     },
     {
      "id": "hamoir",
@@ -4886,7 +5323,8 @@
       680,
       950
      ],
-     "leases": 42
+     "leases": 42,
+     "official": 750
     },
     {
      "id": "hannut",
@@ -4897,7 +5335,8 @@
       705,
       950
      ],
-     "leases": 256
+     "leases": 256,
+     "official": 848
     },
     {
      "id": "herstal",
@@ -4908,7 +5347,8 @@
       520,
       850
      ],
-     "leases": 462
+     "leases": 462,
+     "official": 700
     },
     {
      "id": "herve",
@@ -4919,7 +5359,8 @@
       625,
       880
      ],
-     "leases": 243
+     "leases": 243,
+     "official": 750
     },
     {
      "id": "huy",
@@ -4930,7 +5371,8 @@
       564,
       800
      ],
-     "leases": 597
+     "leases": 597,
+     "official": 690
     },
     {
      "id": "heron",
@@ -4941,7 +5383,8 @@
       750,
       1000
      ],
-     "leases": 50
+     "leases": 50,
+     "official": 900
     },
     {
      "id": "jalhay",
@@ -4952,7 +5395,8 @@
       735,
       985
      ],
-     "leases": 96
+     "leases": 96,
+     "official": 850
     },
     {
      "id": "juprelle",
@@ -4963,7 +5407,8 @@
       778,
       1080
      ],
-     "leases": 104
+     "leases": 104,
+     "official": 950
     },
     {
      "id": "kelmis",
@@ -4974,7 +5419,8 @@
       500,
       850
      ],
-     "leases": 157
+     "leases": 157,
+     "official": 675
     },
     {
      "id": "lierneux",
@@ -4985,7 +5431,8 @@
       600,
       880
      ],
-     "leases": 45
+     "leases": 45,
+     "official": 725
     },
     {
      "id": "limbourg",
@@ -4996,7 +5443,8 @@
       560,
       850
      ],
-     "leases": 71
+     "leases": 71,
+     "official": 675
     },
     {
      "id": "lincent",
@@ -5007,7 +5455,8 @@
       650,
       990
      ],
-     "leases": 39
+     "leases": 39,
+     "official": 760
     },
     {
      "id": "liege",
@@ -5018,7 +5467,8 @@
       530,
       850
      ],
-     "leases": 5474
+     "leases": 5474,
+     "official": 680
     },
     {
      "id": "lontzen",
@@ -5029,7 +5479,8 @@
       575,
       850
      ],
-     "leases": 62
+     "leases": 62,
+     "official": 700
     },
     {
      "id": "malmedy",
@@ -5040,7 +5491,8 @@
       583,
       860
      ],
-     "leases": 223
+     "leases": 223,
+     "official": 725
     },
     {
      "id": "marchin",
@@ -5051,7 +5503,8 @@
       730,
       1020
      ],
-     "leases": 45
+     "leases": 45,
+     "official": 850
     },
     {
      "id": "modave",
@@ -5062,7 +5515,8 @@
       702,
       950
      ],
-     "leases": 44
+     "leases": 44,
+     "official": 822
     },
     {
      "id": "nandrin",
@@ -5073,7 +5527,8 @@
       810,
       990
      ],
-     "leases": 36
+     "leases": 36,
+     "official": 895
     },
     {
      "id": "neupre",
@@ -5084,7 +5539,8 @@
       735,
       990
      ],
-     "leases": 98
+     "leases": 98,
+     "official": 912
     },
     {
      "id": "olne",
@@ -5095,7 +5551,8 @@
       750,
       925
      ],
-     "leases": 30
+     "leases": 30,
+     "official": 850
     },
     {
      "id": "oreye",
@@ -5106,7 +5563,8 @@
       710,
       950
      ],
-     "leases": 42
+     "leases": 42,
+     "official": 765
     },
     {
      "id": "ouffet",
@@ -5117,7 +5575,8 @@
       565,
       950
      ],
-     "leases": 36
+     "leases": 36,
+     "official": 725
     },
     {
      "id": "oupeye",
@@ -5128,7 +5587,8 @@
       400,
       895
      ],
-     "leases": 281
+     "leases": 281,
+     "official": 712
     },
     {
      "id": "pepinster",
@@ -5139,7 +5599,8 @@
       600,
       850
      ],
-     "leases": 147
+     "leases": 147,
+     "official": 715
     },
     {
      "id": "plombieres",
@@ -5150,7 +5611,8 @@
       570,
       875
      ],
-     "leases": 103
+     "leases": 103,
+     "official": 745
     },
     {
      "id": "raeren",
@@ -5161,7 +5623,8 @@
       500,
       900
      ],
-     "leases": 113
+     "leases": 113,
+     "official": 732
     },
     {
      "id": "remicourt",
@@ -5172,7 +5635,8 @@
       650,
       1000
      ],
-     "leases": 50
+     "leases": 50,
+     "official": 838
     },
     {
      "id": "saint-georges-sur-meuse",
@@ -5183,7 +5647,8 @@
       690,
       950
      ],
-     "leases": 98
+     "leases": 98,
+     "official": 800
     },
     {
      "id": "saint-nicolas",
@@ -5194,7 +5659,8 @@
       475,
       850
      ],
-     "leases": 257
+     "leases": 257,
+     "official": 700
     },
     {
      "id": "sankt-vith",
@@ -5205,7 +5671,8 @@
       540,
       825
      ],
-     "leases": 167
+     "leases": 167,
+     "official": 650
     },
     {
      "id": "seraing",
@@ -5216,7 +5683,8 @@
       348,
       800
      ],
-     "leases": 1047
+     "leases": 1047,
+     "official": 630
     },
     {
      "id": "soumagne",
@@ -5227,7 +5695,8 @@
       700,
       900
      ],
-     "leases": 207
+     "leases": 207,
+     "official": 790
     },
     {
      "id": "spa",
@@ -5238,7 +5707,8 @@
       590,
       850
      ],
-     "leases": 279
+     "leases": 279,
+     "official": 720
     },
     {
      "id": "sprimont",
@@ -5249,7 +5719,8 @@
       700,
       950
      ],
-     "leases": 172
+     "leases": 172,
+     "official": 825
     },
     {
      "id": "stavelot",
@@ -5260,7 +5731,8 @@
       595,
       800
      ],
-     "leases": 99
+     "leases": 99,
+     "official": 700
     },
     {
      "id": "stoumont",
@@ -5271,7 +5743,8 @@
       615,
       915
      ],
-     "leases": 28
+     "leases": 28,
+     "official": 800
     },
     {
      "id": "theux",
@@ -5282,7 +5755,8 @@
       650,
       950
      ],
-     "leases": 157
+     "leases": 157,
+     "official": 800
     },
     {
      "id": "thimister-clermont",
@@ -5293,7 +5767,8 @@
       840,
       1150
      ],
-     "leases": 56
+     "leases": 56,
+     "official": 918
     },
     {
      "id": "tinlot",
@@ -5304,7 +5779,8 @@
       521,
       975
      ],
-     "leases": 24
+     "leases": 24,
+     "official": 760
     },
     {
      "id": "trois-ponts",
@@ -5315,7 +5791,8 @@
       600,
       800
      ],
-     "leases": 42
+     "leases": 42,
+     "official": 700
     },
     {
      "id": "trooz",
@@ -5326,7 +5803,8 @@
       600,
       850
      ],
-     "leases": 111
+     "leases": 111,
+     "official": 700
     },
     {
      "id": "verlaine",
@@ -5337,7 +5815,8 @@
       780,
       1070
      ],
-     "leases": 27
+     "leases": 27,
+     "official": 950
     },
     {
      "id": "verviers",
@@ -5348,7 +5827,8 @@
       550,
       775
      ],
-     "leases": 1080
+     "leases": 1080,
+     "official": 650
     },
     {
      "id": "villers-le-bouillet",
@@ -5359,7 +5839,8 @@
       700,
       900
      ],
-     "leases": 66
+     "leases": 66,
+     "official": 790
     },
     {
      "id": "vise",
@@ -5370,7 +5851,8 @@
       605,
       900
      ],
-     "leases": 240
+     "leases": 240,
+     "official": 760
     },
     {
      "id": "waimes",
@@ -5381,7 +5863,8 @@
       610,
       850
      ],
-     "leases": 82
+     "leases": 82,
+     "official": 700
     },
     {
      "id": "wanze",
@@ -5392,7 +5875,8 @@
       690,
       950
      ],
-     "leases": 175
+     "leases": 175,
+     "official": 820
     },
     {
      "id": "waremme",
@@ -5403,7 +5887,8 @@
       685,
       925
      ],
-     "leases": 289
+     "leases": 289,
+     "official": 800
     },
     {
      "id": "wasseiges",
@@ -5414,7 +5899,8 @@
       800,
       1015
      ],
-     "leases": 33
+     "leases": 33,
+     "official": 900
     },
     {
      "id": "welkenraedt",
@@ -5425,7 +5911,8 @@
       600,
       850
      ],
-     "leases": 147
+     "leases": 147,
+     "official": 725
     }
    ]
   },
@@ -5443,7 +5930,8 @@
       750,
       1190
      ],
-     "leases": 1058
+     "leases": 1058,
+     "official": 950
     },
     {
      "id": "attert",
@@ -5454,7 +5942,8 @@
       950,
       1565
      ],
-     "leases": 50
+     "leases": 50,
+     "official": 1175
     },
     {
      "id": "aubange",
@@ -5465,7 +5954,8 @@
       725,
       1070
      ],
-     "leases": 215
+     "leases": 215,
+     "official": 950
     },
     {
      "id": "bastogne",
@@ -5476,7 +5966,8 @@
       560,
       875
      ],
-     "leases": 566
+     "leases": 566,
+     "official": 750
     },
     {
      "id": "bertrix",
@@ -5487,7 +5978,8 @@
       600,
       852
      ],
-     "leases": 172
+     "leases": 172,
+     "official": 750
     },
     {
      "id": "bouillon",
@@ -5498,7 +5990,8 @@
       438,
       770
      ],
-     "leases": 88
+     "leases": 88,
+     "official": 600
     },
     {
      "id": "chiny",
@@ -5509,7 +6002,8 @@
       600,
       760
      ],
-     "leases": 62
+     "leases": 62,
+     "official": 662
     },
     {
      "id": "daverdisse",
@@ -5520,7 +6014,8 @@
       600,
       750
      ],
-     "leases": 14
+     "leases": 14,
+     "official": 700
     },
     {
      "id": "durbuy",
@@ -5531,7 +6026,8 @@
       600,
       860
      ],
-     "leases": 223
+     "leases": 223,
+     "official": 730
     },
     {
      "id": "erezee",
@@ -5542,7 +6038,8 @@
       525,
       820
      ],
-     "leases": 56
+     "leases": 56,
+     "official": 675
     },
     {
      "id": "etalle",
@@ -5553,7 +6050,8 @@
       800,
       1100
      ],
-     "leases": 90
+     "leases": 90,
+     "official": 910
     },
     {
      "id": "fauvillers",
@@ -5564,7 +6062,8 @@
       700,
       950
      ],
-     "leases": 18
+     "leases": 18,
+     "official": 850
     },
     {
      "id": "florenville",
@@ -5575,7 +6074,8 @@
       481,
       800
      ],
-     "leases": 109
+     "leases": 109,
+     "official": 625
     },
     {
      "id": "gouvy",
@@ -5586,7 +6086,8 @@
       520,
       800
      ],
-     "leases": 61
+     "leases": 61,
+     "official": 569
     },
     {
      "id": "habay",
@@ -5597,7 +6098,8 @@
       840,
       1230
      ],
-     "leases": 138
+     "leases": 138,
+     "official": 975
     },
     {
      "id": "herbeumont",
@@ -5608,7 +6110,8 @@
       550,
       825
      ],
-     "leases": 18
+     "leases": 18,
+     "official": 670
     },
     {
      "id": "hotton",
@@ -5619,7 +6122,8 @@
       596,
       800
      ],
-     "leases": 128
+     "leases": 128,
+     "official": 714
     },
     {
      "id": "houffalize",
@@ -5630,7 +6134,8 @@
       610,
       875
      ],
-     "leases": 81
+     "leases": 81,
+     "official": 700
     },
     {
      "id": "la-roche-en-ardenne",
@@ -5641,7 +6146,8 @@
       600,
       825
      ],
-     "leases": 42
+     "leases": 42,
+     "official": 712
     },
     {
      "id": "libin",
@@ -5652,7 +6158,8 @@
       650,
       875
      ],
-     "leases": 65
+     "leases": 65,
+     "official": 700
     },
     {
      "id": "libramont-chevigny",
@@ -5663,7 +6170,8 @@
       550,
       880
      ],
-     "leases": 323
+     "leases": 323,
+     "official": 750
     },
     {
      "id": "leglise",
@@ -5674,7 +6182,8 @@
       825,
       1150
      ],
-     "leases": 78
+     "leases": 78,
+     "official": 978
     },
     {
      "id": "manhay",
@@ -5685,7 +6194,8 @@
       654,
       898
      ],
-     "leases": 40
+     "leases": 40,
+     "official": 758
     },
     {
      "id": "marche-en-famenne",
@@ -5696,7 +6206,8 @@
       612,
       895
      ],
-     "leases": 487
+     "leases": 487,
+     "official": 750
     },
     {
      "id": "martelange",
@@ -5707,7 +6218,8 @@
       750,
       1095
      ],
-     "leases": 47
+     "leases": 47,
+     "official": 1004
     },
     {
      "id": "meix-devant-virton",
@@ -5718,7 +6230,8 @@
       650,
       1000
      ],
-     "leases": 21
+     "leases": 21,
+     "official": 800
     },
     {
      "id": "messancy",
@@ -5729,7 +6242,8 @@
       805,
       1276
      ],
-     "leases": 116
+     "leases": 116,
+     "official": 1000
     },
     {
      "id": "musson",
@@ -5740,7 +6254,8 @@
       750,
       1200
      ],
-     "leases": 37
+     "leases": 37,
+     "official": 1000
     },
     {
      "id": "nassogne",
@@ -5751,7 +6266,8 @@
       395,
       750
      ],
-     "leases": 79
+     "leases": 79,
+     "official": 575
     },
     {
      "id": "neufchateau",
@@ -5762,7 +6278,8 @@
       650,
       900
      ],
-     "leases": 195
+     "leases": 195,
+     "official": 795
     },
     {
      "id": "paliseul",
@@ -5773,7 +6290,8 @@
       550,
       750
      ],
-     "leases": 115
+     "leases": 115,
+     "official": 675
     },
     {
      "id": "rendeux",
@@ -5784,7 +6302,8 @@
       695,
       900
      ],
-     "leases": 40
+     "leases": 40,
+     "official": 750
     },
     {
      "id": "rouvroy",
@@ -5795,7 +6314,8 @@
       603,
       840
      ],
-     "leases": 24
+     "leases": 24,
+     "official": 720
     },
     {
      "id": "saint-hubert",
@@ -5806,7 +6326,8 @@
       580,
       900
      ],
-     "leases": 86
+     "leases": 86,
+     "official": 700
     },
     {
      "id": "saint-leger",
@@ -5817,7 +6338,8 @@
       690,
       1200
      ],
-     "leases": 42
+     "leases": 42,
+     "official": 870
     },
     {
      "id": "sainte-ode",
@@ -5828,7 +6350,8 @@
       455,
       750
      ],
-     "leases": 32
+     "leases": 32,
+     "official": 620
     },
     {
      "id": "tellin",
@@ -5839,7 +6362,8 @@
       600,
       890
      ],
-     "leases": 38
+     "leases": 38,
+     "official": 730
     },
     {
      "id": "tenneville",
@@ -5850,7 +6374,8 @@
       690,
       850
      ],
-     "leases": 31
+     "leases": 31,
+     "official": 750
     },
     {
      "id": "tintigny",
@@ -5861,7 +6386,8 @@
       750,
       1050
      ],
-     "leases": 58
+     "leases": 58,
+     "official": 850
     },
     {
      "id": "vaux-sur-sure",
@@ -5872,7 +6398,8 @@
       740,
       990
      ],
-     "leases": 119
+     "leases": 119,
+     "official": 822
     },
     {
      "id": "vielsalm",
@@ -5883,7 +6410,8 @@
       497,
       780
      ],
-     "leases": 118
+     "leases": 118,
+     "official": 650
     },
     {
      "id": "virton",
@@ -5894,7 +6422,8 @@
       600,
       900
      ],
-     "leases": 189
+     "leases": 189,
+     "official": 750
     },
     {
      "id": "wellin",
@@ -5905,7 +6434,8 @@
       600,
       830
      ],
-     "leases": 57
+     "leases": 57,
+     "official": 725
     }
    ]
   },
@@ -5923,7 +6453,8 @@
       650,
       950
      ],
-     "leases": 590
+     "leases": 590,
+     "official": 800
     },
     {
      "id": "anhee",
@@ -5934,7 +6465,8 @@
       550,
       900
      ],
-     "leases": 80
+     "leases": 80,
+     "official": 750
     },
     {
      "id": "assesse",
@@ -5945,7 +6477,8 @@
       692,
       1100
      ],
-     "leases": 101
+     "leases": 101,
+     "official": 850
     },
     {
      "id": "beauraing",
@@ -5956,7 +6489,8 @@
       595,
       850
      ],
-     "leases": 192
+     "leases": 192,
+     "official": 728
     },
     {
      "id": "bievre",
@@ -5967,7 +6501,8 @@
       578,
       795
      ],
-     "leases": 48
+     "leases": 48,
+     "official": 678
     },
     {
      "id": "cerfontaine",
@@ -5978,7 +6513,8 @@
       610,
       822
      ],
-     "leases": 48
+     "leases": 48,
+     "official": 748
     },
     {
      "id": "ciney",
@@ -5989,7 +6525,8 @@
       600,
       870
      ],
-     "leases": 437
+     "leases": 437,
+     "official": 750
     },
     {
      "id": "couvin",
@@ -6000,7 +6537,8 @@
       575,
       780
      ],
-     "leases": 195
+     "leases": 195,
+     "official": 655
     },
     {
      "id": "dinant",
@@ -6011,7 +6549,8 @@
       475,
       799
      ],
-     "leases": 308
+     "leases": 308,
+     "official": 650
     },
     {
      "id": "doische",
@@ -6022,7 +6561,8 @@
       573,
       840
      ],
-     "leases": 24
+     "leases": 24,
+     "official": 690
     },
     {
      "id": "eghezee",
@@ -6033,7 +6573,8 @@
       706,
       1100
      ],
-     "leases": 198
+     "leases": 198,
+     "official": 890
     },
     {
      "id": "fernelmont",
@@ -6044,7 +6585,8 @@
       750,
       1050
      ],
-     "leases": 133
+     "leases": 133,
+     "official": 875
     },
     {
      "id": "floreffe",
@@ -6055,7 +6597,8 @@
       695,
       1125
      ],
-     "leases": 72
+     "leases": 72,
+     "official": 850
     },
     {
      "id": "florennes",
@@ -6066,7 +6609,8 @@
       595,
       850
      ],
-     "leases": 145
+     "leases": 145,
+     "official": 722
     },
     {
      "id": "fosses-la-ville",
@@ -6077,7 +6621,8 @@
       630,
       850
      ],
-     "leases": 126
+     "leases": 126,
+     "official": 720
     },
     {
      "id": "gedinne",
@@ -6088,7 +6633,8 @@
       575,
       900
      ],
-     "leases": 82
+     "leases": 82,
+     "official": 696
     },
     {
      "id": "gembloux",
@@ -6099,7 +6645,8 @@
       563,
       970
      ],
-     "leases": 563
+     "leases": 563,
+     "official": 800
     },
     {
      "id": "gesves",
@@ -6110,7 +6657,8 @@
       720,
       1200
      ],
-     "leases": 70
+     "leases": 70,
+     "official": 950
     },
     {
      "id": "hamois",
@@ -6121,7 +6669,8 @@
       650,
       980
      ],
-     "leases": 101
+     "leases": 101,
+     "official": 775
     },
     {
      "id": "hastiere",
@@ -6132,7 +6681,8 @@
       550,
       800
      ],
-     "leases": 70
+     "leases": 70,
+     "official": 650
     },
     {
      "id": "havelange",
@@ -6143,7 +6693,8 @@
       590,
       880
      ],
-     "leases": 63
+     "leases": 63,
+     "official": 740
     },
     {
      "id": "houyet",
@@ -6154,7 +6705,8 @@
       620,
       950
      ],
-     "leases": 67
+     "leases": 67,
+     "official": 800
     },
     {
      "id": "jemeppe-sur-sambre",
@@ -6165,7 +6717,8 @@
       700,
       950
      ],
-     "leases": 155
+     "leases": 155,
+     "official": 800
     },
     {
      "id": "la-bruyere",
@@ -6176,7 +6729,8 @@
       645,
       1165
      ],
-     "leases": 85
+     "leases": 85,
+     "official": 900
     },
     {
      "id": "mettet",
@@ -6187,7 +6741,8 @@
       680,
       950
      ],
-     "leases": 179
+     "leases": 179,
+     "official": 820
     },
     {
      "id": "namur",
@@ -6198,7 +6753,8 @@
       525,
       920
      ],
-     "leases": 3306
+     "leases": 3306,
+     "official": 720
     },
     {
      "id": "ohey",
@@ -6209,7 +6765,8 @@
       700,
       965
      ],
-     "leases": 58
+     "leases": 58,
+     "official": 838
     },
     {
      "id": "onhaye",
@@ -6220,7 +6777,8 @@
       600,
       825
      ],
-     "leases": 21
+     "leases": 21,
+     "official": 700
     },
     {
      "id": "philippeville",
@@ -6231,7 +6789,8 @@
       600,
       840
      ],
-     "leases": 99
+     "leases": 99,
+     "official": 700
     },
     {
      "id": "profondeville",
@@ -6242,7 +6801,8 @@
       726,
       1000
      ],
-     "leases": 180
+     "leases": 180,
+     "official": 862
     },
     {
      "id": "rochefort",
@@ -6253,7 +6813,8 @@
       550,
       830
      ],
-     "leases": 224
+     "leases": 224,
+     "official": 700
     },
     {
      "id": "sambreville",
@@ -6264,7 +6825,8 @@
       650,
       900
      ],
-     "leases": 334
+     "leases": 334,
+     "official": 750
     },
     {
      "id": "sombreffe",
@@ -6275,7 +6837,8 @@
       760,
       1080
      ],
-     "leases": 70
+     "leases": 70,
+     "official": 900
     },
     {
      "id": "somme-leuze",
@@ -6286,7 +6849,8 @@
       700,
       1000
      ],
-     "leases": 66
+     "leases": 66,
+     "official": 840
     },
     {
      "id": "viroinval",
@@ -6297,18 +6861,21 @@
       482,
       650
      ],
-     "leases": 68
+     "leases": 68,
+     "official": 584
     },
     {
      "id": "vresse-sur-semois",
      "name": "Vresse-sur-Semois",
      "nis": "91143",
-     "rent": 550,
+     "rent": 750,
      "range": [
       405,
       650
      ],
-     "leases": 25
+     "leases": 25,
+     "official": 550,
+     "estimated": "rooms"
     },
     {
      "id": "walcourt",
@@ -6319,7 +6886,8 @@
       620,
       900
      ],
-     "leases": 156
+     "leases": 156,
+     "official": 750
     },
     {
      "id": "yvoir",
@@ -6330,7 +6898,8 @@
       640,
       900
      ],
-     "leases": 96
+     "leases": 96,
+     "official": 750
     }
    ]
   }
