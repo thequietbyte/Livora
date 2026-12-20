@@ -9,6 +9,33 @@ jobs:
   explore:
     runs-on: ubuntu-latest
     steps:
+      - name: CMHC average rents (34-10-0133) and Market Basket Measure (11-10-0066)
+        run: |
+          for t in 34100133 11100066; do
+            curl -sS -L --max-time 300 -o $t.zip https://www150.statcan.gc.ca/n1/tbl/csv/$t-eng.zip
+            unzip -o -q $t.zip -d $t
+          done
+          python3 - <<'PY'
+          import csv, glob, collections
+          for t in ('34100133', '11100066'):
+              path = [p for p in glob.glob(t + '/*.csv') if 'MetaData' not in p][0]
+              with open(path, encoding='utf-8-sig', newline='') as f:
+                  rows = list(csv.DictReader(f))
+              print('=====', t, 'rows:', len(rows), 'columns:', list(rows[0].keys()))
+              skip = {'DGUID','UOM_ID','SCALAR_ID','VECTOR','COORDINATE','SYMBOL','TERMINATED','DECIMALS','VALUE'}
+              for col in rows[0].keys():
+                  if col in skip: continue
+                  vals = collections.Counter(r[col] for r in rows)
+                  print('  ', col, len(vals), dict(vals.most_common(40)) if len(vals) < 45 else list(vals)[-15:])
+              latest = max(r['REF_DATE'] for r in rows)
+              cur = [r for r in rows if r['REF_DATE'] == latest]
+              geos = sorted({r['GEO'] for r in cur})
+              print('latest', latest, len(geos), 'geos'); print(geos)
+              for r in cur:
+                  if r['GEO'].startswith(('Whitehorse', 'Moncton', 'Toronto', 'Rimouski', 'Ontario, rural', 'Yellowknife')):
+                      print({k: r[k] for k in r if k not in skip - {'VALUE'}} | {'VALUE': r['VALUE']})
+          PY
+
       - name: Statistics Canada quarterly rents (structure)
         run: |
           curl -sS -L --max-time 300 -o rents.zip https://www150.statcan.gc.ca/n1/tbl/csv/46100092-eng.zip
