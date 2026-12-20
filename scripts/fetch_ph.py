@@ -324,6 +324,49 @@ def r500(x: float) -> int:
     return int(round(x / 500.0) * 500)
 
 
+# Home types. Our city rents are for a studio or one-bedroom condo unit; the
+# other kinds are scaled from it, all estimates. Ratios from the same listing
+# reports (Q1 2026): bedspace PHP 2,500 to 6,000 and a private room 5,000 to
+# 12,000 in Metro Manila, where a studio/1BR condo is 12,000 to 35,000 in
+# Makati; a 2-bedroom condo about 1.7 times a studio/1BR. Walk-up apartments
+# (no condo amenities) and houses for rent outside the business districts are
+# our own estimates from listings.
+HOME_TYPES = [
+    ("condo", "Condo unit, studio or 1 bedroom", "Condo-unit, studio of 1 slaapkamer", 1.0,
+     "A unit in a condominium building, often with pool, gym and security",
+     "Een unit in een condominiumgebouw, vaak met zwembad, fitness en bewaking"),
+    ("bedspace", "Bedspace", "Bedspace (bed in gedeelde kamer)", 0.2,
+     "A bed in a shared room, often with utilities included",
+     "Een bed in een gedeelde kamer, vaak met nutsvoorzieningen inbegrepen"),
+    ("room", "Private room", "Eigen kamer", 0.38,
+     "Your own room in a shared apartment or boarding house",
+     "Een eigen kamer in een gedeeld appartement of pension"),
+    ("apartment", "Apartment, 1 bedroom (no condo)", "Appartement, 1 slaapkamer (geen condo)", 0.7,
+     "A unit in a walk-up apartment building, without condo amenities",
+     "Een unit in een gewoon appartementsgebouw, zonder condo-voorzieningen"),
+    ("condo-2br", "Condo unit, 2 bedrooms", "Condo-unit, 2 slaapkamers", 1.7, None, None),
+    ("house", "House or townhouse", "Huis of rijwoning", 1.5,
+     "A whole house, usually 2 or 3 bedrooms, mostly outside the business districts",
+     "Een volledig huis, meestal 2 of 3 slaapkamers, vooral buiten de zakenwijken"),
+]
+
+
+def home_types() -> list[dict]:
+    out = []
+    for tid, en, nl, ratio, hint_en, hint_nl in HOME_TYPES:
+        h = {"id": tid, "name": {"en": en, "nl": nl}, "ratio": ratio}
+        if hint_en:
+            h["hint"] = {"en": hint_en, "nl": hint_nl}
+        if ratio != 1.0:
+            pct = round(ratio * 100)
+            h["ratioNote"] = {
+                "en": f"From public listing reports, this kind of home typically costs about {pct}% of a studio or one-bedroom condo unit in the same city",
+                "nl": f"Volgens openbare advertentierapporten kost deze soort woning doorgaans zo'n {pct}% van een condo-studio of -appartement met één slaapkamer in dezelfde stad",
+            }
+        out.append(h)
+    return out
+
+
 def main() -> None:
     old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
     try:
@@ -417,6 +460,7 @@ def main() -> None:
             "transport": {"value": 2000, "type": "estimate"},
         },
         "rentType": "estimate",
+        "homeTypes": home_types(),
         "rentNote": {
             "en": f"Typical monthly rent of a studio or one-bedroom flat. The Philippines publishes no official rents: these are our estimates from public listing reports (November 2026), moved along with PSA's rent index{f' to {month_en(cpi_month)}' if cpi_month else ''}",
             "nl": f"Gangbare maandhuur van een studio of appartement met één slaapkamer. De Filipijnen publiceren geen officiële huurprijzen: dit zijn onze schattingen op basis van openbare advertentierapporten (november 2026), bijgewerkt met de huurindex van PSA{f' tot {month_nl(cpi_month)}' if cpi_month else ''}"},

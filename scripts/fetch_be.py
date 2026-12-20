@@ -59,6 +59,45 @@ STUDENT_ROOM_RATIO = 0.75
 # NIS codes: Leuven, Ottignies-Louvain-la-Neuve, Diepenbeek (UHasselt).
 CAMPUS_TOWNS = {"24062", "25121", "71011"}
 
+# Home types. The lease statistics don't say what kind of home was rented, so
+# only the first (any home) is official. The others are the municipality's
+# median scaled by how that kind of home typically compares with the median
+# of all leases, from rent surveys: the Brussels rent observatory (houses about
+# 1.5 times a flat), the CIB/Federia and Dewaele rent barometers (a one-bedroom
+# flat around 0.95 and a two-bedroom flat around 1.1 times the median), and kot
+# prices in student towns (about 55%). Our estimates, labelled as such.
+HOME_TYPES = [
+    ("any", "Any home (all registered leases)", "Eender welke woning (alle geregistreerde huurcontracten)", None,
+     "Flats, houses and rooms together, as the statistics count them",
+     "Appartementen, huizen en kamers samen, zoals de statistiek ze telt"),
+    ("kot", "Student room (kot)", "Studentenkamer (kot)", 0.55,
+     "A room with shared kitchen and bathroom; mostly for students",
+     "Een kamer met gedeelde keuken en badkamer; vooral voor studenten"),
+    ("studio", "Studio", "Studio", 0.75,
+     "One room with a kitchen corner and own bathroom", "Eén ruimte met kitchenette en eigen badkamer"),
+    ("1br", "Apartment, 1 bedroom", "Appartement, 1 slaapkamer", 0.92, None, None),
+    ("2br", "Apartment, 2 bedrooms", "Appartement, 2 slaapkamers", 1.1, None, None),
+    ("house", "House", "Huis", 1.35,
+     "A whole house, often with 2 or 3 bedrooms", "Een volledig huis, vaak met 2 of 3 slaapkamers"),
+]
+
+
+def home_types() -> list[dict]:
+    out = []
+    for tid, en, nl, ratio, hint_en, hint_nl in HOME_TYPES:
+        h = {"id": tid, "name": {"en": en, "nl": nl}, "ratio": ratio or 1.0}
+        if hint_en:
+            h["hint"] = {"en": hint_en, "nl": hint_nl}
+        if ratio:
+            pct = round(ratio * 100)
+            h["ratioNote"] = {
+                "en": f"The official lease statistics don't split rents by kind of home. From Belgian rent surveys, this kind of home typically costs about {pct}% of the median of all leases",
+                "nl": f"De officiële huurstatistiek splitst niet op soort woning. Volgens Belgische huurbarometers kost deze soort woning doorgaans zo'n {pct}% van de mediaan van alle huurcontracten",
+            }
+        out.append(h)
+    return out
+
+
 # German-speaking municipalities use their German name.
 GERMAN = {"63001", "63012", "63013", "63023", "63040", "63048", "63061", "63067", "63087"}
 
@@ -174,6 +213,7 @@ def main() -> None:
     data["regions"] = regions
     data["sample"] = False
     data["updated"] = date.today().isoformat()
+    data["homeTypes"] = home_types()
     data["rentNote"] = {
         "en": f"Median monthly rent of homes rented to private persons, registered leases, {version[:4]}",
         "nl": f"Mediane maandhuur van woningen verhuurd aan particulieren, geregistreerde huurcontracten, {version[:4]}",

@@ -6920,6 +6920,92 @@
    "covers": "Energy prices per kWh in Belgium (2026-S1)"
   }
  ],
+ "homeTypes": [
+  {
+   "id": "any",
+   "name": {
+    "en": "Any home (all registered leases)",
+    "nl": "Eender welke woning (alle geregistreerde huurcontracten)"
+   },
+   "ratio": 1.0,
+   "hint": {
+    "en": "Flats, houses and rooms together, as the statistics count them",
+    "nl": "Appartementen, huizen en kamers samen, zoals de statistiek ze telt"
+   }
+  },
+  {
+   "id": "kot",
+   "name": {
+    "en": "Student room (kot)",
+    "nl": "Studentenkamer (kot)"
+   },
+   "ratio": 0.55,
+   "hint": {
+    "en": "A room with shared kitchen and bathroom; mostly for students",
+    "nl": "Een kamer met gedeelde keuken en badkamer; vooral voor studenten"
+   },
+   "ratioNote": {
+    "en": "The official lease statistics don't split rents by kind of home. From Belgian rent surveys, this kind of home typically costs about 55% of the median of all leases",
+    "nl": "De officiële huurstatistiek splitst niet op soort woning. Volgens Belgische huurbarometers kost deze soort woning doorgaans zo'n 55% van de mediaan van alle huurcontracten"
+   }
+  },
+  {
+   "id": "studio",
+   "name": {
+    "en": "Studio",
+    "nl": "Studio"
+   },
+   "ratio": 0.75,
+   "hint": {
+    "en": "One room with a kitchen corner and own bathroom",
+    "nl": "Eén ruimte met kitchenette en eigen badkamer"
+   },
+   "ratioNote": {
+    "en": "The official lease statistics don't split rents by kind of home. From Belgian rent surveys, this kind of home typically costs about 75% of the median of all leases",
+    "nl": "De officiële huurstatistiek splitst niet op soort woning. Volgens Belgische huurbarometers kost deze soort woning doorgaans zo'n 75% van de mediaan van alle huurcontracten"
+   }
+  },
+  {
+   "id": "1br",
+   "name": {
+    "en": "Apartment, 1 bedroom",
+    "nl": "Appartement, 1 slaapkamer"
+   },
+   "ratio": 0.92,
+   "ratioNote": {
+    "en": "The official lease statistics don't split rents by kind of home. From Belgian rent surveys, this kind of home typically costs about 92% of the median of all leases",
+    "nl": "De officiële huurstatistiek splitst niet op soort woning. Volgens Belgische huurbarometers kost deze soort woning doorgaans zo'n 92% van de mediaan van alle huurcontracten"
+   }
+  },
+  {
+   "id": "2br",
+   "name": {
+    "en": "Apartment, 2 bedrooms",
+    "nl": "Appartement, 2 slaapkamers"
+   },
+   "ratio": 1.1,
+   "ratioNote": {
+    "en": "The official lease statistics don't split rents by kind of home. From Belgian rent surveys, this kind of home typically costs about 110% of the median of all leases",
+    "nl": "De officiële huurstatistiek splitst niet op soort woning. Volgens Belgische huurbarometers kost deze soort woning doorgaans zo'n 110% van de mediaan van alle huurcontracten"
+   }
+  },
+  {
+   "id": "house",
+   "name": {
+    "en": "House",
+    "nl": "Huis"
+   },
+   "ratio": 1.35,
+   "hint": {
+    "en": "A whole house, often with 2 or 3 bedrooms",
+    "nl": "Een volledig huis, vaak met 2 of 3 slaapkamers"
+   },
+   "ratioNote": {
+    "en": "The official lease statistics don't split rents by kind of home. From Belgian rent surveys, this kind of home typically costs about 135% of the median of all leases",
+    "nl": "De officiële huurstatistiek splitst niet op soort woning. Volgens Belgische huurbarometers kost deze soort woning doorgaans zo'n 135% van de mediaan van alle huurcontracten"
+   }
+  }
+ ],
  "rentNote": {
   "en": "Median monthly rent of homes rented to private persons, registered leases, 2025",
   "nl": "Mediane maandhuur van woningen verhuurd aan particulieren, geregistreerde huurcontracten, 2025"

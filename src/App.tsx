@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { BenefitType, City, CountryData, Inputs, Lang } from './types';
 import { convertTyped, rate, type Rates } from './fx';
-import { BENEFIT_EFFECT, costFor, evaluate, moneyIn, moveIn, num, type RowKey, type RowTag } from './calc';
+import { BENEFIT_EFFECT, costFor, evaluate, homeTypeOf, moneyIn, moveIn, num, withHomeType, type RowKey, type RowTag } from './calc';
 import { dict, initialLang } from './i18n';
 import { buildReport, markShared, sendReport, sharedOn } from './share';
 
@@ -57,7 +57,10 @@ export default function App() {
   const [countryFile, setCountryFile] = useState<string>('be');
   const [cache, setCache] = useState<Record<string, CountryData>>({});
   const [error, setError] = useState(false);
-  const data = cache[countryFile];
+  const rawData = cache[countryFile];
+  // Kind of home (studio, flat, house...): every city's rent is set for it.
+  const [homeTypeId, setHomeTypeId] = useState('');
+  const data = useMemo(() => rawData && withHomeType(rawData, homeTypeId), [rawData, homeTypeId]);
 
   const [regionId, setRegionId] = useState('');
   const [selected, setSelected] = useState<string[]>([]);
@@ -96,7 +99,9 @@ export default function App() {
 
   // Start each country on its first region with its first three places ticked.
   useEffect(() => {
+    const data = rawData;
     if (!data) return;
+    setHomeTypeId(data.homeTypes?.[0]?.id ?? '');
     const region = data.regions[0];
     setRegionId(region.id);
     const picks = defaultPicks(region.cities);
@@ -139,7 +144,7 @@ export default function App() {
     setConv(next);
     // fx is read once per country change; a late rates file shouldn't reset the form.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [data]);
+  }, [rawData]);
 
   const region = data?.regions.find((r) => r.id === regionId) ?? data?.regions[0];
 
@@ -160,6 +165,13 @@ export default function App() {
   if (!data || !region || !inputs || !fmt) return <Shell lang={lang} setLang={setLang}><p className="card notice">{t.loading}</p></Shell>;
 
   const money = fmt.money;
+  const homeType = homeTypeOf(data, homeTypeId);
+  // Whether the source has figures for this home type anywhere in the country.
+  const typedAnywhere = !!homeType && !!rawData?.regions.some((r) => r.cities.some((c) => c.types?.[homeType.id]));
+  // Whether rents for this home type come from the data (in some places at
+  // least), rather than all being scaled estimates.
+  const homeTypeLive = !!homeType && data.rentType !== 'estimate'
+    && data.regions.some((r) => r.cities.some((c) => !c.estimated));
   const kr = data.code === 'KR';
   const rowText = (key: RowKey) => (kr && t.rowsKR[key]) || (data.code === 'PH' && t.rowsPH[key]) || t.rows[key];
   const income = moneyIn(inputs);
@@ -221,6 +233,18 @@ export default function App() {
                 {data.regions.map((r) => <option key={r.id} value={r.id}>{r.name}</option>)}
               </select>
             </label>
+            {homeType && (
+              <label>
+                <span className="lbl">{t.homeType}</span>
+                <select className="in" value={homeType.id} onChange={(e) => setHomeTypeId(e.target.value)}>
+                  {data.homeTypes!.map((h) => <option key={h.id} value={h.id}>{h.name[lang]}</option>)}
+                </select>
+                <span className="muted small home-hint">
+                  {homeType.hint && <>{homeType.hint[lang]} </>}
+                  <b className={`tag-text-${homeTypeLive ? 'official' : 'estimate'}`}>{homeTypeLive ? t.homeTypeLive : t.homeTypeEstimate}</b>
+                </span>
+              </label>
+            )}
             <div>
               <label>
                 <span className="lbl">{t.citiesLabel}</span>
@@ -334,7 +358,9 @@ export default function App() {
 
   function renderShare() {
     const f = focus!;
-    const report = buildReport(data!.code, region!.id, f.city.id, inputs!.share, f.rows);
+    // Shared rents are kept for the default home type only: the report has no
+    // field for the kind of home, and mixing them would skew the medians.
+    const report = buildReport(data!.code, region!.id, f.city.id, inputs!.share, f.city.homeType ? f.rows.filter((r) => r.key !== 'rent') : f.rows);
     const place = { country: data!.code, region_id: region!.id, city_id: f.city.id };
     const before = sharedOn(place);
     const share = async () => {
@@ -461,7 +487,8 @@ export default function App() {
                 case 'adjusted': return t.rentAdjusted(official);
                 case 'none': return t.rentHand;
                 case 'few': return t.rentEstimated;
-                default: return data.rentNote?.[lang] ?? baseNote;
+                case 'scaled': return [typedAnywhere ? t.rentScaled(homeType!.name[lang], official) : t.rentScaledFrom(official), homeType!.ratioNote?.[lang]].filter(Boolean).join('. ');
+                default: return (homeType && homeType.id !== data.homeTypes![0].id ? homeType.note?.[lang] : undefined) ?? data.rentNote?.[lang] ?? baseNote;
               }
             };
             const note = r.key === 'rent' && !r.edited

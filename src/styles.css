@@ -175,3 +175,4 @@ button { font: inherit; }
 .fx-small { margin: 2px 0 0; font-size: 13px; color: var(--muted); }
 .fx-small a { color: inherit; }
 .hero-fx { margin-top: 4px; font-size: 14px; opacity: .8; }
+.home-hint { display: block; margin-top: 6px; }

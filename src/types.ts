@@ -31,8 +31,10 @@ export interface City {
    *  few: too few leases, so the region's figure is used;
    *  rooms: student rooms pull the median far below what a flat costs;
    *  adjusted: an average of current tenants' rents, raised to new-lease level;
-   *  none: no official figure at all, a hand estimate. */
-  estimated?: 'few' | 'rooms' | 'adjusted' | 'none';
+   *  none: no official figure at all, a hand estimate;
+   *  scaled: no figure for the chosen home type here, so the place's usual
+   *  rent is scaled by how that home type compares across the country. */
+  estimated?: 'few' | 'rooms' | 'adjusted' | 'none' | 'scaled';
   /** The official figure, kept when we show a different one. */
   official?: number;
   /** City-level values for cost lines whose region-level entry (or the
@@ -42,6 +44,33 @@ export interface City {
   shared?: Partial<Record<'rent' | CostKey, { median: number; reports: number }>>;
   /** Typical deposit here, where the country's deposit is an amount (Korea).
    *  Falls back to the region's deposit. */
+  deposit?: number;
+  /** Rent for other home types than the default one, where the source splits
+   *  rents by home type (Canada, Korea). Keyed by HomeType id. */
+  types?: Record<string, TypedRent>;
+  /** Set on a copy of the city when a home type other than the default is
+   *  chosen, so a rent the user typed is kept per home type. */
+  homeType?: string;
+}
+
+/** The rent of one home type in one place. */
+export type TypedRent = Pick<City, 'rent' | 'range' | 'leases' | 'estimated' | 'official' | 'deposit'>;
+
+/** A kind of home one can rent: studio, flat, house, room... */
+export interface HomeType {
+  id: string;
+  name: Localized;
+  /** Short line under the name: what it usually is. */
+  hint?: Localized;
+  /** Typical rent of this home type compared to the default one, across the
+   *  country. Used where a place has no figure for this type of its own. */
+  ratio: number;
+  /** What the figure means where it comes from the data, e.g. which statistic. */
+  note?: Localized;
+  /** Where the ratio comes from, shown when a rent is scaled with it. */
+  ratioNote?: Localized;
+  /** Typical deposit for this home type, where the country's deposit is an
+   *  amount (Korea) and the type's deposit differs a lot from the usual one. */
   deposit?: number;
 }
 
@@ -76,6 +105,9 @@ export interface CountryData {
   rentType: SourceType;
   /** What the rent figure means, e.g. which statistic and year. */
   rentNote?: Localized;
+  /** Home types one can choose; the first is the default the city rent
+   *  describes. Absent: the country has only its one rent figure. */
+  homeTypes?: HomeType[];
   regions: Region[];
   /** True while the file holds sample figures rather than fetched data. */
   sample: boolean;

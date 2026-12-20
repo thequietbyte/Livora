@@ -1,4 +1,4 @@
-import type { BenefitType, City, Cost, CostKey, CountryData, Inputs, Region, SourceType } from './types';
+import type { BenefitType, City, Cost, CostKey, CountryData, HomeType, Inputs, Region, SourceType } from './types';
 
 export type RowKey = 'rent' | CostKey | 'other';
 export type RowTag = SourceType | 'yours' | 'covered';
@@ -44,7 +44,35 @@ export const num = (v: string | number | undefined): number => {
   return Number.isFinite(n) && n > 0 ? n : 0;
 };
 
-export const rentKey = (region: Region, city: City) => `rent:${region.id}/${city.id}`;
+export const rentKey = (region: Region, city: City) => `rent:${region.id}/${city.id}${city.homeType ? `@${city.homeType}` : ''}`;
+
+/** The home type with this id, else the country's default (first) one. */
+export function homeTypeOf(data: CountryData, id: string): HomeType | undefined {
+  return data.homeTypes?.find((h) => h.id === id) ?? data.homeTypes?.[0];
+}
+
+/** A city as it is for one home type: its own figure for that type where the
+ *  source has one, else its usual rent scaled by the country-wide ratio. */
+export function cityFor(data: CountryData, city: City, typeId: string): City {
+  const types = data.homeTypes;
+  if (!types?.length || typeId === types[0].id) return city;
+  const type = types.find((h) => h.id === typeId);
+  if (!type) return city;
+  const { rent: _r, range: _g, leases: _l, estimated: _e, official: _o, types: _t, ...rest } = city;
+  // What visitors shared as rent is for any home, so it doesn't apply here.
+  const shared = city.shared && (({ rent: _s, ...others }) => others)(city.shared);
+  const own = city.types?.[typeId];
+  if (own) return { ...rest, ...own, shared, homeType: typeId };
+  const round = city.rent >= 100_000 ? 1000 : city.rent >= 5000 ? 100 : 10;
+  const deposit = type.deposit ?? rest.deposit;
+  return { ...rest, deposit, shared, homeType: typeId, rent: Math.round((city.rent * type.ratio) / round) * round, estimated: 'scaled', official: city.rent };
+}
+
+/** The country's data with every city's rent set for one home type. */
+export function withHomeType(data: CountryData, typeId: string): CountryData {
+  if (!data.homeTypes?.length || typeId === data.homeTypes[0].id) return data;
+  return { ...data, regions: data.regions.map((r) => ({ ...r, cities: r.cities.map((c) => cityFor(data, c, typeId)) })) };
+}
 
 export function moneyIn(inputs: Inputs) {
   const benefits = inputs.benefits

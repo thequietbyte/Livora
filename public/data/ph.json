@@ -57,6 +57,96 @@
   }
  },
  "rentType": "estimate",
+ "homeTypes": [
+  {
+   "id": "condo",
+   "name": {
+    "en": "Condo unit, studio or 1 bedroom",
+    "nl": "Condo-unit, studio of 1 slaapkamer"
+   },
+   "ratio": 1.0,
+   "hint": {
+    "en": "A unit in a condominium building, often with pool, gym and security",
+    "nl": "Een unit in een condominiumgebouw, vaak met zwembad, fitness en bewaking"
+   }
+  },
+  {
+   "id": "bedspace",
+   "name": {
+    "en": "Bedspace",
+    "nl": "Bedspace (bed in gedeelde kamer)"
+   },
+   "ratio": 0.2,
+   "hint": {
+    "en": "A bed in a shared room, often with utilities included",
+    "nl": "Een bed in een gedeelde kamer, vaak met nutsvoorzieningen inbegrepen"
+   },
+   "ratioNote": {
+    "en": "From public listing reports, this kind of home typically costs about 20% of a studio or one-bedroom condo unit in the same city",
+    "nl": "Volgens openbare advertentierapporten kost deze soort woning doorgaans zo'n 20% van een condo-studio of -appartement met één slaapkamer in dezelfde stad"
+   }
+  },
+  {
+   "id": "room",
+   "name": {
+    "en": "Private room",
+    "nl": "Eigen kamer"
+   },
+   "ratio": 0.38,
+   "hint": {
+    "en": "Your own room in a shared apartment or boarding house",
+    "nl": "Een eigen kamer in een gedeeld appartement of pension"
+   },
+   "ratioNote": {
+    "en": "From public listing reports, this kind of home typically costs about 38% of a studio or one-bedroom condo unit in the same city",
+    "nl": "Volgens openbare advertentierapporten kost deze soort woning doorgaans zo'n 38% van een condo-studio of -appartement met één slaapkamer in dezelfde stad"
+   }
+  },
+  {
+   "id": "apartment",
+   "name": {
+    "en": "Apartment, 1 bedroom (no condo)",
+    "nl": "Appartement, 1 slaapkamer (geen condo)"
+   },
+   "ratio": 0.7,
+   "hint": {
+    "en": "A unit in a walk-up apartment building, without condo amenities",
+    "nl": "Een unit in een gewoon appartementsgebouw, zonder condo-voorzieningen"
+   },
+   "ratioNote": {
+    "en": "From public listing reports, this kind of home typically costs about 70% of a studio or one-bedroom condo unit in the same city",
+    "nl": "Volgens openbare advertentierapporten kost deze soort woning doorgaans zo'n 70% van een condo-studio of -appartement met één slaapkamer in dezelfde stad"
+   }
+  },
+  {
+   "id": "condo-2br",
+   "name": {
+    "en": "Condo unit, 2 bedrooms",
+    "nl": "Condo-unit, 2 slaapkamers"
+   },
+   "ratio": 1.7,
+   "ratioNote": {
+    "en": "From public listing reports, this kind of home typically costs about 170% of a studio or one-bedroom condo unit in the same city",
+    "nl": "Volgens openbare advertentierapporten kost deze soort woning doorgaans zo'n 170% van een condo-studio of -appartement met één slaapkamer in dezelfde stad"
+   }
+  },
+  {
+   "id": "house",
+   "name": {
+    "en": "House or townhouse",
+    "nl": "Huis of rijwoning"
+   },
+   "ratio": 1.5,
+   "hint": {
+    "en": "A whole house, usually 2 or 3 bedrooms, mostly outside the business districts",
+    "nl": "Een volledig huis, meestal 2 of 3 slaapkamers, vooral buiten de zakenwijken"
+   },
+   "ratioNote": {
+    "en": "From public listing reports, this kind of home typically costs about 150% of a studio or one-bedroom condo unit in the same city",
+    "nl": "Volgens openbare advertentierapporten kost deze soort woning doorgaans zo'n 150% van een condo-studio of -appartement met één slaapkamer in dezelfde stad"
+   }
+  }
+ ],
  "rentNote": {
   "en": "Typical monthly rent of a studio or one-bedroom flat. The Philippines publishes no official rents: these are our estimates from public listing reports (November 2026), moved along with PSA's rent index to November 2026",
   "nl": "Gangbare maandhuur van een studio of appartement met één slaapkamer. De Filipijnen publiceren geen officiële huurprijzen: dit zijn onze schattingen op basis van openbare advertentierapporten (november 2026), bijgewerkt met de huurindex van PSA tot november 2026"
