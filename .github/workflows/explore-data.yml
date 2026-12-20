@@ -9,32 +9,35 @@ jobs:
   explore:
     runs-on: ubuntu-latest
     steps:
-      - name: Statbel sale prices file
+      - name: Download Statbel sale prices file
+        timeout-minutes: 8
+        run: |
+          curl -sS -m 60 -A 'livora-data/1.0' https://statbel.fgov.be/robots.txt | head -60 || true
+          curl -sS -m 400 -A 'livora-data/1.0' -o /tmp/v.zip -w '%{http_code} %{size_download} %{time_total}s\n' https://statbel.fgov.be/sites/default/files/files/opendata/immo/vastgoed_2010_9999.zip
+          unzip -l /tmp/v.zip
+      - name: Read Statbel sale prices file
+        timeout-minutes: 5
         run: |
           python3 - <<'PY'
-          import csv, io, urllib.request, zipfile, collections
-          def get(u):
-              req = urllib.request.Request(u, headers={"User-Agent": "livora-data/1.0"})
-              with urllib.request.urlopen(req, timeout=300) as r:
-                  return r.read()
-          print(get('https://statbel.fgov.be/robots.txt').decode())
-          z = zipfile.ZipFile(io.BytesIO(get('https://statbel.fgov.be/sites/default/files/files/opendata/immo/vastgoed_2010_9999.zip')))
-          print(z.namelist())
+          import csv, io, zipfile, collections
+          z = zipfile.ZipFile('/tmp/v.zip')
           name = z.namelist()[0]
-          raw = z.read(name)
-          text = raw.decode('utf-8-sig', 'replace')
-          print(text[:1500])
-          delim = '|' if text.count('|') > text.count(';') else ';'
+          text = z.read(name).decode('utf-8-sig', 'replace')
+          print(text[:1200])
+          first = text.splitlines()[0]
+          delim = max('|;,\t', key=first.count)
           rows = list(csv.DictReader(io.StringIO(text), delimiter=delim))
           print(len(rows), list(rows[0].keys()))
           for k in rows[0].keys():
               vals = collections.Counter(r[k] for r in rows)
               if len(vals) < 60: print(k, vals.most_common(60))
               else: print(k, len(vals), list(vals)[:8])
-          last = [r for r in rows if r.get('CD_YEAR') == max(x.get('CD_YEAR','') for x in rows)]
-          print('LAST YEAR rows', len(last))
-          for r in last[:40]: print(r)
+          ycol = next(k for k in rows[0] if 'YEAR' in k.upper() or 'JAAR' in k.upper())
+          last = max(r[ycol] for r in rows)
+          print('LAST YEAR', last)
+          shown = 0
           for r in rows:
-              if r.get('CD_REFNIS') in ('11002', '44021', '21004', '62063', '24062'):
-                  if r.get('CD_YEAR') >= '2024': print(r)
+              if r[ycol] == last and any(v in ('11002', '44021', '21004', '62063', '24062') for v in r.values()):
+                  print(r); shown += 1
+                  if shown > 40: break
           PY
