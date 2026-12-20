@@ -62,7 +62,7 @@ export interface Source {
 }
 
 export interface CountryData {
-  code: 'BE' | 'CA' | 'KR';
+  code: 'BE' | 'CA' | 'KR' | 'PH';
   name: Localized;
   currency: string;
   locale: string;
