@@ -1,6 +1,37 @@
 import type { BenefitType, Lang } from './types';
 import type { RowKey, RowTag, Verdict } from './calc';
 
+export type BuyRow = 'price' | 'duty' | 'notary' | 'deed' | 'total' | 'loan' | 'cash' | 'savings';
+
+type BuyDict = {
+  modeLabel: string; rent: string; buy: string; onlyBelgium: string;
+  intro: string; step: string; type: string; price: string;
+  priceHint: (median: string, year: string, n: number) => string; priceArea: (median: string, year: string) => string;
+  priceNone: string; usePrice: string; priceRange: (lo: string, hi: string) => string;
+  onlyHome: string; onlyHomeHint: string; partner: string; savings: string;
+  rules: string; rulesHint: string;
+  rate: string; rateNote: (period: string) => string; years: string; maxShare: string; maxShareNote: string;
+  ltv: string; ltvNote: string; owner: string; ownerNote: string;
+  upTo: (city: string) => string; cannot: (city: string) => string; upToSub: string;
+  verdict: Record<Verdict, string>; verdictText: Record<Verdict, string>;
+  shortCash: (amount: string) => string; shortLoan: string;
+  cashNeeded: string; youHave: (a: string) => string; loan: string;
+  loanByIncome: string; loanByLtv: (pct: number) => string;
+  payment: string; years2: (n: number) => string; rentHere: (a: string) => string;
+  compareTitle: string; compareHint: string; typical: string; reach: string; outOfReach: string;
+  breakdownTitle: (city: string, price: string) => string; breakdownHint: string;
+  rows: Record<BuyRow, [string, string]>;
+  dutyNote: Record<'flanders' | 'wallonia' | 'brussels', [string, string]>;
+  dutyNotOwn: (pct: string) => string;
+  left: string; short: string;
+  monthTitle: string; monthPayment: string; monthOwner: string; monthLiving: string; monthLivingNote: string;
+  monthTotal: string; monthLeft: string; monthShort: string;
+  vsRent: (payment: string, rent: string, city: string) => string;
+  tipMore: (amount: string) => string; tipCheaper: (city: string, price: string) => string;
+  tipFirst: string;
+  note: string;
+};
+
 type Dict = {
   title1: string; title2: string; title3: string; intro: string;
   where: string; income: string; country: string; citiesLabel: string;
@@ -43,6 +74,7 @@ type Dict = {
     benefitsToo: string; edit: string; savingsFrom: (from: string, to: string) => string;
     about: (amount: string) => string; salaryWas: (amount: string) => string; failed: (from: string, to: string) => string;
   };
+  buy: BuyDict;
   share: {
     title: string; intro: (city: string) => string; sent: string; never: string;
     agree: string; button: string; sending: string; thanks: string; already: (date: string) => string;
@@ -135,6 +167,71 @@ const en: Dict = {
     about: (a) => `That's about ${a}`,
     salaryWas: (a) => `Your salary: ${a}, converted`,
     failed: (f, to) => `We couldn't get an exchange rate to convert your ${f} amounts, so we put in a typical salary instead. Please type yours in ${to}.`,
+  },
+  buy: {
+    modeLabel: 'I want to', rent: 'Rent', buy: 'Buy', onlyBelgium: 'Buying: Belgium only for now',
+    intro: 'See what you could buy with your savings and a mortgage. We use official sale prices, tax rules and interest rates, and you can change every figure.',
+    step: 'Buying', type: 'Type of home', price: 'Price of the home',
+    priceHint: (m, y, n) => `Typical price here: ${m}, the median of ${n} sales in ${y} (Statbel).`,
+    priceArea: (m, y) => `Too few sales here in ${y}, so we use the area's median: ${m}. Estimate.`,
+    priceNone: 'No sale prices for this kind of home here. Type a price.',
+    usePrice: 'Use typical price', priceRange: (lo, hi) => `Half of the sales were between ${lo} and ${hi}`,
+    onlyHome: 'This will be my only home', onlyHomeHint: 'You own no other home. This lowers the registration tax a lot.',
+    partner: 'Buying with a partner? Add their net salary to yours above.',
+    savings: 'Savings you can put in',
+    rules: 'Loan and bank rules', rulesHint: 'Typical figures. Change them to what your bank offers.',
+    rate: 'Interest rate (% per year)',
+    rateNote: (p) => `Average rate on new Belgian home loans with the rate fixed for over 10 years, National Bank of Belgium, ${p}.`,
+    years: 'Loan term (years)',
+    maxShare: 'Most of your net salary for the loan (%)',
+    maxShareNote: 'Banks usually keep the monthly payment to about a third of your net income.',
+    ltv: 'Most a bank lends (% of the price)',
+    ltvNote: 'The National Bank asks banks to lend at most 90% of the price for a first home, and less for other homes.',
+    owner: 'Owner costs per month',
+    ownerNote: 'Property tax and mortgage life insurance. Repairs and upkeep are not included. Estimate.',
+    upTo: (c) => `In ${c} you could buy a home up to`, cannot: (c) => `In ${c} you can't buy yet`,
+    upToSub: 'with your savings and income, after taxes and fees',
+    verdict: { comfortable: 'Within reach', tight: 'Possible, but tight', notYet: 'Not yet' },
+    verdictText: {
+      comfortable: 'You can pay the costs on the day, and the monthly payment leaves a healthy buffer.',
+      tight: 'You could buy this, but after the payment and bills there is little room for surprises.',
+      notYet: "With these figures this home isn't within reach yet.",
+    },
+    shortCash: (a) => `You need ${a} more in savings for this price.`,
+    shortLoan: 'With your income the bank lends less, so more has to come from your savings.',
+    cashNeeded: 'Needed on the day', youHave: (a) => `You have ${a}`, loan: 'Loan',
+    loanByIncome: 'Limited by your income', loanByLtv: (p) => `${p}% of the price`,
+    payment: 'Monthly payment', years2: (n) => `over ${n} years`, rentHere: (a) => `Renting here: about ${a}`,
+    compareTitle: 'Your places side by side', compareHint: 'The most you could pay, next to the typical price.',
+    typical: 'typical', reach: 'Within reach', outOfReach: 'Out of reach',
+    breakdownTitle: (c, p) => `Buying in ${c} for ${p}`,
+    breakdownHint: 'Know the real price or costs? Type over our figure.',
+    rows: {
+      price: ['Price of the home', ''],
+      duty: ['Registration tax', ''],
+      notary: ['Notary for the purchase', 'Legal fee scale, 21% VAT and admin costs'],
+      deed: ['Mortgage deed', '1.3% taxes on the loan plus 10%, notary fee scale, VAT and admin costs'],
+      total: ['Total cost', ''],
+      loan: ['Minus the loan', ''],
+      cash: ['Needed from your savings', ''],
+      savings: ['Your savings', ''],
+    },
+    dutyNote: {
+      flanders: ['Flanders: 2% on your only home', 'Flanders: 12% when it is not your only home'],
+      wallonia: ['Wallonia: 3% on your only home', 'Wallonia: 12.5% when it is not your only home'],
+      brussels: ['Brussels: 12.5%, nothing on the first €200,000 for your only home up to €600,000', 'Brussels: 12.5% of the price'],
+    },
+    dutyNotOwn: (p) => `${p} of the price`,
+    left: 'Savings left over', short: 'Savings short',
+    monthTitle: 'Each month as an owner',
+    monthPayment: 'Loan payment', monthOwner: 'Owner costs', monthLiving: 'Other living costs',
+    monthLivingNote: 'Bills, food, phone and transport, from the renting view',
+    monthTotal: 'Total per month', monthLeft: 'Left each month', monthShort: 'Short each month',
+    vsRent: (p, r, c) => `The loan payment of ${p} compares with a typical rent of ${r} in ${c}.`,
+    tipMore: (a) => `Saving ${a} more would cover the costs on the day.`,
+    tipCheaper: (c, p) => `In ${c}, a typical home of this kind costs ${p}.`,
+    tipFirst: 'The figures here are a first idea. A bank decides the actual loan, and a notary gives the exact costs.',
+    note: 'Buying an existing home. A new build is taxed differently (21% VAT instead of registration tax).',
   },
   share: {
     title: 'Help others in your area',
@@ -234,6 +331,71 @@ const nl: Dict = {
     about: (a) => `Dat is ongeveer ${a}`,
     salaryWas: (a) => `Je loon: ${a}, omgerekend`,
     failed: (f, to) => `We konden geen wisselkoers ophalen om je bedragen in ${f} om te rekenen, dus vulden we een gangbaar loon in. Typ het jouwe in ${to}.`,
+  },
+  buy: {
+    modeLabel: 'Ik wil', rent: 'Huren', buy: 'Kopen', onlyBelgium: 'Kopen: voorlopig enkel België',
+    intro: 'Bekijk wat je kunt kopen met je spaargeld en een woonlening. We gebruiken officiële verkoopprijzen, belastingregels en rentevoeten, en je kunt elk bedrag aanpassen.',
+    step: 'Kopen', type: 'Soort woning', price: 'Prijs van de woning',
+    priceHint: (m, y, n) => `Gangbare prijs hier: ${m}, de mediaan van ${n} verkopen in ${y} (Statbel).`,
+    priceArea: (m, y) => `Te weinig verkopen hier in ${y}, dus we gebruiken de mediaan van het arrondissement: ${m}. Schatting.`,
+    priceNone: 'Geen verkoopprijzen voor deze soort woning hier. Vul een prijs in.',
+    usePrice: 'Gangbare prijs gebruiken', priceRange: (lo, hi) => `De helft van de verkopen lag tussen ${lo} en ${hi}`,
+    onlyHome: 'Dit wordt mijn enige woning', onlyHomeHint: 'Je hebt geen andere woning. Dan betaal je veel minder registratiebelasting.',
+    partner: 'Koop je samen met je partner? Tel het nettoloon van je partner bij het jouwe hierboven.',
+    savings: 'Spaargeld dat je kunt inbrengen',
+    rules: 'Lening en regels van de bank', rulesHint: 'Gangbare waarden. Pas ze aan naar wat je bank aanbiedt.',
+    rate: 'Rentevoet (% per jaar)',
+    rateNote: (p) => `Gemiddelde rente op nieuwe Belgische woonleningen met een vaste rente van meer dan 10 jaar, Nationale Bank van België, ${p}.`,
+    years: 'Looptijd (jaren)',
+    maxShare: 'Hoogstens van je nettoloon naar de lening (%)',
+    maxShareNote: 'Banken houden de maandaflossing meestal op ongeveer een derde van je netto-inkomen.',
+    ltv: 'Hoogstens geleend (% van de prijs)',
+    ltvNote: 'De Nationale Bank vraagt banken hoogstens 90% van de prijs te lenen voor een eerste woning, en minder voor andere woningen.',
+    owner: 'Kosten als eigenaar per maand',
+    ownerNote: 'Onroerende voorheffing en schuldsaldoverzekering. Herstellingen en onderhoud zitten er niet in. Schatting.',
+    upTo: (c) => `In ${c} kun je een woning kopen tot`, cannot: (c) => `In ${c} kun je nog niet kopen`,
+    upToSub: 'met je spaargeld en inkomen, na belastingen en kosten',
+    verdict: { comfortable: 'Haalbaar', tight: 'Haalbaar, maar krap', notYet: 'Nog niet' },
+    verdictText: {
+      comfortable: 'Je kunt de kosten bij de aankoop betalen, en na de afbetaling hou je een gezonde buffer over.',
+      tight: 'Je zou dit kunnen kopen, maar na afbetaling en rekeningen blijft er weinig ruimte over.',
+      notYet: 'Met deze cijfers is deze woning nog niet haalbaar.',
+    },
+    shortCash: (a) => `Je hebt ${a} meer spaargeld nodig voor deze prijs.`,
+    shortLoan: 'Met je inkomen leent de bank minder, dus moet er meer uit je spaargeld komen.',
+    cashNeeded: 'Nodig bij de aankoop', youHave: (a) => `Je hebt ${a}`, loan: 'Lening',
+    loanByIncome: 'Beperkt door je inkomen', loanByLtv: (p) => `${p}% van de prijs`,
+    payment: 'Maandaflossing', years2: (n) => `over ${n} jaar`, rentHere: (a) => `Huren hier: ongeveer ${a}`,
+    compareTitle: 'Je gemeenten naast elkaar', compareHint: 'Wat je hoogstens kunt betalen, naast de gangbare prijs.',
+    typical: 'gangbaar', reach: 'Haalbaar', outOfReach: 'Niet haalbaar',
+    breakdownTitle: (c, p) => `Kopen in ${c} voor ${p}`,
+    breakdownHint: 'Ken je de echte prijs of kosten? Typ over ons bedrag.',
+    rows: {
+      price: ['Prijs van de woning', ''],
+      duty: ['Registratiebelasting', ''],
+      notary: ['Notaris voor de aankoop', 'Wettelijk barema, 21% btw en aktekosten'],
+      deed: ['Hypotheekakte', '1,3% belastingen op de lening plus 10%, notarisbarema, btw en aktekosten'],
+      total: ['Totale kost', ''],
+      loan: ['Min de lening', ''],
+      cash: ['Nodig uit je spaargeld', ''],
+      savings: ['Je spaargeld', ''],
+    },
+    dutyNote: {
+      flanders: ['Vlaanderen: 2% op je enige eigen woning', 'Vlaanderen: 12% als het niet je enige woning is'],
+      wallonia: ['Wallonië: 3% op je enige eigen woning', 'Wallonië: 12,5% als het niet je enige woning is'],
+      brussels: ['Brussel: 12,5%, niets op de eerste € 200.000 voor je enige woning tot € 600.000', 'Brussel: 12,5% van de prijs'],
+    },
+    dutyNotOwn: (p) => `${p} van de prijs`,
+    left: 'Spaargeld over', short: 'Spaargeld tekort',
+    monthTitle: 'Elke maand als eigenaar',
+    monthPayment: 'Afbetaling lening', monthOwner: 'Kosten als eigenaar', monthLiving: 'Andere levenskosten',
+    monthLivingNote: 'Rekeningen, eten, telefoon en vervoer, uit de huurweergave',
+    monthTotal: 'Totaal per maand', monthLeft: 'Over per maand', monthShort: 'Tekort per maand',
+    vsRent: (p, r, c) => `De afbetaling van ${p} tegenover een gangbare huur van ${r} in ${c}.`,
+    tipMore: (a) => `Met ${a} meer spaargeld betaal je de kosten bij de aankoop.`,
+    tipCheaper: (c, p) => `In ${c} kost een gangbare woning van deze soort ${p}.`,
+    tipFirst: 'Dit is een eerste idee. De bank beslist hoeveel je echt kunt lenen, en de notaris geeft de exacte kosten.',
+    note: 'Aankoop van een bestaande woning. Voor nieuwbouw betaal je 21% btw in plaats van registratiebelasting.',
   },
   share: {
     title: 'Help anderen in je buurt',

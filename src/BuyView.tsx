@@ -1,0 +1,340 @@
+import type { City, CountryData, Lang, Region } from './types';
+import { beRegionOf, buyAt, maxPrice, type BuyAssumptions, type BuyResult } from './buy';
+import { num, verdict, type RowTag, type Verdict } from './calc';
+import type { BuyRow } from './i18n';
+import { dict } from './i18n';
+
+/** What the user set for "Can I buy?". Optional fields: unset means our figure. */
+export interface BuyInputs {
+  typeId: string;
+  onlyHome: boolean;
+  rate?: string;
+  years?: string;
+  maxShare?: string;
+  ltv?: string;
+  owner?: string;
+  /** Prices typed per place and kind of home. */
+  prices: Record<string, string>;
+  /** Purchase costs typed over our figure, by row. */
+  costs: Partial<Record<'duty' | 'notary' | 'deed', string>>;
+}
+
+export const freshBuy = (data: CountryData): BuyInputs => ({
+  typeId: data.buy?.types[0]?.id ?? '', onlyHome: true, prices: {}, costs: {},
+});
+
+/** Our figures, used where the user typed nothing. */
+export const BUY_DEFAULTS = { years: 25, maxShare: 33, ltvOnly: 90, ltvOther: 80, owner: 115 };
+
+const priceKey = (region: Region, city: City, typeId: string) => `${region.id}/${city.id}@${typeId}`;
+
+export function assumptions(data: CountryData, b: BuyInputs, region: Region, city: City): BuyAssumptions {
+  return {
+    region: beRegionOf(city.nis, region.id),
+    onlyHome: b.onlyHome,
+    rate: b.rate !== undefined ? num(b.rate) : data.buy?.rate.value ?? 0,
+    years: b.years !== undefined ? num(b.years) : BUY_DEFAULTS.years,
+    maxShare: (b.maxShare !== undefined ? num(b.maxShare) : BUY_DEFAULTS.maxShare) / 100,
+    maxLtv: (b.ltv !== undefined ? num(b.ltv) : b.onlyHome ? BUY_DEFAULTS.ltvOnly : BUY_DEFAULTS.ltvOther) / 100,
+  };
+}
+
+export interface BuyPlace {
+  city: City;
+  /** Price used: typed, else the median for the kind of home. */
+  price: number;
+  priceTag: RowTag;
+  result: BuyResult;
+  /** Highest price within reach. */
+  max: number;
+  owner: number;
+  living: number;
+  /** Money in minus payment, owner costs and other living costs. */
+  left: number;
+  verdict: Verdict;
+}
+
+interface Ctx {
+  data: CountryData;
+  region: Region;
+  b: BuyInputs;
+  salary: number;
+  income: number;
+  savings: number;
+  living: (city: City) => number;
+}
+
+export function evaluateBuy({ data, region, b, salary, income, savings, living }: Ctx, city: City): BuyPlace {
+  const a = assumptions(data, b, region, city);
+  const typed = b.prices[priceKey(region, city, b.typeId)];
+  const sale = city.buy?.[b.typeId];
+  const price = typed !== undefined ? num(typed) : sale?.price ?? 0;
+  const priceTag: RowTag = typed !== undefined ? 'yours' : sale?.estimated ? 'estimate' : 'official';
+  let result = buyAt(price, salary, savings, a);
+  // Costs the user typed over ours replace them in the cash needed.
+  const typedCosts = (['duty', 'notary', 'deed'] as const).filter((k) => b.costs[k] !== undefined);
+  if (typedCosts.length) {
+    const r = { ...result };
+    for (const k of typedCosts) r[k] = num(b.costs[k]);
+    r.extra = r.duty + r.notary + r.deed;
+    r.cash = r.downPayment + r.extra;
+    r.savingsLeft = savings - r.cash;
+    r.ok = price > 0 && savings >= r.cash;
+    result = r;
+  }
+  const owner = b.owner !== undefined ? num(b.owner) : BUY_DEFAULTS.owner;
+  const liv = living(city);
+  const left = income - result.payment - owner - liv;
+  const v: Verdict = result.ok ? verdict(left, income) : 'notYet';
+  return { city, price, priceTag, result, max: maxPrice(salary, savings, a), owner, living: liv, left, verdict: v };
+}
+
+interface FormProps { data: CountryData; region: Region; focus?: City; b: BuyInputs; set: (b: BuyInputs) => void; lang: Lang; symbol: string; money: (n: number) => string }
+
+/** Step 3 of the form: kind of home, price, and the bank's rules. */
+export function BuyForm({ data, region, focus, b, set, lang, symbol, money }: FormProps) {
+  const t = dict[lang].buy;
+  const tags = dict[lang].tags;
+  const buy = data.buy!;
+  const sale = focus?.buy?.[b.typeId];
+  const key = focus ? priceKey(region, focus, b.typeId) : '';
+  const typed = focus ? b.prices[key] : undefined;
+  const shownPrice = typed ?? String(sale?.price ?? '');
+  const field = (name: 'rate' | 'years' | 'maxShare' | 'ltv' | 'owner', label: string, ours: number, tag: RowTag, note: string, unit?: string) => {
+    const value = b[name];
+    return (
+      <div className="buy-field">
+        <label>
+          <span className="lbl">{label} <b className={`tag tag-${value !== undefined ? 'yours' : tag}`}>{tags[value !== undefined ? 'yours' : tag]}</b></span>
+          <span className={unit ? 'money-in' : ''}>
+            {unit && <span aria-hidden="true">{unit}</span>}
+            <input className="in num" type="number" inputMode="decimal" min="0" step="any" value={value ?? String(ours)}
+              onChange={(e) => set({ ...b, [name]: e.target.value })} />
+          </span>
+        </label>
+        <span className="muted small">{note}
+          {value !== undefined && <button type="button" className="lnk" onClick={() => set({ ...b, [name]: undefined })}>{dict[lang].reset}</button>}
+        </span>
+      </div>
+    );
+  };
+  const period = new Date(`${buy.rate.period}-01`).toLocaleDateString(lang === 'nl' ? 'nl-BE' : 'en-GB', { month: 'long', year: 'numeric' });
+
+  return (
+    <section className="stack">
+      <h2 className="step"><span className="step-no">3</span>{t.step}</h2>
+      <label>
+        <span className="lbl">{t.type}</span>
+        <select className="in" value={b.typeId} onChange={(e) => set({ ...b, typeId: e.target.value })}>
+          {buy.types.map((h) => <option key={h.id} value={h.id}>{h.name[lang]}</option>)}
+        </select>
+      </label>
+      {focus && (
+        <div>
+          <label>
+            <span className="lbl">{t.price} · {focus.name}</span>
+            <span className="money-in">
+              <span aria-hidden="true">{symbol}</span>
+              <input className="in num" type="number" inputMode="decimal" min="0" step="1000" value={shownPrice}
+                onChange={(e) => set({ ...b, prices: { ...b.prices, [key]: e.target.value } })} />
+            </span>
+          </label>
+          <span className="muted small">
+            {sale ? (sale.estimated ? t.priceArea(money(sale.price), buy.year) : t.priceHint(money(sale.price), buy.year, sale.sales)) : t.priceNone}
+            {typed !== undefined && sale && (
+              <button type="button" className="lnk" onClick={() => { const { [key]: _d, ...rest } = b.prices; set({ ...b, prices: rest }); }}>{t.usePrice}</button>
+            )}
+          </span>
+        </div>
+      )}
+      <label className="share-agree">
+        <input type="checkbox" checked={b.onlyHome} onChange={(e) => set({ ...b, onlyHome: e.target.checked })} />
+        <span><strong>{t.onlyHome}</strong><br /><span className="muted small">{t.onlyHomeHint}</span></span>
+      </label>
+      <details className="buy-rules">
+        <summary>{t.rules}</summary>
+        <p className="muted small">{t.rulesHint}</p>
+        {field('rate', t.rate, buy.rate.value, 'official', t.rateNote(period))}
+        {field('years', t.years, BUY_DEFAULTS.years, 'estimate', '')}
+        {field('maxShare', t.maxShare, BUY_DEFAULTS.maxShare, 'estimate', t.maxShareNote)}
+        {field('ltv', t.ltv, b.onlyHome ? BUY_DEFAULTS.ltvOnly : BUY_DEFAULTS.ltvOther, 'estimate', t.ltvNote)}
+        {field('owner', t.owner, BUY_DEFAULTS.owner, 'estimate', t.ownerNote, symbol)}
+      </details>
+      <p className="muted small">{t.partner}</p>
+    </section>
+  );
+}
+
+interface ResultsProps {
+  ctx: Ctx;
+  places: BuyPlace[];
+  focus: BuyPlace;
+  rent: (city: City) => number;
+  set: (b: BuyInputs) => void;
+  setFocus: (id: string) => void;
+  lang: Lang;
+  symbol: string;
+  money: (n: number) => string;
+}
+
+const COLORS = { payment: '#E2663B', owner: '#F4C77A', living: '#9DB8EC', left: '#5FBF86' };
+
+export function BuyResults({ ctx, places, focus: f, rent, set: ctxSet, setFocus, lang, symbol, money }: ResultsProps) {
+  const T = dict[lang];
+  const t = T.buy;
+  const { b, region, data, savings, income } = ctx;
+  const r = f.result;
+  const a = assumptions(data, b, region, f.city);
+  const years = a.years;
+  const typeName = data.buy!.types.find((x) => x.id === b.typeId)?.name[lang] ?? '';
+  const rentHere = rent(f.city);
+  const pct = (x: number) => `${Math.round(x * 1000) / 10}%`.replace('.', lang === 'nl' ? ',' : '.');
+
+  const base = Math.max(income, r.payment + f.owner + f.living) || 1;
+  const segments = [
+    { key: 'payment', label: t.monthPayment, color: COLORS.payment, share: r.payment / base },
+    { key: 'owner', label: t.monthOwner, color: COLORS.owner, share: f.owner / base },
+    { key: 'living', label: t.monthLiving, color: COLORS.living, share: f.living / base },
+  ];
+  if (f.left > 0) segments.push({ key: 'left', label: T.leftOver, color: COLORS.left, share: f.left / base });
+
+  const reasons: string[] = [];
+  if (r.price > 0 && !r.ok) reasons.push(t.shortCash(money(r.cash - savings)));
+  if (r.price > 0 && !r.ok && r.limitedBy === 'income') reasons.push(t.shortLoan);
+
+  const duty = dutyText();
+  const costRow = (k: 'duty' | 'notary' | 'deed', note: string, tag: RowTag) => {
+    const typed = b.costs[k];
+    const shown = typed ?? String(Math.round(r[k]));
+    const label = t.rows[k][0];
+    return (
+      <div key={k} className="row">
+        <span className="dot" style={{ background: k === 'duty' ? '#E2663B' : k === 'notary' ? '#B9A3E6' : '#6E92DB' }} />
+        <div><div className="strong">{label}</div><div className="muted small">{note}</div></div>
+        <span className={`tag tag-${typed !== undefined ? 'yours' : tag}`}>{T.tags[typed !== undefined ? 'yours' : tag]}</span>
+        <div className="money-in">
+          <span aria-hidden="true">{symbol}</span>
+          <input className="in num" type="number" inputMode="decimal" min="0" value={shown} aria-label={label}
+            onChange={(e) => ctxSet({ ...b, costs: { ...b.costs, [k]: e.target.value } })} />
+        </div>
+        <span>{typed !== undefined && (
+          <button type="button" className="lnk" aria-label={T.resetLabel(label)} onClick={() => { const { [k]: _d, ...rest } = b.costs; ctxSet({ ...b, costs: rest }); }}>{T.reset}</button>
+        )}</span>
+      </div>
+    );
+  };
+  const line = (k: BuyRow, value: string, strong = false, cls = '') => (
+    <div key={k} className={`buy-line ${strong ? 'strong' : ''} ${cls}`}><span>{t.rows[k][0]}</span><span className="num">{value}</span></div>
+  );
+
+  const tips: string[] = [];
+  if (r.price > 0 && !r.ok && r.cash > savings) tips.push(t.tipMore(money(r.cash - savings)));
+  const cheaper = places.filter((p) => p.city.id !== f.city.id && p.price > 0 && p.price < f.price).sort((x, y) => x.price - y.price)[0];
+  if (cheaper && f.verdict === 'notYet') tips.push(t.tipCheaper(cheaper.city.name, money(cheaper.price)));
+  tips.push(t.tipFirst);
+
+  return (
+    <>
+      <div className="hero">
+        <div className="hero-top">
+          <div>
+            <div className="hero-lead">{f.max > 0 ? t.upTo(f.city.name) : t.cannot(f.city.name)}</div>
+            <div className="hero-num num">{money(f.max)}</div>
+            <div className="hero-lead">{t.upToSub}</div>
+          </div>
+          <span className={`pill v-${f.verdict}`}>{t.verdict[f.verdict]}</span>
+        </div>
+        <p className="hero-text">{[t.verdictText[f.verdict], ...reasons].join(' ')}</p>
+        <div className="bar" role="img" aria-label={segments.map((s) => `${s.label} ${Math.round(s.share * 100)}%`).join(', ')}>
+          {segments.map((s) => <div key={s.key} style={{ width: `${Math.max(0, s.share) * 100}%`, background: s.color }} />)}
+        </div>
+        <div className="legend">
+          {segments.map((s) => <span key={s.key}><i style={{ background: s.color }} />{s.label}</span>)}
+        </div>
+        <div className="tiles">
+          <div className="tile"><div className="tile-lbl">{t.cashNeeded}</div><div className="tile-num num">{money(r.cash)}</div><div className={`tile-sub ${r.ok ? 'ok' : 'warn'}`}>{t.youHave(money(savings))}</div></div>
+          <div className="tile"><div className="tile-lbl">{t.loan}</div><div className="tile-num num">{money(r.loan)}</div><div className="tile-sub">{r.limitedBy === 'income' ? t.loanByIncome : t.loanByLtv(Math.round(a.maxLtv * 100))}</div></div>
+          <div className="tile"><div className="tile-lbl">{t.payment}</div><div className="tile-num num">{money(r.payment)}</div><div className="tile-sub">{t.years2(years)} · {t.rentHere(money(rentHere))}</div></div>
+        </div>
+      </div>
+
+      {places.length > 1 && (
+        <div>
+          <h2 className="h2">{t.compareTitle}</h2>
+          <p className="muted hint">{t.compareHint}</p>
+          <div className="compare">
+            {places.map((p) => (
+              <label key={p.city.id} className={`city-card ${p.city.id === f.city.id ? 'on' : ''}`}>
+                <span className="city-card-top"><strong>{p.city.name}</strong>
+                  <input type="radio" name="focus" checked={p.city.id === f.city.id} onChange={() => setFocus(p.city.id)} />
+                </span>
+                <span className={`city-card-num num v-text-${p.verdict}`}>{money(p.price)}</span>
+                <span className="muted small">{typeName}, {t.typical}</span>
+                <span className="mini"><span className={`v-bg-${p.verdict}`} style={{ width: `${Math.min(100, p.price ? (p.max / p.price) * 100 : 0)}%` }} /></span>
+                <span className={`small strong v-text-${p.verdict}`}>{t.verdict[p.verdict]}</span>
+              </label>
+            ))}
+          </div>
+        </div>
+      )}
+
+      <div className="card">
+        <h2 className="h2">{t.breakdownTitle(f.city.name, money(r.price))}</h2>
+        <p className="muted hint">{t.breakdownHint} {t.note}</p>
+        <div className="row">
+          <span className="dot" style={{ background: '#1D2B4F' }} />
+          <div><div className="strong">{t.rows.price[0]}</div><div className="muted small">{priceNote()}</div></div>
+          <span className={`tag tag-${f.priceTag}`}>{T.tags[f.priceTag]}</span>
+          <div className="money-in num strong buy-static">{money(r.price)}</div>
+          <span />
+        </div>
+        {costRow('duty', duty, 'official')}
+        {costRow('notary', t.rows.notary[1], 'estimate')}
+        {costRow('deed', t.rows.deed[1], 'estimate')}
+        <div className="buy-sum">
+          {line('total', money(r.price + r.extra), true)}
+          {line('loan', `− ${money(r.loan)}`)}
+          {line('cash', money(r.cash), true)}
+          {line('savings', money(savings))}
+          <div className={`buy-line strong ${r.savingsLeft >= 0 ? 'v-text-comfortable' : 'v-text-notYet'}`}>
+            <span>{r.savingsLeft >= 0 ? t.left : t.short}</span><span className="num">{money(Math.abs(r.savingsLeft))}</span>
+          </div>
+        </div>
+      </div>
+
+      <div className="card">
+        <h2 className="h2">{t.monthTitle}</h2>
+        <p className="muted hint">{t.vsRent(money(r.payment), money(rentHere), f.city.name)}</p>
+        <div className="buy-sum">
+          <div className="buy-line"><span>{t.monthPayment} <span className="muted small">({pct(a.rate / 100)}, {t.years2(years)})</span></span><span className="num">{money(r.payment)}</span></div>
+          <div className="buy-line"><span>{t.monthOwner}</span><span className="num">{money(f.owner)}</span></div>
+          <div className="buy-line"><span>{t.monthLiving} <span className="muted small">({t.monthLivingNote})</span></span><span className="num">{money(f.living)}</span></div>
+          <div className="buy-line strong"><span>{t.monthTotal}</span><span className="num">{money(r.payment + f.owner + f.living)}</span></div>
+          <div className={`buy-line strong ${f.left >= 0 ? 'v-text-comfortable' : 'v-text-notYet'}`}><span>{f.left >= 0 ? t.monthLeft : t.monthShort}</span><span className="num">{money(Math.abs(f.left))}</span></div>
+        </div>
+      </div>
+
+      <div className="tips">
+        <h2 className="h3">{T.tipsTitle}</h2>
+        {tips.map((tip) => <p key={tip}>{tip}</p>)}
+      </div>
+    </>
+  );
+
+  function priceNote() {
+    const sale = f.city.buy?.[b.typeId];
+    if (f.priceTag === 'yours' || !sale) return typeName;
+    const parts = [typeName, sale.estimated ? t.priceArea(money(sale.price), data.buy!.year) : t.priceHint(money(sale.price), data.buy!.year, sale.sales)];
+    if (sale.range) parts.push(t.priceRange(money(sale.range[0]), money(sale.range[1])));
+    return parts.join(' · ');
+  }
+
+  function dutyText() {
+    const [own, other] = t.dutyNote[a.region];
+    if (b.onlyHome) {
+      if (a.region === 'brussels' && r.price > 600_000) return `${t.dutyNote.brussels[1]} (> € 600.000)`;
+      return own;
+    }
+    return other;
+  }
+}

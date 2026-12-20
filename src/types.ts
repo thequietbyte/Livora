@@ -48,9 +48,32 @@ export interface City {
   /** Rent for other home types than the default one, where the source splits
    *  rents by home type (Canada, Korea). Keyed by HomeType id. */
   types?: Record<string, TypedRent>;
+  /** Median sale prices by kind of home (Belgium), for "Can I buy?". */
+  buy?: Record<string, SalePrice>;
   /** Set on a copy of the city when a home type other than the default is
    *  chosen, so a rent the user typed is kept per home type. */
   homeType?: string;
+}
+
+/** Median sale price of one kind of home in one place. */
+export interface SalePrice {
+  price: number;
+  /** Middle half of prices: 25th to 75th percentile. */
+  range?: [number, number];
+  /** Number of sales in the year. */
+  sales: number;
+  /** area: too few sales here, so the arrondissement's median is used. */
+  estimated?: 'area';
+}
+
+/** What "Can I buy?" needs for a country. */
+export interface BuyData {
+  /** Year of the sale prices. */
+  year: string;
+  /** Kinds of home with sale prices; the first is the default. */
+  types: { id: string; name: Localized }[];
+  /** Average rate on new home loans, % per year. */
+  rate: { value: number; period: string; url: string };
 }
 
 /** The rent of one home type in one place. */
@@ -109,6 +132,8 @@ export interface CountryData {
    *  describes. Absent: the country has only its one rent figure. */
   homeTypes?: HomeType[];
   regions: Region[];
+  /** Sale prices and mortgage rate, where "Can I buy?" is available. */
+  buy?: BuyData;
   /** True while the file holds sample figures rather than fetched data. */
   sample: boolean;
   updated: string;

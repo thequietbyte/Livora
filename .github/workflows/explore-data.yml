@@ -5,18 +5,30 @@ name: Explore data sources
 on:
   workflow_dispatch:
 
-permissions:
-  contents: write
-
 jobs:
   explore:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - name: Belgian sale prices and mortgage rate (one-off run on this branch)
+      - name: Belgian annual lease statistics (structure)
         run: |
-          python3 scripts/fetch_be_buy.py
-          git config user.name "livora-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/data/be.json
-          git commit -m "Belgium: sale prices and mortgage rate from official sources" && git push || echo "No changes"
+          curl -sS -L --max-time 300 -o leases.zip https://opendata.fin.belgium.be/download/datasets/fb6485c0-5ed8-11ee-b9b4-0050569393d1_20251231_csv_NA_01000.zip
+          unzip -o -q leases.zip -d leases
+          find leases -type f -exec ls -la {} \;
+          python3 - <<'PY'
+          import csv, glob, collections
+          for path in sorted(glob.glob('leases/**/*.csv', recursive=True)):
+              print('=====', path)
+              raw = open(path, 'rb').read(4000)
+              print(raw[:600])
+              with open(path, encoding='utf-8-sig', newline='') as f:
+                  sample = f.read(4000); f.seek(0)
+                  dialect = csv.Sniffer().sniff(sample, delimiters=',;|\t')
+                  rows = list(csv.DictReader(f, dialect=dialect))
+              print('rows:', len(rows), 'columns:', list(rows[0].keys()))
+              for col in rows[0].keys():
+                  vals = collections.Counter(r[col] for r in rows)
+                  if len(vals) < 25:
+                      print('  ', col, dict(vals.most_common(25)))
+              for r in [x for x in rows if 'Leuven' in str(x.values())][:12]:
+                  print(r)
+          PY
