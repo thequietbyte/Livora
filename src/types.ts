@@ -6,6 +6,14 @@ export type SourceType = 'official' | 'yearly' | 'estimate';
 
 export type CostKey = 'util' | 'energy' | 'internet' | 'mobile' | 'food' | 'transport';
 
+/** A monthly cost line for one person living alone. */
+export interface Cost {
+  value: number;
+  type: SourceType;
+  /** Where the figure comes from, shown under the line. */
+  note?: Localized;
+}
+
 export interface City {
   id: string;
   name: string;
@@ -27,6 +35,9 @@ export interface City {
   estimated?: 'few' | 'rooms' | 'adjusted' | 'none';
   /** The official figure, kept when we show a different one. */
   official?: number;
+  /** City-level values for cost lines whose region-level entry (or the
+   *  country's) describes the source, e.g. transport by city size. */
+  costs?: Partial<Record<CostKey, number>>;
   /** Typical deposit here, where the country's deposit is an amount (Korea).
    *  Falls back to the region's deposit. */
   deposit?: number;
@@ -37,6 +48,8 @@ export interface Region {
   name: string;
   /** Deposit: months of rent where deposit.kind is "months", else an amount. */
   deposit: number;
+  /** Costs for this region, where the source has regional figures. */
+  costs?: Partial<Record<CostKey, Cost>>;
   cities: City[];
 }
 
@@ -56,7 +69,8 @@ export interface CountryData {
   /** One-off cost of basic furniture and kitchen items. */
   furnishing: number;
   defaults: { salary: number; savings: number };
-  costs: Record<CostKey, { value: number; type: SourceType }>;
+  /** Country-wide costs; a region or city can override them. */
+  costs: Record<CostKey, Cost>;
   rentType: SourceType;
   /** What the rent figure means, e.g. which statistic and year. */
   rentNote?: Localized;

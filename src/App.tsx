@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import type { BenefitType, City, CountryData, Inputs, Lang } from './types';
-import { BENEFIT_EFFECT, evaluate, moneyIn, moveIn, num, type RowKey, type RowTag } from './calc';
+import { BENEFIT_EFFECT, costFor, evaluate, moneyIn, moveIn, num, type RowKey, type RowTag } from './calc';
 import { dict, initialLang } from './i18n';
 import { buildReport, markShared, sendReport, sharedOn } from './share';
 
@@ -364,7 +364,9 @@ export default function App() {
             };
             const note = r.key === 'rent' && !r.edited
               ? [rentNoteFor(f.city), range ? t.rentRange(money(range[0] * (inputs!.share === 'two' ? 0.5 : 1)), money(range[1] * (inputs!.share === 'two' ? 0.5 : 1))) : ''].filter(Boolean).join('. ')
-              : baseNote;
+              : r.key !== 'rent' && r.key !== 'other' && !r.edited
+                ? costFor(data!, region!, f.city, r.key).note?.[lang] ?? baseNote
+                : baseNote;
             const shown = r.covered ? '0' : r.edited ? inputs!.overrides[r.overrideKey] : String(Math.round(r.estimate));
             return (
               <div key={r.key} className="row">

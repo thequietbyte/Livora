@@ -1,4 +1,4 @@
-import type { BenefitType, City, CostKey, CountryData, Inputs, Region, SourceType } from './types';
+import type { BenefitType, City, Cost, CostKey, CountryData, Inputs, Region, SourceType } from './types';
 
 export type RowKey = 'rent' | CostKey | 'other';
 export type RowTag = SourceType | 'yours' | 'covered';
@@ -54,19 +54,27 @@ export function moneyIn(inputs: Inputs) {
   return { salary, benefits, total: salary + benefits };
 }
 
+/** The cost line for a place: the city's value if it has one, described by the
+ *  region's entry if it has one, else the country's. */
+export function costFor(data: CountryData, region: Region, city: City, key: CostKey): Cost {
+  const described = region.costs?.[key] ?? data.costs[key];
+  const own = city.costs?.[key];
+  return own === undefined ? described : { ...described, value: own };
+}
+
 export function costRows(data: CountryData, region: Region, city: City, inputs: Inputs): CostRow[] {
   const factor = inputs.share === 'two' ? 0.5 : 1;
   const effects = new Set(inputs.benefits.map((b) => BENEFIT_EFFECT[b.type]));
 
   return ROW_ORDER.map((key) => {
     const overrideKey = key === 'rent' ? rentKey(region, city) : key;
-    const base = key === 'rent' ? city.rent : key === 'other' ? 0 : data.costs[key].value;
+    const base = key === 'rent' ? city.rent : key === 'other' ? 0 : costFor(data, region, city, key).value;
     const estimate = base * (SPLITS[key] ? factor : 1);
     const coverer = COVERED_BY[key];
     const covered = !!coverer && effects.has(coverer);
     const edited = !covered && inputs.overrides[overrideKey] !== undefined;
     const value = covered ? 0 : edited ? num(inputs.overrides[overrideKey]) : estimate;
-    const source: RowTag = key === 'rent' ? (city.estimated ? 'estimate' : data.rentType) : key === 'other' ? 'yours' : data.costs[key].type;
+    const source: RowTag = key === 'rent' ? (city.estimated ? 'estimate' : data.rentType) : key === 'other' ? 'yours' : costFor(data, region, city, key).type;
     const tag: RowTag = covered ? 'covered' : edited ? 'yours' : source;
     return { key, overrideKey, value, estimate, edited, covered, tag };
   });

@@ -9,6 +9,10 @@ jobs:
   explore:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+      - name: Try Canada cost script
+        continue-on-error: true
+        run: python3 scripts/fetch_ca.py && python3 scripts/fetch_ca_costs.py && python3 -c "import json;d=json.load(open('public/data/ca.json'));print([(c['name'],c.get('costs')) for r in d['regions'] for c in r['cities']][:25])"
       - name: Statbel HBS and Statistics Korea files
         continue-on-error: true
         run: |
