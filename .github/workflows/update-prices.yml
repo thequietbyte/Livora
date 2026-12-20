@@ -27,6 +27,9 @@ jobs:
       - name: Canada, rent per city
         run: python3 scripts/fetch_ca.py
       - name: South Korea, rent per city or district
+        # The Korean site is sometimes unreachable from abroad; keep the other
+        # countries' updates when it is, and try again next time.
+        continue-on-error: true
         run: python3 scripts/fetch_kr.py
       - name: Commit new prices
         run: |

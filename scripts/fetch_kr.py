@@ -174,7 +174,15 @@ def download(kinds: dict, ranges: list[tuple[str, str]]) -> list[tuple[str, str]
     jar = http.cookiejar.CookieJar()
     opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))
     opener.addheaders = [("User-Agent", "Mozilla/5.0 (livora-data)"), ("Referer", PAGE)]
-    opener.open(PAGE, timeout=60).read()
+    for attempt in range(5):        # the site is sometimes slow to answer from abroad
+        try:
+            opener.open(PAGE, timeout=90).read()
+            break
+        except Exception as e:  # noqa: BLE001
+            print(f"  opening the download page failed ({e}); retrying")
+            time.sleep(30 * (attempt + 1))
+    else:
+        sys.exit("rt.molit.go.kr did not answer; keeping the old file.")
     files = []
     for kind in kinds:
         for start, end in ranges:
