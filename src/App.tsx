@@ -299,7 +299,7 @@ export default function App() {
             const [label, baseNote] = rowText(r.key);
             const range = f.city.range;
             const note = r.key === 'rent' && !r.edited
-              ? [f.city.estimated ? t.rentEstimated : data.rentNote?.[lang] ?? baseNote, range ? t.rentRange(money(range[0] * (inputs!.share === 'two' ? 0.5 : 1)), money(range[1] * (inputs!.share === 'two' ? 0.5 : 1))) : ''].filter(Boolean).join('. ')
+              ? [f.city.estimated === 'rooms' ? t.rentRooms(money(f.city.official ?? 0)) : f.city.estimated ? t.rentEstimated : data.rentNote?.[lang] ?? baseNote, range ? t.rentRange(money(range[0] * (inputs!.share === 'two' ? 0.5 : 1)), money(range[1] * (inputs!.share === 'two' ? 0.5 : 1))) : ''].filter(Boolean).join('. ')
               : baseNote;
             const shown = r.covered ? '0' : r.edited ? inputs!.overrides[r.overrideKey] : String(Math.round(r.estimate));
             return (

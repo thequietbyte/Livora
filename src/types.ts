@@ -17,8 +17,11 @@ export interface City {
   range?: [number, number];
   /** Number of leases the figure is based on. */
   leases?: number;
-  /** True when the place had too few leases and uses its region's figure. */
-  estimated?: boolean;
+  /** Set when the place uses its region's figure: too few leases, or so many
+   *  student rooms that the official median says little about a flat. */
+  estimated?: 'few' | 'rooms';
+  /** The official median, kept when we show a different figure. */
+  official?: number;
 }
 
 export interface Region {

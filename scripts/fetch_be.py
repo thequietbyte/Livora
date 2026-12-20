@@ -6,7 +6,10 @@ lease registered in each municipality. We use leases registered as housing,
 any kind of landlord, rented by a private person, and take the median.
 
 Municipalities with too few leases have no published figures. They get their
-province's median, labelled as an estimate.
+province's median, labelled as an estimate. In student towns (Leuven,
+Louvain-la-Neuve, Diepenbeek...) cheap student rooms pull the median far below
+what a flat costs, so where the median is under 75% of the province's we also
+use the province median, again labelled, and keep the official figure.
 
 Usage:
   python3 scripts/fetch_be.py                 # download the newest version
@@ -48,6 +51,9 @@ PROVINCES = [
 ]
 # Rental deposit in months of rent: Flanders 3, Brussels 2, Wallonia 2
 # (blocked account; a bank guarantee in Wallonia can be 3).
+
+# A median below this share of the province median signals many student rooms.
+STUDENT_ROOM_RATIO = 0.75
 
 # German-speaking municipalities use their German name.
 GERMAN = {"63001", "63012", "63013", "63023", "63040", "63048", "63061", "63067", "63087"}
@@ -121,20 +127,22 @@ def build_regions(rows: list[dict]) -> tuple[list[dict], dict]:
         fallback = round(statistics.median(known))
         cities = []
         for r, m in zip(members, medians):
-            measured = bool(m)
+            rooms = bool(m) and m < STUDENT_ROOM_RATIO * fallback
+            measured = bool(m) and not rooms
             city = {
                 "id": slug(display_name(r)),
                 "name": display_name(r),
                 "nis": r["NISCode"],
                 "rent": round(m) if measured else fallback,
             }
-            if measured:
+            if m:
                 p25, p75 = to_float(r["RentP25"]), to_float(r["RentP75"])
                 if p25 and p75:
                     city["range"] = [round(p25), round(p75)]
                 city["leases"] = int(float(r["RentsNumber"] or 0))
-            else:
-                city["estimated"] = True
+                city["official"] = round(m)
+            if not measured:
+                city["estimated"] = "rooms" if rooms else "few"
             cities.append(city)
             stats["municipalities"] += 1
             stats["measured" if measured else "filled"] += 1
