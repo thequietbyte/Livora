@@ -34,6 +34,11 @@ button { font: inherit; }
 .lang button.on { background: #fff; color: var(--ink); font-weight: 700; box-shadow: 0 1px 2px rgba(29, 43, 79, .12); }
 .main { flex: 1; padding-top: 12px; padding-bottom: 48px; }
 .footer { padding-top: 16px; padding-bottom: 32px; font-size: 13px; color: var(--muted); }
+.footer p { margin: 0 0 6px; }
+.header-actions { display: flex; align-items: center; gap: 10px; }
+.coffee { display: inline-flex; align-items: center; gap: 8px; height: 42px; padding: 0 14px; border-radius: 10px; background: #FFDD00; color: var(--ink); font-weight: 700; font-size: 14px; text-decoration: none; box-shadow: 0 1px 2px rgba(29, 43, 79, .12); transition: transform .15s ease, box-shadow .15s ease; }
+.coffee:hover { color: var(--ink); transform: translateY(-1px); box-shadow: 0 4px 12px rgba(29, 43, 79, .14); }
+.coffee:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 
 .title { margin: 0 0 10px; font-family: var(--display); font-size: clamp(32px, 5vw, 46px); line-height: 1.05; font-weight: 800; letter-spacing: -0.03em; max-width: 760px; }
 .accent { color: var(--accent); }
@@ -142,6 +147,8 @@ button { font: inherit; }
 
 @media (max-width: 640px) {
   .header, .main, .footer { padding-left: 16px; padding-right: 16px; }
+  .coffee { padding: 0 11px; }
+  .coffee-label { display: none; }
   .card, .hero { padding: 18px; }
   .row { grid-template-columns: 10px minmax(0, 1fr) 120px; row-gap: 6px; }
   .row .tag { grid-column: 2; justify-self: start; }
