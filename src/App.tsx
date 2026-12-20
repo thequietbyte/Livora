@@ -1,5 +1,6 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import type { BenefitType, City, CountryData, Inputs, Lang } from './types';
+import { convertTyped, rate, type Rates } from './fx';
 import { BENEFIT_EFFECT, costFor, evaluate, moneyIn, moveIn, num, type RowKey, type RowTag } from './calc';
 import { dict, initialLang } from './i18n';
 import { buildReport, markShared, sendReport, sharedOn } from './share';
@@ -32,6 +33,13 @@ const BENEFIT_DEFAULTS: Partial<Record<BenefitType, Record<string, number>>> = {
 
 const BENEFIT_TYPES: BenefitType[] = ['meal', 'eco', 'car', 'phone', 'commute', 'other'];
 
+/** An amount the user typed, kept in the currency they typed it in, while
+ *  the field shows it converted to the chosen country's currency. */
+interface Typed { currency: string; value: string }
+/** What was converted on the last country change, per field. A field drops
+ *  out as soon as the user types in it, since the value is then theirs. */
+interface Conversion { salary?: Typed; savings?: Typed; benefits?: boolean; failed?: string }
+
 function freshInputs(data: CountryData): Inputs {
   return {
     salary: String(data.defaults.salary),
@@ -61,6 +69,16 @@ export default function App() {
   const [shareState, setShareState] = useState<'idle' | 'sending' | 'done' | 'error'>('idle');
   useEffect(() => { setShareAgree(false); setShareState('idle'); }, [focusId, countryFile]);
 
+  // Exchange rates (ECB, saved at build time) to carry the income across countries.
+  const [fx, setFx] = useState<Rates | null>(null);
+  useEffect(() => {
+    fetch('./data/fx.json').then((r) => (r.ok ? r.json() : null)).then(setFx).catch(() => setFx(null));
+  }, []);
+  const [conv, setConv] = useState<Conversion>({});
+  // What the user had typed when they switched country, applied once the new
+  // country's data has loaded.
+  const carry = useRef<{ currency: string; inputs: Inputs; untouched: boolean; conv: Conversion } | null>(null);
+
   useEffect(() => {
     document.documentElement.lang = lang;
     localStorage.setItem('livora.lang', lang);
@@ -84,7 +102,42 @@ export default function App() {
     setSelected(picks);
     setFocusId(picks[0]);
     setQuery('');
-    setInputs(freshInputs(data));
+    const fresh = freshInputs(data);
+    const c = carry.current;
+    carry.current = null;
+    if (!c || c.untouched || c.currency === data.currency) {
+      // Defaults are typical figures for each country: switch them along.
+      if (c && !c.untouched) { setInputs({ ...fresh, salary: c.inputs.salary, savings: c.inputs.savings, benefits: c.inputs.benefits, share: c.inputs.share }); setConv(c.conv); return; }
+      setInputs(fresh);
+      setConv({});
+      return;
+    }
+    // Convert what the user typed. Start from the amount as they first typed
+    // it, so going Belgium > Korea > Canada doesn't add up rounding.
+    const toPerEuro = rate(fx, 'EUR', data.currency);
+    const next: Conversion = {};
+    const carryField = (field: 'salary' | 'savings'): string | null => {
+      const from = c.conv[field] ?? { currency: c.currency, value: c.inputs[field] };
+      if (from.currency === data.currency) return from.value;
+      const r = rate(fx, from.currency, data.currency);
+      if (r === null || toPerEuro === null) return null;
+      next[field] = from;
+      return convertTyped(from.value, r, toPerEuro);
+    };
+    const salary = carryField('salary');
+    const savings = carryField('savings');
+    const r = rate(fx, c.currency, data.currency);
+    if (salary === null || savings === null || r === null || toPerEuro === null) {
+      setInputs(fresh);
+      setConv({ failed: c.currency });
+      return;
+    }
+    const benefits = c.inputs.benefits.map((b) => ({ ...b, amount: convertTyped(b.amount, r, toPerEuro) }));
+    if (benefits.some((b) => BENEFIT_EFFECT[b.type] === 'add' && num(b.amount) > 0)) next.benefits = true;
+    setInputs({ ...fresh, salary, savings, benefits, share: c.inputs.share });
+    setConv(next);
+    // fx is read once per country change; a late rates file shouldn't reset the form.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [data]);
 
   const region = data?.regions.find((r) => r.id === regionId) ?? data?.regions[0];
@@ -93,8 +146,14 @@ export default function App() {
     if (!data) return null;
     const nf = new Intl.NumberFormat(data.locale, { style: 'currency', currency: data.currency, maximumFractionDigits: 0 });
     const symbol = nf.formatToParts(0).find((p) => p.type === 'currency')?.value ?? data.currency;
-    return { money: (n: number) => nf.format(Math.round(n)), symbol };
-  }, [data]);
+    let currencyName = data.currency;
+    try { currencyName = new Intl.DisplayNames([lang === 'nl' ? 'nl-BE' : 'en-GB'], { type: 'currency' }).of(data.currency) ?? data.currency; } catch { /* keep code */ }
+    return { money: (n: number) => nf.format(Math.round(n)), symbol, currencyName };
+  }, [data, lang]);
+
+  /** Format an amount in any currency, in the reader's language. */
+  const fmtAny = (n: number, currency: string, digits = 0) =>
+    new Intl.NumberFormat(lang === 'nl' ? 'nl-BE' : 'en-GB', { style: 'currency', currency, maximumFractionDigits: digits, minimumFractionDigits: 0 }).format(n);
 
   if (error) return <Shell lang={lang} setLang={setLang}><p className="card notice">{t.loadError}</p></Shell>;
   if (!data || !region || !inputs || !fmt) return <Shell lang={lang} setLang={setLang}><p className="card notice">{t.loading}</p></Shell>;
@@ -110,6 +169,12 @@ export default function App() {
   const visible = region.cities.filter((c) => c.name.toLowerCase().includes(q) || (c.local ?? '').includes(q));
 
   const set = (patch: Partial<Inputs>) => setInputs({ ...inputs, ...patch });
+  const switchCountry = (file: string) => {
+    if (file === countryFile) return;
+    const untouched = inputs.salary === String(data.defaults.salary) && inputs.savings === String(data.defaults.savings);
+    carry.current = { currency: data.currency, inputs, untouched, conv };
+    setCountryFile(file);
+  };
   const pickRegion = (id: string) => {
     const r = data.regions.find((x) => x.id === id)!;
     setRegionId(r.id);
@@ -143,7 +208,7 @@ export default function App() {
             <h2 className="step"><span className="step-no">1</span>{t.where}</h2>
             <label>
               <span className="lbl">{t.country}</span>
-              <select className="in" value={countryFile} onChange={(e) => setCountryFile(e.target.value)}>
+              <select className="in" value={countryFile} onChange={(e) => switchCountry(e.target.value)}>
                 {COUNTRIES.map((c) => (
                   <option key={c.file} value={c.file}>{cache[c.file]?.name[lang] ?? { BE: lang === 'nl' ? 'België' : 'Belgium', CA: 'Canada', KR: lang === 'nl' ? 'Zuid-Korea' : 'South Korea' }[c.code]}</option>
                 ))}
@@ -183,9 +248,11 @@ export default function App() {
           <section className="stack">
             <h2 className="step"><span className="step-no">2</span>{t.income}</h2>
             <label>
-              <span className="lbl">{t.salary} ({fmt.symbol})</span>
-              <input className="in num" type="number" inputMode="decimal" min="0" value={inputs.salary} onChange={(e) => set({ salary: e.target.value })} />
+              <span className="lbl">{t.salary} <span className="cur">{t.inCurrency(fmt.currencyName, fmt.symbol)}</span></span>
+              <input className="in num" type="number" inputMode="decimal" min="0" value={inputs.salary} aria-describedby="fx-note"
+                onChange={(e) => { set({ salary: e.target.value }); setConv(({ salary: _s, ...rest }) => rest); }} />
             </label>
+            {renderConversion()}
             <div>
               <span className="lbl">{t.benefits}</span>
               {inputs.benefits.map((b) => {
@@ -216,9 +283,13 @@ export default function App() {
               </select>
             </label>
             <label>
-              <span className="lbl">{t.savings} ({fmt.symbol})</span>
-              <input className="in num" type="number" inputMode="decimal" min="0" value={inputs.savings} onChange={(e) => set({ savings: e.target.value })} />
+              <span className="lbl">{t.savings} <span className="cur">{t.inCurrency(fmt.currencyName, fmt.symbol)}</span></span>
+              <input className="in num" type="number" inputMode="decimal" min="0" value={inputs.savings}
+                onChange={(e) => { set({ savings: e.target.value }); setConv(({ savings: _s, ...rest }) => rest); }} />
             </label>
+            {conv.savings && (
+              <p className="fx-small">{t.fx.savingsFrom(fmtAny(num(conv.savings.value), conv.savings.currency), money(num(inputs.savings)))}</p>
+            )}
           </section>
         </form>
 
@@ -232,6 +303,33 @@ export default function App() {
       </div>
     </Shell>
   );
+
+  /** The box under the salary that says the amount was converted, and how. */
+  function renderConversion() {
+    if (conv.failed) return <p id="fx-note" className="fx fx-warn" role="status">{t.fx.failed(conv.failed, fmt!.currencyName)}</p>;
+    const from = conv.salary;
+    if (!from) return null;
+    const r = rate(fx, from.currency, data!.currency)!;
+    // Show the rate the readable way round: 1 of the bigger unit.
+    const [one, other, x] = r >= 1 ? [from.currency, data!.currency, r] : [data!.currency, from.currency, 1 / r];
+    const rateText = `${fmtAny(1, one)} = ${fmtAny(x, other, x < 10 ? 4 : 2)}`;
+    const date = new Date(fx!.date).toLocaleDateString(lang === 'nl' ? 'nl-BE' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+    return (
+      <div id="fx-note" className="fx" role="status">
+        <div className="fx-head">{t.fx.title}</div>
+        <div className="fx-line num">
+          <span className="fx-from">{fmtAny(num(from.value), from.currency)}</span>
+          <span aria-hidden="true" className="fx-arrow">→</span>
+          <span className="fx-to">{money(num(inputs!.salary))}</span>
+        </div>
+        <div className="fx-small">
+          {t.fx.rate(rateText)} · <a href={fx!.url} target="_blank" rel="noreferrer">{t.fx.source(fx!.source, date)}</a>
+        </div>
+        {conv.benefits && <div className="fx-small">{t.fx.benefitsToo}</div>}
+        <div className="fx-small">{t.fx.edit}</div>
+      </div>
+    );
+  }
 
   function renderShare() {
     const f = focus!;
@@ -309,6 +407,9 @@ export default function App() {
               <div className="hero-lead">{f.left >= 0 ? t.youWouldHave(f.city.name) : t.youWouldBeShort(f.city.name)}</div>
               <div className="hero-num num">{money(Math.abs(f.left))}</div>
               <div className="hero-lead">{t.afterBills}</div>
+              {conv.salary && rate(fx, data!.currency, conv.salary.currency) && (
+                <div className="hero-fx">{t.fx.about(fmtAny(Math.abs(f.left) * rate(fx, data!.currency, conv.salary.currency)!, conv.salary.currency))}</div>
+              )}
             </div>
             <span className={`pill v-${f.verdict}`}>{t.verdict[f.verdict]}</span>
           </div>
@@ -320,7 +421,7 @@ export default function App() {
             {segments.map((s) => <span key={s.key}><i style={{ background: s.color }} />{s.label}</span>)}
           </div>
           <div className="tiles">
-            <div className="tile"><div className="tile-lbl">{t.moneyIn}</div><div className="tile-num num">{money(income.total)}</div><div className="tile-sub">{t.salaryPlus(money(income.benefits))}</div></div>
+            <div className="tile"><div className="tile-lbl">{t.moneyIn}</div><div className="tile-num num">{money(income.total)}</div><div className="tile-sub">{t.salaryPlus(money(income.benefits))}{conv.salary && <><br />{t.fx.salaryWas(fmtAny(num(conv.salary.value), conv.salary.currency))}</>}</div></div>
             <div className="tile"><div className="tile-lbl">{t.costsMonth}</div><div className="tile-num num">{money(f.costs)}</div><div className="tile-sub">{t.ofMoneyIn(income.total ? `${Math.round((f.costs / income.total) * 100)}%` : '–')}</div></div>
             <div className="tile"><div className="tile-lbl">{t.moveIn}</div><div className="tile-num num">{money(move.total)}</div><div className={`tile-sub ${savings >= move.total ? 'ok' : 'warn'}`}>{depositNote}{t.plusFirstRent}</div></div>
           </div>

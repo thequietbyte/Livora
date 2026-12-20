@@ -1,0 +1,33 @@
+name: Update exchange rates
+
+# Saves the European Central Bank's latest euro rates to public/data/fx.json,
+# used to convert a salary between countries. Every build also tries to fetch
+# them; this keeps the file fresh when nothing else is pushed.
+on:
+  schedule:
+    - cron: '0 17 * * 1'   # Mondays, 17:00 UTC (the ECB publishes around 16:00 CET)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/fetch-rates.mjs --strict
+      - name: Commit new rates
+        run: |
+          git add public/data/fx.json
+          if git diff --cached --quiet; then
+            echo "No change."
+            exit 0
+          fi
+          git config user.name "livora-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update exchange rates"
+          git push

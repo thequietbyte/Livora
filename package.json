@@ -6,10 +6,12 @@
   "description": "Livora: find out if you can afford to move out, anywhere.",
   "scripts": {
     "dev": "vite",
+    "prebuild": "node scripts/fetch-rates.mjs",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
     "test": "vitest run",
-    "data:sample": "node scripts/make-sample-data.mjs"
+    "data:sample": "node scripts/make-sample-data.mjs",
+    "rates": "node scripts/fetch-rates.mjs --strict"
   },
   "dependencies": {
     "react": "^19.3.1",
