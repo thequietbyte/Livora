@@ -25,23 +25,23 @@
   },
   "energy": {
    "value": 110,
-   "type": "yearly"
+   "type": "estimate"
   },
   "internet": {
    "value": 80,
-   "type": "yearly"
+   "type": "estimate"
   },
   "mobile": {
    "value": 50,
-   "type": "yearly"
+   "type": "estimate"
   },
   "food": {
    "value": 460,
-   "type": "official"
+   "type": "estimate"
   },
   "transport": {
    "value": 156,
-   "type": "yearly"
+   "type": "estimate"
   }
  },
  "rentType": "official",

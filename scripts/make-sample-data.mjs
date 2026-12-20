@@ -38,9 +38,9 @@ const countries = {
     regionLabel: { en: 'Province', nl: 'Provincie' },
     deposit: { kind: 'months' }, furnishing: 1500, defaults: { salary: 2300, savings: 4000 },
     costs: {
-      util: { value: 45, type: 'estimate' }, energy: { value: 140, type: 'yearly' },
-      internet: { value: 50, type: 'yearly' }, mobile: { value: 20, type: 'yearly' },
-      food: { value: 360, type: 'estimate' }, transport: { value: 35, type: 'yearly' },
+      util: { value: 45, type: 'estimate' }, energy: { value: 140, type: 'estimate' },
+      internet: { value: 50, type: 'estimate' }, mobile: { value: 20, type: 'estimate' },
+      food: { value: 360, type: 'estimate' }, transport: { value: 35, type: 'estimate' },
     },
     rentType: 'official',
     regions: regions(10, [
@@ -62,9 +62,9 @@ const countries = {
     regionLabel: { en: 'Province or territory', nl: 'Provincie of territorium' },
     deposit: { kind: 'months' }, furnishing: 2000, defaults: { salary: 3800, savings: 6000 },
     costs: {
-      util: { value: 35, type: 'estimate' }, energy: { value: 110, type: 'yearly' },
-      internet: { value: 80, type: 'yearly' }, mobile: { value: 50, type: 'yearly' },
-      food: { value: 460, type: 'official' }, transport: { value: 156, type: 'yearly' },
+      util: { value: 35, type: 'estimate' }, energy: { value: 110, type: 'estimate' },
+      internet: { value: 80, type: 'estimate' }, mobile: { value: 50, type: 'estimate' },
+      food: { value: 460, type: 'estimate' }, transport: { value: 156, type: 'estimate' },
     },
     rentType: 'official',
     regions: regions(10, [
@@ -90,7 +90,7 @@ const countries = {
     costs: {
       util: { value: 80000, type: 'estimate' }, energy: { value: 90000, type: 'estimate' },
       internet: { value: 30000, type: 'estimate' }, mobile: { value: 45000, type: 'estimate' },
-      food: { value: 450000, type: 'yearly' }, transport: { value: 65000, type: 'estimate' },
+      food: { value: 450000, type: 'estimate' }, transport: { value: 65000, type: 'estimate' },
     },
     rentType: 'official',
     regions: regions(10000, [

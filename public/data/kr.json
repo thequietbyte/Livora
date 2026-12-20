@@ -37,7 +37,7 @@
   },
   "food": {
    "value": 450000,
-   "type": "yearly"
+   "type": "estimate"
   },
   "transport": {
    "value": 65000,
