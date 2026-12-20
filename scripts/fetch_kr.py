@@ -202,6 +202,8 @@ def download(kinds: dict, ranges: list[tuple[str, str]]) -> list[tuple[str, str]
                 except Exception as e:  # noqa: BLE001 - retry any network error
                     print(f"  {kind} {start}: {e}; retrying")
                     time.sleep(10 * (attempt + 1))
+            if not raw:
+                sys.exit(f"Could not download {KINDS[kind]} {start[:7]}; keeping the old file.")
             text = raw.decode("cp949", errors="replace")
             print(f"  {KINDS[kind]} {start[:7]}: {len(text.splitlines())} lines")
             files.append((kind, text))
