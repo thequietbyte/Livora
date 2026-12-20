@@ -183,3 +183,20 @@ button { font: inherit; }
 .fx-small a { color: inherit; }
 .hero-fx { margin-top: 4px; font-size: 14px; opacity: .8; }
 .home-hint { display: block; margin-top: 6px; }
+
+/* Rent / buy switch and "Can I buy?" */
+.mode { display: inline-flex; align-items: center; gap: 4px; background: #EDE6DC; padding: 4px; border-radius: 12px; margin: 0 0 24px; }
+.mode-lbl { padding: 0 10px 0 8px; font-size: 14px; font-weight: 600; color: var(--ink-2); }
+.mode button { min-width: 84px; height: 38px; border: 0; border-radius: 9px; background: transparent; color: #4B5670; font-weight: 700; font-size: 15px; cursor: pointer; }
+.mode button.on { background: var(--ink); color: #fff; }
+.buy-rules { border: 1.5px solid #EFE9E0; border-radius: 12px; padding: 4px 14px; }
+.buy-rules summary { cursor: pointer; font-weight: 700; padding: 10px 0; color: var(--ink-2); }
+.buy-rules p { margin: 0 0 8px; }
+.buy-field { margin-bottom: 14px; }
+.buy-field .lbl { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.buy-field .lbl .tag { font-weight: 700; }
+.buy-field .muted { display: block; margin-top: 4px; }
+.buy-static { text-align: right; padding-right: 12px; }
+.buy-sum { margin-top: 10px; border-top: 2px solid var(--ink); }
+.buy-line { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+.buy-line.strong { font-weight: 700; }
