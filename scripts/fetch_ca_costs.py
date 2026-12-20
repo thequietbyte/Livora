@@ -217,7 +217,9 @@ def main() -> None:
             for line, v in monthly(survey_geo).items():
                 if v > 0:
                     costs[line] = {"value": rounded(v), "type": "yearly", "note": note(line, region["name"], region["name"])}
-        region_transport = mbm_for(mbm_prov, biggest_size)
+        capital = {"yukon": "Yukon, Whitehorse", "northwest-territories": "Northwest Territories, Yellowknife",
+                   "nunavut": "Nunavut, Iqaluit"}.get(region["id"])
+        region_transport = transport[capital] * mbm_uplift if capital in transport else mbm_for(mbm_prov, biggest_size)
         if region_transport:
             costs["transport"] = {
                 "value": rounded(region_transport), "type": "yearly",
@@ -236,6 +238,14 @@ def main() -> None:
                 city["costs"] = {"transport": rounded(t)}
             else:
                 city.pop("costs", None)
+
+    region_t = [r["costs"]["transport"]["value"] for r in data["regions"] if "transport" in r["costs"]]
+    if region_t:
+        data["costs"]["transport"] = {
+            "value": round(statistics.median(region_t)), "type": "yearly",
+            "note": {"en": f"Transit pass or a modest car for one person (Statistics Canada Market Basket Measure, {mbm_year})",
+                     "nl": f"Abonnement openbaar vervoer of een bescheiden auto voor één persoon (Statistics Canada, {mbm_year})"},
+        }
 
     data["sources"] = [s for s in data["sources"] if "Survey of Household Spending" not in s["name"]
                        and "Market Basket" not in s["name"]] + [

@@ -12,13 +12,13 @@ jobs:
       - uses: actions/checkout@v4
       - name: Try Canada cost script
         continue-on-error: true
-        run: python3 scripts/fetch_ca.py && python3 scripts/fetch_ca_costs.py && python3 -c "import json;d=json.load(open('public/data/ca.json'));print([(c['name'],c.get('costs')) for r in d['regions'] for c in r['cities']][:25])"
+        run: python3 scripts/fetch_ca.py && python3 scripts/fetch_ca_costs.py && python3 -c "import json;d=json.load(open('public/data/ca.json'));print(d['costs']['transport'], [(c['name'],c.get('costs')) for r in d['regions'] for c in r['cities'] if c['name'] in ('Toronto','Montréal','Vancouver','Whitehorse','Iqaluit','Timmins')])"
       - name: Statbel HBS and Statistics Korea files
         continue-on-error: true
         run: |
           set +e
           UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36"
-          for u in https://statbel.fgov.be/en/themes/housing/household-budget-survey-hbs https://statbel.fgov.be/nl/themas/huishoudens/huishoudbudgetonderzoek-hbo https://statbel.fgov.be/en/open-data?category=All&search_api_fulltext=budget; do
+          for u in https://statbel.fgov.be/en/themes/housing/household-budget-survey-hbs https://statbel.fgov.be/nl/themas/huishoudens/huishoudbudgetonderzoek-hbo 'https://statbel.fgov.be/en/open-data?category=All&search_api_fulltext=budget'; do
             echo "===== $u"
             curl -sS -L --max-time 60 -A "$UA" -o page.html -w "HTTP %{http_code} %{size_download}\n" "$u"
             grep -o 'href="[^"]*\.\(xlsx\|xls\|csv\|zip\)"' page.html | sort -u | head -40
