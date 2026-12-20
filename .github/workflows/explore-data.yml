@@ -9,38 +9,31 @@ jobs:
   explore:
     runs-on: ubuntu-latest
     steps:
-      - name: rt.molit.go.kr test download
+      - name: StatCan household spending tables
         run: |
+          for t in 11100222 11100224 11100225 11100233; do
+            curl -sS -L --max-time 300 -o $t.zip https://www150.statcan.gc.ca/n1/tbl/csv/$t-eng.zip && unzip -o -q $t.zip -d $t
+          done
           python3 - <<'PY'
-          import re, urllib.request, urllib.parse, http.cookiejar, json, io, csv
-          jar = http.cookiejar.CookieJar()
-          op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))
-          op.addheaders = [('User-Agent', 'Mozilla/5.0 livora-data'), ('Referer', 'https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=')]
-          base = 'https://rt.molit.go.kr'
-          page = op.open(base + '/pt/xls/xls.do?mobileAt=', timeout=60).read().decode('utf-8', 'replace')
-          print('cmm urls:', sorted(set(re.findall(r'/cmm/\w+\.do', page))))
-          i = page.find('srhSidoCd'); 
-          for m in re.finditer(r'.{0,300}(Sido|sido)List.{0,300}', page): print('CTX', m.group(0)[:600])
-          def post(path, form):
-              data = urllib.parse.urlencode(form).encode()
-              return op.open(base + path, data=data, timeout=300).read()
-          form = dict(srhThingNo='D', srhDelngSecd='2', srhAddrGbn='1', srhLfstsSecd='1', srhSidoCd='', srhSggCd='', srhEmdCd='', srhLoadCd='', srhHsmpCd='', srhArea='', srhLrArea='', srhFromAmount='', srhToAmount='', srhNewRonSecd='', srhFromDt='2026-10-01', srhToDt='2026-10-31', sidoNm='', sggNm='', emdNm='', loadNm='', areaNm='', hsmpNm='', mobileAt='')
-          for path in ('/cmm/ptSidoList.do', '/cmm/ptSggList.do'):
-              try:
-                  out = post(path, form | {'srhSidoCd': '11000'} if 'Sgg' in path else form)
-                  print(path, out[:800])
-              except Exception as e:
-                  print(path, 'ERR', e)
-          print('check', post('/pt/xls/ptXlsDownDataCheck.do', form)[:300])
-          raw = post('/pt/xls/ptXlsCSVDown.do', form)
-          print('csv bytes', len(raw))
-          for enc in ('cp949', 'utf-8-sig'):
-              try:
-                  text = raw.decode(enc); print('encoding', enc); break
-              except UnicodeDecodeError:
-                  pass
-          lines = text.splitlines()
-          print('\n'.join(lines[:30]))
-          print('lines', len(lines))
+          import csv, glob, collections, re
+          WANT = re.compile(r'^(Food purchased from stores|Water, fuel and electricity|Electricity|Water and sewage|Natural gas|Communications|Internet|Cell|Mobile|Telephone|Public transportation|Private transportation|Total current consumption|Rent|Tenants. insurance|Gas and other fuels)', re.I)
+          for t in ('11100222', '11100224', '11100225', '11100233'):
+              path = [p for p in glob.glob(t + '/*.csv') if 'MetaData' not in p][0]
+              rows = list(csv.DictReader(open(path, encoding='utf-8-sig', newline='')))
+              cols = [c for c in rows[0] if c not in ('DGUID','UOM_ID','SCALAR_ID','VECTOR','COORDINATE','SYMBOL','TERMINATED','DECIMALS','VALUE','STATUS','UOM','SCALAR_FACTOR')]
+              print('=====', t, len(rows), cols)
+              for c in cols:
+                  v = collections.Counter(r[c] for r in rows)
+                  if c == 'Household expenditures, summary-level categories' or len(v) > 40:
+                      names = list(v)
+                      print('  ', c, len(v), [n for n in names if WANT.search(n.strip())][:60])
+                  else:
+                      print('  ', c, len(v), list(v))
+              latest = max(r['REF_DATE'] for r in rows)
+              cat = [c for c in cols if 'categor' in c.lower()][0]
+              shown = 0
+              for r in rows:
+                  if r['REF_DATE'] == latest and WANT.search(r[cat].strip()) and shown < 40 and ('One person' in str(r.values()) or 'Renter' in str(r.values()) or t in ('11100222','11100233')) and r['GEO'] in ('Canada', 'Ontario', 'Whitehorse, Yukon', 'Quebec'):
+                      print('   ', {c: r[c] for c in cols}, r['VALUE'], r['STATUS']); shown += 1
           PY
 
