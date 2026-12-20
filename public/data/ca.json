@@ -52,59 +52,119 @@
    "deposit": 1,
    "cities": [
     {
+     "id": "brooks",
+     "name": "Brooks",
+     "rent": 1150,
+     "official": 1176,
+     "estimated": "adjusted"
+    },
+    {
      "id": "calgary",
      "name": "Calgary",
-     "rent": 1620
+     "rent": 1550,
+     "official": 1581
     },
     {
-     "id": "edmonton",
-     "name": "Edmonton",
-     "rent": 1260
-    },
-    {
-     "id": "red-deer",
-     "name": "Red Deer",
-     "rent": 1510
-    },
-    {
-     "id": "lethbridge",
-     "name": "Lethbridge",
-     "rent": 1520
-    },
-    {
-     "id": "st-albert",
-     "name": "St. Albert",
-     "rent": 1600
-    },
-    {
-     "id": "medicine-hat",
-     "name": "Medicine Hat",
-     "rent": 1510
-    },
-    {
-     "id": "grande-prairie",
-     "name": "Grande Prairie",
-     "rent": 1280
-    },
-    {
-     "id": "airdrie",
-     "name": "Airdrie",
-     "rent": 1360
-    },
-    {
-     "id": "spruce-grove",
-     "name": "Spruce Grove",
-     "rent": 1330
-    },
-    {
-     "id": "fort-mcmurray",
-     "name": "Fort McMurray",
-     "rent": 1390
+     "id": "camrose",
+     "name": "Camrose",
+     "rent": 1200,
+     "official": 1228,
+     "estimated": "adjusted"
     },
     {
      "id": "canmore",
      "name": "Canmore",
-     "rent": 1350
+     "rent": 1820,
+     "official": 1858,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "cold-lake",
+     "name": "Cold Lake",
+     "rent": 1070,
+     "official": 1092,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "edmonton",
+     "name": "Edmonton",
+     "rent": 1270,
+     "official": 1301
+    },
+    {
+     "id": "grande-prairie",
+     "name": "Grande Prairie",
+     "rent": 1200,
+     "official": 1223,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "high-river",
+     "name": "High River",
+     "rent": 1080,
+     "official": 1106,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "lacombe",
+     "name": "Lacombe",
+     "rent": 1130,
+     "official": 1157,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "lethbridge",
+     "name": "Lethbridge",
+     "rent": 1280,
+     "official": 1370
+    },
+    {
+     "id": "lloydminster",
+     "name": "Lloydminster",
+     "rent": 1110,
+     "official": 1130,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "medicine-hat",
+     "name": "Medicine Hat",
+     "rent": 1100,
+     "official": 1120,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "red-deer",
+     "name": "Red Deer",
+     "rent": 1230,
+     "official": 1220
+    },
+    {
+     "id": "strathmore",
+     "name": "Strathmore",
+     "rent": 1260,
+     "official": 1283,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "sylvan-lake",
+     "name": "Sylvan Lake",
+     "rent": 1330,
+     "official": 1355,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "wetaskiwin",
+     "name": "Wetaskiwin",
+     "rent": 960,
+     "official": 984,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "wood-buffalo",
+     "name": "Wood Buffalo",
+     "rent": 1170,
+     "official": 1199,
+     "estimated": "adjusted"
     }
    ]
   },
@@ -114,69 +174,172 @@
    "deposit": 0.5,
    "cities": [
     {
-     "id": "vancouver",
-     "name": "Vancouver",
-     "rent": 2240
+     "id": "abbotsford-mission",
+     "name": "Abbotsford-Mission",
+     "rent": 1570,
+     "official": 1278
     },
     {
-     "id": "burnaby",
-     "name": "Burnaby",
-     "rent": 2160
-    },
-    {
-     "id": "surrey",
-     "name": "Surrey",
-     "rent": 2080
-    },
-    {
-     "id": "richmond",
-     "name": "Richmond",
-     "rent": 2060
-    },
-    {
-     "id": "victoria",
-     "name": "Victoria",
-     "rent": 1860
-    },
-    {
-     "id": "kelowna",
-     "name": "Kelowna",
-     "rent": 2040
-    },
-    {
-     "id": "coquitlam",
-     "name": "Coquitlam",
-     "rent": 1800
-    },
-    {
-     "id": "abbotsford",
-     "name": "Abbotsford",
-     "rent": 2040
-    },
-    {
-     "id": "nanaimo",
-     "name": "Nanaimo",
-     "rent": 2180
-    },
-    {
-     "id": "kamloops",
-     "name": "Kamloops",
-     "rent": 1940
-    },
-    {
-     "id": "north-vancouver",
-     "name": "North Vancouver",
-     "rent": 1720
-    },
-    {
-     "id": "prince-george",
-     "name": "Prince George",
-     "rent": 2020
+     "id": "campbell-river",
+     "name": "Campbell River",
+     "rent": 1530,
+     "official": 1282,
+     "estimated": "adjusted"
     },
     {
      "id": "chilliwack",
      "name": "Chilliwack",
-     "rent": 2080
+     "rent": 1410,
+     "official": 1222
+    },
+    {
+     "id": "courtenay",
+     "name": "Courtenay",
+     "rent": 1740,
+     "official": 1459,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "cranbrook",
+     "name": "Cranbrook",
+     "rent": 1250,
+     "official": 1052,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "dawson-creek",
+     "name": "Dawson Creek",
+     "rent": 1140,
+     "official": 959,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "duncan",
+     "name": "Duncan",
+     "rent": 1530,
+     "official": 1283,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "fort-st-john",
+     "name": "Fort St. John",
+     "rent": 1090,
+     "official": 917,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "kamloops",
+     "name": "Kamloops",
+     "rent": 1550,
+     "official": 1345
+    },
+    {
+     "id": "kelowna",
+     "name": "Kelowna",
+     "rent": 1900,
+     "official": 1597
+    },
+    {
+     "id": "nanaimo",
+     "name": "Nanaimo",
+     "rent": 1750,
+     "official": 1527
+    },
+    {
+     "id": "parksville",
+     "name": "Parksville",
+     "rent": 1840,
+     "official": 1546,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "penticton",
+     "name": "Penticton",
+     "rent": 1420,
+     "official": 1197,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "port-alberni",
+     "name": "Port Alberni",
+     "rent": 1180,
+     "official": 994,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "powell-river",
+     "name": "Powell River",
+     "rent": 1140,
+     "official": 957,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "prince-george",
+     "name": "Prince George",
+     "rent": 1440,
+     "official": 1214,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "prince-rupert",
+     "name": "Prince Rupert",
+     "rent": 1360,
+     "official": 1143,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "quesnel",
+     "name": "Quesnel",
+     "rent": 1060,
+     "official": 889,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "salmon-arm",
+     "name": "Salmon Arm",
+     "rent": 1370,
+     "official": 1151,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "squamish",
+     "name": "Squamish",
+     "rent": 1930,
+     "official": 1626,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "summerland",
+     "name": "Summerland",
+     "rent": 1600,
+     "official": 1349,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "vancouver",
+     "name": "Vancouver",
+     "rent": 2260,
+     "official": 1807
+    },
+    {
+     "id": "vernon",
+     "name": "Vernon",
+     "rent": 1470,
+     "official": 1234,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "victoria",
+     "name": "Victoria",
+     "rent": 2040,
+     "official": 1624
+    },
+    {
+     "id": "williams-lake",
+     "name": "Williams Lake",
+     "rent": 1290,
+     "official": 1082,
+     "estimated": "adjusted"
     }
    ]
   },
@@ -186,34 +349,38 @@
    "deposit": 0.5,
    "cities": [
     {
-     "id": "winnipeg",
-     "name": "Winnipeg",
-     "rent": 1510
-    },
-    {
      "id": "brandon",
      "name": "Brandon",
-     "rent": 1430
+     "rent": 860,
+     "official": 810,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "portage-la-prairie",
+     "name": "Portage La Prairie",
+     "rent": 880,
+     "official": 829,
+     "estimated": "adjusted"
     },
     {
      "id": "steinbach",
      "name": "Steinbach",
-     "rent": 1220
+     "rent": 1000,
+     "official": 944,
+     "estimated": "adjusted"
     },
     {
      "id": "thompson",
      "name": "Thompson",
-     "rent": 1340
+     "rent": 1070,
+     "official": 1007,
+     "estimated": "adjusted"
     },
     {
-     "id": "portage-la-prairie",
-     "name": "Portage la Prairie",
-     "rent": 1280
-    },
-    {
-     "id": "winkler",
-     "name": "Winkler",
-     "rent": 1280
+     "id": "winnipeg",
+     "name": "Winnipeg",
+     "rent": 1310,
+     "official": 1232
     }
    ]
   },
@@ -223,34 +390,50 @@
    "deposit": 1,
    "cities": [
     {
-     "id": "moncton",
-     "name": "Moncton",
-     "rent": 1400
+     "id": "bathurst",
+     "name": "Bathurst",
+     "rent": 940,
+     "official": 776,
+     "estimated": "adjusted"
     },
     {
-     "id": "saint-john",
-     "name": "Saint John",
-     "rent": 1260
+     "id": "campbellton",
+     "name": "Campbellton",
+     "rent": 1040,
+     "official": 851,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "edmundston",
+     "name": "Edmundston",
+     "rent": 870,
+     "official": 716,
+     "estimated": "adjusted"
     },
     {
      "id": "fredericton",
      "name": "Fredericton",
-     "rent": 1190
-    },
-    {
-     "id": "dieppe",
-     "name": "Dieppe",
-     "rent": 1230
+     "rent": 1470,
+     "official": 1208
     },
     {
      "id": "miramichi",
      "name": "Miramichi",
-     "rent": 1380
+     "rent": 810,
+     "official": 662,
+     "estimated": "adjusted"
     },
     {
-     "id": "bathurst",
-     "name": "Bathurst",
-     "rent": 1090
+     "id": "moncton",
+     "name": "Moncton",
+     "rent": 1310,
+     "official": 1164
+    },
+    {
+     "id": "saint-john",
+     "name": "Saint John",
+     "rent": 1230,
+     "official": 1001
     }
    ]
   },
@@ -260,34 +443,31 @@
    "deposit": 0.75,
    "cities": [
     {
-     "id": "st-john-s",
-     "name": "St. John's",
-     "rent": 1230
-    },
-    {
-     "id": "mount-pearl",
-     "name": "Mount Pearl",
-     "rent": 1190
-    },
-    {
      "id": "corner-brook",
      "name": "Corner Brook",
-     "rent": 1180
-    },
-    {
-     "id": "conception-bay-south",
-     "name": "Conception Bay South",
-     "rent": 1190
+     "rent": 1020,
+     "official": 776,
+     "estimated": "adjusted"
     },
     {
      "id": "gander",
      "name": "Gander",
-     "rent": 1020
+     "rent": 1120,
+     "official": 849,
+     "estimated": "adjusted"
     },
     {
      "id": "grand-falls-windsor",
      "name": "Grand Falls-Windsor",
-     "rent": 980
+     "rent": 820,
+     "official": 620,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "st-john-s",
+     "name": "St. John's",
+     "rent": 1400,
+     "official": 1064
     }
    ]
   },
@@ -297,39 +477,38 @@
    "deposit": 0.5,
    "cities": [
     {
+     "id": "cape-breton",
+     "name": "Cape Breton",
+     "rent": 1020,
+     "official": 840,
+     "estimated": "adjusted"
+    },
+    {
      "id": "halifax",
      "name": "Halifax",
-     "rent": 1790
-    },
-    {
-     "id": "dartmouth",
-     "name": "Dartmouth",
-     "rent": 1700
-    },
-    {
-     "id": "sydney",
-     "name": "Sydney",
-     "rent": 1500
-    },
-    {
-     "id": "truro",
-     "name": "Truro",
-     "rent": 1630
-    },
-    {
-     "id": "new-glasgow",
-     "name": "New Glasgow",
-     "rent": 1540
+     "rent": 1870,
+     "official": 1539
     },
     {
      "id": "kentville",
      "name": "Kentville",
-     "rent": 1500
+     "rent": 1270,
+     "official": 1044,
+     "estimated": "adjusted"
     },
     {
-     "id": "bridgewater",
-     "name": "Bridgewater",
-     "rent": 1760
+     "id": "new-glasgow",
+     "name": "New Glasgow",
+     "rent": 1020,
+     "official": 842,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "truro",
+     "name": "Truro",
+     "rent": 1230,
+     "official": 1011,
+     "estimated": "adjusted"
     }
    ]
   },
@@ -339,104 +518,372 @@
    "deposit": 1,
    "cities": [
     {
-     "id": "toronto",
-     "name": "Toronto",
-     "rent": 2020
-    },
-    {
-     "id": "ottawa",
-     "name": "Ottawa",
-     "rent": 1820
-    },
-    {
-     "id": "mississauga",
-     "name": "Mississauga",
-     "rent": 1930
-    },
-    {
-     "id": "brampton",
-     "name": "Brampton",
-     "rent": 1840
-    },
-    {
-     "id": "hamilton",
-     "name": "Hamilton",
-     "rent": 1840
-    },
-    {
-     "id": "london",
-     "name": "London",
-     "rent": 1940
-    },
-    {
-     "id": "markham",
-     "name": "Markham",
-     "rent": 1780
-    },
-    {
-     "id": "vaughan",
-     "name": "Vaughan",
-     "rent": 1960
-    },
-    {
-     "id": "kitchener",
-     "name": "Kitchener",
-     "rent": 1660
-    },
-    {
-     "id": "waterloo",
-     "name": "Waterloo",
-     "rent": 1940
-    },
-    {
-     "id": "windsor",
-     "name": "Windsor",
-     "rent": 1600
-    },
-    {
-     "id": "oakville",
-     "name": "Oakville",
-     "rent": 1980
-    },
-    {
-     "id": "burlington",
-     "name": "Burlington",
-     "rent": 1980
-    },
-    {
-     "id": "oshawa",
-     "name": "Oshawa",
-     "rent": 1940
-    },
-    {
      "id": "barrie",
      "name": "Barrie",
-     "rent": 1580
+     "rent": 1840,
+     "official": 1583
+    },
+    {
+     "id": "belleville",
+     "name": "Belleville",
+     "rent": 1690
+    },
+    {
+     "id": "bracebridge",
+     "name": "Bracebridge",
+     "rent": 1390,
+     "official": 1165,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "brantford",
+     "name": "Brantford",
+     "rent": 1600,
+     "official": 1448
+    },
+    {
+     "id": "brock",
+     "name": "Brock",
+     "rent": 1230,
+     "official": 1030,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "brockville",
+     "name": "Brockville",
+     "rent": 1360,
+     "official": 1140,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "centre-wellington",
+     "name": "Centre Wellington",
+     "rent": 1550,
+     "official": 1298,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "chatham-kent",
+     "name": "Chatham-Kent",
+     "rent": 1430,
+     "official": 1203,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "cobourg",
+     "name": "Cobourg",
+     "rent": 1570,
+     "official": 1320,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "collingwood",
+     "name": "Collingwood",
+     "rent": 1690,
+     "official": 1418,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "cornwall",
+     "name": "Cornwall",
+     "rent": 1290,
+     "official": 1082,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "elliot-lake",
+     "name": "Elliot Lake",
+     "rent": 940,
+     "official": 789,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "gravenhurst",
+     "name": "Gravenhurst",
+     "rent": 1510,
+     "official": 1269,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "greater-napanee",
+     "name": "Greater Napanee",
+     "rent": 1270,
+     "official": 1066,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "greater-sudbury",
+     "name": "Greater Sudbury",
+     "rent": 1640,
+     "official": 1244
     },
     {
      "id": "guelph",
      "name": "Guelph",
-     "rent": 1940
+     "rent": 1900,
+     "official": 1627
+    },
+    {
+     "id": "haldimand-county",
+     "name": "Haldimand County",
+     "rent": 1350,
+     "official": 1132,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "hamilton",
+     "name": "Hamilton",
+     "rent": 1690,
+     "official": 1402
+    },
+    {
+     "id": "hawkesbury",
+     "name": "Hawkesbury",
+     "rent": 910,
+     "official": 764,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "huntsville",
+     "name": "Huntsville",
+     "rent": 1800,
+     "official": 1514,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "ingersoll",
+     "name": "Ingersoll",
+     "rent": 1340,
+     "official": 1124,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "kawartha-lakes",
+     "name": "Kawartha Lakes",
+     "rent": 1560,
+     "official": 1311,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "kenora",
+     "name": "Kenora",
+     "rent": 1200,
+     "official": 1005,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "kings-subdivision",
+     "name": "Kings Subdivision",
+     "rent": 980,
+     "official": 823,
+     "estimated": "adjusted"
     },
     {
      "id": "kingston",
      "name": "Kingston",
-     "rent": 1840
+     "rent": 1720,
+     "official": 1503
     },
     {
-     "id": "sudbury",
-     "name": "Sudbury",
-     "rent": 1890
+     "id": "kitchener-cambridge-waterloo",
+     "name": "Kitchener-Cambridge-Waterloo",
+     "rent": 1730,
+     "official": 1546
+    },
+    {
+     "id": "london",
+     "name": "London",
+     "rent": 1550,
+     "official": 1371
+    },
+    {
+     "id": "meaford",
+     "name": "Meaford",
+     "rent": 1090,
+     "official": 919,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "midland",
+     "name": "Midland",
+     "rent": 1540,
+     "official": 1290,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "norfolk",
+     "name": "Norfolk",
+     "rent": 1200,
+     "official": 1004,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "north-bay",
+     "name": "North Bay",
+     "rent": 1280,
+     "official": 1078,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "north-perth",
+     "name": "North Perth",
+     "rent": 1670,
+     "official": 1398,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "orillia",
+     "name": "Orillia",
+     "rent": 1760,
+     "official": 1475,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "oshawa",
+     "name": "Oshawa",
+     "rent": 1690,
+     "official": 1586
+    },
+    {
+     "id": "ottawa",
+     "name": "Ottawa",
+     "rent": 1900,
+     "official": 1593
+    },
+    {
+     "id": "owen-sound",
+     "name": "Owen Sound",
+     "rent": 1350,
+     "official": 1130,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "pembroke",
+     "name": "Pembroke",
+     "rent": 1140,
+     "official": 953,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "petawawa",
+     "name": "Petawawa",
+     "rent": 1290,
+     "official": 1079,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "peterborough",
+     "name": "Peterborough",
+     "rent": 1570,
+     "official": 1232
+    },
+    {
+     "id": "port-hope",
+     "name": "Port Hope",
+     "rent": 1830,
+     "official": 1536,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "prince-edward",
+     "name": "Prince Edward",
+     "rent": 1590,
+     "official": 1337,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "sarnia",
+     "name": "Sarnia",
+     "rent": 1470,
+     "official": 1235,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "saugeen-shores",
+     "name": "Saugeen Shores",
+     "rent": 1400,
+     "official": 1177,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "sault-ste-marie",
+     "name": "Sault Ste. Marie",
+     "rent": 1390,
+     "official": 1167,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "scugog",
+     "name": "Scugog",
+     "rent": 1330,
+     "official": 1117,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "st-catharines-niagara",
+     "name": "St. Catharines-Niagara",
+     "rent": 1570,
+     "official": 1318
+    },
+    {
+     "id": "stratford",
+     "name": "Stratford",
+     "rent": 1800,
+     "official": 1508,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "the-nation",
+     "name": "The Nation",
+     "rent": 1270,
+     "official": 1062,
+     "estimated": "adjusted"
     },
     {
      "id": "thunder-bay",
      "name": "Thunder Bay",
-     "rent": 1570
+     "rent": 1560,
+     "official": 1173
     },
     {
-     "id": "st-catharines",
-     "name": "St. Catharines",
-     "rent": 1930
+     "id": "tillsonburg",
+     "name": "Tillsonburg",
+     "rent": 1420,
+     "official": 1195,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "timmins",
+     "name": "Timmins",
+     "rent": 1400,
+     "official": 1177,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "toronto",
+     "name": "Toronto",
+     "rent": 2100,
+     "official": 1761
+    },
+    {
+     "id": "west-nipissing",
+     "name": "West Nipissing",
+     "rent": 1010,
+     "official": 852,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "windsor",
+     "name": "Windsor",
+     "rent": 1480,
+     "official": 1193
+    },
+    {
+     "id": "woodstock",
+     "name": "Woodstock",
+     "rent": 1680,
+     "official": 1409,
+     "estimated": "adjusted"
     }
    ]
   },
@@ -448,22 +895,16 @@
     {
      "id": "charlottetown",
      "name": "Charlottetown",
-     "rent": 1460
+     "rent": 1230,
+     "official": 1066,
+     "estimated": "adjusted"
     },
     {
      "id": "summerside",
      "name": "Summerside",
-     "rent": 1290
-    },
-    {
-     "id": "stratford",
-     "name": "Stratford",
-     "rent": 1200
-    },
-    {
-     "id": "cornwall",
-     "name": "Cornwall",
-     "rent": 1380
+     "rent": 1110,
+     "official": 963,
+     "estimated": "adjusted"
     }
    ]
   },
@@ -473,69 +914,272 @@
    "deposit": 0,
    "cities": [
     {
-     "id": "montreal",
-     "name": "Montreal",
-     "rent": 1460
+     "id": "alma",
+     "name": "Alma",
+     "rent": 660,
+     "official": 583,
+     "estimated": "adjusted"
     },
     {
-     "id": "quebec-city",
-     "name": "Quebec City",
-     "rent": 1260
+     "id": "amos",
+     "name": "Amos",
+     "rent": 1060,
+     "official": 930,
+     "estimated": "adjusted"
     },
     {
-     "id": "laval",
-     "name": "Laval",
-     "rent": 1160
+     "id": "baie-comeau",
+     "name": "Baie-Comeau",
+     "rent": 830,
+     "official": 728,
+     "estimated": "adjusted"
     },
     {
-     "id": "gatineau",
-     "name": "Gatineau",
-     "rent": 1220
+     "id": "cowansville",
+     "name": "Cowansville",
+     "rent": 900,
+     "official": 796,
+     "estimated": "adjusted"
     },
     {
-     "id": "longueuil",
-     "name": "Longueuil",
-     "rent": 1140
-    },
-    {
-     "id": "sherbrooke",
-     "name": "Sherbrooke",
-     "rent": 1270
-    },
-    {
-     "id": "trois-rivieres",
-     "name": "Trois-Rivières",
-     "rent": 1160
-    },
-    {
-     "id": "levis",
-     "name": "Lévis",
-     "rent": 1130
-    },
-    {
-     "id": "saguenay",
-     "name": "Saguenay",
-     "rent": 1350
-    },
-    {
-     "id": "terrebonne",
-     "name": "Terrebonne",
-     "rent": 1430
+     "id": "dolbeau-mistassini",
+     "name": "Dolbeau-Mistassini",
+     "rent": 550,
+     "official": 484,
+     "estimated": "adjusted"
     },
     {
      "id": "drummondville",
      "name": "Drummondville",
-     "rent": 1130
+     "rent": 1030,
+     "official": 904,
+     "estimated": "adjusted"
     },
     {
-     "id": "saint-jerome",
-     "name": "Saint-Jérôme",
-     "rent": 1250
+     "id": "gaspe",
+     "name": "Gaspé",
+     "rent": 780,
+     "official": 688,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "gatineau",
+     "name": "Gatineau",
+     "rent": 1450,
+     "official": 1362
+    },
+    {
+     "id": "granby",
+     "name": "Granby",
+     "rent": 1000,
+     "official": 884,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "joliette",
+     "name": "Joliette",
+     "rent": 900,
+     "official": 796,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "la-tuque",
+     "name": "La Tuque",
+     "rent": 590,
+     "official": 523,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "lachute",
+     "name": "Lachute",
+     "rent": 920,
+     "official": 806,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "les-iles-de-la-madeleine",
+     "name": "Les Îles-de-la-Madeleine",
+     "rent": 890,
+     "official": 780,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "matane",
+     "name": "Matane",
+     "rent": 700,
+     "official": 613,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "mont-laurier",
+     "name": "Mont-Laurier",
+     "rent": 680,
+     "official": 598,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "montmagny",
+     "name": "Montmagny",
+     "rent": 740,
+     "official": 654,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "montreal",
+     "name": "Montréal",
+     "rent": 1490,
+     "official": 1131
+    },
+    {
+     "id": "prevost",
+     "name": "Prévost",
+     "rent": 850,
+     "official": 747,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "quebec-city",
+     "name": "Québec City",
+     "rent": 1220,
+     "official": 1107
+    },
+    {
+     "id": "rawdon",
+     "name": "Rawdon",
+     "rent": 840,
+     "official": 743,
+     "estimated": "adjusted"
     },
     {
      "id": "rimouski",
      "name": "Rimouski",
-     "rent": 1380
+     "rent": 860,
+     "official": 756,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "riviere-du-loup",
+     "name": "Rivière-du-Loup",
+     "rent": 790,
+     "official": 693,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "rouyn-noranda",
+     "name": "Rouyn-Noranda",
+     "rent": 770,
+     "official": 681,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "saguenay",
+     "name": "Saguenay",
+     "rent": 870,
+     "official": 762,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "saint-felicien",
+     "name": "Saint-Félicien",
+     "rent": 620,
+     "official": 542,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "saint-georges",
+     "name": "Saint-Georges",
+     "rent": 700,
+     "official": 617,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "saint-hyacinthe",
+     "name": "Saint-Hyacinthe",
+     "rent": 1090,
+     "official": 964,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "sainte-adele",
+     "name": "Sainte-Adèle",
+     "rent": 880,
+     "official": 773,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "sainte-marie",
+     "name": "Sainte-Marie",
+     "rent": 970,
+     "official": 851,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "sainte-sophie",
+     "name": "Sainte-Sophie",
+     "rent": 1130,
+     "official": 997,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "salaberry-de-valleyfield",
+     "name": "Salaberry-de-Valleyfield",
+     "rent": 880,
+     "official": 773,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "sept-iles",
+     "name": "Sept-Îles",
+     "rent": 930,
+     "official": 819,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "shawinigan",
+     "name": "Shawinigan",
+     "rent": 750,
+     "official": 658,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "sherbrooke",
+     "name": "Sherbrooke",
+     "rent": 1040,
+     "official": 905
+    },
+    {
+     "id": "sorel-tracy",
+     "name": "Sorel-Tracy",
+     "rent": 770,
+     "official": 677,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "thetford-mines",
+     "name": "Thetford Mines",
+     "rent": 750,
+     "official": 663,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "trois-rivieres",
+     "name": "Trois-Rivières",
+     "rent": 940,
+     "official": 828
+    },
+    {
+     "id": "val-d-or",
+     "name": "Val-d'Or",
+     "rent": 900,
+     "official": 793,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "victoriaville",
+     "name": "Victoriaville",
+     "rent": 930,
+     "official": 817,
+     "estimated": "adjusted"
     }
    ]
   },
@@ -545,34 +1189,65 @@
    "deposit": 1,
    "cities": [
     {
-     "id": "saskatoon",
-     "name": "Saskatoon",
-     "rent": 1340
+     "id": "estevan",
+     "name": "Estevan",
+     "rent": 870,
+     "official": 863,
+     "estimated": "adjusted"
     },
     {
-     "id": "regina",
-     "name": "Regina",
-     "rent": 1240
-    },
-    {
-     "id": "prince-albert",
-     "name": "Prince Albert",
-     "rent": 1140
+     "id": "lloydminster",
+     "name": "Lloydminster",
+     "rent": 1140,
+     "official": 1123,
+     "estimated": "adjusted"
     },
     {
      "id": "moose-jaw",
      "name": "Moose Jaw",
-     "rent": 1210
+     "rent": 1010,
+     "official": 997,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "north-battleford",
+     "name": "North Battleford",
+     "rent": 930,
+     "official": 924,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "prince-albert",
+     "name": "Prince Albert",
+     "rent": 1090,
+     "official": 1073,
+     "estimated": "adjusted"
+    },
+    {
+     "id": "regina",
+     "name": "Regina",
+     "rent": 1230,
+     "official": 1240
+    },
+    {
+     "id": "saskatoon",
+     "name": "Saskatoon",
+     "rent": 1320,
+     "official": 1281
     },
     {
      "id": "swift-current",
      "name": "Swift Current",
-     "rent": 1190
+     "rent": 840,
+     "official": 830,
+     "estimated": "adjusted"
     },
     {
      "id": "yorkton",
      "name": "Yorkton",
-     "rent": 1200
+     "rent": 1090,
+     "official": 1076,
+     "estimated": "adjusted"
     }
    ]
   },
@@ -582,19 +1257,23 @@
    "deposit": 1,
    "cities": [
     {
-     "id": "yellowknife",
-     "name": "Yellowknife",
-     "rent": 2130
-    },
-    {
      "id": "hay-river",
      "name": "Hay River",
-     "rent": 1860
+     "rent": 1500,
+     "estimated": "none"
     },
     {
      "id": "inuvik",
      "name": "Inuvik",
-     "rent": 1750
+     "rent": 1900,
+     "estimated": "none"
+    },
+    {
+     "id": "yellowknife",
+     "name": "Yellowknife",
+     "rent": 2030,
+     "official": 1757,
+     "estimated": "adjusted"
     }
    ]
   },
@@ -604,14 +1283,22 @@
    "deposit": 1,
    "cities": [
     {
+     "id": "cambridge-bay",
+     "name": "Cambridge Bay",
+     "rent": 2400,
+     "estimated": "none"
+    },
+    {
      "id": "iqaluit",
      "name": "Iqaluit",
-     "rent": 2460
+     "rent": 2600,
+     "estimated": "none"
     },
     {
      "id": "rankin-inlet",
      "name": "Rankin Inlet",
-     "rent": 2160
+     "rent": 2400,
+     "estimated": "none"
     }
    ]
   },
@@ -621,24 +1308,36 @@
    "deposit": 1,
    "cities": [
     {
-     "id": "whitehorse",
-     "name": "Whitehorse",
-     "rent": 1900
-    },
-    {
      "id": "dawson-city",
      "name": "Dawson City",
-     "rent": 1580
+     "rent": 1400,
+     "estimated": "none"
     },
     {
-     "id": "watson-lake",
-     "name": "Watson Lake",
-     "rent": 1480
+     "id": "whitehorse",
+     "name": "Whitehorse",
+     "rent": 1650,
+     "estimated": "none"
     }
    ]
   }
  ],
- "sample": true,
- "updated": "2026-12-19",
- "sources": []
+ "sample": false,
+ "updated": "2026-12-20",
+ "sources": [
+  {
+   "name": "Statistics Canada, table 46-10-0092-01: Quarterly rent statistics",
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4610009201",
+   "covers": "Asking rent in big cities (Q3 2026)"
+  },
+  {
+   "name": "Statistics Canada, table 34-10-0133-01: CMHC average rents",
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3410013301",
+   "covers": "Average rent in smaller centres (October 2025)"
+  }
+ ],
+ "rentNote": {
+  "en": "Average asking rent of a one-bedroom apartment, Q3 2026",
+  "nl": "Gemiddelde vraaghuur van een appartement met één slaapkamer, Q3 2026"
+ }
 }
