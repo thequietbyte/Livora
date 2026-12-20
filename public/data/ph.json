@@ -1,0 +1,1696 @@
+{
+ "code": "PH",
+ "name": {
+  "en": "Philippines",
+  "nl": "Filipijnen"
+ },
+ "currency": "PHP",
+ "locale": "en-PH",
+ "regionLabel": {
+  "en": "Region",
+  "nl": "Regio"
+ },
+ "deposit": {
+  "kind": "months"
+ },
+ "furnishing": 40000,
+ "defaults": {
+  "salary": 25000,
+  "savings": 60000
+ },
+ "costs": {
+  "util": {
+   "value": 500,
+   "type": "estimate",
+   "note": {
+    "en": "Water for one person (Maynilad and Manila Water minimum bills are about PHP 250 to 450) plus small building fees",
+    "nl": "Water voor één persoon (minimumfactuur Maynilad en Manila Water ongeveer PHP 250 tot 450) plus kleine gebouwkosten"
+   }
+  },
+  "energy": {
+   "value": 2300,
+   "type": "estimate"
+  },
+  "internet": {
+   "value": 1500,
+   "type": "estimate",
+   "note": {
+    "en": "Entry-level home fiber from PLDT, Globe or Converge (list prices PHP 1,299 to 1,699 a month)",
+    "nl": "Instap-glasvezel van PLDT, Globe of Converge (lijstprijzen PHP 1.299 tot 1.699 per maand)"
+   }
+  },
+  "mobile": {
+   "value": 500,
+   "type": "estimate",
+   "note": {
+    "en": "A prepaid data promo or a basic postpaid plan",
+    "nl": "Een prepaid-databundel of een eenvoudig abonnement"
+   }
+  },
+  "food": {
+   "value": 6000,
+   "type": "estimate"
+  },
+  "transport": {
+   "value": 2000,
+   "type": "estimate"
+  }
+ },
+ "rentType": "estimate",
+ "rentNote": {
+  "en": "Typical monthly rent of a studio or one-bedroom flat. The Philippines publishes no official rents: these are our estimates from public listing reports (November 2026), moved along with PSA's rent index to November 2026",
+  "nl": "Gangbare maandhuur van een studio of appartement met één slaapkamer. De Filipijnen publiceren geen officiële huurprijzen: dit zijn onze schattingen op basis van openbare advertentierapporten (november 2026), bijgewerkt met de huurindex van PSA tot november 2026"
+ },
+ "regions": [
+  {
+   "id": "ncr",
+   "name": "Metro Manila (NCR)",
+   "deposit": 2,
+   "costs": {
+    "food": {
+     "value": 7300,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Metro Manila (NCR) spend PHP 285,630 a year; families there spend 27.8% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Metro Manila (NCR) geven PHP 285.630 per jaar uit; gezinnen daar besteden 27,8% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "transport": {
+     "value": 1700,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Metro Manila (NCR) spend PHP 285,630 a year; families there spend 6.3% of their budget on transport (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Metro Manila (NCR) geven PHP 285.630 per jaar uit; gezinnen daar besteden 6,3% van hun budget aan vervoer (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "energy": {
+     "value": 2300,
+     "type": "estimate",
+     "note": {
+      "en": "Meralco's rate for a typical household (December 2026: PHP 15.59/kWh, all in) for 150 kWh a month, typical for one person in a small flat",
+      "nl": "Tarief van Meralco voor een gewoon gezin (december 2026: PHP 15,59/kWh, alles inbegrepen) voor 150 kWh per maand, gangbaar voor één persoon in een klein appartement"
+     }
+    }
+   },
+   "cities": [
+    {
+     "id": "makati",
+     "name": "Makati",
+     "rent": 22000,
+     "range": [
+      14500,
+      35000
+     ]
+    },
+    {
+     "id": "taguig",
+     "name": "Taguig",
+     "rent": 24000,
+     "range": [
+      15500,
+      38500
+     ]
+    },
+    {
+     "id": "pasig",
+     "name": "Pasig",
+     "rent": 17000,
+     "range": [
+      11000,
+      27000
+     ]
+    },
+    {
+     "id": "mandaluyong",
+     "name": "Mandaluyong",
+     "rent": 17000,
+     "range": [
+      11000,
+      27000
+     ]
+    },
+    {
+     "id": "san-juan",
+     "name": "San Juan",
+     "rent": 15000,
+     "range": [
+      10000,
+      24000
+     ]
+    },
+    {
+     "id": "quezon-city",
+     "name": "Quezon City",
+     "rent": 13000,
+     "range": [
+      8500,
+      21000
+     ]
+    },
+    {
+     "id": "manila",
+     "name": "Manila",
+     "rent": 12000,
+     "range": [
+      8000,
+      19000
+     ]
+    },
+    {
+     "id": "pasay",
+     "name": "Pasay",
+     "rent": 15000,
+     "range": [
+      10000,
+      24000
+     ]
+    },
+    {
+     "id": "paranaque",
+     "name": "Parañaque",
+     "rent": 13000,
+     "range": [
+      8500,
+      21000
+     ]
+    },
+    {
+     "id": "muntinlupa",
+     "name": "Muntinlupa",
+     "rent": 14000,
+     "range": [
+      9000,
+      22500
+     ]
+    },
+    {
+     "id": "las-pinas",
+     "name": "Las Piñas",
+     "rent": 9000,
+     "range": [
+      6000,
+      14500
+     ]
+    },
+    {
+     "id": "marikina",
+     "name": "Marikina",
+     "rent": 10000,
+     "range": [
+      6500,
+      16000
+     ]
+    },
+    {
+     "id": "caloocan",
+     "name": "Caloocan",
+     "rent": 8500,
+     "range": [
+      5500,
+      13500
+     ]
+    },
+    {
+     "id": "valenzuela",
+     "name": "Valenzuela",
+     "rent": 8000,
+     "range": [
+      5000,
+      13000
+     ]
+    },
+    {
+     "id": "malabon",
+     "name": "Malabon",
+     "rent": 7500,
+     "range": [
+      5000,
+      12000
+     ]
+    },
+    {
+     "id": "navotas",
+     "name": "Navotas",
+     "rent": 7000,
+     "range": [
+      4500,
+      11000
+     ]
+    },
+    {
+     "id": "pateros",
+     "name": "Pateros",
+     "rent": 8000,
+     "range": [
+      5000,
+      13000
+     ]
+    }
+   ]
+  },
+  {
+   "id": "car",
+   "name": "Cordillera (CAR)",
+   "deposit": 2,
+   "costs": {
+    "food": {
+     "value": 4800,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Cordillera (CAR) spend PHP 136,830 a year; families there spend 36.6% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Cordillera (CAR) geven PHP 136.830 per jaar uit; gezinnen daar besteden 36,6% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "transport": {
+     "value": 900,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Cordillera (CAR) spend PHP 136,830 a year; families there spend 6.6% of their budget on transport (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Cordillera (CAR) geven PHP 136.830 per jaar uit; gezinnen daar besteden 6,6% van hun budget aan vervoer (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "energy": {
+     "value": 1900,
+     "type": "estimate",
+     "note": {
+      "en": "About PHP 12.50/kWh from the local power distributor, for 150 kWh a month",
+      "nl": "Ongeveer PHP 12,50/kWh bij de lokale stroomleverancier, voor 150 kWh per maand"
+     }
+    }
+   },
+   "cities": [
+    {
+     "id": "baguio",
+     "name": "Baguio",
+     "rent": 10000,
+     "range": [
+      6500,
+      16000
+     ]
+    },
+    {
+     "id": "la-trinidad",
+     "name": "La Trinidad",
+     "rent": 8000,
+     "range": [
+      5000,
+      13000
+     ]
+    },
+    {
+     "id": "tabuk",
+     "name": "Tabuk",
+     "rent": 5000,
+     "range": [
+      3000,
+      8000
+     ]
+    },
+    {
+     "id": "bangued",
+     "name": "Bangued",
+     "rent": 5000,
+     "range": [
+      3000,
+      8000
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ilocos",
+   "name": "Ilocos Region (I)",
+   "deposit": 2,
+   "costs": {
+    "food": {
+     "value": 4200,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Ilocos Region (I) spend PHP 122,860 a year; families there spend 36.8% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Ilocos Region (I) geven PHP 122.860 per jaar uit; gezinnen daar besteden 36,8% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "transport": {
+     "value": 900,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Ilocos Region (I) spend PHP 122,860 a year; families there spend 6.8% of their budget on transport (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Ilocos Region (I) geven PHP 122.860 per jaar uit; gezinnen daar besteden 6,8% van hun budget aan vervoer (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "energy": {
+     "value": 1800,
+     "type": "estimate",
+     "note": {
+      "en": "About PHP 12.00/kWh from the local power distributor, for 150 kWh a month",
+      "nl": "Ongeveer PHP 12,00/kWh bij de lokale stroomleverancier, voor 150 kWh per maand"
+     }
+    }
+   },
+   "cities": [
+    {
+     "id": "dagupan",
+     "name": "Dagupan",
+     "rent": 7000,
+     "range": [
+      4500,
+      11000
+     ]
+    },
+    {
+     "id": "san-fernando-la-union",
+     "name": "San Fernando, La Union",
+     "rent": 7000,
+     "range": [
+      4500,
+      11000
+     ]
+    },
+    {
+     "id": "laoag",
+     "name": "Laoag",
+     "rent": 6500,
+     "range": [
+      4000,
+      10500
+     ]
+    },
+    {
+     "id": "vigan",
+     "name": "Vigan",
+     "rent": 6500,
+     "range": [
+      4000,
+      10500
+     ]
+    },
+    {
+     "id": "urdaneta",
+     "name": "Urdaneta",
+     "rent": 6000,
+     "range": [
+      4000,
+      9500
+     ]
+    },
+    {
+     "id": "alaminos",
+     "name": "Alaminos",
+     "rent": 6000,
+     "range": [
+      4000,
+      9500
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cagayan-valley",
+   "name": "Cagayan Valley (II)",
+   "deposit": 2,
+   "costs": {
+    "food": {
+     "value": 3700,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Cagayan Valley (II) spend PHP 107,880 a year; families there spend 37.1% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Cagayan Valley (II) geven PHP 107.880 per jaar uit; gezinnen daar besteden 37,1% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "transport": {
+     "value": 700,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Cagayan Valley (II) spend PHP 107,880 a year; families there spend 6.7% of their budget on transport (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Cagayan Valley (II) geven PHP 107.880 per jaar uit; gezinnen daar besteden 6,7% van hun budget aan vervoer (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "energy": {
+     "value": 1700,
+     "type": "estimate",
+     "note": {
+      "en": "About PHP 11.50/kWh from the local power distributor, for 150 kWh a month",
+      "nl": "Ongeveer PHP 11,50/kWh bij de lokale stroomleverancier, voor 150 kWh per maand"
+     }
+    }
+   },
+   "cities": [
+    {
+     "id": "tuguegarao",
+     "name": "Tuguegarao",
+     "rent": 6500,
+     "range": [
+      4000,
+      10500
+     ]
+    },
+    {
+     "id": "santiago",
+     "name": "Santiago",
+     "rent": 6000,
+     "range": [
+      4000,
+      9500
+     ]
+    },
+    {
+     "id": "cauayan",
+     "name": "Cauayan",
+     "rent": 5500,
+     "range": [
+      3500,
+      9000
+     ]
+    },
+    {
+     "id": "ilagan",
+     "name": "Ilagan",
+     "rent": 5500,
+     "range": [
+      3500,
+      9000
+     ]
+    },
+    {
+     "id": "bayombong",
+     "name": "Bayombong",
+     "rent": 5000,
+     "range": [
+      3000,
+      8000
+     ]
+    }
+   ]
+  },
+  {
+   "id": "central-luzon",
+   "name": "Central Luzon (III)",
+   "deposit": 2,
+   "costs": {
+    "food": {
+     "value": 5400,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Central Luzon (III) spend PHP 164,070 a year; families there spend 35.6% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Central Luzon (III) geven PHP 164.070 per jaar uit; gezinnen daar besteden 35,6% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "transport": {
+     "value": 1000,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Central Luzon (III) spend PHP 164,070 a year; families there spend 6.6% of their budget on transport (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Central Luzon (III) geven PHP 164.070 per jaar uit; gezinnen daar besteden 6,6% van hun budget aan vervoer (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "energy": {
+     "value": 2300,
+     "type": "estimate",
+     "note": {
+      "en": "Meralco's rate for a typical household (December 2026: PHP 15.59/kWh, all in) for 150 kWh a month, typical for one person in a small flat",
+      "nl": "Tarief van Meralco voor een gewoon gezin (december 2026: PHP 15,59/kWh, alles inbegrepen) voor 150 kWh per maand, gangbaar voor één persoon in een klein appartement"
+     }
+    }
+   },
+   "cities": [
+    {
+     "id": "angeles",
+     "name": "Angeles",
+     "rent": 11000,
+     "range": [
+      7000,
+      17500
+     ]
+    },
+    {
+     "id": "mabalacat-clark",
+     "name": "Mabalacat (Clark)",
+     "rent": 10000,
+     "range": [
+      6500,
+      16000
+     ]
+    },
+    {
+     "id": "san-fernando-pampanga",
+     "name": "San Fernando, Pampanga",
+     "rent": 9500,
+     "range": [
+      6000,
+      15000
+     ]
+    },
+    {
+     "id": "olongapo",
+     "name": "Olongapo",
+     "rent": 8000,
+     "range": [
+      5000,
+      13000
+     ]
+    },
+    {
+     "id": "malolos",
+     "name": "Malolos",
+     "rent": 8000,
+     "range": [
+      5000,
+      13000
+     ]
+    },
+    {
+     "id": "meycauayan",
+     "name": "Meycauayan",
+     "rent": 8000,
+     "range": [
+      5000,
+      13000
+     ]
+    },
+    {
+     "id": "san-jose-del-monte",
+     "name": "San Jose del Monte",
+     "rent": 7500,
+     "range": [
+      5000,
+      12000
+     ]
+    },
+    {
+     "id": "balanga",
+     "name": "Balanga",
+     "rent": 7000,
+     "range": [
+      4500,
+      11000
+     ]
+    },
+    {
+     "id": "cabanatuan",
+     "name": "Cabanatuan",
+     "rent": 6500,
+     "range": [
+      4000,
+      10500
+     ]
+    },
+    {
+     "id": "tarlac-city",
+     "name": "Tarlac City",
+     "rent": 6500,
+     "range": [
+      4000,
+      10500
+     ]
+    }
+   ]
+  },
+  {
+   "id": "calabarzon",
+   "name": "Calabarzon (IV-A)",
+   "deposit": 2,
+   "costs": {
+    "food": {
+     "value": 4700,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Calabarzon (IV-A) spend PHP 157,880 a year; families there spend 32.5% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Calabarzon (IV-A) geven PHP 157.880 per jaar uit; gezinnen daar besteden 32,5% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "transport": {
+     "value": 1200,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Calabarzon (IV-A) spend PHP 157,880 a year; families there spend 7.5% of their budget on transport (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Calabarzon (IV-A) geven PHP 157.880 per jaar uit; gezinnen daar besteden 7,5% van hun budget aan vervoer (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "energy": {
+     "value": 2300,
+     "type": "estimate",
+     "note": {
+      "en": "Meralco's rate for a typical household (December 2026: PHP 15.59/kWh, all in) for 150 kWh a month, typical for one person in a small flat",
+      "nl": "Tarief van Meralco voor een gewoon gezin (december 2026: PHP 15,59/kWh, alles inbegrepen) voor 150 kWh per maand, gangbaar voor één persoon in een klein appartement"
+     }
+    }
+   },
+   "cities": [
+    {
+     "id": "santa-rosa",
+     "name": "Santa Rosa",
+     "rent": 11000,
+     "range": [
+      7000,
+      17500
+     ]
+    },
+    {
+     "id": "cainta",
+     "name": "Cainta",
+     "rent": 10000,
+     "range": [
+      6500,
+      16000
+     ]
+    },
+    {
+     "id": "tagaytay",
+     "name": "Tagaytay",
+     "rent": 10000,
+     "range": [
+      6500,
+      16000
+     ]
+    },
+    {
+     "id": "bacoor",
+     "name": "Bacoor",
+     "rent": 9500,
+     "range": [
+      6000,
+      15000
+     ]
+    },
+    {
+     "id": "calamba",
+     "name": "Calamba",
+     "rent": 9000,
+     "range": [
+      6000,
+      14500
+     ]
+    },
+    {
+     "id": "binan",
+     "name": "Biñan",
+     "rent": 9000,
+     "range": [
+      6000,
+      14500
+     ]
+    },
+    {
+     "id": "san-pedro",
+     "name": "San Pedro",
+     "rent": 9000,
+     "range": [
+      6000,
+      14500
+     ]
+    },
+    {
+     "id": "imus",
+     "name": "Imus",
+     "rent": 9000,
+     "range": [
+      6000,
+      14500
+     ]
+    },
+    {
+     "id": "antipolo",
+     "name": "Antipolo",
+     "rent": 9000,
+     "range": [
+      6000,
+      14500
+     ]
+    },
+    {
+     "id": "dasmarinas",
+     "name": "Dasmariñas",
+     "rent": 8500,
+     "range": [
+      5500,
+      13500
+     ]
+    },
+    {
+     "id": "general-trias",
+     "name": "General Trias",
+     "rent": 8500,
+     "range": [
+      5500,
+      13500
+     ]
+    },
+    {
+     "id": "lipa",
+     "name": "Lipa",
+     "rent": 8500,
+     "range": [
+      5500,
+      13500
+     ]
+    },
+    {
+     "id": "batangas-city",
+     "name": "Batangas City",
+     "rent": 8000,
+     "range": [
+      5000,
+      13000
+     ]
+    },
+    {
+     "id": "los-banos",
+     "name": "Los Baños",
+     "rent": 7500,
+     "range": [
+      5000,
+      12000
+     ]
+    },
+    {
+     "id": "lucena",
+     "name": "Lucena",
+     "rent": 7000,
+     "range": [
+      4500,
+      11000
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mimaropa",
+   "name": "Mimaropa (IV-B)",
+   "deposit": 2,
+   "costs": {
+    "food": {
+     "value": 3700,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Mimaropa (IV-B) spend PHP 103,160 a year; families there spend 39.2% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Mimaropa (IV-B) geven PHP 103.160 per jaar uit; gezinnen daar besteden 39,2% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "transport": {
+     "value": 700,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Mimaropa (IV-B) spend PHP 103,160 a year; families there spend 6.6% of their budget on transport (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Mimaropa (IV-B) geven PHP 103.160 per jaar uit; gezinnen daar besteden 6,6% van hun budget aan vervoer (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "energy": {
+     "value": 2000,
+     "type": "estimate",
+     "note": {
+      "en": "About PHP 13.00/kWh from the local power distributor, for 150 kWh a month",
+      "nl": "Ongeveer PHP 13,00/kWh bij de lokale stroomleverancier, voor 150 kWh per maand"
+     }
+    }
+   },
+   "cities": [
+    {
+     "id": "puerto-princesa",
+     "name": "Puerto Princesa",
+     "rent": 9000,
+     "range": [
+      6000,
+      14500
+     ]
+    },
+    {
+     "id": "calapan",
+     "name": "Calapan",
+     "rent": 6500,
+     "range": [
+      4000,
+      10500
+     ]
+    },
+    {
+     "id": "san-jose-occidental-mindoro",
+     "name": "San Jose, Occidental Mindoro",
+     "rent": 5500,
+     "range": [
+      3500,
+      9000
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bicol",
+   "name": "Bicol Region (V)",
+   "deposit": 2,
+   "costs": {
+    "food": {
+     "value": 3900,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Bicol Region (V) spend PHP 101,290 a year; families there spend 41.0% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Bicol Region (V) geven PHP 101.290 per jaar uit; gezinnen daar besteden 41,0% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "transport": {
+     "value": 600,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Bicol Region (V) spend PHP 101,290 a year; families there spend 6.3% of their budget on transport (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Bicol Region (V) geven PHP 101.290 per jaar uit; gezinnen daar besteden 6,3% van hun budget aan vervoer (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "energy": {
+     "value": 1900,
+     "type": "estimate",
+     "note": {
+      "en": "About PHP 12.50/kWh from the local power distributor, for 150 kWh a month",
+      "nl": "Ongeveer PHP 12,50/kWh bij de lokale stroomleverancier, voor 150 kWh per maand"
+     }
+    }
+   },
+   "cities": [
+    {
+     "id": "legazpi",
+     "name": "Legazpi",
+     "rent": 7500,
+     "range": [
+      5000,
+      12000
+     ]
+    },
+    {
+     "id": "naga",
+     "name": "Naga",
+     "rent": 7500,
+     "range": [
+      5000,
+      12000
+     ]
+    },
+    {
+     "id": "sorsogon-city",
+     "name": "Sorsogon City",
+     "rent": 5500,
+     "range": [
+      3500,
+      9000
+     ]
+    },
+    {
+     "id": "iriga",
+     "name": "Iriga",
+     "rent": 5000,
+     "range": [
+      3000,
+      8000
+     ]
+    },
+    {
+     "id": "masbate-city",
+     "name": "Masbate City",
+     "rent": 5000,
+     "range": [
+      3000,
+      8000
+     ]
+    }
+   ]
+  },
+  {
+   "id": "western-visayas",
+   "name": "Western Visayas (VI)",
+   "deposit": 2,
+   "costs": {
+    "food": {
+     "value": 3700,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Western Visayas (VI) spend PHP 105,740 a year; families there spend 37.8% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Western Visayas (VI) geven PHP 105.740 per jaar uit; gezinnen daar besteden 37,8% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "transport": {
+     "value": 700,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Western Visayas (VI) spend PHP 105,740 a year; families there spend 6.7% of their budget on transport (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Western Visayas (VI) geven PHP 105.740 per jaar uit; gezinnen daar besteden 6,7% van hun budget aan vervoer (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "energy": {
+     "value": 2000,
+     "type": "estimate",
+     "note": {
+      "en": "About PHP 13.00/kWh from the local power distributor, for 150 kWh a month",
+      "nl": "Ongeveer PHP 13,00/kWh bij de lokale stroomleverancier, voor 150 kWh per maand"
+     }
+    }
+   },
+   "cities": [
+    {
+     "id": "iloilo-city",
+     "name": "Iloilo City",
+     "rent": 10000,
+     "range": [
+      6500,
+      16000
+     ]
+    },
+    {
+     "id": "kalibo",
+     "name": "Kalibo",
+     "rent": 7000,
+     "range": [
+      4500,
+      11000
+     ]
+    },
+    {
+     "id": "roxas-city",
+     "name": "Roxas City",
+     "rent": 6000,
+     "range": [
+      4000,
+      9500
+     ]
+    },
+    {
+     "id": "san-jose-de-buenavista",
+     "name": "San Jose de Buenavista",
+     "rent": 5000,
+     "range": [
+      3000,
+      8000
+     ]
+    }
+   ]
+  },
+  {
+   "id": "negros",
+   "name": "Negros Island Region (NIR)",
+   "deposit": 2,
+   "costs": {
+    "food": {
+     "value": 3800,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Negros Island Region (NIR) spend PHP 109,010 a year; families there spend 38.9% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Negros Island Region (NIR) geven PHP 109.010 per jaar uit; gezinnen daar besteden 38,9% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "transport": {
+     "value": 700,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Negros Island Region (NIR) spend PHP 109,010 a year; families there spend 7.0% of their budget on transport (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Negros Island Region (NIR) geven PHP 109.010 per jaar uit; gezinnen daar besteden 7,0% van hun budget aan vervoer (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "energy": {
+     "value": 1900,
+     "type": "estimate",
+     "note": {
+      "en": "About PHP 12.50/kWh from the local power distributor, for 150 kWh a month",
+      "nl": "Ongeveer PHP 12,50/kWh bij de lokale stroomleverancier, voor 150 kWh per maand"
+     }
+    }
+   },
+   "cities": [
+    {
+     "id": "bacolod",
+     "name": "Bacolod",
+     "rent": 8500,
+     "range": [
+      5500,
+      13500
+     ]
+    },
+    {
+     "id": "dumaguete",
+     "name": "Dumaguete",
+     "rent": 8500,
+     "range": [
+      5500,
+      13500
+     ]
+    },
+    {
+     "id": "silay",
+     "name": "Silay",
+     "rent": 6500,
+     "range": [
+      4000,
+      10500
+     ]
+    },
+    {
+     "id": "kabankalan",
+     "name": "Kabankalan",
+     "rent": 5000,
+     "range": [
+      3000,
+      8000
+     ]
+    }
+   ]
+  },
+  {
+   "id": "central-visayas",
+   "name": "Central Visayas (VII)",
+   "deposit": 2,
+   "costs": {
+    "food": {
+     "value": 4200,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Central Visayas (VII) spend PHP 111,280 a year; families there spend 37.4% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Central Visayas (VII) geven PHP 111.280 per jaar uit; gezinnen daar besteden 37,4% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "transport": {
+     "value": 800,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Central Visayas (VII) spend PHP 111,280 a year; families there spend 7.4% of their budget on transport (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Central Visayas (VII) geven PHP 111.280 per jaar uit; gezinnen daar besteden 7,4% van hun budget aan vervoer (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "energy": {
+     "value": 2100,
+     "type": "estimate",
+     "note": {
+      "en": "About PHP 14.00/kWh from the local power distributor, for 150 kWh a month",
+      "nl": "Ongeveer PHP 14,00/kWh bij de lokale stroomleverancier, voor 150 kWh per maand"
+     }
+    }
+   },
+   "cities": [
+    {
+     "id": "cebu-city",
+     "name": "Cebu City",
+     "rent": 15000,
+     "range": [
+      10000,
+      24000
+     ]
+    },
+    {
+     "id": "mandaue",
+     "name": "Mandaue",
+     "rent": 13000,
+     "range": [
+      8500,
+      21000
+     ]
+    },
+    {
+     "id": "lapu-lapu",
+     "name": "Lapu-Lapu",
+     "rent": 13000,
+     "range": [
+      8500,
+      21000
+     ]
+    },
+    {
+     "id": "panglao",
+     "name": "Panglao",
+     "rent": 12000,
+     "range": [
+      8000,
+      19000
+     ]
+    },
+    {
+     "id": "talisay-cebu",
+     "name": "Talisay, Cebu",
+     "rent": 9000,
+     "range": [
+      6000,
+      14500
+     ]
+    },
+    {
+     "id": "tagbilaran",
+     "name": "Tagbilaran",
+     "rent": 8000,
+     "range": [
+      5000,
+      13000
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eastern-visayas",
+   "name": "Eastern Visayas (VIII)",
+   "deposit": 2,
+   "costs": {
+    "food": {
+     "value": 3800,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Eastern Visayas (VIII) spend PHP 97,150 a year; families there spend 42.5% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Eastern Visayas (VIII) geven PHP 97.150 per jaar uit; gezinnen daar besteden 42,5% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "transport": {
+     "value": 600,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Eastern Visayas (VIII) spend PHP 97,150 a year; families there spend 5.9% of their budget on transport (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Eastern Visayas (VIII) geven PHP 97.150 per jaar uit; gezinnen daar besteden 5,9% van hun budget aan vervoer (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "energy": {
+     "value": 1800,
+     "type": "estimate",
+     "note": {
+      "en": "About PHP 12.00/kWh from the local power distributor, for 150 kWh a month",
+      "nl": "Ongeveer PHP 12,00/kWh bij de lokale stroomleverancier, voor 150 kWh per maand"
+     }
+    }
+   },
+   "cities": [
+    {
+     "id": "tacloban",
+     "name": "Tacloban",
+     "rent": 7500,
+     "range": [
+      5000,
+      12000
+     ]
+    },
+    {
+     "id": "ormoc",
+     "name": "Ormoc",
+     "rent": 6500,
+     "range": [
+      4000,
+      10500
+     ]
+    },
+    {
+     "id": "catbalogan",
+     "name": "Catbalogan",
+     "rent": 5500,
+     "range": [
+      3500,
+      9000
+     ]
+    },
+    {
+     "id": "calbayog",
+     "name": "Calbayog",
+     "rent": 5500,
+     "range": [
+      3500,
+      9000
+     ]
+    },
+    {
+     "id": "maasin",
+     "name": "Maasin",
+     "rent": 5000,
+     "range": [
+      3000,
+      8000
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zamboanga",
+   "name": "Zamboanga Peninsula (IX)",
+   "deposit": 2,
+   "costs": {
+    "food": {
+     "value": 4000,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Zamboanga Peninsula (IX) spend PHP 100,980 a year; families there spend 42.7% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Zamboanga Peninsula (IX) geven PHP 100.980 per jaar uit; gezinnen daar besteden 42,7% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "transport": {
+     "value": 600,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Zamboanga Peninsula (IX) spend PHP 100,980 a year; families there spend 6.1% of their budget on transport (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Zamboanga Peninsula (IX) geven PHP 100.980 per jaar uit; gezinnen daar besteden 6,1% van hun budget aan vervoer (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "energy": {
+     "value": 1600,
+     "type": "estimate",
+     "note": {
+      "en": "About PHP 11.00/kWh from the local power distributor, for 150 kWh a month",
+      "nl": "Ongeveer PHP 11,00/kWh bij de lokale stroomleverancier, voor 150 kWh per maand"
+     }
+    }
+   },
+   "cities": [
+    {
+     "id": "zamboanga-city",
+     "name": "Zamboanga City",
+     "rent": 8000,
+     "range": [
+      5000,
+      13000
+     ]
+    },
+    {
+     "id": "dipolog",
+     "name": "Dipolog",
+     "rent": 6000,
+     "range": [
+      4000,
+      9500
+     ]
+    },
+    {
+     "id": "pagadian",
+     "name": "Pagadian",
+     "rent": 6000,
+     "range": [
+      4000,
+      9500
+     ]
+    },
+    {
+     "id": "dapitan",
+     "name": "Dapitan",
+     "rent": 5000,
+     "range": [
+      3000,
+      8000
+     ]
+    }
+   ]
+  },
+  {
+   "id": "northern-mindanao",
+   "name": "Northern Mindanao (X)",
+   "deposit": 2,
+   "costs": {
+    "food": {
+     "value": 3700,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Northern Mindanao (X) spend PHP 106,200 a year; families there spend 38.9% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Northern Mindanao (X) geven PHP 106.200 per jaar uit; gezinnen daar besteden 38,9% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "transport": {
+     "value": 800,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Northern Mindanao (X) spend PHP 106,200 a year; families there spend 7.3% of their budget on transport (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Northern Mindanao (X) geven PHP 106.200 per jaar uit; gezinnen daar besteden 7,3% van hun budget aan vervoer (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "energy": {
+     "value": 1700,
+     "type": "estimate",
+     "note": {
+      "en": "About PHP 11.50/kWh from the local power distributor, for 150 kWh a month",
+      "nl": "Ongeveer PHP 11,50/kWh bij de lokale stroomleverancier, voor 150 kWh per maand"
+     }
+    }
+   },
+   "cities": [
+    {
+     "id": "cagayan-de-oro",
+     "name": "Cagayan de Oro",
+     "rent": 11000,
+     "range": [
+      7000,
+      17500
+     ]
+    },
+    {
+     "id": "iligan",
+     "name": "Iligan",
+     "rent": 7500,
+     "range": [
+      5000,
+      12000
+     ]
+    },
+    {
+     "id": "valencia",
+     "name": "Valencia",
+     "rent": 6000,
+     "range": [
+      4000,
+      9500
+     ]
+    },
+    {
+     "id": "malaybalay",
+     "name": "Malaybalay",
+     "rent": 6000,
+     "range": [
+      4000,
+      9500
+     ]
+    },
+    {
+     "id": "ozamiz",
+     "name": "Ozamiz",
+     "rent": 5500,
+     "range": [
+      3500,
+      9000
+     ]
+    }
+   ]
+  },
+  {
+   "id": "davao",
+   "name": "Davao Region (XI)",
+   "deposit": 2,
+   "costs": {
+    "food": {
+     "value": 3900,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Davao Region (XI) spend PHP 111,750 a year; families there spend 36.7% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Davao Region (XI) geven PHP 111.750 per jaar uit; gezinnen daar besteden 36,7% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "transport": {
+     "value": 800,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Davao Region (XI) spend PHP 111,750 a year; families there spend 7.3% of their budget on transport (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Davao Region (XI) geven PHP 111.750 per jaar uit; gezinnen daar besteden 7,3% van hun budget aan vervoer (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "energy": {
+     "value": 1700,
+     "type": "estimate",
+     "note": {
+      "en": "About PHP 11.50/kWh from the local power distributor, for 150 kWh a month",
+      "nl": "Ongeveer PHP 11,50/kWh bij de lokale stroomleverancier, voor 150 kWh per maand"
+     }
+    }
+   },
+   "cities": [
+    {
+     "id": "davao-city",
+     "name": "Davao City",
+     "rent": 12000,
+     "range": [
+      8000,
+      19000
+     ]
+    },
+    {
+     "id": "tagum",
+     "name": "Tagum",
+     "rent": 7500,
+     "range": [
+      5000,
+      12000
+     ]
+    },
+    {
+     "id": "samal",
+     "name": "Samal",
+     "rent": 7000,
+     "range": [
+      4500,
+      11000
+     ]
+    },
+    {
+     "id": "panabo",
+     "name": "Panabo",
+     "rent": 6500,
+     "range": [
+      4000,
+      10500
+     ]
+    },
+    {
+     "id": "digos",
+     "name": "Digos",
+     "rent": 6500,
+     "range": [
+      4000,
+      10500
+     ]
+    },
+    {
+     "id": "mati",
+     "name": "Mati",
+     "rent": 5500,
+     "range": [
+      3500,
+      9000
+     ]
+    }
+   ]
+  },
+  {
+   "id": "soccsksargen",
+   "name": "Soccsksargen (XII)",
+   "deposit": 2,
+   "costs": {
+    "food": {
+     "value": 3400,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Soccsksargen (XII) spend PHP 97,550 a year; families there spend 38.7% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Soccsksargen (XII) geven PHP 97.550 per jaar uit; gezinnen daar besteden 38,7% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "transport": {
+     "value": 700,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Soccsksargen (XII) spend PHP 97,550 a year; families there spend 7.4% of their budget on transport (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Soccsksargen (XII) geven PHP 97.550 per jaar uit; gezinnen daar besteden 7,4% van hun budget aan vervoer (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "energy": {
+     "value": 1600,
+     "type": "estimate",
+     "note": {
+      "en": "About PHP 11.00/kWh from the local power distributor, for 150 kWh a month",
+      "nl": "Ongeveer PHP 11,00/kWh bij de lokale stroomleverancier, voor 150 kWh per maand"
+     }
+    }
+   },
+   "cities": [
+    {
+     "id": "general-santos",
+     "name": "General Santos",
+     "rent": 8500,
+     "range": [
+      5500,
+      13500
+     ]
+    },
+    {
+     "id": "koronadal",
+     "name": "Koronadal",
+     "rent": 6500,
+     "range": [
+      4000,
+      10500
+     ]
+    },
+    {
+     "id": "kidapawan",
+     "name": "Kidapawan",
+     "rent": 6000,
+     "range": [
+      4000,
+      9500
+     ]
+    },
+    {
+     "id": "tacurong",
+     "name": "Tacurong",
+     "rent": 5500,
+     "range": [
+      3500,
+      9000
+     ]
+    }
+   ]
+  },
+  {
+   "id": "caraga",
+   "name": "Caraga (XIII)",
+   "deposit": 2,
+   "costs": {
+    "food": {
+     "value": 4400,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Caraga (XIII) spend PHP 110,060 a year; families there spend 42.5% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Caraga (XIII) geven PHP 110.060 per jaar uit; gezinnen daar besteden 42,5% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "transport": {
+     "value": 700,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Caraga (XIII) spend PHP 110,060 a year; families there spend 6.4% of their budget on transport (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Caraga (XIII) geven PHP 110.060 per jaar uit; gezinnen daar besteden 6,4% van hun budget aan vervoer (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "energy": {
+     "value": 1700,
+     "type": "estimate",
+     "note": {
+      "en": "About PHP 11.50/kWh from the local power distributor, for 150 kWh a month",
+      "nl": "Ongeveer PHP 11,50/kWh bij de lokale stroomleverancier, voor 150 kWh per maand"
+     }
+    }
+   },
+   "cities": [
+    {
+     "id": "butuan",
+     "name": "Butuan",
+     "rent": 7500,
+     "range": [
+      5000,
+      12000
+     ]
+    },
+    {
+     "id": "general-luna-siargao",
+     "name": "General Luna (Siargao)",
+     "rent": 12000,
+     "range": [
+      8000,
+      19000
+     ]
+    },
+    {
+     "id": "surigao-city",
+     "name": "Surigao City",
+     "rent": 6500,
+     "range": [
+      4000,
+      10500
+     ]
+    },
+    {
+     "id": "bislig",
+     "name": "Bislig",
+     "rent": 5000,
+     "range": [
+      3000,
+      8000
+     ]
+    },
+    {
+     "id": "bayugan",
+     "name": "Bayugan",
+     "rent": 5000,
+     "range": [
+      3000,
+      8000
+     ]
+    }
+   ]
+  },
+  {
+   "id": "barmm",
+   "name": "Bangsamoro (BARMM)",
+   "deposit": 2,
+   "costs": {
+    "food": {
+     "value": 5200,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Bangsamoro (BARMM) spend PHP 102,030 a year; families there spend 54.3% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Bangsamoro (BARMM) geven PHP 102.030 per jaar uit; gezinnen daar besteden 54,3% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "transport": {
+     "value": 500,
+     "type": "yearly",
+     "note": {
+      "en": "People living alone in Bangsamoro (BARMM) spend PHP 102,030 a year; families there spend 5.0% of their budget on transport (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
+      "nl": "Alleenwonenden in Bangsamoro (BARMM) geven PHP 102.030 per jaar uit; gezinnen daar besteden 5,0% van hun budget aan vervoer (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+     }
+    },
+    "energy": {
+     "value": 1500,
+     "type": "estimate",
+     "note": {
+      "en": "About PHP 10.00/kWh from the local power distributor, for 150 kWh a month",
+      "nl": "Ongeveer PHP 10,00/kWh bij de lokale stroomleverancier, voor 150 kWh per maand"
+     }
+    }
+   },
+   "cities": [
+    {
+     "id": "cotabato-city",
+     "name": "Cotabato City",
+     "rent": 6500,
+     "range": [
+      4000,
+      10500
+     ]
+    },
+    {
+     "id": "marawi",
+     "name": "Marawi",
+     "rent": 5000,
+     "range": [
+      3000,
+      8000
+     ]
+    },
+    {
+     "id": "jolo",
+     "name": "Jolo",
+     "rent": 5000,
+     "range": [
+      3000,
+      8000
+     ]
+    },
+    {
+     "id": "lamitan",
+     "name": "Lamitan",
+     "rent": 4500,
+     "range": [
+      3000,
+      7000
+     ]
+    }
+   ]
+  }
+ ],
+ "sample": false,
+ "updated": "2026-12-20",
+ "sources": [
+  {
+   "name": "Philippine Statistics Authority, Family Income and Expenditure Survey 2023 (OpenSTAT)",
+   "url": "https://openstat.psa.gov.ph/Database/Income-and-Consumption",
+   "covers": "Spending of one-person families and the shares of food and transport, per region"
+  },
+  {
+   "name": "Philippine Statistics Authority, Consumer Price Index 2018=100 (OpenSTAT)",
+   "url": "https://openstat.psa.gov.ph/Database/Prices/Price-Indices",
+   "covers": "Food, transport, rent and electricity prices per region, up to November 2026"
+  },
+  {
+   "name": "Meralco rates and charges",
+   "url": "https://www.meralco.com.ph/residential/rates-and-charges",
+   "covers": "Electricity rate in Metro Manila, Central Luzon and Calabarzon (December 2026)"
+  },
+  {
+   "name": "Listing reports by BalayHub, RentScout, RentCircle and Listd (2026)",
+   "url": "https://balayhub.com/blog/cost-of-living-philippines-monthly-budget-2026",
+   "covers": "Starting point for our rent estimates per city (not official)"
+  }
+ ],
+ "meralco": {
+  "rate": 15.5903,
+  "month": "December 2026"
+ }
+}

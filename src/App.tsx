@@ -161,7 +161,7 @@ export default function App() {
 
   const money = fmt.money;
   const kr = data.code === 'KR';
-  const rowText = (key: RowKey) => (kr && t.rowsKR[key]) || t.rows[key];
+  const rowText = (key: RowKey) => (kr && t.rowsKR[key]) || (data.code === 'PH' && t.rowsPH[key]) || t.rows[key];
   const income = moneyIn(inputs);
   const chosen = region.cities.filter((c) => selected.includes(c.id));
   const results = chosen.map((c) => evaluate(data, region, c, inputs));
