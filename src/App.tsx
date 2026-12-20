@@ -166,8 +166,8 @@ export default function App() {
 
   const money = fmt.money;
   const homeType = homeTypeOf(data, homeTypeId);
-  // Whether the source has figures per home type anywhere in the country.
-  const typedAnywhere = !!rawData?.regions.some((r) => r.cities.some((c) => c.types));
+  // Whether the source has figures for this home type anywhere in the country.
+  const typedAnywhere = !!homeType && !!rawData?.regions.some((r) => r.cities.some((c) => c.types?.[homeType.id]));
   // Whether rents for this home type come from the data (in some places at
   // least), rather than all being scaled estimates.
   const homeTypeLive = !!homeType && data.rentType !== 'estimate'
