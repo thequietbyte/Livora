@@ -131,33 +131,33 @@ def meta(table: str) -> dict:
 
 
 def query(table: str, select: dict[str, list[str]]) -> dict[tuple, float]:
-    """Return {(label of each variable, in table order): value} for the selection."""
+    """Return {(label of each selected variable, in table order): value}."""
+    m = meta(table)
+    texts = {v["code"]: dict(zip(v["values"], v["valueTexts"])) for v in m["variables"]}
     body = {"query": [{"code": c, "selection": {"filter": "item", "values": v}} for c, v in select.items()],
-            "response": {"format": "json-stat2"}}
+            "response": {"format": "json"}}
     d = json.loads(http(API + table, body))
-    ids, sizes, values = d["id"], d["size"], d["value"]
-    labels = []
-    for dim in ids:
-        cat = d["dimension"][dim]["category"]
-        order = sorted(cat["index"], key=lambda k: cat["index"][k])
-        labels.append([cat["label"][k] for k in order])
-    out, idx = {}, [0] * len(ids)
-    for v in values:
-        if v is not None:
-            out[tuple(labels[i][idx[i]] for i in range(len(ids)))] = float(v)
-        for i in reversed(range(len(ids))):
-            idx[i] += 1
-            if idx[i] < sizes[i]:
-                break
-            idx[i] = 0
+    keys = [c["code"] for c in d["columns"] if c.get("type") not in ("c",)]
+    out = {}
+    for row in d["data"]:
+        try:
+            value = float(row["values"][0])
+        except (ValueError, TypeError):
+            continue  # ".." or "-": no figure
+        out[tuple(texts[k][code] for k, code in zip(keys, row["key"]))] = value
     return out
 
 
-def variable(m: dict, name_part: str) -> dict:
-    for v in m["variables"]:
-        if name_part.lower() in v["text"].lower() or name_part.lower() in v["code"].lower():
+def variable(m: dict, name: str) -> dict:
+    """The variable called `name`, else the first whose name contains it."""
+    vs = m["variables"]
+    for v in vs:
+        if norm(v["text"]) == norm(name) or norm(v["code"]) == norm(name):
             return v
-    raise KeyError(f"no variable like {name_part!r} in {m.get('title')}")
+    for v in vs:
+        if norm(name) in norm(v["text"]):
+            return v
+    raise KeyError(f"no variable like {name!r} in {[v['text'] for v in vs]}")
 
 
 def find(values: list[str], texts: list[str], words: list[str]) -> str | None:
@@ -275,6 +275,9 @@ def meralco_rate() -> tuple[float, str] | None:
     # rate (P15.59 per kWh): take the amounts a household rate can be.
     found = [float(x) for x in re.findall(r"(?:P|₱|PHP)\s?(\d{1,2}\.\d{2,4})\s*(?:per kWh|/kWh)", page)]
     found = [x for x in found if 5 <= x <= 40]
+    new = re.findall(r"\bto (?:P|₱|PHP)\s?(\d{1,2}\.\d{2,4})", page)
+    print(f"  Meralco {link}: amounts {found}, 'to' amounts {new}")
+    found = [float(x) for x in new if 5 <= float(x) <= 40] or found
     if not found:
         return None
     month = re.search(r"rates?-(?:this-)?([a-z]+)-(\d{4})", link)
