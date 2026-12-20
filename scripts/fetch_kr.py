@@ -267,18 +267,20 @@ def build_regions(rows: list[dict]) -> tuple[list[dict], dict]:
         if len(all_rents) < MIN_CONTRACTS:
             print(f"  skipped {sido}: only {len(all_rents)} contracts")
             continue
-        fallback = round(statistics.median(all_rents), -3)
-        region_dep = round(statistics.median(all_deps), -5) if all_deps else DEFAULT_DEPOSIT
+        fallback = int(round(statistics.median(all_rents), -3))
+        region_dep = int(round(statistics.median(all_deps), -5)) if all_deps else DEFAULT_DEPOSIT
         cities = []
         for sgg, deals in places.items():
             name = place_name(sgg) if sgg else rname
+            if rid == "gwangju-south-jeolla" and sgg.endswith("구"):
+                name = f"Gwangju {name}"      # Gwangju's districts inside the merged special city
             rents = [d[0] for d in deals]
             city = {"id": slug(name), "name": name, "local": sgg or sido, "leases": len(deals)}
             if len(deals) >= MIN_CONTRACTS:
                 q = statistics.quantiles(rents, n=4)
-                city["rent"] = round(statistics.median(rents), -3)
-                city["range"] = [round(q[0], -3), round(q[2], -3)]
-                city["deposit"] = round(statistics.median(d[1] for d in deals), -5)
+                city["rent"] = int(round(statistics.median(rents), -3))
+                city["range"] = [int(round(q[0], -3)), int(round(q[2], -3))]
+                city["deposit"] = int(round(statistics.median(d[1] for d in deals), -5))
                 stats["measured"] += 1
             else:
                 city["rent"] = fallback
