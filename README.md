@@ -1,3 +1,5 @@
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-thequietbyte-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/thequietbyte)
+
 # Livora
 
 Livora tells you whether you can afford to move out. Pick a country, a province
