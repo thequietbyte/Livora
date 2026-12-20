@@ -326,7 +326,7 @@ def main() -> None:
         "en": f"Median monthly rent of new leases for small homes (officetels, villas, one-room houses up to 50 m²), {first} to {last}",
         "nl": f"Mediane maandhuur van nieuwe huurcontracten voor kleine woningen (officetels, villa's, eenkamerwoningen tot 50 m²), {first} tot {last}",
     }
-    data["sources"] = [
+    data["sources"] = [s for s in data.get("sources", []) if not s["name"].startswith("MOLIT")] + [
         {"name": "MOLIT real transaction price system (국토교통부 실거래가 공개시스템)",
          "url": PAGE,
          "covers": f"Reported monthly-rent contracts {first} to {last}: rent and deposit per city or district"},
