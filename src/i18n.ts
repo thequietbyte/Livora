@@ -34,6 +34,7 @@ type Dict = {
   rentAdjusted: (official: string) => string;
   rentHand: string;
   rentScaled: (type: string, usual: string) => string;
+  rentScaledFrom: (usual: string) => string;
   homeType: string; homeTypeLive: string; homeTypeEstimate: string;
   sharedAlso: (n: number, amount: string) => string;
   inCurrency: (name: string, symbol: string) => string;
@@ -120,6 +121,7 @@ const en: Dict = {
   rentAdjusted: (o) => `Current tenants pay ${o} on average; new leases cost more, so we raised it by the gap seen in the province's big cities`,
   rentHand: 'No official rent figure for this place, so this is our own estimate. Change it if you know better',
   rentScaled: (type, usual) => `Estimate: there is no figure for “${type}” here, so we scaled this place's usual rent (${usual}) by how this kind of home typically compares`,
+  rentScaledFrom: (usual) => `Estimate based on this place's usual rent of ${usual}`,
   homeType: 'Type of home', homeTypeLive: 'Rents from official data', homeTypeEstimate: 'Estimate',
   sharedAlso: (n, a) => `${n} people living here shared a median of ${a}`,
   inCurrency: (n, s) => `in ${n} (${s})`,
@@ -218,6 +220,7 @@ const nl: Dict = {
   rentAdjusted: (o) => `Huidige huurders betalen gemiddeld ${o}; een nieuw huurcontract kost meer, dus we tellen het verschil uit de grote steden van de provincie erbij`,
   rentHand: 'Geen officieel huurcijfer voor deze plaats, dus dit is onze eigen schatting. Pas het aan als je het beter weet',
   rentScaled: (type, usual) => `Schatting: er is hier geen cijfer voor “${type}”, dus we rekenden de gewone huur van deze plaats (${usual}) om volgens hoe deze soort woning doorgaans vergelijkt`,
+  rentScaledFrom: (usual) => `Schatting op basis van de gewone huur van deze plaats, ${usual}`,
   homeType: 'Soort woning', homeTypeLive: 'Huurprijzen uit officiële data', homeTypeEstimate: 'Schatting',
   sharedAlso: (n, a) => `${n} mensen die hier wonen deelden een mediaan van ${a}`,
   inCurrency: (n, s) => `in ${n} (${s})`,

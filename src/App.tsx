@@ -166,6 +166,8 @@ export default function App() {
 
   const money = fmt.money;
   const homeType = homeTypeOf(data, homeTypeId);
+  // Whether the source has figures per home type anywhere in the country.
+  const typedAnywhere = !!rawData?.regions.some((r) => r.cities.some((c) => c.types));
   // Whether rents for this home type come from the data (in some places at
   // least), rather than all being scaled estimates.
   const homeTypeLive = !!homeType && data.rentType !== 'estimate'
@@ -485,7 +487,7 @@ export default function App() {
                 case 'adjusted': return t.rentAdjusted(official);
                 case 'none': return t.rentHand;
                 case 'few': return t.rentEstimated;
-                case 'scaled': return [t.rentScaled(homeType!.name[lang], official), homeType!.ratioNote?.[lang]].filter(Boolean).join('. ');
+                case 'scaled': return [typedAnywhere ? t.rentScaled(homeType!.name[lang], official) : t.rentScaledFrom(official), homeType!.ratioNote?.[lang]].filter(Boolean).join('. ');
                 default: return (homeType && homeType.id !== data.homeTypes![0].id ? homeType.note?.[lang] : undefined) ?? data.rentNote?.[lang] ?? baseNote;
               }
             };
