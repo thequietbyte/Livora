@@ -24,8 +24,12 @@
    "type": "estimate"
   },
   "energy": {
-   "value": 140,
-   "type": "estimate"
+   "value": 103,
+   "type": "estimate",
+   "note": {
+    "en": "Average Belgian household prices (2026-S1: electricity €0.40/kWh, gas €0.08/kWh, all in) for 1,600 kWh of power and 7,000 kWh of gas a year, typical for a small flat",
+    "nl": "Gemiddelde Belgische prijzen voor gezinnen (2026-S1: elektriciteit €0,40/kWh, gas €0,08/kWh, alles inbegrepen) voor 1.600 kWh stroom en 7.000 kWh gas per jaar, gangbaar voor een klein appartement"
+   }
   },
   "internet": {
    "value": 50,
@@ -6909,6 +6913,11 @@
    "name": "FPS Finance open data: Real estate leases (annual)",
    "url": "https://www.geo.be/catalog/details/fb6485c0-5ed8-11ee-b9b4-0050569393d1",
    "covers": "Rent per municipality (reference date 20251231)"
+  },
+  {
+   "name": "Eurostat: electricity and gas prices for household consumers (nrg_pc_204, nrg_pc_202)",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table",
+   "covers": "Energy prices per kWh in Belgium (2026-S1)"
   }
  ],
  "rentNote": {

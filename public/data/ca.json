@@ -20,28 +20,52 @@
  },
  "costs": {
   "util": {
-   "value": 35,
-   "type": "estimate"
+   "value": 33,
+   "type": "yearly",
+   "note": {
+    "en": "What people living alone in Canada spend on tenant insurance and water (Statistics Canada, 2023), at November 2026 prices",
+    "nl": "Wat alleenwonenden in Canada uitgeven aan huurdersverzekering en water (Statistics Canada, 2023), aan prijzen van november 2026"
+   }
   },
   "energy": {
-   "value": 110,
-   "type": "estimate"
+   "value": 131,
+   "type": "yearly",
+   "note": {
+    "en": "What people living alone in Canada spend on electricity and heating (Statistics Canada, 2023), at November 2026 prices",
+    "nl": "Wat alleenwonenden in Canada uitgeven aan elektriciteit en verwarming (Statistics Canada, 2023), aan prijzen van november 2026"
+   }
   },
   "internet": {
-   "value": 80,
-   "type": "estimate"
+   "value": 67,
+   "type": "yearly",
+   "note": {
+    "en": "What people living alone in Canada spend on internet (Statistics Canada, 2023), at November 2026 prices",
+    "nl": "Wat alleenwonenden in Canada uitgeven aan internet (Statistics Canada, 2023), aan prijzen van november 2026"
+   }
   },
   "mobile": {
-   "value": 50,
-   "type": "estimate"
+   "value": 58,
+   "type": "yearly",
+   "note": {
+    "en": "What people living alone in Canada spend on their phone plan (Statistics Canada, 2023), at November 2026 prices",
+    "nl": "Wat alleenwonenden in Canada uitgeven aan hun gsm-abonnement (Statistics Canada, 2023), aan prijzen van november 2026"
+   }
   },
   "food": {
-   "value": 460,
-   "type": "estimate"
+   "value": 420,
+   "type": "yearly",
+   "note": {
+    "en": "What people living alone in Canada spend on groceries (Statistics Canada, 2023), at November 2026 prices",
+    "nl": "Wat alleenwonenden in Canada uitgeven aan boodschappen (Statistics Canada, 2023), aan prijzen van november 2026"
+   }
   },
   "transport": {
-   "value": 156,
-   "type": "estimate"
+   "value": 275,
+   "type": "yearly",
+   "note": {
+    "en": "Transit pass or a modest car for one person (Statistics Canada Market Basket Measure, 2025)",
+    "nl": "Abonnement openbaar vervoer of een bescheiden auto voor één persoon (Statistics Canada, 2025)"
+   }
   }
  },
  "rentType": "official",
@@ -56,117 +80,218 @@
      "name": "Brooks",
      "rent": 1150,
      "official": 1176,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 235
+     }
     },
     {
      "id": "calgary",
      "name": "Calgary",
      "rent": 1550,
-     "official": 1581
+     "official": 1581,
+     "costs": {
+      "transport": 263
+     }
     },
     {
      "id": "camrose",
      "name": "Camrose",
      "rent": 1200,
      "official": 1228,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 235
+     }
     },
     {
      "id": "canmore",
      "name": "Canmore",
      "rent": 1820,
      "official": 1858,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 235
+     }
     },
     {
      "id": "cold-lake",
      "name": "Cold Lake",
      "rent": 1070,
      "official": 1092,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 235
+     }
     },
     {
      "id": "edmonton",
      "name": "Edmonton",
      "rent": 1270,
-     "official": 1301
+     "official": 1301,
+     "costs": {
+      "transport": 259
+     }
     },
     {
      "id": "grande-prairie",
      "name": "Grande Prairie",
      "rent": 1200,
      "official": 1223,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 235
+     }
     },
     {
      "id": "high-river",
      "name": "High River",
      "rent": 1080,
      "official": 1106,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 235
+     }
     },
     {
      "id": "lacombe",
      "name": "Lacombe",
      "rent": 1130,
      "official": 1157,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 235
+     }
     },
     {
      "id": "lethbridge",
      "name": "Lethbridge",
      "rent": 1280,
-     "official": 1370
+     "official": 1370,
+     "costs": {
+      "transport": 238
+     }
     },
     {
      "id": "lloydminster",
      "name": "Lloydminster",
      "rent": 1110,
      "official": 1130,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 235
+     }
     },
     {
      "id": "medicine-hat",
      "name": "Medicine Hat",
      "rent": 1100,
      "official": 1120,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 235
+     }
     },
     {
      "id": "red-deer",
      "name": "Red Deer",
      "rent": 1230,
-     "official": 1220
+     "official": 1220,
+     "costs": {
+      "transport": 238
+     }
     },
     {
      "id": "strathmore",
      "name": "Strathmore",
      "rent": 1260,
      "official": 1283,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 235
+     }
     },
     {
      "id": "sylvan-lake",
      "name": "Sylvan Lake",
      "rent": 1330,
      "official": 1355,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 235
+     }
     },
     {
      "id": "wetaskiwin",
      "name": "Wetaskiwin",
      "rent": 960,
      "official": 984,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 235
+     }
     },
     {
      "id": "wood-buffalo",
      "name": "Wood Buffalo",
      "rent": 1170,
      "official": 1199,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 235
+     }
     }
-   ]
+   ],
+   "costs": {
+    "util": {
+     "value": 58,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Alberta spend on tenant insurance and water (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Alberta uitgeven aan huurdersverzekering en water (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "energy": {
+     "value": 159,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Alberta spend on electricity and heating (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Alberta uitgeven aan elektriciteit en verwarming (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "internet": {
+     "value": 76,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Alberta spend on internet (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Alberta uitgeven aan internet (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "mobile": {
+     "value": 73,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Alberta spend on their phone plan (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Alberta uitgeven aan hun gsm-abonnement (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "food": {
+     "value": 496,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Alberta spend on groceries (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Alberta uitgeven aan boodschappen (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "transport": {
+     "value": 238,
+     "type": "yearly",
+     "note": {
+      "en": "Transit pass or a modest car for one person, by city size (Statistics Canada Market Basket Measure, 2025)",
+      "nl": "Abonnement openbaar vervoer of een bescheiden auto voor één persoon, volgens stadsgrootte (Statistics Canada, 2025)"
+     }
+    }
+   }
   },
   {
    "id": "british-columbia",
@@ -177,171 +302,296 @@
      "id": "abbotsford-mission",
      "name": "Abbotsford-Mission",
      "rent": 1570,
-     "official": 1278
+     "official": 1278,
+     "costs": {
+      "transport": 227
+     }
     },
     {
      "id": "campbell-river",
      "name": "Campbell River",
      "rent": 1530,
      "official": 1282,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 227
+     }
     },
     {
      "id": "chilliwack",
      "name": "Chilliwack",
      "rent": 1410,
-     "official": 1222
+     "official": 1222,
+     "costs": {
+      "transport": 227
+     }
     },
     {
      "id": "courtenay",
      "name": "Courtenay",
      "rent": 1740,
      "official": 1459,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 227
+     }
     },
     {
      "id": "cranbrook",
      "name": "Cranbrook",
      "rent": 1250,
      "official": 1052,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 227
+     }
     },
     {
      "id": "dawson-creek",
      "name": "Dawson Creek",
      "rent": 1140,
      "official": 959,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 227
+     }
     },
     {
      "id": "duncan",
      "name": "Duncan",
      "rent": 1530,
      "official": 1283,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 227
+     }
     },
     {
      "id": "fort-st-john",
      "name": "Fort St. John",
      "rent": 1090,
      "official": 917,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 227
+     }
     },
     {
      "id": "kamloops",
      "name": "Kamloops",
      "rent": 1550,
-     "official": 1345
+     "official": 1345,
+     "costs": {
+      "transport": 227
+     }
     },
     {
      "id": "kelowna",
      "name": "Kelowna",
      "rent": 1900,
-     "official": 1597
+     "official": 1597,
+     "costs": {
+      "transport": 227
+     }
     },
     {
      "id": "nanaimo",
      "name": "Nanaimo",
      "rent": 1750,
-     "official": 1527
+     "official": 1527,
+     "costs": {
+      "transport": 227
+     }
     },
     {
      "id": "parksville",
      "name": "Parksville",
      "rent": 1840,
      "official": 1546,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 227
+     }
     },
     {
      "id": "penticton",
      "name": "Penticton",
      "rent": 1420,
      "official": 1197,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 227
+     }
     },
     {
      "id": "port-alberni",
      "name": "Port Alberni",
      "rent": 1180,
      "official": 994,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 227
+     }
     },
     {
      "id": "powell-river",
      "name": "Powell River",
      "rent": 1140,
      "official": 957,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 227
+     }
     },
     {
      "id": "prince-george",
      "name": "Prince George",
      "rent": 1440,
      "official": 1214,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 227
+     }
     },
     {
      "id": "prince-rupert",
      "name": "Prince Rupert",
      "rent": 1360,
      "official": 1143,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 227
+     }
     },
     {
      "id": "quesnel",
      "name": "Quesnel",
      "rent": 1060,
      "official": 889,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 227
+     }
     },
     {
      "id": "salmon-arm",
      "name": "Salmon Arm",
      "rent": 1370,
      "official": 1151,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 227
+     }
     },
     {
      "id": "squamish",
      "name": "Squamish",
      "rent": 1930,
      "official": 1626,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 227
+     }
     },
     {
      "id": "summerland",
      "name": "Summerland",
      "rent": 1600,
      "official": 1349,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 227
+     }
     },
     {
      "id": "vancouver",
      "name": "Vancouver",
      "rent": 2260,
-     "official": 1807
+     "official": 1807,
+     "costs": {
+      "transport": 227
+     }
     },
     {
      "id": "vernon",
      "name": "Vernon",
      "rent": 1470,
      "official": 1234,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 227
+     }
     },
     {
      "id": "victoria",
      "name": "Victoria",
      "rent": 2040,
-     "official": 1624
+     "official": 1624,
+     "costs": {
+      "transport": 227
+     }
     },
     {
      "id": "williams-lake",
      "name": "Williams Lake",
      "rent": 1290,
      "official": 1082,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 227
+     }
     }
-   ]
+   ],
+   "costs": {
+    "util": {
+     "value": 28,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in British Columbia spend on tenant insurance and water (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in British Columbia uitgeven aan huurdersverzekering en water (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "energy": {
+     "value": 109,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in British Columbia spend on electricity and heating (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in British Columbia uitgeven aan elektriciteit en verwarming (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "internet": {
+     "value": 75,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in British Columbia spend on internet (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in British Columbia uitgeven aan internet (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "mobile": {
+     "value": 63,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in British Columbia spend on their phone plan (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in British Columbia uitgeven aan hun gsm-abonnement (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "food": {
+     "value": 423,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in British Columbia spend on groceries (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in British Columbia uitgeven aan boodschappen (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "transport": {
+     "value": 227,
+     "type": "yearly",
+     "note": {
+      "en": "Transit pass or a modest car for one person, by city size (Statistics Canada Market Basket Measure, 2025)",
+      "nl": "Abonnement openbaar vervoer of een bescheiden auto voor één persoon, volgens stadsgrootte (Statistics Canada, 2025)"
+     }
+    }
+   }
   },
   {
    "id": "manitoba",
@@ -353,36 +603,101 @@
      "name": "Brandon",
      "rent": 860,
      "official": 810,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 239
+     }
     },
     {
      "id": "portage-la-prairie",
      "name": "Portage La Prairie",
      "rent": 880,
      "official": 829,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 303
+     }
     },
     {
      "id": "steinbach",
      "name": "Steinbach",
      "rent": 1000,
      "official": 944,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 303
+     }
     },
     {
      "id": "thompson",
      "name": "Thompson",
      "rent": 1070,
      "official": 1007,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 303
+     }
     },
     {
      "id": "winnipeg",
      "name": "Winnipeg",
      "rent": 1310,
-     "official": 1232
+     "official": 1232,
+     "costs": {
+      "transport": 237
+     }
     }
-   ]
+   ],
+   "costs": {
+    "util": {
+     "value": 29,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Manitoba spend on tenant insurance and water (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Manitoba uitgeven aan huurdersverzekering en water (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "energy": {
+     "value": 108,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Manitoba spend on electricity and heating (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Manitoba uitgeven aan elektriciteit en verwarming (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "internet": {
+     "value": 69,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Manitoba spend on internet (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Manitoba uitgeven aan internet (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "mobile": {
+     "value": 65,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Manitoba spend on their phone plan (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Manitoba uitgeven aan hun gsm-abonnement (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "food": {
+     "value": 473,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Manitoba spend on groceries (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Manitoba uitgeven aan boodschappen (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "transport": {
+     "value": 303,
+     "type": "yearly",
+     "note": {
+      "en": "Transit pass or a modest car for one person, by city size (Statistics Canada Market Basket Measure, 2025)",
+      "nl": "Abonnement openbaar vervoer of een bescheiden auto voor één persoon, volgens stadsgrootte (Statistics Canada, 2025)"
+     }
+    }
+   }
   },
   {
    "id": "new-brunswick",
@@ -394,48 +709,119 @@
      "name": "Bathurst",
      "rent": 940,
      "official": 776,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 288
+     }
     },
     {
      "id": "campbellton",
      "name": "Campbellton",
      "rent": 1040,
      "official": 851,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 288
+     }
     },
     {
      "id": "edmundston",
      "name": "Edmundston",
      "rent": 870,
      "official": 716,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 288
+     }
     },
     {
      "id": "fredericton",
      "name": "Fredericton",
      "rent": 1470,
-     "official": 1208
+     "official": 1208,
+     "costs": {
+      "transport": 254
+     }
     },
     {
      "id": "miramichi",
      "name": "Miramichi",
      "rent": 810,
      "official": 662,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 288
+     }
     },
     {
      "id": "moncton",
      "name": "Moncton",
      "rent": 1310,
-     "official": 1164
+     "official": 1164,
+     "costs": {
+      "transport": 230
+     }
     },
     {
      "id": "saint-john",
      "name": "Saint John",
      "rent": 1230,
-     "official": 1001
+     "official": 1001,
+     "costs": {
+      "transport": 249
+     }
     }
-   ]
+   ],
+   "costs": {
+    "util": {
+     "value": 25,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in New Brunswick spend on tenant insurance and water (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in New Brunswick uitgeven aan huurdersverzekering en water (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "energy": {
+     "value": 189,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in New Brunswick spend on electricity and heating (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in New Brunswick uitgeven aan elektriciteit en verwarming (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "internet": {
+     "value": 75,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in New Brunswick spend on internet (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in New Brunswick uitgeven aan internet (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "mobile": {
+     "value": 58,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in New Brunswick spend on their phone plan (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in New Brunswick uitgeven aan hun gsm-abonnement (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "food": {
+     "value": 413,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in New Brunswick spend on groceries (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in New Brunswick uitgeven aan boodschappen (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "transport": {
+     "value": 288,
+     "type": "yearly",
+     "note": {
+      "en": "Transit pass or a modest car for one person, by city size (Statistics Canada Market Basket Measure, 2025)",
+      "nl": "Abonnement openbaar vervoer of een bescheiden auto voor één persoon, volgens stadsgrootte (Statistics Canada, 2025)"
+     }
+    }
+   }
   },
   {
    "id": "newfoundland-and-labrador",
@@ -447,29 +833,91 @@
      "name": "Corner Brook",
      "rent": 1020,
      "official": 776,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 275
+     }
     },
     {
      "id": "gander",
      "name": "Gander",
      "rent": 1120,
      "official": 849,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 275
+     }
     },
     {
      "id": "grand-falls-windsor",
      "name": "Grand Falls-Windsor",
      "rent": 820,
      "official": 620,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 275
+     }
     },
     {
      "id": "st-john-s",
      "name": "St. John's",
      "rent": 1400,
-     "official": 1064
+     "official": 1064,
+     "costs": {
+      "transport": 246
+     }
     }
-   ]
+   ],
+   "costs": {
+    "util": {
+     "value": 14,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Newfoundland and Labrador spend on tenant insurance and water (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Newfoundland and Labrador uitgeven aan huurdersverzekering en water (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "energy": {
+     "value": 208,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Newfoundland and Labrador spend on electricity and heating (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Newfoundland and Labrador uitgeven aan elektriciteit en verwarming (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "internet": {
+     "value": 72,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Newfoundland and Labrador spend on internet (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Newfoundland and Labrador uitgeven aan internet (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "mobile": {
+     "value": 65,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Newfoundland and Labrador spend on their phone plan (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Newfoundland and Labrador uitgeven aan hun gsm-abonnement (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "food": {
+     "value": 526,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Newfoundland and Labrador spend on groceries (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Newfoundland and Labrador uitgeven aan boodschappen (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "transport": {
+     "value": 275,
+     "type": "yearly",
+     "note": {
+      "en": "Transit pass or a modest car for one person, by city size (Statistics Canada Market Basket Measure, 2025)",
+      "nl": "Abonnement openbaar vervoer of een bescheiden auto voor één persoon, volgens stadsgrootte (Statistics Canada, 2025)"
+     }
+    }
+   }
   },
   {
    "id": "nova-scotia",
@@ -481,36 +929,101 @@
      "name": "Cape Breton",
      "rent": 1020,
      "official": 840,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 251
+     }
     },
     {
      "id": "halifax",
      "name": "Halifax",
      "rent": 1870,
-     "official": 1539
+     "official": 1539,
+     "costs": {
+      "transport": 240
+     }
     },
     {
      "id": "kentville",
      "name": "Kentville",
      "rent": 1270,
      "official": 1044,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 240
+     }
     },
     {
      "id": "new-glasgow",
      "name": "New Glasgow",
      "rent": 1020,
      "official": 842,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 240
+     }
     },
     {
      "id": "truro",
      "name": "Truro",
      "rent": 1230,
      "official": 1011,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 240
+     }
     }
-   ]
+   ],
+   "costs": {
+    "util": {
+     "value": 21,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Nova Scotia spend on tenant insurance and water (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Nova Scotia uitgeven aan huurdersverzekering en water (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "energy": {
+     "value": 203,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Nova Scotia spend on electricity and heating (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Nova Scotia uitgeven aan elektriciteit en verwarming (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "internet": {
+     "value": 80,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Nova Scotia spend on internet (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Nova Scotia uitgeven aan internet (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "mobile": {
+     "value": 58,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Nova Scotia spend on their phone plan (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Nova Scotia uitgeven aan hun gsm-abonnement (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "food": {
+     "value": 378,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Nova Scotia spend on groceries (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Nova Scotia uitgeven aan boodschappen (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "transport": {
+     "value": 240,
+     "type": "yearly",
+     "note": {
+      "en": "Transit pass or a modest car for one person, by city size (Statistics Canada Market Basket Measure, 2025)",
+      "nl": "Abonnement openbaar vervoer of een bescheiden auto voor één persoon, volgens stadsgrootte (Statistics Canada, 2025)"
+     }
+    }
+   }
   },
   {
    "id": "ontario",
@@ -521,371 +1034,586 @@
      "id": "barrie",
      "name": "Barrie",
      "rent": 1840,
-     "official": 1583
+     "official": 1583,
+     "costs": {
+      "transport": 254
+     }
     },
     {
      "id": "belleville",
      "name": "Belleville",
-     "rent": 1690
+     "rent": 1690,
+     "costs": {
+      "transport": 254
+     }
     },
     {
      "id": "bracebridge",
      "name": "Bracebridge",
      "rent": 1390,
      "official": 1165,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "brantford",
      "name": "Brantford",
      "rent": 1600,
-     "official": 1448
+     "official": 1448,
+     "costs": {
+      "transport": 254
+     }
     },
     {
      "id": "brock",
      "name": "Brock",
      "rent": 1230,
      "official": 1030,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "brockville",
      "name": "Brockville",
      "rent": 1360,
      "official": 1140,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "centre-wellington",
      "name": "Centre Wellington",
      "rent": 1550,
      "official": 1298,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "chatham-kent",
      "name": "Chatham-Kent",
      "rent": 1430,
      "official": 1203,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "cobourg",
      "name": "Cobourg",
      "rent": 1570,
      "official": 1320,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "collingwood",
      "name": "Collingwood",
      "rent": 1690,
      "official": 1418,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "cornwall",
      "name": "Cornwall",
      "rent": 1290,
      "official": 1082,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "elliot-lake",
      "name": "Elliot Lake",
      "rent": 940,
      "official": 789,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "gravenhurst",
      "name": "Gravenhurst",
      "rent": 1510,
      "official": 1269,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "greater-napanee",
      "name": "Greater Napanee",
      "rent": 1270,
      "official": 1066,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "greater-sudbury",
      "name": "Greater Sudbury",
      "rent": 1640,
-     "official": 1244
+     "official": 1244,
+     "costs": {
+      "transport": 254
+     }
     },
     {
      "id": "guelph",
      "name": "Guelph",
      "rent": 1900,
-     "official": 1627
+     "official": 1627,
+     "costs": {
+      "transport": 254
+     }
     },
     {
      "id": "haldimand-county",
      "name": "Haldimand County",
      "rent": 1350,
      "official": 1132,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "hamilton",
      "name": "Hamilton",
      "rent": 1690,
-     "official": 1402
+     "official": 1402,
+     "costs": {
+      "transport": 289
+     }
     },
     {
      "id": "hawkesbury",
      "name": "Hawkesbury",
      "rent": 910,
      "official": 764,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "huntsville",
      "name": "Huntsville",
      "rent": 1800,
      "official": 1514,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "ingersoll",
      "name": "Ingersoll",
      "rent": 1340,
      "official": 1124,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "kawartha-lakes",
      "name": "Kawartha Lakes",
      "rent": 1560,
      "official": 1311,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "kenora",
      "name": "Kenora",
      "rent": 1200,
      "official": 1005,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "kings-subdivision",
      "name": "Kings Subdivision",
      "rent": 980,
      "official": 823,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "kingston",
      "name": "Kingston",
      "rent": 1720,
-     "official": 1503
+     "official": 1503,
+     "costs": {
+      "transport": 254
+     }
     },
     {
      "id": "kitchener-cambridge-waterloo",
      "name": "Kitchener-Cambridge-Waterloo",
      "rent": 1730,
-     "official": 1546
+     "official": 1546,
+     "costs": {
+      "transport": 254
+     }
     },
     {
      "id": "london",
      "name": "London",
      "rent": 1550,
-     "official": 1371
+     "official": 1371,
+     "costs": {
+      "transport": 254
+     }
     },
     {
      "id": "meaford",
      "name": "Meaford",
      "rent": 1090,
      "official": 919,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "midland",
      "name": "Midland",
      "rent": 1540,
      "official": 1290,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "norfolk",
      "name": "Norfolk",
      "rent": 1200,
      "official": 1004,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "north-bay",
      "name": "North Bay",
      "rent": 1280,
      "official": 1078,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "north-perth",
      "name": "North Perth",
      "rent": 1670,
      "official": 1398,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "orillia",
      "name": "Orillia",
      "rent": 1760,
      "official": 1475,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "oshawa",
      "name": "Oshawa",
      "rent": 1690,
-     "official": 1586
+     "official": 1586,
+     "costs": {
+      "transport": 254
+     }
     },
     {
      "id": "ottawa",
      "name": "Ottawa",
      "rent": 1900,
-     "official": 1593
+     "official": 1593,
+     "costs": {
+      "transport": 256
+     }
     },
     {
      "id": "owen-sound",
      "name": "Owen Sound",
      "rent": 1350,
      "official": 1130,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "pembroke",
      "name": "Pembroke",
      "rent": 1140,
      "official": 953,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "petawawa",
      "name": "Petawawa",
      "rent": 1290,
      "official": 1079,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "peterborough",
      "name": "Peterborough",
      "rent": 1570,
-     "official": 1232
+     "official": 1232,
+     "costs": {
+      "transport": 254
+     }
     },
     {
      "id": "port-hope",
      "name": "Port Hope",
      "rent": 1830,
      "official": 1536,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "prince-edward",
      "name": "Prince Edward",
      "rent": 1590,
      "official": 1337,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "sarnia",
      "name": "Sarnia",
      "rent": 1470,
      "official": 1235,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "saugeen-shores",
      "name": "Saugeen Shores",
      "rent": 1400,
      "official": 1177,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "sault-ste-marie",
      "name": "Sault Ste. Marie",
      "rent": 1390,
      "official": 1167,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "scugog",
      "name": "Scugog",
      "rent": 1330,
      "official": 1117,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "st-catharines-niagara",
      "name": "St. Catharines-Niagara",
      "rent": 1570,
-     "official": 1318
+     "official": 1318,
+     "costs": {
+      "transport": 254
+     }
     },
     {
      "id": "stratford",
      "name": "Stratford",
      "rent": 1800,
      "official": 1508,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "the-nation",
      "name": "The Nation",
      "rent": 1270,
      "official": 1062,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "thunder-bay",
      "name": "Thunder Bay",
      "rent": 1560,
-     "official": 1173
+     "official": 1173,
+     "costs": {
+      "transport": 254
+     }
     },
     {
      "id": "tillsonburg",
      "name": "Tillsonburg",
      "rent": 1420,
      "official": 1195,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "timmins",
      "name": "Timmins",
      "rent": 1400,
      "official": 1177,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "toronto",
      "name": "Toronto",
      "rent": 2100,
-     "official": 1761
+     "official": 1761,
+     "costs": {
+      "transport": 321
+     }
     },
     {
      "id": "west-nipissing",
      "name": "West Nipissing",
      "rent": 1010,
      "official": 852,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     },
     {
      "id": "windsor",
      "name": "Windsor",
      "rent": 1480,
-     "official": 1193
+     "official": 1193,
+     "costs": {
+      "transport": 254
+     }
     },
     {
      "id": "woodstock",
      "name": "Woodstock",
      "rent": 1680,
      "official": 1409,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 236
+     }
     }
-   ]
+   ],
+   "costs": {
+    "util": {
+     "value": 40,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Ontario spend on tenant insurance and water (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Ontario uitgeven aan huurdersverzekering en water (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "energy": {
+     "value": 134,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Ontario spend on electricity and heating (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Ontario uitgeven aan elektriciteit en verwarming (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "internet": {
+     "value": 58,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Ontario spend on internet (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Ontario uitgeven aan internet (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "mobile": {
+     "value": 62,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Ontario spend on their phone plan (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Ontario uitgeven aan hun gsm-abonnement (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "food": {
+     "value": 388,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Ontario spend on groceries (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Ontario uitgeven aan boodschappen (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "transport": {
+     "value": 254,
+     "type": "yearly",
+     "note": {
+      "en": "Transit pass or a modest car for one person, by city size (Statistics Canada Market Basket Measure, 2025)",
+      "nl": "Abonnement openbaar vervoer of een bescheiden auto voor één persoon, volgens stadsgrootte (Statistics Canada, 2025)"
+     }
+    }
+   }
   },
   {
    "id": "prince-edward-island",
@@ -897,16 +1625,72 @@
      "name": "Charlottetown",
      "rent": 1230,
      "official": 1066,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 229
+     }
     },
     {
      "id": "summerside",
      "name": "Summerside",
      "rent": 1110,
      "official": 963,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 286
+     }
     }
-   ]
+   ],
+   "costs": {
+    "util": {
+     "value": 11,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Prince Edward Island spend on tenant insurance and water (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Prince Edward Island uitgeven aan huurdersverzekering en water (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "energy": {
+     "value": 218,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Prince Edward Island spend on electricity and heating (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Prince Edward Island uitgeven aan elektriciteit en verwarming (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "internet": {
+     "value": 89,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Prince Edward Island spend on internet (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Prince Edward Island uitgeven aan internet (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "mobile": {
+     "value": 56,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Prince Edward Island spend on their phone plan (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Prince Edward Island uitgeven aan hun gsm-abonnement (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "food": {
+     "value": 399,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Prince Edward Island spend on groceries (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Prince Edward Island uitgeven aan boodschappen (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "transport": {
+     "value": 286,
+     "type": "yearly",
+     "note": {
+      "en": "Transit pass or a modest car for one person, by city size (Statistics Canada Market Basket Measure, 2025)",
+      "nl": "Abonnement openbaar vervoer of een bescheiden auto voor één persoon, volgens stadsgrootte (Statistics Canada, 2025)"
+     }
+    }
+   }
   },
   {
    "id": "quebec",
@@ -918,270 +1702,437 @@
      "name": "Alma",
      "rent": 660,
      "official": 583,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "amos",
      "name": "Amos",
      "rent": 1060,
      "official": 930,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "baie-comeau",
      "name": "Baie-Comeau",
      "rent": 830,
      "official": 728,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "cowansville",
      "name": "Cowansville",
      "rent": 900,
      "official": 796,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "dolbeau-mistassini",
      "name": "Dolbeau-Mistassini",
      "rent": 550,
      "official": 484,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "drummondville",
      "name": "Drummondville",
      "rent": 1030,
      "official": 904,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "gaspe",
      "name": "Gaspé",
      "rent": 780,
      "official": 688,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "gatineau",
      "name": "Gatineau",
      "rent": 1450,
-     "official": 1362
+     "official": 1362,
+     "costs": {
+      "transport": 226
+     }
     },
     {
      "id": "granby",
      "name": "Granby",
      "rent": 1000,
      "official": 884,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "joliette",
      "name": "Joliette",
      "rent": 900,
      "official": 796,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "la-tuque",
      "name": "La Tuque",
      "rent": 590,
      "official": 523,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "lachute",
      "name": "Lachute",
      "rent": 920,
      "official": 806,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "les-iles-de-la-madeleine",
      "name": "Les Îles-de-la-Madeleine",
      "rent": 890,
      "official": 780,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "matane",
      "name": "Matane",
      "rent": 700,
      "official": 613,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "mont-laurier",
      "name": "Mont-Laurier",
      "rent": 680,
      "official": 598,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "montmagny",
      "name": "Montmagny",
      "rent": 740,
      "official": 654,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "montreal",
      "name": "Montréal",
      "rent": 1490,
-     "official": 1131
+     "official": 1131,
+     "costs": {
+      "transport": 211
+     }
     },
     {
      "id": "prevost",
      "name": "Prévost",
      "rent": 850,
      "official": 747,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "quebec-city",
      "name": "Québec City",
      "rent": 1220,
-     "official": 1107
+     "official": 1107,
+     "costs": {
+      "transport": 220
+     }
     },
     {
      "id": "rawdon",
      "name": "Rawdon",
      "rent": 840,
      "official": 743,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "rimouski",
      "name": "Rimouski",
      "rent": 860,
      "official": 756,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "riviere-du-loup",
      "name": "Rivière-du-Loup",
      "rent": 790,
      "official": 693,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "rouyn-noranda",
      "name": "Rouyn-Noranda",
      "rent": 770,
      "official": 681,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "saguenay",
      "name": "Saguenay",
      "rent": 870,
      "official": 762,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "saint-felicien",
      "name": "Saint-Félicien",
      "rent": 620,
      "official": 542,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "saint-georges",
      "name": "Saint-Georges",
      "rent": 700,
      "official": 617,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "saint-hyacinthe",
      "name": "Saint-Hyacinthe",
      "rent": 1090,
      "official": 964,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "sainte-adele",
      "name": "Sainte-Adèle",
      "rent": 880,
      "official": 773,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "sainte-marie",
      "name": "Sainte-Marie",
      "rent": 970,
      "official": 851,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "sainte-sophie",
      "name": "Sainte-Sophie",
      "rent": 1130,
      "official": 997,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "salaberry-de-valleyfield",
      "name": "Salaberry-de-Valleyfield",
      "rent": 880,
      "official": 773,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "sept-iles",
      "name": "Sept-Îles",
      "rent": 930,
      "official": 819,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "shawinigan",
      "name": "Shawinigan",
      "rent": 750,
      "official": 658,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "sherbrooke",
      "name": "Sherbrooke",
      "rent": 1040,
-     "official": 905
+     "official": 905,
+     "costs": {
+      "transport": 226
+     }
     },
     {
      "id": "sorel-tracy",
      "name": "Sorel-Tracy",
      "rent": 770,
      "official": 677,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "thetford-mines",
      "name": "Thetford Mines",
      "rent": 750,
      "official": 663,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "trois-rivieres",
      "name": "Trois-Rivières",
      "rent": 940,
-     "official": 828
+     "official": 828,
+     "costs": {
+      "transport": 226
+     }
     },
     {
      "id": "val-d-or",
      "name": "Val-d'Or",
      "rent": 900,
      "official": 793,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     },
     {
      "id": "victoriaville",
      "name": "Victoriaville",
      "rent": 930,
      "official": 817,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 216
+     }
     }
-   ]
+   ],
+   "costs": {
+    "util": {
+     "value": 15,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Quebec spend on tenant insurance and water (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Quebec uitgeven aan huurdersverzekering en water (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "energy": {
+     "value": 109,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Quebec spend on electricity and heating (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Quebec uitgeven aan elektriciteit en verwarming (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "internet": {
+     "value": 70,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Quebec spend on internet (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Quebec uitgeven aan internet (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "mobile": {
+     "value": 49,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Quebec spend on their phone plan (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Quebec uitgeven aan hun gsm-abonnement (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "food": {
+     "value": 416,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Quebec spend on groceries (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Quebec uitgeven aan boodschappen (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "transport": {
+     "value": 226,
+     "type": "yearly",
+     "note": {
+      "en": "Transit pass or a modest car for one person, by city size (Statistics Canada Market Basket Measure, 2025)",
+      "nl": "Abonnement openbaar vervoer of een bescheiden auto voor één persoon, volgens stadsgrootte (Statistics Canada, 2025)"
+     }
+    }
+   }
   },
   {
    "id": "saskatchewan",
@@ -1193,63 +2144,140 @@
      "name": "Estevan",
      "rent": 870,
      "official": 863,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 225
+     }
     },
     {
      "id": "lloydminster",
      "name": "Lloydminster",
      "rent": 1140,
      "official": 1123,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 225
+     }
     },
     {
      "id": "moose-jaw",
      "name": "Moose Jaw",
      "rent": 1010,
      "official": 997,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 225
+     }
     },
     {
      "id": "north-battleford",
      "name": "North Battleford",
      "rent": 930,
      "official": 924,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 225
+     }
     },
     {
      "id": "prince-albert",
      "name": "Prince Albert",
      "rent": 1090,
      "official": 1073,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 225
+     }
     },
     {
      "id": "regina",
      "name": "Regina",
      "rent": 1230,
-     "official": 1240
+     "official": 1240,
+     "costs": {
+      "transport": 238
+     }
     },
     {
      "id": "saskatoon",
      "name": "Saskatoon",
      "rent": 1320,
-     "official": 1281
+     "official": 1281,
+     "costs": {
+      "transport": 234
+     }
     },
     {
      "id": "swift-current",
      "name": "Swift Current",
      "rent": 840,
      "official": 830,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 225
+     }
     },
     {
      "id": "yorkton",
      "name": "Yorkton",
      "rent": 1090,
      "official": 1076,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 225
+     }
     }
-   ]
+   ],
+   "costs": {
+    "util": {
+     "value": 47,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Saskatchewan spend on tenant insurance and water (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Saskatchewan uitgeven aan huurdersverzekering en water (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "energy": {
+     "value": 127,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Saskatchewan spend on electricity and heating (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Saskatchewan uitgeven aan elektriciteit en verwarming (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "internet": {
+     "value": 59,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Saskatchewan spend on internet (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Saskatchewan uitgeven aan internet (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "mobile": {
+     "value": 64,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Saskatchewan spend on their phone plan (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Saskatchewan uitgeven aan hun gsm-abonnement (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "food": {
+     "value": 476,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Saskatchewan spend on groceries (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Saskatchewan uitgeven aan boodschappen (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "transport": {
+     "value": 225,
+     "type": "yearly",
+     "note": {
+      "en": "Transit pass or a modest car for one person, by city size (Statistics Canada Market Basket Measure, 2025)",
+      "nl": "Abonnement openbaar vervoer of een bescheiden auto voor één persoon, volgens stadsgrootte (Statistics Canada, 2025)"
+     }
+    }
+   }
   },
   {
    "id": "northwest-territories",
@@ -1260,22 +2288,81 @@
      "id": "hay-river",
      "name": "Hay River",
      "rent": 1500,
-     "estimated": "none"
+     "estimated": "none",
+     "costs": {
+      "transport": 288
+     }
     },
     {
      "id": "inuvik",
      "name": "Inuvik",
      "rent": 1900,
-     "estimated": "none"
+     "estimated": "none",
+     "costs": {
+      "transport": 305
+     }
     },
     {
      "id": "yellowknife",
      "name": "Yellowknife",
      "rent": 2030,
      "official": 1757,
-     "estimated": "adjusted"
+     "estimated": "adjusted",
+     "costs": {
+      "transport": 289
+     }
     }
-   ]
+   ],
+   "costs": {
+    "util": {
+     "value": 53,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Northwest Territories spend on tenant insurance and water (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Northwest Territories uitgeven aan huurdersverzekering en water (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "energy": {
+     "value": 342,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Northwest Territories spend on electricity and heating (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Northwest Territories uitgeven aan elektriciteit en verwarming (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "internet": {
+     "value": 119,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Northwest Territories spend on internet (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Northwest Territories uitgeven aan internet (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "mobile": {
+     "value": 81,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Northwest Territories spend on their phone plan (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Northwest Territories uitgeven aan hun gsm-abonnement (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "food": {
+     "value": 636,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Northwest Territories spend on groceries (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Northwest Territories uitgeven aan boodschappen (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "transport": {
+     "value": 289,
+     "type": "yearly",
+     "note": {
+      "en": "Transit pass or a modest car for one person, by city size (Statistics Canada Market Basket Measure, 2025)",
+      "nl": "Abonnement openbaar vervoer of een bescheiden auto voor één persoon, volgens stadsgrootte (Statistics Canada, 2025)"
+     }
+    }
+   }
   },
   {
    "id": "nunavut",
@@ -1286,21 +2373,80 @@
      "id": "cambridge-bay",
      "name": "Cambridge Bay",
      "rent": 2400,
-     "estimated": "none"
+     "estimated": "none",
+     "costs": {
+      "transport": 368
+     }
     },
     {
      "id": "iqaluit",
      "name": "Iqaluit",
      "rent": 2600,
-     "estimated": "none"
+     "estimated": "none",
+     "costs": {
+      "transport": 350
+     }
     },
     {
      "id": "rankin-inlet",
      "name": "Rankin Inlet",
      "rent": 2400,
-     "estimated": "none"
+     "estimated": "none",
+     "costs": {
+      "transport": 343
+     }
     }
-   ]
+   ],
+   "costs": {
+    "util": {
+     "value": 52,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Nunavut spend on tenant insurance and water (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Nunavut uitgeven aan huurdersverzekering en water (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "energy": {
+     "value": 164,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Nunavut spend on electricity and heating (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Nunavut uitgeven aan elektriciteit en verwarming (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "internet": {
+     "value": 70,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Nunavut spend on internet (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Nunavut uitgeven aan internet (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "mobile": {
+     "value": 88,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Nunavut spend on their phone plan (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Nunavut uitgeven aan hun gsm-abonnement (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "food": {
+     "value": 688,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Nunavut spend on groceries (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Nunavut uitgeven aan boodschappen (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "transport": {
+     "value": 350,
+     "type": "yearly",
+     "note": {
+      "en": "Transit pass or a modest car for one person, by city size (Statistics Canada Market Basket Measure, 2025)",
+      "nl": "Abonnement openbaar vervoer of een bescheiden auto voor één persoon, volgens stadsgrootte (Statistics Canada, 2025)"
+     }
+    }
+   }
   },
   {
    "id": "yukon",
@@ -1311,15 +2457,71 @@
      "id": "dawson-city",
      "name": "Dawson City",
      "rent": 1400,
-     "estimated": "none"
+     "estimated": "none",
+     "costs": {
+      "transport": 419
+     }
     },
     {
      "id": "whitehorse",
      "name": "Whitehorse",
      "rent": 1650,
-     "estimated": "none"
+     "estimated": "none",
+     "costs": {
+      "transport": 381
+     }
     }
-   ]
+   ],
+   "costs": {
+    "util": {
+     "value": 36,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Yukon spend on tenant insurance and water (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Yukon uitgeven aan huurdersverzekering en water (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "energy": {
+     "value": 285,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Yukon spend on electricity and heating (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Yukon uitgeven aan elektriciteit en verwarming (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "internet": {
+     "value": 107,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Yukon spend on internet (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Yukon uitgeven aan internet (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "mobile": {
+     "value": 70,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Yukon spend on their phone plan (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Yukon uitgeven aan hun gsm-abonnement (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "food": {
+     "value": 492,
+     "type": "yearly",
+     "note": {
+      "en": "What people living alone in Yukon spend on groceries (Statistics Canada, 2023), at November 2026 prices",
+      "nl": "Wat alleenwonenden in Yukon uitgeven aan boodschappen (Statistics Canada, 2023), aan prijzen van november 2026"
+     }
+    },
+    "transport": {
+     "value": 381,
+     "type": "yearly",
+     "note": {
+      "en": "Transit pass or a modest car for one person, by city size (Statistics Canada Market Basket Measure, 2025)",
+      "nl": "Abonnement openbaar vervoer of een bescheiden auto voor één persoon, volgens stadsgrootte (Statistics Canada, 2025)"
+     }
+    }
+   }
   }
  ],
  "sample": false,
@@ -1334,6 +2536,16 @@
    "name": "Statistics Canada, table 34-10-0133-01: CMHC average rents",
    "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3410013301",
    "covers": "Average rent in smaller centres (October 2025)"
+  },
+  {
+   "name": "Statistics Canada, Survey of Household Spending (tables 11-10-0222, 11-10-0224, 11-10-0233)",
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110022401",
+   "covers": "Energy, internet, phone, groceries and insurance for people living alone (2023), brought to November 2026 prices with the Consumer Price Index (18-10-0004)"
+  },
+  {
+   "name": "Statistics Canada, Market Basket Measure (table 11-10-0066)",
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110006601",
+   "covers": "Transport costs by region and city size (2025)"
   }
  ],
  "rentNote": {
