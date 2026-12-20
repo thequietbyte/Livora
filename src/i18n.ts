@@ -32,6 +32,11 @@ type Dict = {
   rentRooms: (official: string) => string;
   rentAdjusted: (official: string) => string;
   rentHand: string;
+  share: {
+    title: string; intro: (city: string) => string; sent: string; never: string;
+    agree: string; button: string; sending: string; thanks: string; already: (date: string) => string;
+    nothing: string; failed: string;
+  };
 };
 
 const en: Dict = {
@@ -98,6 +103,17 @@ const en: Dict = {
   rentRooms: (o) => `Student rooms pull the official median down to ${o}, so we use the province figure for a flat`,
   rentAdjusted: (o) => `Current tenants pay ${o} on average; new leases cost more, so we raised it by the gap seen in the province's big cities`,
   rentHand: 'No official rent figure for this place, so this is our own estimate. Change it if you know better',
+  share: {
+    title: 'Help others in your area',
+    intro: (c) => `Typed in what you really pay? You can share those costs anonymously to make the estimates for ${c} more accurate.`,
+    sent: 'What we send: the country and city, whether you live alone or share, and only the cost lines you typed yourself.',
+    never: 'Never sent or saved: your salary, benefits, savings or anything that identifies you. They stay in your browser.',
+    agree: 'I agree to share my typed costs anonymously',
+    button: 'Share my costs', sending: 'Sharing…', thanks: 'Thank you! Your costs will help once at least 5 people in this area have shared.',
+    already: (d) => `You shared your costs for this place on ${d}. Thank you!`,
+    nothing: 'Type over at least one cost above to share it.',
+    failed: 'Sharing did not work. Please try again later.',
+  },
 };
 
 const nl: Dict = {
@@ -164,6 +180,17 @@ const nl: Dict = {
   rentRooms: (o) => `Studentenkoten trekken de officiële mediaan omlaag tot ${o}, dus we gebruiken het provinciecijfer voor een appartement`,
   rentAdjusted: (o) => `Huidige huurders betalen gemiddeld ${o}; een nieuw huurcontract kost meer, dus we tellen het verschil uit de grote steden van de provincie erbij`,
   rentHand: 'Geen officieel huurcijfer voor deze plaats, dus dit is onze eigen schatting. Pas het aan als je het beter weet',
+  share: {
+    title: 'Help anderen in je buurt',
+    intro: (c) => `Heb je ingevuld wat je echt betaalt? Deel die kosten anoniem, zodat de schattingen voor ${c} nauwkeuriger worden.`,
+    sent: 'Wat we versturen: het land en de stad, of je alleen woont of deelt, en alleen de kosten die je zelf hebt ingevuld.',
+    never: 'Nooit verstuurd of bewaard: je loon, voordelen, spaargeld of iets dat jou herkenbaar maakt. Die blijven in je browser.',
+    agree: 'Ik ga akkoord om mijn ingevulde kosten anoniem te delen',
+    button: 'Deel mijn kosten', sending: 'Bezig met delen…', thanks: 'Bedankt! Je kosten tellen mee zodra minstens 5 mensen in deze buurt gedeeld hebben.',
+    already: (d) => `Je hebt je kosten voor deze plaats gedeeld op ${d}. Bedankt!`,
+    nothing: 'Vul eerst minstens één kost hierboven zelf in om te delen.',
+    failed: 'Delen is niet gelukt. Probeer het later opnieuw.',
+  },
 };
 
 export const dict: Record<Lang, Dict> = { en, nl };

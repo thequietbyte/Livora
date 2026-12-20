@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import type { BenefitType, City, CountryData, Inputs, Lang } from './types';
 import { BENEFIT_EFFECT, evaluate, moneyIn, moveIn, num, type RowKey, type RowTag } from './calc';
 import { dict, initialLang } from './i18n';
+import { buildReport, markShared, sendReport, sharedOn } from './share';
 
 /** The three places with the most leases (the main towns), else the first three. */
 // Start with the places that have the most data behind them: most leases, or
@@ -55,6 +56,10 @@ export default function App() {
   const [query, setQuery] = useState('');
   const [inputs, setInputs] = useState<Inputs | null>(null);
   const [nextKey, setNextKey] = useState(2);
+  // Opt-in sharing: unticked by default, and reset whenever the city changes.
+  const [shareAgree, setShareAgree] = useState(false);
+  const [shareState, setShareState] = useState<'idle' | 'sending' | 'done' | 'error'>('idle');
+  useEffect(() => { setShareAgree(false); setShareState('idle'); }, [focusId, countryFile]);
 
   useEffect(() => {
     document.documentElement.lang = lang;
@@ -228,6 +233,51 @@ export default function App() {
     </Shell>
   );
 
+  function renderShare() {
+    const f = focus!;
+    const report = buildReport(data!.code, region!.id, f.city.id, inputs!.share, f.rows);
+    const place = { country: data!.code, region_id: region!.id, city_id: f.city.id };
+    const before = sharedOn(place);
+    const share = async () => {
+      if (!report) return;
+      setShareState('sending');
+      try {
+        await sendReport(report);
+        markShared(report);
+        setShareState('done');
+      } catch {
+        setShareState('error');
+      }
+    };
+    return (
+      <div className="card share">
+        <h2 className="h3">{t.share.title}</h2>
+        <p>{t.share.intro(f.city.name)}</p>
+        <ul className="share-facts">
+          <li>{t.share.sent}</li>
+          <li><strong>{t.share.never}</strong></li>
+        </ul>
+        {shareState === 'done' ? <p className="share-ok">{t.share.thanks}</p>
+          : before ? <p className="share-ok">{t.share.already(before)}</p>
+          : (
+            <>
+              <label className="share-agree">
+                <input type="checkbox" checked={shareAgree} onChange={(e) => setShareAgree(e.target.checked)} />
+                <span>{t.share.agree}</span>
+              </label>
+              <div className="share-actions">
+                <button type="button" className="btn" disabled={!shareAgree || !report || shareState === 'sending'} onClick={share}>
+                  {shareState === 'sending' ? t.share.sending : t.share.button}
+                </button>
+                {!report && <span className="muted small">{t.share.nothing}</span>}
+                {shareState === 'error' && <span className="warn small">{t.share.failed}</span>}
+              </div>
+            </>
+          )}
+      </div>
+    );
+  }
+
   // A plain render function, not a component: a component defined inside App
   // would remount on every keystroke and the inputs would lose focus.
   function renderResults() {
@@ -340,6 +390,8 @@ export default function App() {
             {(['official', 'yearly', 'estimate', 'yours'] as RowTag[]).map((k) => <span key={k}><b className={`tag-text-${k}`}>{t.tags[k]}</b> {t.tagHelp[k]}</span>)}
           </div>
         </div>
+
+        {renderShare()}
 
         {tips.length > 0 && (
           <div className="tips">

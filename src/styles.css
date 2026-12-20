@@ -147,3 +147,16 @@ button { font: inherit; }
   .row > span:last-child { grid-column: 3; justify-self: end; }
   .total-row { padding-right: 0; }
 }
+
+/* Opt-in cost sharing */
+.share p { margin: 0 0 10px; font-size: 15px; color: var(--ink-2); }
+.share-facts { margin: 0 0 14px; padding-left: 18px; font-size: 14px; color: var(--ink-2); }
+.share-facts li { margin-bottom: 4px; }
+.share-agree { display: flex; gap: 10px; align-items: flex-start; font-size: 15px; cursor: pointer; margin-bottom: 12px; }
+.share-agree input { width: 18px; height: 18px; margin-top: 2px; accent-color: var(--accent); }
+.share-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.btn { background: var(--accent); color: #fff; border: 0; border-radius: 10px; padding: 11px 18px; font: inherit; font-weight: 700; cursor: pointer; }
+.btn:disabled { background: var(--field); color: var(--muted); cursor: default; }
+.share-ok { color: var(--ok) !important; font-weight: 600; }
+.warn { color: var(--bad); }
+.small { font-size: 13px; }

@@ -9,31 +9,26 @@ jobs:
   explore:
     runs-on: ubuntu-latest
     steps:
-      - name: StatCan household spending tables
+      - name: StatCan category and CPI names
         run: |
-          for t in 11100222 11100224 11100225 11100233; do
+          for t in 11100222 18100004; do
             curl -sS -L --max-time 300 -o $t.zip https://www150.statcan.gc.ca/n1/tbl/csv/$t-eng.zip && unzip -o -q $t.zip -d $t
           done
           python3 - <<'PY'
-          import csv, glob, collections, re
-          WANT = re.compile(r'^(Food purchased from stores|Water, fuel and electricity|Electricity|Water and sewage|Natural gas|Communications|Internet|Cell|Mobile|Telephone|Public transportation|Private transportation|Total current consumption|Rent|Tenants. insurance|Gas and other fuels)', re.I)
-          for t in ('11100222', '11100224', '11100225', '11100233'):
-              path = [p for p in glob.glob(t + '/*.csv') if 'MetaData' not in p][0]
-              rows = list(csv.DictReader(open(path, encoding='utf-8-sig', newline='')))
-              cols = [c for c in rows[0] if c not in ('DGUID','UOM_ID','SCALAR_ID','VECTOR','COORDINATE','SYMBOL','TERMINATED','DECIMALS','VALUE','STATUS','UOM','SCALAR_FACTOR')]
-              print('=====', t, len(rows), cols)
-              for c in cols:
-                  v = collections.Counter(r[c] for r in rows)
-                  if c == 'Household expenditures, summary-level categories' or len(v) > 40:
-                      names = list(v)
-                      print('  ', c, len(v), [n for n in names if WANT.search(n.strip())][:60])
-                  else:
-                      print('  ', c, len(v), list(v))
-              latest = max(r['REF_DATE'] for r in rows)
-              cat = [c for c in cols if 'categor' in c.lower()][0]
-              shown = 0
-              for r in rows:
-                  if r['REF_DATE'] == latest and WANT.search(r[cat].strip()) and shown < 40 and ('One person' in str(r.values()) or 'Renter' in str(r.values()) or t in ('11100222','11100233')) and r['GEO'] in ('Canada', 'Ontario', 'Whitehorse, Yukon', 'Quebec'):
-                      print('   ', {c: r[c] for c in cols}, r['VALUE'], r['STATUS']); shown += 1
+          import csv, glob, collections
+          p = [x for x in glob.glob('11100222/*.csv') if 'MetaData' not in x][0]
+          rows = list(csv.DictReader(open(p, encoding='utf-8-sig')))
+          cats = list(dict.fromkeys(r['Household expenditures, summary-level categories'] for r in rows))
+          print('CATS', cats)
+          p = [x for x in glob.glob('18100004/*.csv') if 'MetaData' not in x][0]
+          rows = list(csv.DictReader(open(p, encoding='utf-8-sig')))
+          print('CPI cols', list(rows[0].keys()))
+          latest = max(r['REF_DATE'] for r in rows)
+          print('CPI latest', latest, 'geos', sorted({r['GEO'] for r in rows if r['REF_DATE'] == latest}))
+          prods = list(dict.fromkeys(r['Products and product groups'] for r in rows if r['REF_DATE'] == latest))
+          print('CPI products', prods)
+          for r in rows:
+              if r['GEO'] == 'Canada' and r['Products and product groups'] in ('All-items', 'Food purchased from stores') and r['REF_DATE'] in ('2023-06', latest):
+                  print(r['REF_DATE'], r['Products and product groups'], r['VALUE'], r.get('UOM'))
           PY
 
