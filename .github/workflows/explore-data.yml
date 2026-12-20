@@ -9,26 +9,19 @@ jobs:
   explore:
     runs-on: ubuntu-latest
     steps:
-      - name: StatCan category and CPI names
+      - name: Statbel HBS and Statistics Korea files
+        continue-on-error: true
         run: |
-          for t in 11100222 18100004; do
-            curl -sS -L --max-time 300 -o $t.zip https://www150.statcan.gc.ca/n1/tbl/csv/$t-eng.zip && unzip -o -q $t.zip -d $t
+          set +e
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36"
+          for u in https://statbel.fgov.be/en/themes/housing/household-budget-survey-hbs https://statbel.fgov.be/nl/themas/huishoudens/huishoudbudgetonderzoek-hbo https://statbel.fgov.be/en/open-data?category=All&search_api_fulltext=budget; do
+            echo "===== $u"
+            curl -sS -L --max-time 60 -A "$UA" -o page.html -w "HTTP %{http_code} %{size_download}\n" "$u"
+            grep -o 'href="[^"]*\.\(xlsx\|xls\|csv\|zip\)"' page.html | sort -u | head -40
+            grep -o 'href="[^"]*open-data[^"]*"' page.html | sort -u | head -20
+            grep -io 'captcha\|challenge' page.html | head -2
           done
-          python3 - <<'PY'
-          import csv, glob, collections
-          p = [x for x in glob.glob('11100222/*.csv') if 'MetaData' not in x][0]
-          rows = list(csv.DictReader(open(p, encoding='utf-8-sig')))
-          cats = list(dict.fromkeys(r['Household expenditures, summary-level categories'] for r in rows))
-          print('CATS', cats)
-          p = [x for x in glob.glob('18100004/*.csv') if 'MetaData' not in x][0]
-          rows = list(csv.DictReader(open(p, encoding='utf-8-sig')))
-          print('CPI cols', list(rows[0].keys()))
-          latest = max(r['REF_DATE'] for r in rows)
-          print('CPI latest', latest, 'geos', sorted({r['GEO'] for r in rows if r['REF_DATE'] == latest}))
-          prods = list(dict.fromkeys(r['Products and product groups'] for r in rows if r['REF_DATE'] == latest))
-          print('CPI products', prods)
-          for r in rows:
-              if r['GEO'] == 'Canada' and r['Products and product groups'] in ('All-items', 'Food purchased from stores') and r['REF_DATE'] in ('2023-06', latest):
-                  print(r['REF_DATE'], r['Products and product groups'], r['VALUE'], r.get('UOM'))
-          PY
+          echo "===== KOSIS household survey by size (public statHtml)"
+          curl -sS -L --max-time 60 -A "$UA" -o k.html -w "HTTP %{http_code} %{size_download}\n" "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1L9U019&conn_path=I2"
+          grep -o '<title>[^<]*' k.html | head -2
 
