@@ -65,7 +65,45 @@
       350000,
       600000
      ],
-     "deposit": 10000000
+     "deposit": 10000000,
+     "types": {
+      "officetel": {
+       "rent": 630000,
+       "range": [
+        530000,
+        750000
+       ],
+       "leases": 377,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 726,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 400000,
+       "range": [
+        200000,
+        600000
+       ],
+       "leases": 402,
+       "deposit": 30000000
+      },
+      "apartment": {
+       "rent": 750000,
+       "range": [
+        600000,
+        900000
+       ],
+       "leases": 444,
+       "deposit": 20000000
+      }
+     }
     },
     {
      "id": "dongdaemun-gu",
@@ -77,7 +115,45 @@
       430000,
       740000
      ],
-     "deposit": 10000000
+     "deposit": 10000000,
+     "types": {
+      "officetel": {
+       "rent": 700000,
+       "range": [
+        550000,
+        900000
+       ],
+       "leases": 1641,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 500000,
+       "range": [
+        400000,
+        600000
+       ],
+       "leases": 2571,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 570000,
+       "range": [
+        400000,
+        800000
+       ],
+       "leases": 547,
+       "deposit": 20000000
+      },
+      "apartment": {
+       "rent": 540000,
+       "range": [
+        280000,
+        998000
+       ],
+       "leases": 1288,
+       "deposit": 53100000
+      }
+     }
     },
     {
      "id": "dongjak-gu",
@@ -89,7 +165,45 @@
       400000,
       610000
      ],
-     "deposit": 10000000
+     "deposit": 10000000,
+     "types": {
+      "officetel": {
+       "rent": 685000,
+       "range": [
+        450000,
+        822000
+       ],
+       "leases": 246,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 500000,
+       "range": [
+        400000,
+        600000
+       ],
+       "leases": 3303,
+       "deposit": 10000000
+      },
+      "villa": {
+       "rent": 510000,
+       "range": [
+        300000,
+        680000
+       ],
+       "leases": 1009,
+       "deposit": 40000000
+      },
+      "apartment": {
+       "rent": 610000,
+       "range": [
+        490000,
+        1040000
+       ],
+       "leases": 709,
+       "deposit": 97000000
+      }
+     }
     },
     {
      "id": "eunpyeong-gu",
@@ -101,7 +215,45 @@
       350000,
       650000
      ],
-     "deposit": 15000000
+     "deposit": 15000000,
+     "types": {
+      "officetel": {
+       "rent": 580000,
+       "range": [
+        440000,
+        650000
+       ],
+       "leases": 798,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 450000,
+       "range": [
+        380000,
+        600000
+       ],
+       "leases": 1225,
+       "deposit": 10000000
+      },
+      "villa": {
+       "rent": 460000,
+       "range": [
+        220000,
+        700000
+       ],
+       "leases": 1081,
+       "deposit": 40000000
+      },
+      "apartment": {
+       "rent": 480000,
+       "range": [
+        330000,
+        800000
+       ],
+       "leases": 864,
+       "deposit": 100000000
+      }
+     }
     },
     {
      "id": "gangbuk-gu",
@@ -113,7 +265,45 @@
       350000,
       600000
      ],
-     "deposit": 10000000
+     "deposit": 10000000,
+     "types": {
+      "officetel": {
+       "rent": 730000,
+       "range": [
+        650000,
+        920000
+       ],
+       "leases": 296,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 430000,
+       "range": [
+        350000,
+        520000
+       ],
+       "leases": 1466,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 450000,
+       "range": [
+        228000,
+        600000
+       ],
+       "leases": 670,
+       "deposit": 20000000
+      },
+      "apartment": {
+       "rent": 700000,
+       "range": [
+        420000,
+        1000000
+       ],
+       "leases": 397,
+       "deposit": 26200000
+      }
+     }
     },
     {
      "id": "gangdong-gu",
@@ -125,7 +315,45 @@
       350000,
       700000
      ],
-     "deposit": 20000000
+     "deposit": 20000000,
+     "types": {
+      "officetel": {
+       "rent": 650000,
+       "range": [
+        400000,
+        820000
+       ],
+       "leases": 1025,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 500000,
+       "range": [
+        370000,
+        600000
+       ],
+       "leases": 1896,
+       "deposit": 10000000
+      },
+      "villa": {
+       "rent": 450000,
+       "range": [
+        250000,
+        650000
+       ],
+       "leases": 1474,
+       "deposit": 50000000
+      },
+      "apartment": {
+       "rent": 580000,
+       "range": [
+        290000,
+        1000000
+       ],
+       "leases": 1303,
+       "deposit": 90000000
+      }
+     }
     },
     {
      "id": "gangnam-gu",
@@ -137,7 +365,45 @@
       550000,
       1000000
      ],
-     "deposit": 10000000
+     "deposit": 10000000,
+     "types": {
+      "officetel": {
+       "rent": 850000,
+       "range": [
+        450000,
+        1050000
+       ],
+       "leases": 1236,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 700000,
+       "range": [
+        550000,
+        918000
+       ],
+       "leases": 1764,
+       "deposit": 10000000
+      },
+      "villa": {
+       "rent": 800000,
+       "range": [
+        520000,
+        1100000
+       ],
+       "leases": 1501,
+       "deposit": 20000000
+      },
+      "apartment": {
+       "rent": 1200000,
+       "range": [
+        600000,
+        2100000
+       ],
+       "leases": 1397,
+       "deposit": 100000000
+      }
+     }
     },
     {
      "id": "gangseo-gu",
@@ -149,7 +415,45 @@
       280000,
       750000
      ],
-     "deposit": 20000000
+     "deposit": 20000000,
+     "types": {
+      "officetel": {
+       "rent": 630000,
+       "range": [
+        250000,
+        780000
+       ],
+       "leases": 3642,
+       "deposit": 20000000
+      },
+      "oneroom": {
+       "rent": 450000,
+       "range": [
+        360000,
+        580000
+       ],
+       "leases": 1243,
+       "deposit": 10000000
+      },
+      "villa": {
+       "rent": 450000,
+       "range": [
+        200000,
+        750000
+       ],
+       "leases": 1865,
+       "deposit": 36400000
+      },
+      "apartment": {
+       "rent": 560000,
+       "range": [
+        290000,
+        1000000
+       ],
+       "leases": 1229,
+       "deposit": 55000000
+      }
+     }
     },
     {
      "id": "geumcheon-gu",
@@ -161,7 +465,45 @@
       300000,
       670000
      ],
-     "deposit": 10000000
+     "deposit": 10000000,
+     "types": {
+      "officetel": {
+       "rent": 600000,
+       "range": [
+        210000,
+        780000
+       ],
+       "leases": 1660,
+       "deposit": 30000000
+      },
+      "oneroom": {
+       "rent": 410000,
+       "range": [
+        350000,
+        512000
+       ],
+       "leases": 1422,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 480000,
+       "range": [
+        200000,
+        780000
+       ],
+       "leases": 574,
+       "deposit": 36200000
+      },
+      "apartment": {
+       "rent": 520000,
+       "range": [
+        440000,
+        638000
+       ],
+       "leases": 600,
+       "deposit": 63000000
+      }
+     }
     },
     {
      "id": "guro-gu",
@@ -173,7 +515,45 @@
       350000,
       600000
      ],
-     "deposit": 10000000
+     "deposit": 10000000,
+     "types": {
+      "officetel": {
+       "rent": 600000,
+       "range": [
+        420000,
+        710000
+       ],
+       "leases": 1394,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 1539,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 470000,
+       "range": [
+        230000,
+        650000
+       ],
+       "leases": 585,
+       "deposit": 22200000
+      },
+      "apartment": {
+       "rent": 500000,
+       "range": [
+        330000,
+        800000
+       ],
+       "leases": 1034,
+       "deposit": 43000000
+      }
+     }
     },
     {
      "id": "gwanak-gu",
@@ -185,7 +565,45 @@
       400000,
       650000
      ],
-     "deposit": 10000000
+     "deposit": 10000000,
+     "types": {
+      "officetel": {
+       "rent": 600000,
+       "range": [
+        390000,
+        750000
+       ],
+       "leases": 1543,
+       "deposit": 20000000
+      },
+      "oneroom": {
+       "rent": 500000,
+       "range": [
+        400000,
+        600000
+       ],
+       "leases": 6025,
+       "deposit": 10000000
+      },
+      "villa": {
+       "rent": 490000,
+       "range": [
+        240000,
+        700000
+       ],
+       "leases": 1352,
+       "deposit": 50000000
+      },
+      "apartment": {
+       "rent": 670000,
+       "range": [
+        420000,
+        1000000
+       ],
+       "leases": 908,
+       "deposit": 52100000
+      }
+     }
     },
     {
      "id": "gwangjin-gu",
@@ -197,7 +615,45 @@
       400000,
       750000
      ],
-     "deposit": 10000000
+     "deposit": 10000000,
+     "types": {
+      "officetel": {
+       "rent": 830000,
+       "range": [
+        650000,
+        1000000
+       ],
+       "leases": 799,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 550000,
+       "range": [
+        450000,
+        670000
+       ],
+       "leases": 3996,
+       "deposit": 10000000
+      },
+      "villa": {
+       "rent": 510000,
+       "range": [
+        250000,
+        700000
+       ],
+       "leases": 1334,
+       "deposit": 50000000
+      },
+      "apartment": {
+       "rent": 650000,
+       "range": [
+        450000,
+        1000000
+       ],
+       "leases": 390,
+       "deposit": 100000000
+      }
+     }
     },
     {
      "id": "jongno-gu",
@@ -209,7 +665,45 @@
       490000,
       850000
      ],
-     "deposit": 10000000
+     "deposit": 10000000,
+     "types": {
+      "officetel": {
+       "rent": 780000,
+       "range": [
+        600000,
+        1100000
+       ],
+       "leases": 701,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 550000,
+       "range": [
+        450000,
+        700000
+       ],
+       "leases": 856,
+       "deposit": 10000000
+      },
+      "villa": {
+       "rent": 600000,
+       "range": [
+        450000,
+        710000
+       ],
+       "leases": 386,
+       "deposit": 10000000
+      },
+      "apartment": {
+       "rent": 800000,
+       "range": [
+        558000,
+        1270000
+       ],
+       "leases": 394,
+       "deposit": 15000000
+      }
+     }
     },
     {
      "id": "jung-gu",
@@ -221,7 +715,45 @@
       450000,
       895000
      ],
-     "deposit": 10000000
+     "deposit": 10000000,
+     "types": {
+      "officetel": {
+       "rent": 800000,
+       "range": [
+        650000,
+        1200000
+       ],
+       "leases": 590,
+       "deposit": 15000000
+      },
+      "oneroom": {
+       "rent": 600000,
+       "range": [
+        450000,
+        700000
+       ],
+       "leases": 436,
+       "deposit": 10000000
+      },
+      "villa": {
+       "rent": 540000,
+       "range": [
+        300000,
+        700000
+       ],
+       "leases": 323,
+       "deposit": 30000000
+      },
+      "apartment": {
+       "rent": 1000000,
+       "range": [
+        650000,
+        1700000
+       ],
+       "leases": 509,
+       "deposit": 50000000
+      }
+     }
     },
     {
      "id": "jungnang-gu",
@@ -233,7 +765,45 @@
       300000,
       600000
      ],
-     "deposit": 10000000
+     "deposit": 10000000,
+     "types": {
+      "officetel": {
+       "rent": 600000,
+       "range": [
+        350000,
+        650000
+       ],
+       "leases": 377,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 450000,
+       "range": [
+        350000,
+        550000
+       ],
+       "leases": 2062,
+       "deposit": 10000000
+      },
+      "villa": {
+       "rent": 400000,
+       "range": [
+        200000,
+        650000
+       ],
+       "leases": 877,
+       "deposit": 50000000
+      },
+      "apartment": {
+       "rent": 360000,
+       "range": [
+        210000,
+        550000
+       ],
+       "leases": 2178,
+       "deposit": 78400000
+      }
+     }
     },
     {
      "id": "mapo-gu",
@@ -245,7 +815,45 @@
       500000,
       830000
      ],
-     "deposit": 10000000
+     "deposit": 10000000,
+     "types": {
+      "officetel": {
+       "rent": 750000,
+       "range": [
+        530000,
+        850000
+       ],
+       "leases": 1594,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 630000,
+       "range": [
+        500000,
+        800000
+       ],
+       "leases": 1866,
+       "deposit": 10000000
+      },
+      "villa": {
+       "rent": 600000,
+       "range": [
+        400000,
+        800000
+       ],
+       "leases": 1396,
+       "deposit": 22700000
+      },
+      "apartment": {
+       "rent": 890000,
+       "range": [
+        530000,
+        1450000
+       ],
+       "leases": 1252,
+       "deposit": 97000000
+      }
+     }
     },
     {
      "id": "nowon-gu",
@@ -257,7 +865,45 @@
       350000,
       550000
      ],
-     "deposit": 10000000
+     "deposit": 10000000,
+     "types": {
+      "officetel": {
+       "rent": 600000,
+       "range": [
+        515000,
+        660000
+       ],
+       "leases": 126,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 450000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 913,
+       "deposit": 10000000
+      },
+      "villa": {
+       "rent": 450000,
+       "range": [
+        330000,
+        600000
+       ],
+       "leases": 354,
+       "deposit": 10000000
+      },
+      "apartment": {
+       "rent": 800000,
+       "range": [
+        400000,
+        1000000
+       ],
+       "leases": 1759,
+       "deposit": 30000000
+      }
+     }
     },
     {
      "id": "seocho-gu",
@@ -269,7 +915,45 @@
       500000,
       900000
      ],
-     "deposit": 20000000
+     "deposit": 20000000,
+     "types": {
+      "officetel": {
+       "rent": 830000,
+       "range": [
+        600000,
+        1080000
+       ],
+       "leases": 788,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 600000,
+       "range": [
+        500000,
+        800000
+       ],
+       "leases": 1075,
+       "deposit": 10000000
+      },
+      "villa": {
+       "rent": 640000,
+       "range": [
+        380000,
+        900000
+       ],
+       "leases": 1151,
+       "deposit": 30000000
+      },
+      "apartment": {
+       "rent": 1070000,
+       "range": [
+        680000,
+        1900000
+       ],
+       "leases": 1003,
+       "deposit": 180000000
+      }
+     }
     },
     {
      "id": "seodaemun-gu",
@@ -281,7 +965,45 @@
       450000,
       700000
      ],
-     "deposit": 10000000
+     "deposit": 10000000,
+     "types": {
+      "officetel": {
+       "rent": 820000,
+       "range": [
+        570000,
+        1000000
+       ],
+       "leases": 571,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 550000,
+       "range": [
+        450000,
+        650000
+       ],
+       "leases": 2213,
+       "deposit": 10000000
+      },
+      "villa": {
+       "rent": 540000,
+       "range": [
+        350000,
+        700000
+       ],
+       "leases": 815,
+       "deposit": 10100000
+      },
+      "apartment": {
+       "rent": 800000,
+       "range": [
+        500000,
+        1500000
+       ],
+       "leases": 539,
+       "deposit": 80000000
+      }
+     }
     },
     {
      "id": "seongbuk-gu",
@@ -293,7 +1015,45 @@
       400000,
       650000
      ],
-     "deposit": 10000000
+     "deposit": 10000000,
+     "types": {
+      "officetel": {
+       "rent": 700000,
+       "range": [
+        550000,
+        855000
+       ],
+       "leases": 185,
+       "deposit": 20000000
+      },
+      "oneroom": {
+       "rent": 500000,
+       "range": [
+        400000,
+        600000
+       ],
+       "leases": 2060,
+       "deposit": 10000000
+      },
+      "villa": {
+       "rent": 520000,
+       "range": [
+        300000,
+        700000
+       ],
+       "leases": 713,
+       "deposit": 20000000
+      },
+      "apartment": {
+       "rent": 700000,
+       "range": [
+        410000,
+        1250000
+       ],
+       "leases": 663,
+       "deposit": 108000000
+      }
+     }
     },
     {
      "id": "seongdong-gu",
@@ -305,7 +1065,45 @@
       440000,
       798000
      ],
-     "deposit": 10000000
+     "deposit": 10000000,
+     "types": {
+      "officetel": {
+       "rent": 780000,
+       "range": [
+        500000,
+        1000000
+       ],
+       "leases": 629,
+       "deposit": 20000000
+      },
+      "oneroom": {
+       "rent": 545000,
+       "range": [
+        430000,
+        650000
+       ],
+       "leases": 1304,
+       "deposit": 10000000
+      },
+      "villa": {
+       "rent": 550000,
+       "range": [
+        350000,
+        800000
+       ],
+       "leases": 367,
+       "deposit": 20000000
+      },
+      "apartment": {
+       "rent": 730000,
+       "range": [
+        490000,
+        1950000
+       ],
+       "leases": 819,
+       "deposit": 80000000
+      }
+     }
     },
     {
      "id": "songpa-gu",
@@ -317,7 +1115,45 @@
       300000,
       850000
      ],
-     "deposit": 30000000
+     "deposit": 30000000,
+     "types": {
+      "officetel": {
+       "rent": 850000,
+       "range": [
+        250000,
+        1000000
+       ],
+       "leases": 1946,
+       "deposit": 30000000
+      },
+      "oneroom": {
+       "rent": 550000,
+       "range": [
+        400000,
+        700000
+       ],
+       "leases": 1252,
+       "deposit": 10000000
+      },
+      "villa": {
+       "rent": 500000,
+       "range": [
+        260000,
+        700000
+       ],
+       "leases": 3198,
+       "deposit": 50000000
+      },
+      "apartment": {
+       "rent": 1000000,
+       "range": [
+        480000,
+        1800000
+       ],
+       "leases": 942,
+       "deposit": 123100000
+      }
+     }
     },
     {
      "id": "yangcheon-gu",
@@ -329,7 +1165,45 @@
       350000,
       700000
      ],
-     "deposit": 13500000
+     "deposit": 13500000,
+     "types": {
+      "officetel": {
+       "rent": 705000,
+       "range": [
+        520000,
+        895000
+       ],
+       "leases": 244,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 500000,
+       "range": [
+        370000,
+        600000
+       ],
+       "leases": 839,
+       "deposit": 10000000
+      },
+      "villa": {
+       "rent": 500000,
+       "range": [
+        250000,
+        700000
+       ],
+       "leases": 907,
+       "deposit": 39000000
+      },
+      "apartment": {
+       "rent": 350000,
+       "range": [
+        200000,
+        900000
+       ],
+       "leases": 796,
+       "deposit": 53300000
+      }
+     }
     },
     {
      "id": "yeongdeungpo-gu",
@@ -341,7 +1215,45 @@
       330000,
       750000
      ],
-     "deposit": 20000000
+     "deposit": 20000000,
+     "types": {
+      "officetel": {
+       "rent": 675000,
+       "range": [
+        300000,
+        940000
+       ],
+       "leases": 2614,
+       "deposit": 30000000
+      },
+      "oneroom": {
+       "rent": 450000,
+       "range": [
+        350000,
+        580000
+       ],
+       "leases": 2101,
+       "deposit": 10000000
+      },
+      "villa": {
+       "rent": 400000,
+       "range": [
+        200000,
+        650000
+       ],
+       "leases": 841,
+       "deposit": 50000000
+      },
+      "apartment": {
+       "rent": 650000,
+       "range": [
+        400000,
+        1262000
+       ],
+       "leases": 1038,
+       "deposit": 87600000
+      }
+     }
     },
     {
      "id": "yongsan-gu",
@@ -353,7 +1265,45 @@
       500000,
       1000000
      ],
-     "deposit": 20000000
+     "deposit": 20000000,
+     "types": {
+      "officetel": {
+       "rent": 1000000,
+       "range": [
+        700000,
+        1500000
+       ],
+       "leases": 405,
+       "deposit": 30000000
+      },
+      "oneroom": {
+       "rent": 600000,
+       "range": [
+        500000,
+        800000
+       ],
+       "leases": 677,
+       "deposit": 10000000
+      },
+      "villa": {
+       "rent": 700000,
+       "range": [
+        500000,
+        1000000
+       ],
+       "leases": 423,
+       "deposit": 30000000
+      },
+      "apartment": {
+       "rent": 820000,
+       "range": [
+        370000,
+        1960000
+       ],
+       "leases": 482,
+       "deposit": 100000000
+      }
+     }
     }
    ]
   },
@@ -372,7 +1322,45 @@
       300000,
       450000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 400000,
+       "range": [
+        340000,
+        500000
+       ],
+       "leases": 165,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 300000,
+       "range": [
+        200000,
+        365000
+       ],
+       "leases": 80,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 340000,
+       "range": [
+        285000,
+        430000
+       ],
+       "leases": 153,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        280000,
+        590000
+       ],
+       "leases": 441,
+       "deposit": 20000000
+      }
+     }
     },
     {
      "id": "busanjin-gu",
@@ -384,7 +1372,45 @@
       330000,
       550000
      ],
-     "deposit": 10000000
+     "deposit": 10000000,
+     "types": {
+      "officetel": {
+       "rent": 470000,
+       "range": [
+        380000,
+        600000
+       ],
+       "leases": 2314,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 320000,
+       "range": [
+        250000,
+        400000
+       ],
+       "leases": 165,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 350000,
+       "range": [
+        300000,
+        410000
+       ],
+       "leases": 803,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 430000,
+       "range": [
+        350000,
+        600000
+       ],
+       "leases": 1377,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "dong-gu",
@@ -396,7 +1422,45 @@
       350000,
       550000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 500000,
+       "range": [
+        400000,
+        570000
+       ],
+       "leases": 539,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 300000,
+       "range": [
+        200000,
+        400000
+       ],
+       "leases": 62,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 340000,
+       "range": [
+        290000,
+        380000
+       ],
+       "leases": 92,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        370000,
+        712000
+       ],
+       "leases": 150,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "dongnae-gu",
@@ -408,7 +1472,45 @@
       300000,
       500000
      ],
-     "deposit": 10000000
+     "deposit": 10000000,
+     "types": {
+      "officetel": {
+       "rent": 450000,
+       "range": [
+        350000,
+        550000
+       ],
+       "leases": 462,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 290000,
+       "range": [
+        200000,
+        350000
+       ],
+       "leases": 125,
+       "deposit": 7000000
+      },
+      "villa": {
+       "rent": 350000,
+       "range": [
+        300000,
+        428000
+       ],
+       "leases": 396,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 450000,
+       "range": [
+        350000,
+        750000
+       ],
+       "leases": 292,
+       "deposit": 20000000
+      }
+     }
     },
     {
      "id": "gangseo-gu",
@@ -420,7 +1522,41 @@
       360000,
       500000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 450000,
+       "range": [
+        380000,
+        500000
+       ],
+       "leases": 399,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 450000,
+       "range": [
+        350000,
+        525000
+       ],
+       "leases": 257,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 350000,
+       "leases": 1,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        90000,
+        650000
+       ],
+       "leases": 241,
+       "deposit": 27000000
+      }
+     }
     },
     {
      "id": "geumjeong-gu",
@@ -432,7 +1568,45 @@
       290000,
       410000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 440000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 185,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 300000,
+       "range": [
+        270000,
+        368000
+       ],
+       "leases": 272,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 305000,
+       "range": [
+        280000,
+        370000
+       ],
+       "leases": 340,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 450000,
+       "range": [
+        365000,
+        550000
+       ],
+       "leases": 244,
+       "deposit": 15000000
+      }
+     }
     },
     {
      "id": "gijang-gun",
@@ -444,7 +1618,45 @@
       350000,
       450000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 400000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 208,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 370000,
+       "range": [
+        350000,
+        430000
+       ],
+       "leases": 335,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 350000,
+       "range": [
+        290000,
+        430000
+       ],
+       "leases": 47,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 300000,
+       "range": [
+        170000,
+        550000
+       ],
+       "leases": 488,
+       "deposit": 20000000
+      }
+     }
     },
     {
      "id": "haeundae-gu",
@@ -456,7 +1668,45 @@
       340000,
       500000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 450000,
+       "range": [
+        350000,
+        550000
+       ],
+       "leases": 1149,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 300000,
+       "range": [
+        250000,
+        400000
+       ],
+       "leases": 98,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 360000,
+       "range": [
+        300000,
+        408000
+       ],
+       "leases": 244,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 700000,
+       "range": [
+        400000,
+        850000
+       ],
+       "leases": 615,
+       "deposit": 20000000
+      }
+     }
     },
     {
      "id": "jung-gu",
@@ -468,7 +1718,45 @@
       300000,
       500000
      ],
-     "deposit": 10000000
+     "deposit": 10000000,
+     "types": {
+      "officetel": {
+       "rent": 490000,
+       "range": [
+        400000,
+        550000
+       ],
+       "leases": 411,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 300000,
+       "range": [
+        250000,
+        400000
+       ],
+       "leases": 39,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 330000,
+       "range": [
+        255000,
+        400000
+       ],
+       "leases": 153,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        350000,
+        440000
+       ],
+       "leases": 37,
+       "deposit": 5000000
+      }
+     }
     },
     {
      "id": "nam-gu",
@@ -480,7 +1768,45 @@
       300000,
       460000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 450000,
+       "range": [
+        390000,
+        552000
+       ],
+       "leases": 370,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 330000,
+       "range": [
+        250000,
+        400000
+       ],
+       "leases": 182,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 350000,
+       "range": [
+        300000,
+        410000
+       ],
+       "leases": 661,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 550000,
+       "range": [
+        420000,
+        920000
+       ],
+       "leases": 383,
+       "deposit": 20000000
+      }
+     }
     },
     {
      "id": "saha-gu",
@@ -492,7 +1818,45 @@
       300000,
       430000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 400000,
+       "range": [
+        345000,
+        470000
+       ],
+       "leases": 341,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 300000,
+       "range": [
+        265000,
+        420000
+       ],
+       "leases": 174,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 310000,
+       "range": [
+        280000,
+        388000
+       ],
+       "leases": 244,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 450000,
+       "range": [
+        350000,
+        550000
+       ],
+       "leases": 419,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "sasang-gu",
@@ -504,7 +1868,45 @@
       290000,
       450000
      ],
-     "deposit": 10000000
+     "deposit": 10000000,
+     "types": {
+      "officetel": {
+       "rent": 400000,
+       "range": [
+        280000,
+        462000
+       ],
+       "leases": 526,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 300000,
+       "range": [
+        270000,
+        400000
+       ],
+       "leases": 106,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 350000,
+       "range": [
+        290000,
+        440000
+       ],
+       "leases": 246,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        220000,
+        500000
+       ],
+       "leases": 428,
+       "deposit": 17600000
+      }
+     }
     },
     {
      "id": "seo-gu",
@@ -516,7 +1918,45 @@
       300000,
       410000
      ],
-     "deposit": 10000000
+     "deposit": 10000000,
+     "types": {
+      "officetel": {
+       "rent": 380000,
+       "range": [
+        310000,
+        462000
+       ],
+       "leases": 234,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 250000,
+       "range": [
+        200000,
+        372000
+       ],
+       "leases": 52,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 350000,
+       "range": [
+        300000,
+        400000
+       ],
+       "leases": 252,
+       "deposit": 10000000
+      },
+      "apartment": {
+       "rent": 350000,
+       "range": [
+        200000,
+        525000
+       ],
+       "leases": 109,
+       "deposit": 30500000
+      }
+     }
     },
     {
      "id": "suyeong-gu",
@@ -528,7 +1968,45 @@
       300000,
       500000
      ],
-     "deposit": 10000000
+     "deposit": 10000000,
+     "types": {
+      "officetel": {
+       "rent": 450000,
+       "range": [
+        350000,
+        570000
+       ],
+       "leases": 796,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 380000,
+       "range": [
+        300000,
+        450000
+       ],
+       "leases": 217,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 350000,
+       "range": [
+        270000,
+        450000
+       ],
+       "leases": 986,
+       "deposit": 10000000
+      },
+      "apartment": {
+       "rent": 550000,
+       "range": [
+        370000,
+        750000
+       ],
+       "leases": 345,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "yeongdo-gu",
@@ -540,7 +2018,45 @@
       300000,
       470000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 450000,
+       "range": [
+        400000,
+        500000
+       ],
+       "leases": 92,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 290000,
+       "range": [
+        212000,
+        300000
+       ],
+       "leases": 44,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 345000,
+       "range": [
+        300000,
+        375000
+       ],
+       "leases": 32,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 210,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "yeonje-gu",
@@ -552,7 +2068,45 @@
       300000,
       500000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 450000,
+       "range": [
+        350000,
+        560000
+       ],
+       "leases": 741,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 300000,
+       "range": [
+        250000,
+        400000
+       ],
+       "leases": 108,
+       "deposit": 8500000
+      },
+      "villa": {
+       "rent": 350000,
+       "range": [
+        290000,
+        400000
+       ],
+       "leases": 434,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 550000,
+       "range": [
+        350000,
+        700000
+       ],
+       "leases": 261,
+       "deposit": 20000000
+      }
+     }
     }
    ]
   },
@@ -571,7 +2125,45 @@
       300000,
       460000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 500000,
+       "range": [
+        430000,
+        550000
+       ],
+       "leases": 258,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 300000,
+       "range": [
+        280000,
+        370000
+       ],
+       "leases": 525,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 410000,
+       "range": [
+        320000,
+        500000
+       ],
+       "leases": 12,
+       "deposit": 10000000
+      },
+      "apartment": {
+       "rent": 450000,
+       "range": [
+        300000,
+        550000
+       ],
+       "leases": 624,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "dalseo-gu",
@@ -583,7 +2175,45 @@
       300000,
       450000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 500000,
+       "range": [
+        450000,
+        650000
+       ],
+       "leases": 123,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 330000,
+       "range": [
+        300000,
+        410000
+       ],
+       "leases": 1209,
+       "deposit": 4500000
+      },
+      "villa": {
+       "rent": 150000,
+       "range": [
+        98000,
+        312000
+       ],
+       "leases": 42,
+       "deposit": 45400000
+      },
+      "apartment": {
+       "rent": 500000,
+       "range": [
+        380000,
+        580000
+       ],
+       "leases": 587,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "dalseong-gun",
@@ -595,7 +2225,41 @@
       300000,
       455000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 500000,
+       "range": [
+        440000,
+        500000
+       ],
+       "leases": 101,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 310000,
+       "range": [
+        300000,
+        410000
+       ],
+       "leases": 251,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 315000,
+       "leases": 9,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 500000,
+       "range": [
+        350000,
+        600000
+       ],
+       "leases": 302,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "dong-gu",
@@ -607,7 +2271,45 @@
       300000,
       450000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 440000,
+       "range": [
+        400000,
+        480000
+       ],
+       "leases": 309,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 350000,
+       "range": [
+        300000,
+        400000
+       ],
+       "leases": 613,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 305000,
+       "range": [
+        235000,
+        400000
+       ],
+       "leases": 22,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        220000,
+        500000
+       ],
+       "leases": 698,
+       "deposit": 18600000
+      }
+     }
     },
     {
      "id": "gunwi-gun",
@@ -619,7 +2321,23 @@
       350000,
       500000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 45,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 450000,
+       "leases": 2,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "jung-gu",
@@ -631,7 +2349,45 @@
       330000,
       550000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 530000,
+       "range": [
+        470000,
+        600000
+       ],
+       "leases": 520,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 360000,
+       "range": [
+        300000,
+        410000
+       ],
+       "leases": 444,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 350000,
+       "range": [
+        300000,
+        422000
+       ],
+       "leases": 16,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 450000,
+       "range": [
+        350000,
+        850000
+       ],
+       "leases": 145,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "nam-gu",
@@ -643,7 +2399,45 @@
       300000,
       450000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 500000,
+       "range": [
+        380000,
+        600000
+       ],
+       "leases": 67,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 350000,
+       "range": [
+        300000,
+        440000
+       ],
+       "leases": 875,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 360000,
+       "range": [
+        300000,
+        460000
+       ],
+       "leases": 13,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 570000,
+       "range": [
+        500000,
+        800000
+       ],
+       "leases": 73,
+       "deposit": 20000000
+      }
+     }
     },
     {
      "id": "seo-gu",
@@ -655,7 +2449,36 @@
       280000,
       400000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "oneroom": {
+       "rent": 310000,
+       "range": [
+        290000,
+        400000
+       ],
+       "leases": 240,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 300000,
+       "range": [
+        260000,
+        350000
+       ],
+       "leases": 23,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 315000,
+       "range": [
+        190000,
+        500000
+       ],
+       "leases": 146,
+       "deposit": 20000000
+      }
+     }
     },
     {
      "id": "suseong-gu",
@@ -667,7 +2490,45 @@
       300000,
       500000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 550000,
+       "range": [
+        500000,
+        700000
+       ],
+       "leases": 174,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 350000,
+       "range": [
+        300000,
+        450000
+       ],
+       "leases": 844,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 500000,
+       "range": [
+        450000,
+        500000
+       ],
+       "leases": 13,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 540000,
+       "range": [
+        400000,
+        650000
+       ],
+       "leases": 462,
+       "deposit": 10000000
+      }
+     }
     }
    ]
   },
@@ -686,7 +2547,45 @@
       370000,
       550000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 565000,
+       "range": [
+        450000,
+        700000
+       ],
+       "leases": 450,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 390000,
+       "range": [
+        350000,
+        450000
+       ],
+       "leases": 505,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 450000,
+       "range": [
+        400000,
+        550000
+       ],
+       "leases": 663,
+       "deposit": 10000000
+      },
+      "apartment": {
+       "rent": 600000,
+       "range": [
+        420000,
+        780000
+       ],
+       "leases": 1051,
+       "deposit": 20000000
+      }
+     }
     },
     {
      "id": "ganghwa-gun",
@@ -698,7 +2597,36 @@
       350000,
       450000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        350000,
+        450000
+       ],
+       "leases": 55,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 400000,
+       "range": [
+        350000,
+        450000
+       ],
+       "leases": 36,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 650000,
+       "range": [
+        425000,
+        750000
+       ],
+       "leases": 61,
+       "deposit": 20000000
+      }
+     }
     },
     {
      "id": "geomdan-gu",
@@ -710,7 +2638,45 @@
       350000,
       600000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 725000,
+       "range": [
+        530000,
+        900000
+       ],
+       "leases": 68,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        330000,
+        550000
+       ],
+       "leases": 772,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 600000,
+       "range": [
+        450000,
+        700000
+       ],
+       "leases": 81,
+       "deposit": 15000000
+      },
+      "apartment": {
+       "rent": 700000,
+       "range": [
+        300000,
+        1200000
+       ],
+       "leases": 320,
+       "deposit": 30000000
+      }
+     }
     },
     {
      "id": "gyeyang-gu",
@@ -722,7 +2688,45 @@
       350000,
       450000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 400000,
+       "range": [
+        350000,
+        450000
+       ],
+       "leases": 243,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 350000,
+       "range": [
+        300000,
+        400000
+       ],
+       "leases": 275,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 450000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 500,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 500000,
+       "range": [
+        450000,
+        650000
+       ],
+       "leases": 673,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "jemulpo-gu",
@@ -734,7 +2738,45 @@
       350000,
       500000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 500000,
+       "range": [
+        400000,
+        520000
+       ],
+       "leases": 121,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 350000,
+       "range": [
+        300000,
+        402000
+       ],
+       "leases": 42,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 350000,
+       "range": [
+        300000,
+        400000
+       ],
+       "leases": 88,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 590000,
+       "range": [
+        420000,
+        660000
+       ],
+       "leases": 290,
+       "deposit": 35000000
+      }
+     }
     },
     {
      "id": "michuhol-gu",
@@ -746,7 +2788,45 @@
       350000,
       500000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 550000,
+       "range": [
+        450000,
+        650000
+       ],
+       "leases": 373,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        330000,
+        450000
+       ],
+       "leases": 445,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 400000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 524,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 500000,
+       "range": [
+        350000,
+        735000
+       ],
+       "leases": 665,
+       "deposit": 20000000
+      }
+     }
     },
     {
      "id": "namdong-gu",
@@ -758,7 +2838,45 @@
       350000,
       500000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 500000,
+       "range": [
+        400000,
+        590000
+       ],
+       "leases": 839,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        300000,
+        480000
+       ],
+       "leases": 543,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 400000,
+       "range": [
+        350000,
+        450000
+       ],
+       "leases": 640,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 450000,
+       "range": [
+        230000,
+        600000
+       ],
+       "leases": 1027,
+       "deposit": 19800000
+      }
+     }
     },
     {
      "id": "ongjin-gun",
@@ -770,7 +2888,19 @@
       350000,
       550000
      ],
-     "deposit": 2800000
+     "deposit": 2800000,
+     "types": {
+      "oneroom": {
+       "rent": 400000,
+       "leases": 6,
+       "estimated": "few"
+      },
+      "villa": {
+       "rent": 400000,
+       "leases": 9,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "seohae-gu",
@@ -782,7 +2912,45 @@
       370000,
       550000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 550000,
+       "range": [
+        500000,
+        650000
+       ],
+       "leases": 810,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 370000,
+       "range": [
+        300000,
+        450000
+       ],
+       "leases": 541,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 400000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 630,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 500000,
+       "range": [
+        400000,
+        800000
+       ],
+       "leases": 333,
+       "deposit": 19200000
+      }
+     }
     },
     {
      "id": "yeongjong-gu",
@@ -794,7 +2962,45 @@
       370000,
       600000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 550000,
+       "range": [
+        400000,
+        600000
+       ],
+       "leases": 993,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 681,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 450000,
+       "range": [
+        360000,
+        500000
+       ],
+       "leases": 39,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 800000,
+       "range": [
+        180000,
+        950000
+       ],
+       "leases": 308,
+       "deposit": 20000000
+      }
+     }
     },
     {
      "id": "yeonsu-gu",
@@ -806,7 +3012,45 @@
       370000,
       700000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 670000,
+       "range": [
+        400000,
+        750000
+       ],
+       "leases": 1035,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 450000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 479,
+       "deposit": 2000000
+      },
+      "villa": {
+       "rent": 450000,
+       "range": [
+        400000,
+        500000
+       ],
+       "leases": 92,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 745000,
+       "range": [
+        600000,
+        900000
+       ],
+       "leases": 520,
+       "deposit": 10000000
+      }
+     }
     }
    ]
   },
@@ -825,7 +3069,41 @@
       300000,
       450000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 480000,
+       "leases": 6,
+       "estimated": "few"
+      },
+      "oneroom": {
+       "rent": 350000,
+       "range": [
+        300000,
+        450000
+       ],
+       "leases": 479,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 350000,
+       "range": [
+        300000,
+        400000
+       ],
+       "leases": 42,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 375000,
+       "range": [
+        140000,
+        500000
+       ],
+       "leases": 212,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "dong-gu",
@@ -837,7 +3115,45 @@
       300000,
       480000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 600000,
+       "range": [
+        600000,
+        650000
+       ],
+       "leases": 28,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 380000,
+       "range": [
+        300000,
+        460000
+       ],
+       "leases": 1086,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 390000,
+       "range": [
+        322000,
+        500000
+       ],
+       "leases": 42,
+       "deposit": 10000000
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        300000,
+        500000
+       ],
+       "leases": 329,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "jung-gu",
@@ -849,7 +3165,41 @@
       330000,
       500000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 480000,
+       "leases": 4,
+       "estimated": "few"
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        340000,
+        500000
+       ],
+       "leases": 1211,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 300000,
+       "range": [
+        200000,
+        400000
+       ],
+       "leases": 41,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        320000,
+        505000
+       ],
+       "leases": 321,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "seo-gu",
@@ -861,7 +3211,45 @@
       350000,
       500000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 400000,
+       "range": [
+        350000,
+        490000
+       ],
+       "leases": 173,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 420000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 4155,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 350000,
+       "range": [
+        300000,
+        465000
+       ],
+       "leases": 84,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 500000,
+       "range": [
+        370000,
+        600000
+       ],
+       "leases": 1110,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "yuseong-gu",
@@ -873,7 +3261,45 @@
       350000,
       530000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 500000,
+       "range": [
+        420000,
+        600000
+       ],
+       "leases": 406,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 2499,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 350000,
+       "range": [
+        300000,
+        450000
+       ],
+       "leases": 23,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        220000,
+        542000
+       ],
+       "leases": 1318,
+       "deposit": 16900000
+      }
+     }
     }
    ]
   },
@@ -892,7 +3318,41 @@
       365000,
       500000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 500000,
+       "range": [
+        500000,
+        588000
+       ],
+       "leases": 12,
+       "deposit": 4000000
+      },
+      "oneroom": {
+       "rent": 430000,
+       "range": [
+        360000,
+        500000
+       ],
+       "leases": 596,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 400000,
+       "leases": 5,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 270000,
+       "range": [
+        195000,
+        500000
+       ],
+       "leases": 461,
+       "deposit": 20000000
+      }
+     }
     },
     {
      "id": "dong-gu",
@@ -904,7 +3364,45 @@
       350000,
       482000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 560000,
+       "range": [
+        500000,
+        650000
+       ],
+       "leases": 57,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        350000,
+        460000
+       ],
+       "leases": 711,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 350000,
+       "range": [
+        315000,
+        402000
+       ],
+       "leases": 30,
+       "deposit": 3000000
+      },
+      "apartment": {
+       "rent": 500000,
+       "range": [
+        400000,
+        600000
+       ],
+       "leases": 265,
+       "deposit": 5000000
+      }
+     }
     },
     {
      "id": "jung-gu",
@@ -916,7 +3414,45 @@
       350000,
       530000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 550000,
+       "range": [
+        470000,
+        600000
+       ],
+       "leases": 194,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        340000,
+        450000
+       ],
+       "leases": 407,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 350000,
+       "range": [
+        300000,
+        402000
+       ],
+       "leases": 50,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 480000,
+       "range": [
+        390000,
+        612000
+       ],
+       "leases": 158,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "nam-gu",
@@ -928,7 +3464,45 @@
       400000,
       600000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 620000,
+       "range": [
+        530000,
+        700000
+       ],
+       "leases": 695,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 450000,
+       "range": [
+        380000,
+        520000
+       ],
+       "leases": 1211,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 400000,
+       "range": [
+        345000,
+        455000
+       ],
+       "leases": 205,
+       "deposit": 4000000
+      },
+      "apartment": {
+       "rent": 500000,
+       "range": [
+        400000,
+        650000
+       ],
+       "leases": 397,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "ulju-gun",
@@ -940,7 +3514,45 @@
       400000,
       500000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 460000,
+       "range": [
+        400000,
+        460000
+       ],
+       "leases": 148,
+       "deposit": 3000000
+      },
+      "oneroom": {
+       "rent": 445000,
+       "range": [
+        400000,
+        500000
+       ],
+       "leases": 940,
+       "deposit": 2000000
+      },
+      "villa": {
+       "rent": 450000,
+       "range": [
+        358000,
+        458000
+       ],
+       "leases": 34,
+       "deposit": 2000000
+      },
+      "apartment": {
+       "rent": 500000,
+       "range": [
+        400000,
+        600000
+       ],
+       "leases": 358,
+       "deposit": 10000000
+      }
+     }
     }
    ]
   },
@@ -959,7 +3571,45 @@
       370000,
       550000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 530000,
+       "range": [
+        500000,
+        600000
+       ],
+       "leases": 477,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 385000,
+       "range": [
+        350000,
+        480000
+       ],
+       "leases": 846,
+       "deposit": 2000000
+      },
+      "villa": {
+       "rent": 570000,
+       "range": [
+        510000,
+        620000
+       ],
+       "leases": 242,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 550000,
+       "range": [
+        230000,
+        800000
+       ],
+       "leases": 2032,
+       "deposit": 15900000
+      }
+     }
     }
    ]
   },
@@ -978,7 +3628,45 @@
       350000,
       500000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 480000,
+       "range": [
+        430000,
+        550000
+       ],
+       "leases": 1257,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 2285,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 400000,
+       "range": [
+        340000,
+        500000
+       ],
+       "leases": 1391,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 600000,
+       "range": [
+        500000,
+        800000
+       ],
+       "leases": 868,
+       "deposit": 20000000
+      }
+     }
     },
     {
      "id": "anseong",
@@ -990,7 +3678,45 @@
       380000,
       550000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 405000,
+       "range": [
+        350000,
+        580000
+       ],
+       "leases": 26,
+       "deposit": 1500000
+      },
+      "oneroom": {
+       "rent": 450000,
+       "range": [
+        380000,
+        550000
+       ],
+       "leases": 670,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 450000,
+       "range": [
+        390000,
+        550000
+       ],
+       "leases": 144,
+       "deposit": 3000000
+      },
+      "apartment": {
+       "rent": 550000,
+       "range": [
+        400000,
+        700000
+       ],
+       "leases": 1102,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "anyang",
@@ -1002,7 +3728,45 @@
       350000,
       632000
      ],
-     "deposit": 10000000
+     "deposit": 10000000,
+     "types": {
+      "officetel": {
+       "rent": 660000,
+       "range": [
+        450000,
+        760000
+       ],
+       "leases": 571,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 450000,
+       "range": [
+        350000,
+        550000
+       ],
+       "leases": 930,
+       "deposit": 10000000
+      },
+      "villa": {
+       "rent": 500000,
+       "range": [
+        350000,
+        600000
+       ],
+       "leases": 517,
+       "deposit": 15000000
+      },
+      "apartment": {
+       "rent": 800000,
+       "range": [
+        520000,
+        1200000
+       ],
+       "leases": 1115,
+       "deposit": 50000000
+      }
+     }
     },
     {
      "id": "bucheon",
@@ -1014,7 +3778,45 @@
       350000,
       550000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 550000,
+       "range": [
+        450000,
+        620000
+       ],
+       "leases": 1076,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 1712,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 450000,
+       "range": [
+        360000,
+        600000
+       ],
+       "leases": 1242,
+       "deposit": 10000000
+      },
+      "apartment": {
+       "rent": 550000,
+       "range": [
+        385000,
+        800000
+       ],
+       "leases": 1513,
+       "deposit": 30000000
+      }
+     }
     },
     {
      "id": "dongducheon",
@@ -1026,7 +3828,45 @@
       350000,
       500000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 435000,
+       "range": [
+        360000,
+        450000
+       ],
+       "leases": 20,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 450000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 110,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 415000,
+       "range": [
+        350000,
+        450000
+       ],
+       "leases": 122,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 450000,
+       "range": [
+        160000,
+        600000
+       ],
+       "leases": 217,
+       "deposit": 14300000
+      }
+     }
     },
     {
      "id": "gapyeong-gun",
@@ -1038,7 +3878,41 @@
       350000,
       500000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 550000,
+       "leases": 8,
+       "estimated": "few"
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        330000,
+        500000
+       ],
+       "leases": 123,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 430000,
+       "range": [
+        400000,
+        498000
+       ],
+       "leases": 108,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 550000,
+       "range": [
+        265000,
+        900000
+       ],
+       "leases": 30,
+       "deposit": 20000000
+      }
+     }
     },
     {
      "id": "gimpo",
@@ -1050,7 +3924,45 @@
       380000,
       560000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 500000,
+       "range": [
+        400000,
+        600000
+       ],
+       "leases": 1543,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 1208,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 350000,
+       "range": [
+        240000,
+        500000
+       ],
+       "leases": 148,
+       "deposit": 10000000
+      },
+      "apartment": {
+       "rent": 240000,
+       "range": [
+        140000,
+        850000
+       ],
+       "leases": 786,
+       "deposit": 28300000
+      }
+     }
     },
     {
      "id": "goyang",
@@ -1062,7 +3974,45 @@
       400000,
       600000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 570000,
+       "range": [
+        500000,
+        670000
+       ],
+       "leases": 2727,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 420000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 2002,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 450000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 462,
+       "deposit": 10000000
+      },
+      "apartment": {
+       "rent": 700000,
+       "range": [
+        350000,
+        900000
+       ],
+       "leases": 1606,
+       "deposit": 30000000
+      }
+     }
     },
     {
      "id": "gunpo",
@@ -1074,7 +4024,45 @@
       360000,
       550000
      ],
-     "deposit": 10000000
+     "deposit": 10000000,
+     "types": {
+      "officetel": {
+       "rent": 600000,
+       "range": [
+        450000,
+        700000
+       ],
+       "leases": 252,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 597,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 450000,
+       "range": [
+        380000,
+        500000
+       ],
+       "leases": 224,
+       "deposit": 10000000
+      },
+      "apartment": {
+       "rent": 800000,
+       "range": [
+        550000,
+        900000
+       ],
+       "leases": 488,
+       "deposit": 30000000
+      }
+     }
     },
     {
      "id": "guri",
@@ -1086,7 +4074,45 @@
       350000,
       600000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 650000,
+       "range": [
+        550000,
+        850000
+       ],
+       "leases": 222,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 627,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 450000,
+       "range": [
+        350000,
+        600000
+       ],
+       "leases": 81,
+       "deposit": 20000000
+      },
+      "apartment": {
+       "rent": 800000,
+       "range": [
+        375000,
+        1200000
+       ],
+       "leases": 290,
+       "deposit": 70000000
+      }
+     }
     },
     {
      "id": "gwacheon",
@@ -1098,7 +4124,45 @@
       400000,
       800000
      ],
-     "deposit": 40000000
+     "deposit": 40000000,
+     "types": {
+      "officetel": {
+       "rent": 1000000,
+       "range": [
+        480000,
+        1200000
+       ],
+       "leases": 69,
+       "deposit": 50000000
+      },
+      "oneroom": {
+       "rent": 500000,
+       "range": [
+        400000,
+        650000
+       ],
+       "leases": 179,
+       "deposit": 30000000
+      },
+      "villa": {
+       "rent": 470000,
+       "range": [
+        260000,
+        600000
+       ],
+       "leases": 27,
+       "deposit": 279000000
+      },
+      "apartment": {
+       "rent": 800000,
+       "range": [
+        340000,
+        1600000
+       ],
+       "leases": 140,
+       "deposit": 170200000
+      }
+     }
     },
     {
      "id": "gwangju",
@@ -1110,7 +4174,45 @@
       400000,
       550000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 700000,
+       "range": [
+        650000,
+        700000
+       ],
+       "leases": 20,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 450000,
+       "range": [
+        400000,
+        550000
+       ],
+       "leases": 1785,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 520000,
+       "range": [
+        400000,
+        690000
+       ],
+       "leases": 223,
+       "deposit": 10000000
+      },
+      "apartment": {
+       "rent": 750000,
+       "range": [
+        340000,
+        1200000
+       ],
+       "leases": 174,
+       "deposit": 50000000
+      }
+     }
     },
     {
      "id": "gwangmyeong",
@@ -1122,7 +4224,45 @@
       380000,
       700000
      ],
-     "deposit": 10000000
+     "deposit": 10000000,
+     "types": {
+      "officetel": {
+       "rent": 650000,
+       "range": [
+        530000,
+        750000
+       ],
+       "leases": 490,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 420000,
+       "range": [
+        350000,
+        530000
+       ],
+       "leases": 415,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 500000,
+       "range": [
+        355000,
+        600000
+       ],
+       "leases": 89,
+       "deposit": 20000000
+      },
+      "apartment": {
+       "rent": 850000,
+       "range": [
+        600000,
+        1100000
+       ],
+       "leases": 577,
+       "deposit": 48800000
+      }
+     }
     },
     {
      "id": "hanam",
@@ -1134,7 +4274,45 @@
       270000,
       730000
      ],
-     "deposit": 10000000
+     "deposit": 10000000,
+     "types": {
+      "officetel": {
+       "rent": 630000,
+       "range": [
+        250000,
+        750000
+       ],
+       "leases": 2181,
+       "deposit": 20000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        300000,
+        500000
+       ],
+       "leases": 333,
+       "deposit": 10000000
+      },
+      "villa": {
+       "rent": 450000,
+       "range": [
+        400000,
+        600000
+       ],
+       "leases": 46,
+       "deposit": 10000000
+      },
+      "apartment": {
+       "rent": 310000,
+       "range": [
+        200000,
+        1000000
+       ],
+       "leases": 453,
+       "deposit": 56700000
+      }
+     }
     },
     {
      "id": "hwaseong",
@@ -1146,7 +4324,45 @@
       350000,
       550000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 500000,
+       "range": [
+        350000,
+        638000
+       ],
+       "leases": 2248,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 2939,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 450000,
+       "range": [
+        370000,
+        550000
+       ],
+       "leases": 618,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 235000,
+       "range": [
+        160000,
+        370000
+       ],
+       "leases": 3302,
+       "deposit": 29200000
+      }
+     }
     },
     {
      "id": "icheon",
@@ -1158,7 +4374,45 @@
       400000,
       595000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 600000,
+       "range": [
+        530000,
+        690000
+       ],
+       "leases": 221,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 450000,
+       "range": [
+        400000,
+        550000
+       ],
+       "leases": 1476,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 450000,
+       "range": [
+        400000,
+        528000
+       ],
+       "leases": 224,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 600000,
+       "range": [
+        400000,
+        700000
+       ],
+       "leases": 568,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "namyangju",
@@ -1170,7 +4424,45 @@
       400000,
       600000
      ],
-     "deposit": 8000000
+     "deposit": 8000000,
+     "types": {
+      "officetel": {
+       "rent": 600000,
+       "range": [
+        542000,
+        700000
+       ],
+       "leases": 524,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 450000,
+       "range": [
+        370000,
+        550000
+       ],
+       "leases": 1153,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 450000,
+       "range": [
+        400000,
+        550000
+       ],
+       "leases": 403,
+       "deposit": 10000000
+      },
+      "apartment": {
+       "rent": 300000,
+       "range": [
+        190000,
+        625000
+       ],
+       "leases": 1329,
+       "deposit": 30000000
+      }
+     }
     },
     {
      "id": "osan",
@@ -1182,7 +4474,45 @@
       350000,
       530000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 500000,
+       "range": [
+        450000,
+        550000
+       ],
+       "leases": 268,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 420000,
+       "range": [
+        350000,
+        530000
+       ],
+       "leases": 920,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 400000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 548,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 290000,
+       "range": [
+        185000,
+        600000
+       ],
+       "leases": 1085,
+       "deposit": 26000000
+      }
+     }
     },
     {
      "id": "paju",
@@ -1194,7 +4524,45 @@
       400000,
       600000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 550000,
+       "range": [
+        480000,
+        600000
+       ],
+       "leases": 697,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 450000,
+       "range": [
+        360000,
+        580000
+       ],
+       "leases": 914,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 450000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 211,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 300000,
+       "range": [
+        190000,
+        480000
+       ],
+       "leases": 2098,
+       "deposit": 30000000
+      }
+     }
     },
     {
      "id": "pocheon",
@@ -1206,7 +4574,41 @@
       350000,
       450000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 550000,
+       "leases": 5,
+       "estimated": "few"
+      },
+      "oneroom": {
+       "rent": 390000,
+       "range": [
+        350000,
+        420000
+       ],
+       "leases": 252,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 400000,
+       "range": [
+        350000,
+        458000
+       ],
+       "leases": 196,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 450000,
+       "range": [
+        355000,
+        600000
+       ],
+       "leases": 184,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "pyeongtaek",
@@ -1218,7 +4620,45 @@
       430000,
       650000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 600000,
+       "range": [
+        500000,
+        750000
+       ],
+       "leases": 275,
+       "deposit": 3000000
+      },
+      "oneroom": {
+       "rent": 550000,
+       "range": [
+        450000,
+        700000
+       ],
+       "leases": 4797,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 460000,
+       "range": [
+        400000,
+        560000
+       ],
+       "leases": 1451,
+       "deposit": 3000000
+      },
+      "apartment": {
+       "rent": 550000,
+       "range": [
+        280000,
+        700000
+       ],
+       "leases": 3292,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "seongnam",
@@ -1230,7 +4670,45 @@
       400000,
       750000
      ],
-     "deposit": 10000000
+     "deposit": 10000000,
+     "types": {
+      "officetel": {
+       "rent": 800000,
+       "range": [
+        600000,
+        950000
+       ],
+       "leases": 2208,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 500000,
+       "range": [
+        400000,
+        600000
+       ],
+       "leases": 3884,
+       "deposit": 10000000
+      },
+      "villa": {
+       "rent": 480000,
+       "range": [
+        300000,
+        600000
+       ],
+       "leases": 285,
+       "deposit": 15000000
+      },
+      "apartment": {
+       "rent": 850000,
+       "range": [
+        430000,
+        1400000
+       ],
+       "leases": 1218,
+       "deposit": 100000000
+      }
+     }
     },
     {
      "id": "siheung",
@@ -1242,7 +4720,45 @@
       350000,
       530000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 500000,
+       "range": [
+        450000,
+        600000
+       ],
+       "leases": 1125,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        300000,
+        500000
+       ],
+       "leases": 648,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 390000,
+       "range": [
+        310000,
+        500000
+       ],
+       "leases": 629,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 550000,
+       "range": [
+        350000,
+        842000
+       ],
+       "leases": 1266,
+       "deposit": 20000000
+      }
+     }
     },
     {
      "id": "suwon",
@@ -1254,7 +4770,45 @@
       350000,
       550000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 570000,
+       "range": [
+        300000,
+        750000
+       ],
+       "leases": 2027,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 4664,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 450000,
+       "range": [
+        330000,
+        540000
+       ],
+       "leases": 2001,
+       "deposit": 10000000
+      },
+      "apartment": {
+       "rent": 730000,
+       "range": [
+        450000,
+        1150000
+       ],
+       "leases": 2367,
+       "deposit": 30000000
+      }
+     }
     },
     {
      "id": "uijeongbu",
@@ -1266,7 +4820,45 @@
       350000,
       500000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 500000,
+       "range": [
+        450000,
+        550000
+       ],
+       "leases": 321,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        340000,
+        450000
+       ],
+       "leases": 966,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 450000,
+       "range": [
+        350000,
+        550000
+       ],
+       "leases": 306,
+       "deposit": 10000000
+      },
+      "apartment": {
+       "rent": 500000,
+       "range": [
+        400000,
+        750000
+       ],
+       "leases": 1269,
+       "deposit": 20000000
+      }
+     }
     },
     {
      "id": "uiwang",
@@ -1278,7 +4870,45 @@
       380000,
       562000
      ],
-     "deposit": 10000000
+     "deposit": 10000000,
+     "types": {
+      "officetel": {
+       "rent": 500000,
+       "range": [
+        470000,
+        618000
+       ],
+       "leases": 90,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 500000,
+       "range": [
+        400000,
+        600000
+       ],
+       "leases": 175,
+       "deposit": 10000000
+      },
+      "villa": {
+       "rent": 400000,
+       "range": [
+        345000,
+        475000
+       ],
+       "leases": 165,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        208000,
+        648000
+       ],
+       "leases": 302,
+       "deposit": 62300000
+      }
+     }
     },
     {
      "id": "yangju",
@@ -1290,7 +4920,45 @@
       350000,
       515000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 500000,
+       "range": [
+        450000,
+        550000
+       ],
+       "leases": 74,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 450000,
+       "range": [
+        350000,
+        540000
+       ],
+       "leases": 445,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 450000,
+       "range": [
+        370000,
+        500000
+       ],
+       "leases": 126,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 260000,
+       "range": [
+        160000,
+        700000
+       ],
+       "leases": 856,
+       "deposit": 20000000
+      }
+     }
     },
     {
      "id": "yangpyeong-gun",
@@ -1302,7 +4970,45 @@
       400000,
       500000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 550000,
+       "range": [
+        500000,
+        600000
+       ],
+       "leases": 14,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 450000,
+       "range": [
+        400000,
+        500000
+       ],
+       "leases": 225,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 500000,
+       "range": [
+        400000,
+        600000
+       ],
+       "leases": 62,
+       "deposit": 10000000
+      },
+      "apartment": {
+       "rent": 700000,
+       "range": [
+        600000,
+        1025000
+       ],
+       "leases": 38,
+       "deposit": 20000000
+      }
+     }
     },
     {
      "id": "yeoju",
@@ -1314,7 +5020,41 @@
       390000,
       500000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 550000,
+       "leases": 5,
+       "estimated": "few"
+      },
+      "oneroom": {
+       "rent": 440000,
+       "range": [
+        400000,
+        510000
+       ],
+       "leases": 538,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 450000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 87,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 450000,
+       "range": [
+        400000,
+        600000
+       ],
+       "leases": 235,
+       "deposit": 5000000
+      }
+     }
     },
     {
      "id": "yeoncheon-gun",
@@ -1326,7 +5066,41 @@
       300000,
       420000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 550000,
+       "leases": 1,
+       "estimated": "few"
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        350000,
+        410000
+       ],
+       "leases": 33,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 360000,
+       "range": [
+        268000,
+        462000
+       ],
+       "leases": 34,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        350000,
+        450000
+       ],
+       "leases": 37,
+       "deposit": 5000000
+      }
+     }
     },
     {
      "id": "yongin",
@@ -1338,7 +5112,45 @@
       400000,
       650000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 650000,
+       "range": [
+        480000,
+        750000
+       ],
+       "leases": 1023,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 500000,
+       "range": [
+        400000,
+        600000
+       ],
+       "leases": 3339,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 500000,
+       "range": [
+        400000,
+        600000
+       ],
+       "leases": 1023,
+       "deposit": 10000000
+      },
+      "apartment": {
+       "rent": 700000,
+       "range": [
+        310000,
+        1200000
+       ],
+       "leases": 1458,
+       "deposit": 30000000
+      }
+     }
     }
    ]
   },
@@ -1353,7 +5165,28 @@
      "local": "철원군",
      "leases": 6,
      "rent": 420000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "oneroom": {
+       "rent": 400000,
+       "leases": 3,
+       "estimated": "few"
+      },
+      "villa": {
+       "rent": 400000,
+       "leases": 3,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 220000,
+       "range": [
+        170000,
+        350000
+       ],
+       "leases": 16,
+       "deposit": 20800000
+      }
+     }
     },
     {
      "id": "chuncheon",
@@ -1365,7 +5198,45 @@
       350000,
       480000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 500000,
+       "range": [
+        420000,
+        590000
+       ],
+       "leases": 189,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        350000,
+        450000
+       ],
+       "leases": 1368,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 400000,
+       "range": [
+        350000,
+        450000
+       ],
+       "leases": 37,
+       "deposit": 3000000
+      },
+      "apartment": {
+       "rent": 500000,
+       "range": [
+        350000,
+        650000
+       ],
+       "leases": 570,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "donghae",
@@ -1377,7 +5248,36 @@
       350000,
       450000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        350000,
+        450000
+       ],
+       "leases": 174,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 400000,
+       "range": [
+        340000,
+        440000
+       ],
+       "leases": 17,
+       "deposit": 2000000
+      },
+      "apartment": {
+       "rent": 350000,
+       "range": [
+        150000,
+        450000
+       ],
+       "leases": 273,
+       "deposit": 5000000
+      }
+     }
     },
     {
      "id": "gangneung",
@@ -1389,7 +5289,45 @@
       400000,
       500000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 500000,
+       "range": [
+        500000,
+        535000
+       ],
+       "leases": 78,
+       "deposit": 3000000
+      },
+      "oneroom": {
+       "rent": 430000,
+       "range": [
+        400000,
+        500000
+       ],
+       "leases": 683,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 400000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 54,
+       "deposit": 3000000
+      },
+      "apartment": {
+       "rent": 450000,
+       "range": [
+        300000,
+        600000
+       ],
+       "leases": 604,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "goseong-gun",
@@ -1397,7 +5335,23 @@
      "local": "고성군",
      "leases": 5,
      "rent": 420000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "oneroom": {
+       "rent": 400000,
+       "leases": 5,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 550000,
+       "range": [
+        400000,
+        700000
+       ],
+       "leases": 49,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "hoengseong-gun",
@@ -1409,7 +5363,23 @@
       450000,
       500000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "oneroom": {
+       "rent": 500000,
+       "range": [
+        450000,
+        500000
+       ],
+       "leases": 11,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 450000,
+       "leases": 7,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "hongcheon-gun",
@@ -1421,7 +5391,41 @@
       300000,
       450000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 500000,
+       "leases": 2,
+       "estimated": "few"
+      },
+      "oneroom": {
+       "rent": 380000,
+       "range": [
+        300000,
+        450000
+       ],
+       "leases": 52,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 400000,
+       "range": [
+        300000,
+        400000
+       ],
+       "leases": 11,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 440000,
+       "range": [
+        350000,
+        512000
+       ],
+       "leases": 62,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "hwacheon-gun",
@@ -1429,7 +5433,24 @@
      "local": "화천군",
      "leases": 8,
      "rent": 420000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "oneroom": {
+       "rent": 400000,
+       "leases": 2,
+       "estimated": "few"
+      },
+      "villa": {
+       "rent": 400000,
+       "leases": 6,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 450000,
+       "leases": 2,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "inje-gun",
@@ -1441,7 +5462,28 @@
       338000,
       518000
      ],
-     "deposit": 15000000
+     "deposit": 15000000,
+     "types": {
+      "oneroom": {
+       "rent": 450000,
+       "range": [
+        325000,
+        535000
+       ],
+       "leases": 13,
+       "deposit": 20000000
+      },
+      "villa": {
+       "rent": 400000,
+       "leases": 1,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 450000,
+       "leases": 3,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "jeongseon-gun",
@@ -1449,7 +5491,23 @@
      "local": "정선군",
      "leases": 7,
      "rent": 420000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "oneroom": {
+       "rent": 400000,
+       "leases": 7,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 350000,
+       "range": [
+        280000,
+        600000
+       ],
+       "leases": 15,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "pyeongchang-gun",
@@ -1457,7 +5515,28 @@
      "local": "평창군",
      "leases": 6,
      "rent": 420000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "oneroom": {
+       "rent": 400000,
+       "leases": 2,
+       "estimated": "few"
+      },
+      "villa": {
+       "rent": 400000,
+       "leases": 4,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        340000,
+        500000
+       ],
+       "leases": 24,
+       "deposit": 5000000
+      }
+     }
     },
     {
      "id": "samcheok",
@@ -1469,7 +5548,32 @@
       380000,
       500000
      ],
-     "deposit": 1000000
+     "deposit": 1000000,
+     "types": {
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        380000,
+        470000
+       ],
+       "leases": 62,
+       "deposit": 1000000
+      },
+      "villa": {
+       "rent": 400000,
+       "leases": 5,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 480000,
+       "range": [
+        350000,
+        505000
+       ],
+       "leases": 121,
+       "deposit": 5000000
+      }
+     }
     },
     {
      "id": "sokcho",
@@ -1481,7 +5585,41 @@
       350000,
       500000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 370000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 39,
+       "deposit": 3000000
+      },
+      "oneroom": {
+       "rent": 450000,
+       "range": [
+        370000,
+        500000
+       ],
+       "leases": 256,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 400000,
+       "leases": 7,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 500000,
+       "range": [
+        400000,
+        600000
+       ],
+       "leases": 429,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "taebaek",
@@ -1493,7 +5631,28 @@
       350000,
       430000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "oneroom": {
+       "rent": 400000,
+       "leases": 4,
+       "estimated": "few"
+      },
+      "villa": {
+       "rent": 400000,
+       "leases": 7,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        130000,
+        450000
+       ],
+       "leases": 87,
+       "deposit": 5000000
+      }
+     }
     },
     {
      "id": "wonju",
@@ -1505,7 +5664,45 @@
       350000,
       500000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 500000,
+       "range": [
+        400000,
+        550000
+       ],
+       "leases": 287,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 410000,
+       "range": [
+        350000,
+        480000
+       ],
+       "leases": 1580,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 480000,
+       "range": [
+        320000,
+        550000
+       ],
+       "leases": 11,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 450000,
+       "range": [
+        320000,
+        600000
+       ],
+       "leases": 1149,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "yanggu-gun",
@@ -1513,7 +5710,19 @@
      "local": "양구군",
      "leases": 5,
      "rent": 420000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "oneroom": {
+       "rent": 400000,
+       "leases": 5,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 450000,
+       "leases": 6,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "yangyang-gun",
@@ -1521,7 +5730,28 @@
      "local": "양양군",
      "leases": 4,
      "rent": 420000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "oneroom": {
+       "rent": 400000,
+       "leases": 3,
+       "estimated": "few"
+      },
+      "villa": {
+       "rent": 400000,
+       "leases": 1,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 425000,
+       "range": [
+        400000,
+        600000
+       ],
+       "leases": 26,
+       "deposit": 5000000
+      }
+     }
     },
     {
      "id": "yeongwol-gun",
@@ -1529,7 +5759,23 @@
      "local": "영월군",
      "leases": 4,
      "rent": 420000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "oneroom": {
+       "rent": 400000,
+       "leases": 4,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        325000,
+        475000
+       ],
+       "leases": 13,
+       "deposit": 5000000
+      }
+     }
     }
    ]
   },
@@ -1544,7 +5790,24 @@
      "local": "보은군",
      "leases": 9,
      "rent": 450000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "officetel": {
+       "rent": 480000,
+       "leases": 1,
+       "estimated": "few"
+      },
+      "oneroom": {
+       "rent": 430000,
+       "leases": 8,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 400000,
+       "leases": 7,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "cheongju",
@@ -1556,7 +5819,45 @@
       360000,
       550000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 460000,
+       "range": [
+        420000,
+        550000
+       ],
+       "leases": 497,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 450000,
+       "range": [
+        360000,
+        550000
+       ],
+       "leases": 4727,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 350000,
+       "range": [
+        260000,
+        450000
+       ],
+       "leases": 57,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        290000,
+        600000
+       ],
+       "leases": 2423,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "chungju",
@@ -1568,7 +5869,45 @@
       330000,
       450000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 800000,
+       "range": [
+        600000,
+        800000
+       ],
+       "leases": 23,
+       "deposit": 20000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        330000,
+        450000
+       ],
+       "leases": 431,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 340000,
+       "range": [
+        330000,
+        400000
+       ],
+       "leases": 52,
+       "deposit": 3000000
+      },
+      "apartment": {
+       "rent": 500000,
+       "range": [
+        350000,
+        600000
+       ],
+       "leases": 519,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "danyang-gun",
@@ -1576,7 +5915,19 @@
      "local": "단양군",
      "leases": 2,
      "rent": 450000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "oneroom": {
+       "rent": 430000,
+       "leases": 2,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 400000,
+       "leases": 7,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "eumseong-gun",
@@ -1588,7 +5939,45 @@
       360000,
       500000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 500000,
+       "range": [
+        450000,
+        500000
+       ],
+       "leases": 21,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        350000,
+        470000
+       ],
+       "leases": 115,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 400000,
+       "range": [
+        385000,
+        500000
+       ],
+       "leases": 12,
+       "deposit": 3000000
+      },
+      "apartment": {
+       "rent": 220000,
+       "range": [
+        160000,
+        400000
+       ],
+       "leases": 217,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "goesan-gun",
@@ -1600,7 +5989,29 @@
       338000,
       400000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 480000,
+       "leases": 1,
+       "estimated": "few"
+      },
+      "oneroom": {
+       "rent": 430000,
+       "leases": 9,
+       "estimated": "few"
+      },
+      "villa": {
+       "rent": 350000,
+       "leases": 4,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 400000,
+       "leases": 5,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "jecheon",
@@ -1612,7 +6023,37 @@
       350000,
       450000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 480000,
+       "leases": 3,
+       "estimated": "few"
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        350000,
+        450000
+       ],
+       "leases": 301,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 350000,
+       "leases": 7,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 450000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 322,
+       "deposit": 5000000
+      }
+     }
     },
     {
      "id": "jeungpyeong-gun",
@@ -1624,7 +6065,27 @@
       300000,
       458000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "oneroom": {
+       "rent": 380000,
+       "range": [
+        300000,
+        458000
+       ],
+       "leases": 44,
+       "deposit": 3000000
+      },
+      "apartment": {
+       "rent": 230000,
+       "range": [
+        160000,
+        475000
+       ],
+       "leases": 61,
+       "deposit": 15400000
+      }
+     }
     },
     {
      "id": "jincheon-gun",
@@ -1636,7 +6097,41 @@
       350000,
       450000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 480000,
+       "leases": 1,
+       "estimated": "few"
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        350000,
+        450000
+       ],
+       "leases": 94,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 390000,
+       "range": [
+        300000,
+        450000
+       ],
+       "leases": 38,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 290000,
+       "range": [
+        160000,
+        450000
+       ],
+       "leases": 182,
+       "deposit": 17400000
+      }
+     }
     },
     {
      "id": "okcheon-gun",
@@ -1644,7 +6139,28 @@
      "local": "옥천군",
      "leases": 6,
      "rent": 450000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "oneroom": {
+       "rent": 430000,
+       "leases": 5,
+       "estimated": "few"
+      },
+      "villa": {
+       "rent": 350000,
+       "leases": 1,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 450000,
+       "range": [
+        400000,
+        480000
+       ],
+       "leases": 15,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "yeongdong-gun",
@@ -1656,7 +6172,32 @@
       300000,
       450000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "oneroom": {
+       "rent": 360000,
+       "range": [
+        300000,
+        450000
+       ],
+       "leases": 13,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 350000,
+       "leases": 2,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 250000,
+       "range": [
+        130000,
+        325000
+       ],
+       "leases": 13,
+       "deposit": 5000000
+      }
+     }
     }
    ]
   },
@@ -1675,7 +6216,45 @@
       350000,
       500000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 500000,
+       "range": [
+        450000,
+        650000
+       ],
+       "leases": 318,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        340000,
+        500000
+       ],
+       "leases": 1775,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 400000,
+       "range": [
+        300000,
+        450000
+       ],
+       "leases": 61,
+       "deposit": 3000000
+      },
+      "apartment": {
+       "rent": 450000,
+       "range": [
+        330000,
+        550000
+       ],
+       "leases": 2203,
+       "deposit": 5000000
+      }
+     }
     },
     {
      "id": "boryeong",
@@ -1687,7 +6266,45 @@
       350000,
       480000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 500000,
+       "range": [
+        478000,
+        500000
+       ],
+       "leases": 12,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        350000,
+        470000
+       ],
+       "leases": 254,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 450000,
+       "range": [
+        365000,
+        500000
+       ],
+       "leases": 33,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 146,
+       "deposit": 5000000
+      }
+     }
     },
     {
      "id": "buyeo-gun",
@@ -1699,7 +6316,32 @@
       300000,
       400000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 480000,
+       "leases": 1,
+       "estimated": "few"
+      },
+      "oneroom": {
+       "rent": 380000,
+       "range": [
+        262000,
+        412000
+       ],
+       "leases": 10,
+       "deposit": 3000000
+      },
+      "apartment": {
+       "rent": 150000,
+       "range": [
+        115000,
+        550000
+       ],
+       "leases": 13,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "cheonan",
@@ -1711,7 +6353,45 @@
       350000,
       500000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 450000,
+       "range": [
+        380000,
+        532000
+       ],
+       "leases": 662,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        340000,
+        500000
+       ],
+       "leases": 3671,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 380000,
+       "range": [
+        320000,
+        420000
+       ],
+       "leases": 287,
+       "deposit": 3000000
+      },
+      "apartment": {
+       "rent": 450000,
+       "range": [
+        350000,
+        600000
+       ],
+       "leases": 3008,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "cheongyang-gun",
@@ -1723,7 +6403,33 @@
       300000,
       430000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 480000,
+       "leases": 1,
+       "estimated": "few"
+      },
+      "oneroom": {
+       "rent": 345000,
+       "range": [
+        300000,
+        430000
+       ],
+       "leases": 12,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 390000,
+       "leases": 2,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 400000,
+       "leases": 4,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "dangjin",
@@ -1735,7 +6441,45 @@
       300000,
       450000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 550000,
+       "range": [
+        525000,
+        600000
+       ],
+       "leases": 61,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 370000,
+       "range": [
+        300000,
+        430000
+       ],
+       "leases": 569,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 400000,
+       "range": [
+        380000,
+        420000
+       ],
+       "leases": 41,
+       "deposit": 2000000
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        240000,
+        500000
+       ],
+       "leases": 291,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "geumsan-gun",
@@ -1747,7 +6491,28 @@
       250000,
       372000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "oneroom": {
+       "rent": 400000,
+       "leases": 9,
+       "estimated": "few"
+      },
+      "villa": {
+       "rent": 390000,
+       "leases": 1,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        305000,
+        450000
+       ],
+       "leases": 28,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "gongju",
@@ -1759,7 +6524,36 @@
       350000,
       450000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        350000,
+        460000
+       ],
+       "leases": 97,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 350000,
+       "range": [
+        300000,
+        400000
+       ],
+       "leases": 15,
+       "deposit": 3000000
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        255000,
+        500000
+       ],
+       "leases": 264,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "gyeryong",
@@ -1771,7 +6565,45 @@
       350000,
       450000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 450000,
+       "range": [
+        450000,
+        470000
+       ],
+       "leases": 39,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 350000,
+       "range": [
+        300000,
+        400000
+       ],
+       "leases": 17,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 400000,
+       "range": [
+        350000,
+        450000
+       ],
+       "leases": 17,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        330000,
+        480000
+       ],
+       "leases": 222,
+       "deposit": 5000000
+      }
+     }
     },
     {
      "id": "hongseong-gun",
@@ -1783,7 +6615,41 @@
       320000,
       400000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 380000,
+       "range": [
+        350000,
+        400000
+       ],
+       "leases": 28,
+       "deposit": 3000000
+      },
+      "oneroom": {
+       "rent": 350000,
+       "range": [
+        292000,
+        422000
+       ],
+       "leases": 22,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 390000,
+       "leases": 3,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 220000,
+       "range": [
+        180000,
+        230000
+       ],
+       "leases": 363,
+       "deposit": 31000000
+      }
+     }
     },
     {
      "id": "nonsan",
@@ -1795,7 +6661,41 @@
       320000,
       450000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 450000,
+       "range": [
+        170000,
+        500000
+       ],
+       "leases": 60,
+       "deposit": 5200000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        330000,
+        450000
+       ],
+       "leases": 381,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 390000,
+       "leases": 2,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 450000,
+       "range": [
+        400000,
+        500000
+       ],
+       "leases": 112,
+       "deposit": 5000000
+      }
+     }
     },
     {
      "id": "seocheon-gun",
@@ -1807,7 +6707,37 @@
       275000,
       410000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 480000,
+       "leases": 1,
+       "estimated": "few"
+      },
+      "oneroom": {
+       "rent": 340000,
+       "range": [
+        200000,
+        420000
+       ],
+       "leases": 11,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 390000,
+       "leases": 5,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 190000,
+       "range": [
+        140000,
+        220000
+       ],
+       "leases": 15,
+       "deposit": 17900000
+      }
+     }
     },
     {
      "id": "seosan",
@@ -1819,7 +6749,45 @@
       350000,
       450000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 490000,
+       "range": [
+        400000,
+        500000
+       ],
+       "leases": 102,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        350000,
+        450000
+       ],
+       "leases": 585,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 400000,
+       "range": [
+        300000,
+        445000
+       ],
+       "leases": 41,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 450000,
+       "range": [
+        350000,
+        570000
+       ],
+       "leases": 233,
+       "deposit": 5000000
+      }
+     }
     },
     {
      "id": "taean-gun",
@@ -1831,7 +6799,36 @@
       275000,
       410000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "oneroom": {
+       "rent": 300000,
+       "range": [
+        270000,
+        400000
+       ],
+       "leases": 24,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 370000,
+       "range": [
+        300000,
+        475000
+       ],
+       "leases": 17,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 300000,
+       "range": [
+        150000,
+        400000
+       ],
+       "leases": 22,
+       "deposit": 7200000
+      }
+     }
     },
     {
      "id": "yesan-gun",
@@ -1843,7 +6840,37 @@
       350000,
       450000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 400000,
+       "range": [
+        400000,
+        500000
+       ],
+       "leases": 11,
+       "deposit": 3000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "leases": 5,
+       "estimated": "few"
+      },
+      "villa": {
+       "rent": 390000,
+       "leases": 7,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 420000,
+       "range": [
+        325000,
+        700000
+       ],
+       "leases": 21,
+       "deposit": 10000000
+      }
+     }
     }
    ]
   },
@@ -1862,7 +6889,32 @@
       322000,
       400000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "oneroom": {
+       "rent": 380000,
+       "range": [
+        315000,
+        400000
+       ],
+       "leases": 13,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 300000,
+       "leases": 1,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 425000,
+       "range": [
+        388000,
+        450000
+       ],
+       "leases": 14,
+       "deposit": 7500000
+      }
+     }
     },
     {
      "id": "gimje",
@@ -1874,7 +6926,37 @@
       300000,
       420000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 500000,
+       "leases": 1,
+       "estimated": "few"
+      },
+      "oneroom": {
+       "rent": 350000,
+       "range": [
+        300000,
+        420000
+       ],
+       "leases": 96,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 300000,
+       "leases": 3,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 350000,
+       "range": [
+        140000,
+        500000
+       ],
+       "leases": 105,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "gochang-gun",
@@ -1882,7 +6964,19 @@
      "local": "고창군",
      "leases": 8,
      "rent": 350000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "oneroom": {
+       "rent": 350000,
+       "leases": 8,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 350000,
+       "leases": 7,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "gunsan",
@@ -1894,7 +6988,45 @@
       300000,
       400000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 350000,
+       "range": [
+        175000,
+        450000
+       ],
+       "leases": 32,
+       "deposit": 4000000
+      },
+      "oneroom": {
+       "rent": 360000,
+       "range": [
+        300000,
+        400000
+       ],
+       "leases": 230,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 355000,
+       "range": [
+        255000,
+        390000
+       ],
+       "leases": 12,
+       "deposit": 3000000
+      },
+      "apartment": {
+       "rent": 350000,
+       "range": [
+        140000,
+        450000
+       ],
+       "leases": 722,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "iksan",
@@ -1906,7 +7038,45 @@
       300000,
       480000
      ],
-     "deposit": 2000000
+     "deposit": 2000000,
+     "types": {
+      "officetel": {
+       "rent": 500000,
+       "range": [
+        500000,
+        590000
+       ],
+       "leases": 23,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 365000,
+       "range": [
+        300000,
+        450000
+       ],
+       "leases": 374,
+       "deposit": 2000000
+      },
+      "villa": {
+       "rent": 390000,
+       "range": [
+        320000,
+        600000
+       ],
+       "leases": 16,
+       "deposit": 2500000
+      },
+      "apartment": {
+       "rent": 350000,
+       "range": [
+        180000,
+        480000
+       ],
+       "leases": 771,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "imsil-gun",
@@ -1914,7 +7084,24 @@
      "local": "임실군",
      "leases": 3,
      "rent": 350000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "oneroom": {
+       "rent": 350000,
+       "leases": 2,
+       "estimated": "few"
+      },
+      "villa": {
+       "rent": 300000,
+       "leases": 1,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 350000,
+       "leases": 5,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "jangsu-gun",
@@ -1922,7 +7109,29 @@
      "local": "장수군",
      "leases": 7,
      "rent": 350000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "officetel": {
+       "rent": 500000,
+       "leases": 4,
+       "estimated": "few"
+      },
+      "oneroom": {
+       "rent": 350000,
+       "leases": 1,
+       "estimated": "few"
+      },
+      "villa": {
+       "rent": 300000,
+       "leases": 2,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 350000,
+       "leases": 2,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "jeongeup",
@@ -1934,7 +7143,27 @@
       330000,
       450000
      ],
-     "deposit": 3500000
+     "deposit": 3500000,
+     "types": {
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        330000,
+        450000
+       ],
+       "leases": 182,
+       "deposit": 3500000
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        300000,
+        500000
+       ],
+       "leases": 111,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "jeonju",
@@ -1946,7 +7175,45 @@
       300000,
       450000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 500000,
+       "range": [
+        350000,
+        570000
+       ],
+       "leases": 202,
+       "deposit": 10000000
+      },
+      "oneroom": {
+       "rent": 320000,
+       "range": [
+        300000,
+        420000
+       ],
+       "leases": 2089,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 300000,
+       "range": [
+        250000,
+        350000
+       ],
+       "leases": 99,
+       "deposit": 3000000
+      },
+      "apartment": {
+       "rent": 420000,
+       "range": [
+        250000,
+        600000
+       ],
+       "leases": 861,
+       "deposit": 20000000
+      }
+     }
     },
     {
      "id": "jinan-gun",
@@ -1954,7 +7221,23 @@
      "local": "진안군",
      "leases": 2,
      "rent": 350000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "villa": {
+       "rent": 300000,
+       "leases": 2,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 115000,
+       "range": [
+        90000,
+        232000
+       ],
+       "leases": 12,
+       "deposit": 36700000
+      }
+     }
     },
     {
      "id": "muju-gun",
@@ -1962,7 +7245,19 @@
      "local": "무주군",
      "leases": 1,
      "rent": 350000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "villa": {
+       "rent": 300000,
+       "leases": 1,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 350000,
+       "leases": 3,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "namwon",
@@ -1974,7 +7269,32 @@
       350000,
       450000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "oneroom": {
+       "rent": 380000,
+       "range": [
+        350000,
+        400000
+       ],
+       "leases": 51,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 300000,
+       "leases": 6,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 350000,
+       "range": [
+        160000,
+        450000
+       ],
+       "leases": 82,
+       "deposit": 5000000
+      }
+     }
     },
     {
      "id": "sunchang-gun",
@@ -1982,7 +7302,24 @@
      "local": "순창군",
      "leases": 2,
      "rent": 350000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "oneroom": {
+       "rent": 350000,
+       "leases": 1,
+       "estimated": "few"
+      },
+      "villa": {
+       "rent": 300000,
+       "leases": 1,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 350000,
+       "leases": 1,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "wanju-gun",
@@ -1994,7 +7331,32 @@
       275000,
       455000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 500000,
+       "leases": 8,
+       "estimated": "few"
+      },
+      "oneroom": {
+       "rent": 370000,
+       "range": [
+        250000,
+        430000
+       ],
+       "leases": 29,
+       "deposit": 3000000
+      },
+      "apartment": {
+       "rent": 300000,
+       "range": [
+        115000,
+        525000
+       ],
+       "leases": 89,
+       "deposit": 18000000
+      }
+     }
     }
    ]
   },
@@ -2009,7 +7371,24 @@
      "local": "보성군",
      "leases": 3,
      "rent": 400000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "oneroom": {
+       "rent": 400000,
+       "leases": 2,
+       "estimated": "few"
+      },
+      "villa": {
+       "rent": 360000,
+       "leases": 1,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 400000,
+       "leases": 6,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "damyang-gun",
@@ -2017,7 +7396,19 @@
      "local": "담양군",
      "leases": 4,
      "rent": 400000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "oneroom": {
+       "rent": 400000,
+       "leases": 4,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 400000,
+       "leases": 1,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "gangjin-gun",
@@ -2029,7 +7420,24 @@
       378000,
       450000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "oneroom": {
+       "rent": 400000,
+       "leases": 8,
+       "estimated": "few"
+      },
+      "villa": {
+       "rent": 360000,
+       "leases": 4,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 400000,
+       "leases": 2,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "goheung-gun",
@@ -2037,7 +7445,28 @@
      "local": "고흥군",
      "leases": 3,
      "rent": 400000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "officetel": {
+       "rent": 450000,
+       "leases": 1,
+       "estimated": "few"
+      },
+      "oneroom": {
+       "rent": 400000,
+       "leases": 2,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 425000,
+       "range": [
+        290000,
+        450000
+       ],
+       "leases": 12,
+       "deposit": 5000000
+      }
+     }
     },
     {
      "id": "gokseong-gun",
@@ -2045,7 +7474,14 @@
      "local": "곡성군",
      "leases": 1,
      "rent": 400000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "villa": {
+       "rent": 360000,
+       "leases": 1,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "gurye-gun",
@@ -2053,7 +7489,24 @@
      "local": "구례군",
      "leases": 9,
      "rent": 400000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "oneroom": {
+       "rent": 400000,
+       "leases": 8,
+       "estimated": "few"
+      },
+      "villa": {
+       "rent": 360000,
+       "leases": 1,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 400000,
+       "leases": 1,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "gwangju-buk-gu",
@@ -2065,7 +7518,45 @@
       300000,
       450000
      ],
-     "deposit": 2000000
+     "deposit": 2000000,
+     "types": {
+      "officetel": {
+       "rent": 390000,
+       "range": [
+        150000,
+        600000
+       ],
+       "leases": 125,
+       "deposit": 20000000
+      },
+      "oneroom": {
+       "rent": 360000,
+       "range": [
+        300000,
+        420000
+       ],
+       "leases": 475,
+       "deposit": 2000000
+      },
+      "villa": {
+       "rent": 330000,
+       "range": [
+        300000,
+        380000
+       ],
+       "leases": 44,
+       "deposit": 2000000
+      },
+      "apartment": {
+       "rent": 440000,
+       "range": [
+        300000,
+        550000
+       ],
+       "leases": 781,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "gwangju-dong-gu",
@@ -2077,7 +7568,45 @@
       360000,
       550000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 500000,
+       "range": [
+        400000,
+        560000
+       ],
+       "leases": 179,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        350000,
+        498000
+       ],
+       "leases": 176,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 340000,
+       "range": [
+        300000,
+        390000
+       ],
+       "leases": 32,
+       "deposit": 3000000
+      },
+      "apartment": {
+       "rent": 370000,
+       "range": [
+        280000,
+        700000
+       ],
+       "leases": 198,
+       "deposit": 20000000
+      }
+     }
     },
     {
      "id": "gwangju-gwangsan-gu",
@@ -2089,7 +7618,45 @@
       350000,
       500000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 500000,
+       "range": [
+        400000,
+        560000
+       ],
+       "leases": 215,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        330000,
+        480000
+       ],
+       "leases": 876,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 390000,
+       "range": [
+        350000,
+        415000
+       ],
+       "leases": 61,
+       "deposit": 3000000
+      },
+      "apartment": {
+       "rent": 450000,
+       "range": [
+        350000,
+        550000
+       ],
+       "leases": 1065,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "gwangju-nam-gu",
@@ -2101,7 +7668,45 @@
       350000,
       490000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 430000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 63,
+       "deposit": 3000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 292,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 340000,
+       "range": [
+        250000,
+        370000
+       ],
+       "leases": 20,
+       "deposit": 2000000
+      },
+      "apartment": {
+       "rent": 355000,
+       "range": [
+        210000,
+        462000
+       ],
+       "leases": 266,
+       "deposit": 15000000
+      }
+     }
     },
     {
      "id": "gwangju-seo-gu",
@@ -2113,7 +7718,45 @@
       350000,
       500000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 430000,
+       "range": [
+        370000,
+        500000
+       ],
+       "leases": 401,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 812,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 350000,
+       "range": [
+        330000,
+        400000
+       ],
+       "leases": 35,
+       "deposit": 3000000
+      },
+      "apartment": {
+       "rent": 495000,
+       "range": [
+        350000,
+        650000
+       ],
+       "leases": 688,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "gwangyang",
@@ -2125,7 +7768,32 @@
       340000,
       428000
      ],
-     "deposit": 2000000
+     "deposit": 2000000,
+     "types": {
+      "oneroom": {
+       "rent": 380000,
+       "range": [
+        340000,
+        430000
+       ],
+       "leases": 123,
+       "deposit": 2000000
+      },
+      "villa": {
+       "rent": 360000,
+       "leases": 1,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 634,
+       "deposit": 5000000
+      }
+     }
     },
     {
      "id": "haenam-gun",
@@ -2137,7 +7805,37 @@
       350000,
       700000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 450000,
+       "leases": 1,
+       "estimated": "few"
+      },
+      "oneroom": {
+       "rent": 460000,
+       "range": [
+        300000,
+        700000
+       ],
+       "leases": 11,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 360000,
+       "leases": 3,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 310000,
+       "range": [
+        240000,
+        310000
+       ],
+       "leases": 85,
+       "deposit": 25200000
+      }
+     }
     },
     {
      "id": "hampyeong-gun",
@@ -2145,7 +7843,24 @@
      "local": "함평군",
      "leases": 3,
      "rent": 400000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "oneroom": {
+       "rent": 400000,
+       "leases": 2,
+       "estimated": "few"
+      },
+      "villa": {
+       "rent": 360000,
+       "leases": 1,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 400000,
+       "leases": 3,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "hwasun-gun",
@@ -2153,7 +7868,23 @@
      "local": "화순군",
      "leases": 5,
      "rent": 400000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "oneroom": {
+       "rent": 400000,
+       "leases": 5,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 230000,
+       "range": [
+        102000,
+        400000
+       ],
+       "leases": 72,
+       "deposit": 13900000
+      }
+     }
     },
     {
      "id": "jangheung-gun",
@@ -2165,7 +7896,36 @@
       300000,
       422000
      ],
-     "deposit": 4000000
+     "deposit": 4000000,
+     "types": {
+      "oneroom": {
+       "rent": 380000,
+       "range": [
+        300000,
+        450000
+       ],
+       "leases": 50,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 350000,
+       "range": [
+        300000,
+        400000
+       ],
+       "leases": 18,
+       "deposit": 2000000
+      },
+      "apartment": {
+       "rent": 450000,
+       "range": [
+        120000,
+        550000
+       ],
+       "leases": 23,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "jangseong-gun",
@@ -2173,7 +7933,28 @@
      "local": "장성군",
      "leases": 9,
      "rent": 400000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "oneroom": {
+       "rent": 400000,
+       "leases": 8,
+       "estimated": "few"
+      },
+      "villa": {
+       "rent": 360000,
+       "leases": 1,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 300000,
+       "range": [
+        185000,
+        425000
+       ],
+       "leases": 13,
+       "deposit": 18200000
+      }
+     }
     },
     {
      "id": "jindo-gun",
@@ -2181,7 +7962,19 @@
      "local": "진도군",
      "leases": 3,
      "rent": 400000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "oneroom": {
+       "rent": 400000,
+       "leases": 3,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 400000,
+       "leases": 2,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "mokpo",
@@ -2193,7 +7986,41 @@
       322000,
       450000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 400000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 114,
+       "deposit": 3000000
+      },
+      "oneroom": {
+       "rent": 370000,
+       "range": [
+        300000,
+        430000
+       ],
+       "leases": 122,
+       "deposit": 2200000
+      },
+      "villa": {
+       "rent": 360000,
+       "leases": 8,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 450000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 367,
+       "deposit": 5000000
+      }
+     }
     },
     {
      "id": "muan-gun",
@@ -2205,7 +8032,36 @@
       350000,
       408000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 380000,
+       "range": [
+        370000,
+        410000
+       ],
+       "leases": 113,
+       "deposit": 3000000
+      },
+      "oneroom": {
+       "rent": 300000,
+       "range": [
+        300000,
+        400000
+       ],
+       "leases": 19,
+       "deposit": 1000000
+      },
+      "apartment": {
+       "rent": 160000,
+       "range": [
+        130000,
+        195000
+       ],
+       "leases": 80,
+       "deposit": 20600000
+      }
+     }
     },
     {
      "id": "naju",
@@ -2217,7 +8073,41 @@
       380000,
       480000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 450000,
+       "range": [
+        410000,
+        500000
+       ],
+       "leases": 326,
+       "deposit": 3000000
+      },
+      "oneroom": {
+       "rent": 360000,
+       "range": [
+        320000,
+        395000
+       ],
+       "leases": 84,
+       "deposit": 2000000
+      },
+      "villa": {
+       "rent": 360000,
+       "leases": 5,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 390000,
+       "range": [
+        300000,
+        650000
+       ],
+       "leases": 147,
+       "deposit": 13400000
+      }
+     }
     },
     {
      "id": "suncheon",
@@ -2229,7 +8119,45 @@
       350000,
       480000
      ],
-     "deposit": 2000000
+     "deposit": 2000000,
+     "types": {
+      "officetel": {
+       "rent": 350000,
+       "range": [
+        325000,
+        445000
+       ],
+       "leases": 13,
+       "deposit": 3000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        350000,
+        480000
+       ],
+       "leases": 503,
+       "deposit": 2000000
+      },
+      "villa": {
+       "rent": 360000,
+       "range": [
+        305000,
+        400000
+       ],
+       "leases": 56,
+       "deposit": 2000000
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 522,
+       "deposit": 5000000
+      }
+     }
     },
     {
      "id": "wando-gun",
@@ -2237,7 +8165,23 @@
      "local": "완도군",
      "leases": 2,
      "rent": 400000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "oneroom": {
+       "rent": 400000,
+       "leases": 2,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 300000,
+       "range": [
+        190000,
+        500000
+       ],
+       "leases": 13,
+       "deposit": 10600000
+      }
+     }
     },
     {
      "id": "yeongam-gun",
@@ -2245,7 +8189,23 @@
      "local": "영암군",
      "leases": 6,
      "rent": 400000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "oneroom": {
+       "rent": 400000,
+       "leases": 6,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 350000,
+       "range": [
+        130000,
+        600000
+       ],
+       "leases": 19,
+       "deposit": 5000000
+      }
+     }
     },
     {
      "id": "yeonggwang-gun",
@@ -2253,7 +8213,28 @@
      "local": "영광군",
      "leases": 9,
      "rent": 400000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "officetel": {
+       "rent": 450000,
+       "leases": 2,
+       "estimated": "few"
+      },
+      "oneroom": {
+       "rent": 400000,
+       "leases": 7,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 365000,
+       "range": [
+        138000,
+        450000
+       ],
+       "leases": 22,
+       "deposit": 5000000
+      }
+     }
     },
     {
      "id": "yeosu",
@@ -2265,7 +8246,45 @@
       350000,
       500000
      ],
-     "deposit": 2000000
+     "deposit": 2000000,
+     "types": {
+      "officetel": {
+       "rent": 500000,
+       "range": [
+        450000,
+        550000
+       ],
+       "leases": 54,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        350000,
+        460000
+       ],
+       "leases": 409,
+       "deposit": 2000000
+      },
+      "villa": {
+       "rent": 420000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 43,
+       "deposit": 3000000
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        280000,
+        500000
+       ],
+       "leases": 391,
+       "deposit": 5000000
+      }
+     }
     }
    ]
   },
@@ -2284,7 +8303,45 @@
       370000,
       480000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 450000,
+       "range": [
+        450000,
+        500000
+       ],
+       "leases": 206,
+       "deposit": 3000000
+      },
+      "oneroom": {
+       "rent": 380000,
+       "range": [
+        300000,
+        448000
+       ],
+       "leases": 176,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 330000,
+       "range": [
+        310000,
+        340000
+       ],
+       "leases": 13,
+       "deposit": 3000000
+      },
+      "apartment": {
+       "rent": 500000,
+       "range": [
+        230000,
+        650000
+       ],
+       "leases": 279,
+       "deposit": 5000000
+      }
+     }
     },
     {
      "id": "bonghwa-gun",
@@ -2292,7 +8349,14 @@
      "local": "봉화군",
      "leases": 3,
      "rent": 350000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "oneroom": {
+       "rent": 350000,
+       "leases": 3,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "cheongdo-gun",
@@ -2304,7 +8368,28 @@
       270000,
       370000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 450000,
+       "leases": 2,
+       "estimated": "few"
+      },
+      "oneroom": {
+       "rent": 350000,
+       "range": [
+        260000,
+        350000
+       ],
+       "leases": 13,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 400000,
+       "leases": 4,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "cheongsong-gun",
@@ -2316,7 +8401,28 @@
       400000,
       500000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 450000,
+       "leases": 3,
+       "estimated": "few"
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        380000,
+        430000
+       ],
+       "leases": 13,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 330000,
+       "leases": 3,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "chilgok-gun",
@@ -2328,7 +8434,32 @@
       240000,
       350000
      ],
-     "deposit": 2000000
+     "deposit": 2000000,
+     "types": {
+      "oneroom": {
+       "rent": 300000,
+       "range": [
+        240000,
+        350000
+       ],
+       "leases": 153,
+       "deposit": 2000000
+      },
+      "villa": {
+       "rent": 330000,
+       "leases": 7,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 300000,
+       "range": [
+        160000,
+        450000
+       ],
+       "leases": 61,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "gimcheon",
@@ -2340,7 +8471,41 @@
       350000,
       450000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 450000,
+       "range": [
+        420000,
+        470000
+       ],
+       "leases": 310,
+       "deposit": 3000000
+      },
+      "oneroom": {
+       "rent": 300000,
+       "range": [
+        285000,
+        320000
+       ],
+       "leases": 100,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 330000,
+       "leases": 9,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        300000,
+        500000
+       ],
+       "leases": 136,
+       "deposit": 8600000
+      }
+     }
     },
     {
      "id": "goryeong-gun",
@@ -2348,7 +8513,23 @@
      "local": "고령군",
      "leases": 3,
      "rent": 350000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "oneroom": {
+       "rent": 350000,
+       "leases": 3,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 355000,
+       "range": [
+        150000,
+        500000
+       ],
+       "leases": 22,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "gumi",
@@ -2360,7 +8541,45 @@
       260000,
       400000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 400000,
+       "range": [
+        390000,
+        500000
+       ],
+       "leases": 145,
+       "deposit": 3000000
+      },
+      "oneroom": {
+       "rent": 300000,
+       "range": [
+        250000,
+        380000
+       ],
+       "leases": 1481,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 300000,
+       "range": [
+        250000,
+        350000
+       ],
+       "leases": 32,
+       "deposit": 3000000
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        330000,
+        500000
+       ],
+       "leases": 499,
+       "deposit": 5000000
+      }
+     }
     },
     {
      "id": "gyeongju",
@@ -2372,7 +8591,45 @@
       330000,
       450000
      ],
-     "deposit": 2000000
+     "deposit": 2000000,
+     "types": {
+      "officetel": {
+       "rent": 540000,
+       "range": [
+        450000,
+        600000
+       ],
+       "leases": 15,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        330000,
+        450000
+       ],
+       "leases": 407,
+       "deposit": 2000000
+      },
+      "villa": {
+       "rent": 375000,
+       "range": [
+        328000,
+        420000
+       ],
+       "leases": 34,
+       "deposit": 3000000
+      },
+      "apartment": {
+       "rent": 500000,
+       "range": [
+        350000,
+        600000
+       ],
+       "leases": 219,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "gyeongsan",
@@ -2384,7 +8641,45 @@
       280000,
       360000
      ],
-     "deposit": 2000000
+     "deposit": 2000000,
+     "types": {
+      "officetel": {
+       "rent": 455000,
+       "range": [
+        310000,
+        538000
+       ],
+       "leases": 12,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 300000,
+       "range": [
+        280000,
+        360000
+       ],
+       "leases": 636,
+       "deposit": 2000000
+      },
+      "villa": {
+       "rent": 430000,
+       "range": [
+        315000,
+        490000
+       ],
+       "leases": 17,
+       "deposit": 3000000
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        320000,
+        500000
+       ],
+       "leases": 394,
+       "deposit": 5200000
+      }
+     }
     },
     {
      "id": "mungyeong",
@@ -2396,7 +8691,37 @@
       300000,
       422000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 450000,
+       "leases": 3,
+       "estimated": "few"
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        305000,
+        420000
+       ],
+       "leases": 153,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 330000,
+       "leases": 2,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 450000,
+       "range": [
+        350000,
+        525000
+       ],
+       "leases": 29,
+       "deposit": 5000000
+      }
+     }
     },
     {
      "id": "pohang",
@@ -2408,7 +8733,45 @@
       300000,
       430000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 550000,
+       "range": [
+        510000,
+        575000
+       ],
+       "leases": 61,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 350000,
+       "range": [
+        300000,
+        400000
+       ],
+       "leases": 971,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 315000,
+       "range": [
+        260000,
+        400000
+       ],
+       "leases": 32,
+       "deposit": 3500000
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        300000,
+        550000
+       ],
+       "leases": 637,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "sangju",
@@ -2420,7 +8783,37 @@
       300000,
       395000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 450000,
+       "leases": 4,
+       "estimated": "few"
+      },
+      "oneroom": {
+       "rent": 320000,
+       "range": [
+        300000,
+        355000
+       ],
+       "leases": 38,
+       "deposit": 2000000
+      },
+      "villa": {
+       "rent": 330000,
+       "leases": 2,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 77,
+       "deposit": 5000000
+      }
+     }
     },
     {
      "id": "seongju-gun",
@@ -2432,7 +8825,18 @@
       350000,
       428000
      ],
-     "deposit": 4000000
+     "deposit": 4000000,
+     "types": {
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        350000,
+        428000
+       ],
+       "leases": 18,
+       "deposit": 4000000
+      }
+     }
     },
     {
      "id": "uiseong-gun",
@@ -2440,7 +8844,19 @@
      "local": "의성군",
      "leases": 2,
      "rent": 350000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "oneroom": {
+       "rent": 350000,
+       "leases": 2,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 400000,
+       "leases": 3,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "uljin-gun",
@@ -2452,7 +8868,33 @@
       350000,
       500000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 450000,
+       "leases": 3,
+       "estimated": "few"
+      },
+      "oneroom": {
+       "rent": 450000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 28,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 330000,
+       "leases": 3,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 400000,
+       "leases": 1,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "ulleung-gun",
@@ -2460,7 +8902,14 @@
      "local": "울릉군",
      "leases": 3,
      "rent": 350000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "oneroom": {
+       "rent": 350000,
+       "leases": 3,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "yecheon-gun",
@@ -2472,7 +8921,32 @@
       380000,
       500000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 480000,
+       "range": [
+        470000,
+        555000
+       ],
+       "leases": 17,
+       "deposit": 3000000
+      },
+      "oneroom": {
+       "rent": 380000,
+       "range": [
+        350000,
+        400000
+       ],
+       "leases": 13,
+       "deposit": 2000000
+      },
+      "apartment": {
+       "rent": 400000,
+       "leases": 4,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "yeongcheon",
@@ -2484,7 +8958,37 @@
       300000,
       350000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "officetel": {
+       "rent": 450000,
+       "leases": 2,
+       "estimated": "few"
+      },
+      "oneroom": {
+       "rent": 320000,
+       "range": [
+        300000,
+        350000
+       ],
+       "leases": 88,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 330000,
+       "leases": 5,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 380000,
+       "range": [
+        300000,
+        450000
+       ],
+       "leases": 98,
+       "deposit": 5000000
+      }
+     }
     },
     {
      "id": "yeongdeok-gun",
@@ -2496,7 +9000,24 @@
       300000,
       380000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "oneroom": {
+       "rent": 350000,
+       "leases": 8,
+       "estimated": "few"
+      },
+      "villa": {
+       "rent": 330000,
+       "leases": 2,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 400000,
+       "leases": 1,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "yeongju",
@@ -2508,7 +9029,27 @@
       352000,
       470000
      ],
-     "deposit": 3000000
+     "deposit": 3000000,
+     "types": {
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        352000,
+        470000
+       ],
+       "leases": 388,
+       "deposit": 3000000
+      },
+      "apartment": {
+       "rent": 500000,
+       "range": [
+        400000,
+        600000
+       ],
+       "leases": 48,
+       "deposit": 5000000
+      }
+     }
     },
     {
      "id": "yeongyang-gun",
@@ -2516,7 +9057,24 @@
      "local": "영양군",
      "leases": 6,
      "rent": 350000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "oneroom": {
+       "rent": 350000,
+       "leases": 4,
+       "estimated": "few"
+      },
+      "villa": {
+       "rent": 330000,
+       "leases": 2,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 400000,
+       "leases": 1,
+       "estimated": "few"
+      }
+     }
     }
    ]
   },
@@ -2535,7 +9093,37 @@
       320000,
       450000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 450000,
+       "leases": 1,
+       "estimated": "few"
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        328000,
+        488000
+       ],
+       "leases": 20,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 350000,
+       "leases": 2,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 380000,
+       "range": [
+        350000,
+        450000
+       ],
+       "leases": 11,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "changwon",
@@ -2547,7 +9135,45 @@
       300000,
       460000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 450000,
+       "range": [
+        400000,
+        550000
+       ],
+       "leases": 1230,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 350000,
+       "range": [
+        300000,
+        400000
+       ],
+       "leases": 2006,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 300000,
+       "range": [
+        258000,
+        358000
+       ],
+       "leases": 48,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        300000,
+        550000
+       ],
+       "leases": 1337,
+       "deposit": 20000000
+      }
+     }
     },
     {
      "id": "geochang-gun",
@@ -2559,7 +9185,37 @@
       380000,
       450000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 450000,
+       "leases": 2,
+       "estimated": "few"
+      },
+      "oneroom": {
+       "rent": 400000,
+       "range": [
+        380000,
+        450000
+       ],
+       "leases": 53,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 350000,
+       "leases": 2,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 290000,
+       "range": [
+        250000,
+        300000
+       ],
+       "leases": 12,
+       "deposit": 7500000
+      }
+     }
     },
     {
      "id": "geoje",
@@ -2571,7 +9227,45 @@
       320000,
       430000
      ],
-     "deposit": 2000000
+     "deposit": 2000000,
+     "types": {
+      "officetel": {
+       "rent": 400000,
+       "range": [
+        350000,
+        450000
+       ],
+       "leases": 109,
+       "deposit": 3000000
+      },
+      "oneroom": {
+       "rent": 360000,
+       "range": [
+        320000,
+        430000
+       ],
+       "leases": 649,
+       "deposit": 2000000
+      },
+      "villa": {
+       "rent": 350000,
+       "range": [
+        330000,
+        400000
+       ],
+       "leases": 27,
+       "deposit": 2000000
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        350000,
+        450000
+       ],
+       "leases": 400,
+       "deposit": 5000000
+      }
+     }
     },
     {
      "id": "gimhae",
@@ -2583,7 +9277,45 @@
       300000,
       450000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 450000,
+       "range": [
+        350000,
+        500000
+       ],
+       "leases": 332,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 350000,
+       "range": [
+        300000,
+        430000
+       ],
+       "leases": 1476,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 350000,
+       "range": [
+        290000,
+        435000
+       ],
+       "leases": 66,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 445000,
+       "range": [
+        300000,
+        550000
+       ],
+       "leases": 1020,
+       "deposit": 15000000
+      }
+     }
     },
     {
      "id": "goseong-gun",
@@ -2595,7 +9327,27 @@
       350000,
       415000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "oneroom": {
+       "rent": 350000,
+       "range": [
+        350000,
+        415000
+       ],
+       "leases": 21,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 120000,
+       "range": [
+        90000,
+        240000
+       ],
+       "leases": 11,
+       "deposit": 16500000
+      }
+     }
     },
     {
      "id": "hadong-gun",
@@ -2607,7 +9359,28 @@
       165000,
       400000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "oneroom": {
+       "rent": 350000,
+       "leases": 9,
+       "estimated": "few"
+      },
+      "villa": {
+       "rent": 350000,
+       "leases": 1,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 150000,
+       "range": [
+        90000,
+        300000
+       ],
+       "leases": 19,
+       "deposit": 9500000
+      }
+     }
     },
     {
      "id": "haman-gun",
@@ -2619,7 +9392,37 @@
       300000,
       420000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 450000,
+       "leases": 2,
+       "estimated": "few"
+      },
+      "oneroom": {
+       "rent": 390000,
+       "range": [
+        310000,
+        442000
+       ],
+       "leases": 14,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 350000,
+       "leases": 1,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 320000,
+       "range": [
+        170000,
+        400000
+       ],
+       "leases": 15,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "hamyang-gun",
@@ -2631,7 +9434,33 @@
       350000,
       400000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 450000,
+       "leases": 3,
+       "estimated": "few"
+      },
+      "oneroom": {
+       "rent": 350000,
+       "range": [
+        340000,
+        400000
+       ],
+       "leases": 29,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 350000,
+       "leases": 1,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 400000,
+       "leases": 2,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "hapcheon-gun",
@@ -2643,7 +9472,23 @@
       350000,
       490000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "oneroom": {
+       "rent": 430000,
+       "range": [
+        370000,
+        490000
+       ],
+       "leases": 13,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 350000,
+       "leases": 2,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "jinju",
@@ -2655,7 +9500,45 @@
       300000,
       450000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 550000,
+       "range": [
+        400000,
+        575000
+       ],
+       "leases": 185,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 350000,
+       "range": [
+        300000,
+        420000
+       ],
+       "leases": 867,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 300000,
+       "range": [
+        300000,
+        410000
+       ],
+       "leases": 33,
+       "deposit": 4000000
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        200000,
+        550000
+       ],
+       "leases": 322,
+       "deposit": 20200000
+      }
+     }
     },
     {
      "id": "miryang",
@@ -2667,7 +9550,32 @@
       350000,
       500000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "oneroom": {
+       "rent": 430000,
+       "range": [
+        360000,
+        500000
+       ],
+       "leases": 245,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 350000,
+       "leases": 8,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 350000,
+       "range": [
+        210000,
+        400000
+       ],
+       "leases": 82,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "namhae-gun",
@@ -2679,7 +9587,23 @@
       350000,
       488000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "oneroom": {
+       "rent": 380000,
+       "range": [
+        350000,
+        488000
+       ],
+       "leases": 20,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 400000,
+       "leases": 1,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "sacheon",
@@ -2691,7 +9615,41 @@
       300000,
       420000
      ],
-     "deposit": 4000000
+     "deposit": 4000000,
+     "types": {
+      "officetel": {
+       "rent": 420000,
+       "range": [
+        410000,
+        420000
+       ],
+       "leases": 41,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 350000,
+       "range": [
+        300000,
+        400000
+       ],
+       "leases": 287,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 350000,
+       "leases": 5,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 400000,
+       "range": [
+        350000,
+        450000
+       ],
+       "leases": 183,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "sancheong-gun",
@@ -2699,7 +9657,19 @@
      "local": "산청군",
      "leases": 7,
      "rent": 380000,
-     "estimated": "few"
+     "estimated": "few",
+     "types": {
+      "oneroom": {
+       "rent": 350000,
+       "leases": 7,
+       "estimated": "few"
+      },
+      "apartment": {
+       "rent": 400000,
+       "leases": 5,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "tongyeong",
@@ -2711,7 +9681,45 @@
       300000,
       430000
      ],
-     "deposit": 4500000
+     "deposit": 4500000,
+     "types": {
+      "officetel": {
+       "rent": 350000,
+       "range": [
+        322000,
+        422000
+       ],
+       "leases": 24,
+       "deposit": 4500000
+      },
+      "oneroom": {
+       "rent": 350000,
+       "range": [
+        300000,
+        430000
+       ],
+       "leases": 281,
+       "deposit": 5000000
+      },
+      "villa": {
+       "rent": 350000,
+       "range": [
+        300000,
+        400000
+       ],
+       "leases": 19,
+       "deposit": 3000000
+      },
+      "apartment": {
+       "rent": 380000,
+       "range": [
+        250000,
+        450000
+       ],
+       "leases": 91,
+       "deposit": 10000000
+      }
+     }
     },
     {
      "id": "uiryeong-gun",
@@ -2723,7 +9731,23 @@
       250000,
       370000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "oneroom": {
+       "rent": 320000,
+       "range": [
+        250000,
+        370000
+       ],
+       "leases": 15,
+       "deposit": 5000000
+      },
+      "apartment": {
+       "rent": 400000,
+       "leases": 1,
+       "estimated": "few"
+      }
+     }
     },
     {
      "id": "yangsan",
@@ -2735,7 +9759,45 @@
       300000,
       450000
      ],
-     "deposit": 5000000
+     "deposit": 5000000,
+     "types": {
+      "officetel": {
+       "rent": 450000,
+       "range": [
+        408000,
+        600000
+       ],
+       "leases": 222,
+       "deposit": 5000000
+      },
+      "oneroom": {
+       "rent": 320000,
+       "range": [
+        300000,
+        400000
+       ],
+       "leases": 613,
+       "deposit": 3000000
+      },
+      "villa": {
+       "rent": 350000,
+       "range": [
+        280000,
+        370000
+       ],
+       "leases": 33,
+       "deposit": 4000000
+      },
+      "apartment": {
+       "rent": 350000,
+       "range": [
+        220000,
+        500000
+       ],
+       "leases": 967,
+       "deposit": 15000000
+      }
+     }
     }
    ]
   },
@@ -2754,7 +9816,45 @@
       430000,
       580000
      ],
-     "deposit": 2000000
+     "deposit": 2000000,
+     "types": {
+      "officetel": {
+       "rent": 500000,
+       "range": [
+        450000,
+        600000
+       ],
+       "leases": 897,
+       "deposit": 3000000
+      },
+      "oneroom": {
+       "rent": 500000,
+       "range": [
+        440000,
+        580000
+       ],
+       "leases": 1333,
+       "deposit": 2000000
+      },
+      "villa": {
+       "rent": 450000,
+       "range": [
+        400000,
+        530000
+       ],
+       "leases": 510,
+       "deposit": 2000000
+      },
+      "apartment": {
+       "rent": 500000,
+       "range": [
+        420000,
+        650000
+       ],
+       "leases": 583,
+       "deposit": 3000000
+      }
+     }
     },
     {
      "id": "seogwipo",
@@ -2766,7 +9866,45 @@
       400000,
       530000
      ],
-     "deposit": 2000000
+     "deposit": 2000000,
+     "types": {
+      "officetel": {
+       "rent": 460000,
+       "range": [
+        400000,
+        550000
+       ],
+       "leases": 127,
+       "deposit": 3000000
+      },
+      "oneroom": {
+       "rent": 450000,
+       "range": [
+        400000,
+        500000
+       ],
+       "leases": 464,
+       "deposit": 2000000
+      },
+      "villa": {
+       "rent": 450000,
+       "range": [
+        400000,
+        540000
+       ],
+       "leases": 212,
+       "deposit": 2000000
+      },
+      "apartment": {
+       "rent": 410000,
+       "range": [
+        380000,
+        540000
+       ],
+       "leases": 265,
+       "deposit": 2000000
+      }
+     }
     }
    ]
   }
@@ -2775,18 +9913,134 @@
  "updated": "2026-12-20",
  "sources": [
   {
-   "name": "MOLIT real transaction price system (국토교통부 실거래가 공개시스템)",
-   "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=",
-   "covers": "Reported monthly-rent contracts 2026-05 to 2026-10: rent and deposit per city or district"
-  },
-  {
    "name": "Statistics Korea, 2025 One-person households in statistics (2025 통계로 보는 1인 가구)",
    "url": "https://mobile.newsis.com/view/NISX20251209_0003433761",
    "covers": "Groceries for people living alone (2024 figures; updated by hand once a year)"
+  },
+  {
+   "name": "MOLIT real transaction price system (국토교통부 실거래가 공개시스템)",
+   "url": "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=",
+   "covers": "Reported monthly-rent contracts 2026-05 to 2026-10: rent and deposit per city or district, by kind of home (officetel, villa, one-room house, apartment)"
   }
  ],
  "rentNote": {
   "en": "Median monthly rent of new leases for small homes (officetels, villas, one-room houses up to 50 m²), 2026-05 to 2026-10",
   "nl": "Mediane maandhuur van nieuwe huurcontracten voor kleine woningen (officetels, villa's, eenkamerwoningen tot 50 m²), 2026-05 tot 2026-10"
- }
+ },
+ "homeTypes": [
+  {
+   "id": "small",
+   "name": {
+    "en": "Any small home (up to 50 m²)",
+    "nl": "Eender welke kleine woning (tot 50 m²)"
+   },
+   "hint": {
+    "en": "Officetels, villas and one-room flats together",
+    "nl": "Officetels, villa's en eenkamerwoningen samen"
+   },
+   "ratio": 1.0,
+   "deposit": 500000,
+   "ratioNote": {
+    "en": "MOLIT has no goshiwon data; we take about 60% of the small-home median (goshiwon rooms in Seoul go for around ₩400,000)",
+    "nl": "MOLIT heeft geen cijfers over goshiwons; we nemen ongeveer 60% van de mediaan van kleine woningen (een goshiwon-kamer in Seoel kost rond ₩400.000)"
+   }
+  },
+  {
+   "id": "goshiwon",
+   "name": {
+    "en": "Goshiwon room",
+    "nl": "Goshiwon-kamer"
+   },
+   "hint": {
+    "en": "A tiny furnished room, often with shared kitchen; usually no or a small deposit",
+    "nl": "Een heel kleine gemeubelde kamer, vaak met gedeelde keuken; meestal weinig of geen waarborg"
+   },
+   "ratio": 0.6,
+   "deposit": 500000,
+   "ratioNote": {
+    "en": "MOLIT has no goshiwon data; we take about 60% of the small-home median (goshiwon rooms in Seoul go for around ₩400,000)",
+    "nl": "MOLIT heeft geen cijfers over goshiwons; we nemen ongeveer 60% van de mediaan van kleine woningen (een goshiwon-kamer in Seoel kost rond ₩400.000)"
+   }
+  },
+  {
+   "id": "officetel",
+   "name": {
+    "en": "Officetel",
+    "nl": "Officetel"
+   },
+   "hint": {
+    "en": "Studio in a mixed office and housing building",
+    "nl": "Studio in een gebouw met kantoren en woningen"
+   },
+   "ratio": 1.184,
+   "note": {
+    "en": "Median monthly rent of new leases: officetel, 2026-05 to 2026-10",
+    "nl": "Mediane maandhuur van nieuwe huurcontracten: officetel, 2026-05 tot 2026-10"
+   },
+   "ratioNote": {
+    "en": "Across Korea this costs 1.18 times the small-home median",
+    "nl": "In heel Korea kost dit 1.18 keer de mediaan van kleine woningen"
+   }
+  },
+  {
+   "id": "oneroom",
+   "name": {
+    "en": "One-room in a house (dagagu)",
+    "nl": "Eenkamerwoning in een huis (dagagu)"
+   },
+   "hint": {
+    "en": "A studio in a multi-household house",
+    "nl": "Een studio in een huis met meerdere wooneenheden"
+   },
+   "ratio": 0.972,
+   "note": {
+    "en": "Median monthly rent of new leases: one-room in a house (dagagu), 2026-05 to 2026-10",
+    "nl": "Mediane maandhuur van nieuwe huurcontracten: eenkamerwoning in een huis (dagagu), 2026-05 tot 2026-10"
+   },
+   "ratioNote": {
+    "en": "Across Korea this costs 0.97 times the small-home median",
+    "nl": "In heel Korea kost dit 0.97 keer de mediaan van kleine woningen"
+   }
+  },
+  {
+   "id": "villa",
+   "name": {
+    "en": "Villa (small flat)",
+    "nl": "Villa (klein appartement)"
+   },
+   "hint": {
+    "en": "A flat in a low-rise building of up to 4 floors",
+    "nl": "Een appartement in een laag gebouw van max. 4 verdiepingen"
+   },
+   "ratio": 0.946,
+   "note": {
+    "en": "Median monthly rent of new leases: villa (small flat), 2026-05 to 2026-10",
+    "nl": "Mediane maandhuur van nieuwe huurcontracten: villa (klein appartement), 2026-05 tot 2026-10"
+   },
+   "ratioNote": {
+    "en": "Across Korea this costs 0.95 times the small-home median",
+    "nl": "In heel Korea kost dit 0.95 keer de mediaan van kleine woningen"
+   }
+  },
+  {
+   "id": "apartment",
+   "name": {
+    "en": "Apartment (up to 60 m²)",
+    "nl": "Appartement (tot 60 m²)"
+   },
+   "hint": {
+    "en": "A flat in a large apartment complex",
+    "nl": "Een appartement in een groot appartementscomplex"
+   },
+   "ratio": 1.1,
+   "note": {
+    "en": "Median monthly rent of new leases: apartment (up to 60 m²), 2026-05 to 2026-10",
+    "nl": "Mediane maandhuur van nieuwe huurcontracten: appartement (tot 60 m²), 2026-05 tot 2026-10"
+   },
+   "ratioNote": {
+    "en": "Across Korea this costs 1.10 times the small-home median",
+    "nl": "In heel Korea kost dit 1.10 keer de mediaan van kleine woningen"
+   }
+  }
+ ]
 }
