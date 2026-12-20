@@ -27,6 +27,8 @@ type Dict = {
   rowsKR: Partial<Record<RowKey, [string, string]>>;
   benefitNames: Record<BenefitType, [string, string]>;
   perMonth: (label: string) => string;
+  rentRange: (lo: string, hi: string) => string;
+  rentEstimated: string;
 };
 
 const en: Dict = {
@@ -88,6 +90,8 @@ const en: Dict = {
     other: ['Other benefit', 'Per month'],
   },
   perMonth: (l) => `${l} per month`,
+  rentRange: (lo, hi) => `Most rents here are between ${lo} and ${hi}`,
+  rentEstimated: 'Too few registered leases here, so we use the province figure',
 };
 
 const nl: Dict = {
@@ -149,6 +153,8 @@ const nl: Dict = {
     other: ['Ander voordeel', 'Per maand'],
   },
   perMonth: (l) => `${l} per maand`,
+  rentRange: (lo, hi) => `De meeste huurprijzen liggen hier tussen ${lo} en ${hi}`,
+  rentEstimated: 'Te weinig geregistreerde huurcontracten, dus we gebruiken het cijfer van de provincie',
 };
 
 export const dict: Record<Lang, Dict> = { en, nl };

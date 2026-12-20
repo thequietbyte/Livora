@@ -66,7 +66,7 @@ export function costRows(data: CountryData, region: Region, city: City, inputs: 
     const covered = !!coverer && effects.has(coverer);
     const edited = !covered && inputs.overrides[overrideKey] !== undefined;
     const value = covered ? 0 : edited ? num(inputs.overrides[overrideKey]) : estimate;
-    const source: RowTag = key === 'rent' ? data.rentType : key === 'other' ? 'yours' : data.costs[key].type;
+    const source: RowTag = key === 'rent' ? (city.estimated ? 'estimate' : data.rentType) : key === 'other' ? 'yours' : data.costs[key].type;
     const tag: RowTag = covered ? 'covered' : edited ? 'yours' : source;
     return { key, overrideKey, value, estimate, edited, covered, tag };
   });

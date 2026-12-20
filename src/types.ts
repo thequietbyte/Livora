@@ -11,6 +11,14 @@ export interface City {
   name: string;
   /** Typical monthly rent for a one-bedroom home (Korea: monthly wolse rent). */
   rent: number;
+  /** Official municipality code, where the source has one. */
+  nis?: string;
+  /** Middle half of rents: 25th to 75th percentile. */
+  range?: [number, number];
+  /** Number of leases the figure is based on. */
+  leases?: number;
+  /** True when the place had too few leases and uses its region's figure. */
+  estimated?: boolean;
 }
 
 export interface Region {
@@ -39,6 +47,8 @@ export interface CountryData {
   defaults: { salary: number; savings: number };
   costs: Record<CostKey, { value: number; type: SourceType }>;
   rentType: SourceType;
+  /** What the rent figure means, e.g. which statistic and year. */
+  rentNote?: Localized;
   regions: Region[];
   /** True while the file holds sample figures rather than fetched data. */
   sample: boolean;

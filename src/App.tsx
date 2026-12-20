@@ -3,6 +3,12 @@ import type { BenefitType, CountryData, Inputs, Lang } from './types';
 import { BENEFIT_EFFECT, evaluate, moneyIn, moveIn, num, type RowKey, type RowTag } from './calc';
 import { dict, initialLang } from './i18n';
 
+/** The three places with the most leases (the main towns), else the first three. */
+function defaultPicks(cities: { id: string; leases?: number }[]) {
+  const ranked = [...cities].sort((a, b) => (b.leases ?? 0) - (a.leases ?? 0));
+  return ranked.slice(0, 3).map((c) => c.id);
+}
+
 const COUNTRIES = [
   { file: 'be', code: 'BE' },
   { file: 'ca', code: 'CA' },
@@ -66,8 +72,9 @@ export default function App() {
     if (!data) return;
     const region = data.regions[0];
     setRegionId(region.id);
-    setSelected(region.cities.slice(0, 3).map((c) => c.id));
-    setFocusId(region.cities[0].id);
+    const picks = defaultPicks(region.cities);
+    setSelected(picks);
+    setFocusId(picks[0]);
     setQuery('');
     setInputs(freshInputs(data));
   }, [data]);
@@ -97,8 +104,9 @@ export default function App() {
   const pickRegion = (id: string) => {
     const r = data.regions.find((x) => x.id === id)!;
     setRegionId(r.id);
-    setSelected(r.cities.slice(0, 3).map((c) => c.id));
-    setFocusId(r.cities[0].id);
+    const picks = defaultPicks(r.cities);
+    setSelected(picks);
+    setFocusId(picks[0]);
     setQuery('');
   };
   const toggleCity = (id: string) => {
@@ -288,7 +296,11 @@ export default function App() {
           <h2 className="h2">{t.breakdownTitle(f.city.name)}</h2>
           <p className="muted hint">{t.breakdownHint(new Date(data.updated).toLocaleDateString(lang === 'nl' ? 'nl-BE' : 'en-GB', { month: 'long', year: 'numeric' }))}</p>
           {f.rows.map((r) => {
-            const [label, note] = rowText(r.key);
+            const [label, baseNote] = rowText(r.key);
+            const range = f.city.range;
+            const note = r.key === 'rent' && !r.edited
+              ? [f.city.estimated ? t.rentEstimated : data.rentNote?.[lang] ?? baseNote, range ? t.rentRange(money(range[0] * (inputs!.share === 'two' ? 0.5 : 1)), money(range[1] * (inputs!.share === 'two' ? 0.5 : 1))) : ''].filter(Boolean).join('. ')
+              : baseNote;
             const shown = r.covered ? '0' : r.edited ? inputs!.overrides[r.overrideKey] : String(Math.round(r.estimate));
             return (
               <div key={r.key} className="row">

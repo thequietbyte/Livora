@@ -3,6 +3,11 @@ name: Deploy website
 on:
   push:
     branches: [main]
+  # Pushes made by the price update workflow don't trigger "push", so deploy
+  # again when it finishes.
+  workflow_run:
+    workflows: [Update prices]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
