@@ -63,6 +63,8 @@ describe('calc', () => {
     const kr = { ...data, deposit: { kind: 'amount' as const } };
     const krRegion = { ...region, deposit: 10_000_000 };
     expect(moveIn(kr, krRegion, 600_000, { ...base, share: 'two' }).deposit).toBe(5_000_000);
+    const krCity = { id: 'x', name: 'X', rent: 600_000, deposit: 4_000_000 };
+    expect(moveIn(kr, krRegion, 600_000, base, krCity).deposit).toBe(4_000_000);
   });
 
   it('reads empty and comma-decimal input safely', () => {

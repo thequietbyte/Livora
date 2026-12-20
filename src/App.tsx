@@ -101,7 +101,8 @@ export default function App() {
   const chosen = region.cities.filter((c) => selected.includes(c.id));
   const results = chosen.map((c) => evaluate(data, region, c, inputs));
   const focus = results.find((r) => r.city.id === focusId) ?? results[0];
-  const visible = region.cities.filter((c) => c.name.toLowerCase().includes(query.trim().toLowerCase()));
+  const q = query.trim().toLowerCase();
+  const visible = region.cities.filter((c) => c.name.toLowerCase().includes(q) || (c.local ?? '').includes(q));
 
   const set = (patch: Partial<Inputs>) => setInputs({ ...inputs, ...patch });
   const pickRegion = (id: string) => {
@@ -165,7 +166,7 @@ export default function App() {
                 {visible.map((c) => (
                   <label key={c.id} className="chk">
                     <input type="checkbox" checked={selected.includes(c.id)} onChange={() => toggleCity(c.id)} />
-                    <span className="grow">{c.name}</span>
+                    <span className="grow">{c.name}{c.local && <span className="muted"> {c.local}</span>}</span>
                     <span className="num muted small">{money(c.rent)}</span>
                   </label>
                 ))}
@@ -235,7 +236,7 @@ export default function App() {
     const segments = f.rows.filter((r) => r.value > 0).map((r) => ({ key: r.key, label: rowText(r.key)[0], color: ROW_COLORS[r.key], share: r.value / base }));
     if (f.left > 0) segments.push({ key: 'left' as RowKey, label: t.leftOver, color: '#5FBF86', share: f.left / base });
     const rent = f.rows[0].value;
-    const move = moveIn(data, region!, rent, inputs!);
+    const move = moveIn(data, region!, rent, inputs!, f.city);
     const savings = num(inputs!.savings);
     const depositNote = data.deposit.kind === 'amount'
       ? t.depositAmount(money(move.deposit))

@@ -87,9 +87,9 @@ export function verdict(left: number, income: number): Verdict {
 }
 
 /** Money needed on day one: deposit, first month's rent and basic furnishing. */
-export function moveIn(data: CountryData, region: Region, rent: number, inputs: Inputs) {
+export function moveIn(data: CountryData, region: Region, rent: number, inputs: Inputs, city?: City) {
   const factor = inputs.share === 'two' ? 0.5 : 1;
-  const deposit = data.deposit.kind === 'amount' ? region.deposit * factor : rent * region.deposit;
+  const deposit = data.deposit.kind === 'amount' ? (city?.deposit ?? region.deposit) * factor : rent * region.deposit;
   return { deposit, total: deposit + rent + data.furnishing };
 }
 

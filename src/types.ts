@@ -9,6 +9,8 @@ export type CostKey = 'util' | 'energy' | 'internet' | 'mobile' | 'food' | 'tran
 export interface City {
   id: string;
   name: string;
+  /** Name in the local script (Korean), shown beside the name and searchable. */
+  local?: string;
   /** Typical monthly rent for a one-bedroom home (Korea: monthly wolse rent). */
   rent: number;
   /** Official municipality code, where the source has one. */
@@ -25,6 +27,9 @@ export interface City {
   estimated?: 'few' | 'rooms' | 'adjusted' | 'none';
   /** The official figure, kept when we show a different one. */
   official?: number;
+  /** Typical deposit here, where the country's deposit is an amount (Korea).
+   *  Falls back to the region's deposit. */
+  deposit?: number;
 }
 
 export interface Region {
