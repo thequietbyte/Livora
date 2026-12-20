@@ -1,0 +1,22 @@
+name: Explore data sources
+
+# Manual helper: prints what the official data portals offer, so the price
+# scripts can be pointed at the right files.
+on:
+  workflow_dispatch:
+
+jobs:
+  explore:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Belgian FPS Finance open data catalogue
+        run: |
+          curl -sS -L --max-time 120 -o config.json https://opendata.fin.belgium.be/download/JSON/config_EN.json
+          python3 - <<'PY'
+          import json
+          d = json.load(open('config.json'))
+          print('entries:', len(d), 'keys:', list(d[0].keys()))
+          for x in d:
+              if 'lease' in json.dumps(x).lower():
+                  print(json.dumps(x))
+          PY
