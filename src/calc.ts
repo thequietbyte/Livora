@@ -59,7 +59,17 @@ export function moneyIn(inputs: Inputs) {
 export function costFor(data: CountryData, region: Region, city: City, key: CostKey): Cost {
   const described = region.costs?.[key] ?? data.costs[key];
   const own = city.costs?.[key];
-  return own === undefined ? described : { ...described, value: own };
+  const line = own === undefined ? described : { ...described, value: own };
+  // Where we only have an estimate, what locals shared is the better figure.
+  const shared = city.shared?.[key];
+  if (shared && (line.type === 'estimate' || line.type === 'shared')) {
+    return {
+      value: shared.median, type: 'shared',
+      note: { en: `Median of what ${shared.reports} people living here shared on Livora`,
+              nl: `Mediaan van wat ${shared.reports} mensen die hier wonen deelden op Livora` },
+    };
+  }
+  return line;
 }
 
 export function costRows(data: CountryData, region: Region, city: City, inputs: Inputs): CostRow[] {

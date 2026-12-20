@@ -24,6 +24,8 @@ jobs:
           python-version: '3.12'
       - name: Belgium, rent per municipality
         run: python3 scripts/fetch_be.py
+      - name: Belgium, energy prices
+        run: python3 scripts/fetch_be_costs.py
       - name: Canada, rent per city
         run: python3 scripts/fetch_ca.py
       - name: Canada, living costs
@@ -34,6 +36,9 @@ jobs:
         continue-on-error: true
         timeout-minutes: 60
         run: python3 scripts/fetch_kr.py
+      - name: Blend in costs that visitors shared
+        continue-on-error: true
+        run: python3 scripts/apply_shared.py
       - name: Commit new prices
         run: |
           if git diff --quiet -- public/data; then

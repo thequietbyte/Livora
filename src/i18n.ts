@@ -32,6 +32,7 @@ type Dict = {
   rentRooms: (official: string) => string;
   rentAdjusted: (official: string) => string;
   rentHand: string;
+  sharedAlso: (n: number, amount: string) => string;
   share: {
     title: string; intro: (city: string) => string; sent: string; never: string;
     agree: string; button: string; sending: string; thanks: string; already: (date: string) => string;
@@ -70,9 +71,9 @@ const en: Dict = {
     tight: 'The bills are covered, but there is little room for surprises.',
     notYet: 'Your costs are too close to, or above, what comes in.',
   },
-  tags: { official: 'Official data', yearly: 'Yearly figure', estimate: 'Estimate', yours: 'Yours', covered: 'Covered' },
+  tags: { official: 'Official data', yearly: 'Yearly figure', estimate: 'Estimate', shared: 'Shared by locals', yours: 'Yours', covered: 'Covered' },
   tagHelp: {
-    official: 'fetched from government statistics', yearly: 'official yearly average', estimate: 'our best average',
+    official: 'fetched from government statistics', yearly: 'official yearly average', estimate: 'our best average', shared: 'median of what people here shared',
     yours: 'you typed it', covered: 'paid by your employer',
   },
   rows: {
@@ -103,6 +104,7 @@ const en: Dict = {
   rentRooms: (o) => `Student rooms pull the official median down to ${o}, so we use the province figure for a flat`,
   rentAdjusted: (o) => `Current tenants pay ${o} on average; new leases cost more, so we raised it by the gap seen in the province's big cities`,
   rentHand: 'No official rent figure for this place, so this is our own estimate. Change it if you know better',
+  sharedAlso: (n, a) => `${n} people living here shared a median of ${a}`,
   share: {
     title: 'Help others in your area',
     intro: (c) => `Typed in what you really pay? You can share those costs anonymously to make the estimates for ${c} more accurate.`,
@@ -147,9 +149,9 @@ const nl: Dict = {
     tight: 'De rekeningen zijn betaald, maar er is weinig ruimte voor onverwachte kosten.',
     notYet: 'Je kosten liggen te dicht bij of boven wat er binnenkomt.',
   },
-  tags: { official: 'Officiële data', yearly: 'Jaarcijfer', estimate: 'Schatting', yours: 'Van jou', covered: 'Gedekt' },
+  tags: { official: 'Officiële data', yearly: 'Jaarcijfer', estimate: 'Schatting', shared: 'Gedeeld door bewoners', yours: 'Van jou', covered: 'Gedekt' },
   tagHelp: {
-    official: 'uit overheidsstatistieken', yearly: 'officieel jaargemiddelde', estimate: 'ons beste gemiddelde',
+    official: 'uit overheidsstatistieken', yearly: 'officieel jaargemiddelde', estimate: 'ons beste gemiddelde', shared: 'mediaan van wat mensen hier deelden',
     yours: 'zelf ingevuld', covered: 'betaald door je werkgever',
   },
   rows: {
@@ -180,6 +182,7 @@ const nl: Dict = {
   rentRooms: (o) => `Studentenkoten trekken de officiële mediaan omlaag tot ${o}, dus we gebruiken het provinciecijfer voor een appartement`,
   rentAdjusted: (o) => `Huidige huurders betalen gemiddeld ${o}; een nieuw huurcontract kost meer, dus we tellen het verschil uit de grote steden van de provincie erbij`,
   rentHand: 'Geen officieel huurcijfer voor deze plaats, dus dit is onze eigen schatting. Pas het aan als je het beter weet',
+  sharedAlso: (n, a) => `${n} mensen die hier wonen deelden een mediaan van ${a}`,
   share: {
     title: 'Help anderen in je buurt',
     intro: (c) => `Heb je ingevuld wat je echt betaalt? Deel die kosten anoniem, zodat de schattingen voor ${c} nauwkeuriger worden.`,

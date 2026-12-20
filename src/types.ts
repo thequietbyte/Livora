@@ -2,7 +2,7 @@ export type Lang = 'en' | 'nl';
 export type Localized = Record<Lang, string>;
 
 /** How a figure was obtained, shown as a label next to every cost. */
-export type SourceType = 'official' | 'yearly' | 'estimate';
+export type SourceType = 'official' | 'yearly' | 'estimate' | 'shared';
 
 export type CostKey = 'util' | 'energy' | 'internet' | 'mobile' | 'food' | 'transport';
 
@@ -38,6 +38,8 @@ export interface City {
   /** City-level values for cost lines whose region-level entry (or the
    *  country's) describes the source, e.g. transport by city size. */
   costs?: Partial<Record<CostKey, number>>;
+  /** Medians of what at least 5 visitors living here shared. */
+  shared?: Partial<Record<'rent' | CostKey, { median: number; reports: number }>>;
   /** Typical deposit here, where the country's deposit is an amount (Korea).
    *  Falls back to the region's deposit. */
   deposit?: number;

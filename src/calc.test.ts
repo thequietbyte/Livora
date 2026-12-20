@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { evaluate, moneyIn, moveIn, num, verdict } from './calc';
+import { costFor, evaluate, moneyIn, moveIn, num, verdict } from './calc';
 import type { CountryData, Inputs } from './types';
 
 const data: CountryData = {
@@ -71,5 +71,14 @@ describe('calc', () => {
     expect(num('')).toBe(0);
     expect(num('12,5')).toBe(12.5);
     expect(num('-4')).toBe(0);
+  });
+
+  it('uses region and city costs, and shared medians only over estimates', () => {
+    const r2 = { ...region, costs: { energy: { value: 120, type: 'yearly' as const } } };
+    const c2 = { ...city, costs: { transport: 60 }, shared: { food: { median: 280, reports: 6 }, energy: { median: 90, reports: 5 } } };
+    expect(costFor(data, r2, c2, 'energy')).toMatchObject({ value: 120, type: 'yearly' });
+    expect(costFor(data, r2, c2, 'transport')).toMatchObject({ value: 60, type: 'yearly' });
+    expect(costFor(data, r2, c2, 'food')).toMatchObject({ value: 280, type: 'shared' });
+    expect(costFor(data, r2, city, 'food')).toMatchObject({ value: 300, type: 'estimate' });
   });
 });

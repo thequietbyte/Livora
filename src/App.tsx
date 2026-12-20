@@ -367,11 +367,13 @@ export default function App() {
               : r.key !== 'rent' && r.key !== 'other' && !r.edited
                 ? costFor(data!, region!, f.city, r.key).note?.[lang] ?? baseNote
                 : baseNote;
+            const also = r.key !== 'other' && !r.edited && r.tag !== 'shared' ? f.city.shared?.[r.key] : undefined;
+            const noteText = also ? `${note}. ${t.sharedAlso(also.reports, money(also.median))}` : note;
             const shown = r.covered ? '0' : r.edited ? inputs!.overrides[r.overrideKey] : String(Math.round(r.estimate));
             return (
               <div key={r.key} className="row">
                 <span className="dot" style={{ background: ROW_COLORS[r.key] }} />
-                <div><div className="strong">{label}</div><div className="muted small">{note}</div></div>
+                <div><div className="strong">{label}</div><div className="muted small">{noteText}</div></div>
                 <span className={`tag tag-${r.tag}`}>{t.tags[r.tag as RowTag]}</span>
                 <div className="money-in">
                   <span aria-hidden="true">{fmt!.symbol}</span>
@@ -389,7 +391,7 @@ export default function App() {
           })}
           <div className="total-row"><span>{t.totalMonth}</span><span className="num">{money(f.costs)}</span></div>
           <div className="tag-help">
-            {(['official', 'yearly', 'estimate', 'yours'] as RowTag[]).map((k) => <span key={k}><b className={`tag-text-${k}`}>{t.tags[k]}</b> {t.tagHelp[k]}</span>)}
+            {(['official', 'yearly', 'estimate', 'shared', 'yours'] as RowTag[]).map((k) => <span key={k}><b className={`tag-text-${k}`}>{t.tags[k]}</b> {t.tagHelp[k]}</span>)}
           </div>
         </div>
 

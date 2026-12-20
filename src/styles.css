@@ -123,11 +123,13 @@ button { font: inherit; }
 .tag-official { background: #E6EEFB; color: #2D5BBA; }
 .tag-yearly { background: #EEEFF2; color: #5B5F6B; }
 .tag-estimate { background: #FBF1DC; color: #8A5E0E; }
+.tag-shared { background: #E4F1EE; color: #1F6B5C; }
 .tag-yours { background: #FCE3D6; color: #B4461F; }
 .tag-covered { background: #E1F2E8; color: #23744A; }
 .tag-text-official { color: #2D5BBA; }
 .tag-text-yearly { color: #5B5F6B; }
 .tag-text-estimate { color: #8A5E0E; }
+.tag-text-shared { color: #1F6B5C; }
 .tag-text-yours { color: #B4461F; }
 .total-row { display: flex; justify-content: space-between; padding: 14px 76px 0 0; border-top: 2px solid var(--ink); font-weight: 700; font-size: 17px; }
 .tag-help { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 14px; font-size: 12px; color: var(--muted); }
