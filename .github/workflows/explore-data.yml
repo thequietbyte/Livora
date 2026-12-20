@@ -9,27 +9,20 @@ jobs:
   explore:
     runs-on: ubuntu-latest
     steps:
-      - name: Korean sources reachable without an account
-        continue-on-error: true
+      - name: rt.molit.go.kr download page details
         run: |
-          set +e
-          for u in "https://rt.molit.go.kr/" "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=" "https://www.reb.or.kr/r-one/" "http://openapi.seoul.go.kr:8088/sample/json/tbLnOpendataRentV/1/3/" "https://kosis.kr/"; do
-            echo "===== $u"
-            curl -sS -L --max-time 60 -A "Mozilla/5.0 livora-data" -o page.html -w "HTTP %{http_code} %{size_download} bytes %{url_effective}\n" "$u"
-            echo
-          done
-          echo "===== rt.molit xls page forms"
           curl -sS -L --max-time 60 -A "Mozilla/5.0" "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=" -o xls.html
           python3 - <<'PY'
           import re
           s = open('xls.html', encoding='utf-8', errors='replace').read()
-          print(len(s))
-          for m in re.finditer(r'<form[^>]*>', s): print(m.group(0))
-          names = sorted(set(re.findall(r'name="([^"]+)"', s)))
-          print('fields:', names)
-          for m in re.finditer(r'(url|action)\s*[:=]\s*["\'][^"\']*xls[^"\']*["\']', s): print(m.group(0))
-          for m in re.finditer(r'function\s+\w*[Dd]own\w*\s*\([^)]*\)\s*\{[^}]{0,900}', s): print(m.group(0)[:900]); print('---')
+          for fn in ('fnValidation', 'fnCSVDown', 'fnDownDataCheck', 'fnSetThing', 'fnChange'):
+              i = s.find('function ' + fn)
+              if i >= 0:
+                  print('=====', fn); print(s[i:i+2500])
+          for m in re.finditer(r'<select[^>]*>.*?</select>', s, re.S):
+              print('=====', re.sub(r'\s+', ' ', m.group(0))[:1500])
+          for m in re.finditer(r'<input[^>]*(radio|hidden)[^>]*>', s):
+              print(m.group(0))
+          i = s.find('frm_xls'); print('===== form area'); print(re.sub(r'\n\s*\n', '\n', s[i:i+6000]))
           PY
-          echo "===== seoul sample"
-          curl -sS --max-time 60 "http://openapi.seoul.go.kr:8088/sample/json/tbLnOpendataRentV/1/3/" | head -c 3000
 
