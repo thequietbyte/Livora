@@ -1,0 +1,65 @@
+export type Lang = 'en' | 'nl';
+export type Localized = Record<Lang, string>;
+
+/** How a figure was obtained, shown as a label next to every cost. */
+export type SourceType = 'official' | 'yearly' | 'estimate';
+
+export type CostKey = 'util' | 'energy' | 'internet' | 'mobile' | 'food' | 'transport';
+
+export interface City {
+  id: string;
+  name: string;
+  /** Typical monthly rent for a one-bedroom home (Korea: monthly wolse rent). */
+  rent: number;
+}
+
+export interface Region {
+  id: string;
+  name: string;
+  /** Deposit: months of rent where deposit.kind is "months", else an amount. */
+  deposit: number;
+  cities: City[];
+}
+
+export interface Source {
+  name: string;
+  url: string;
+  covers: string;
+}
+
+export interface CountryData {
+  code: 'BE' | 'CA' | 'KR';
+  name: Localized;
+  currency: string;
+  locale: string;
+  regionLabel: Localized;
+  deposit: { kind: 'months' | 'amount' };
+  /** One-off cost of basic furniture and kitchen items. */
+  furnishing: number;
+  defaults: { salary: number; savings: number };
+  costs: Record<CostKey, { value: number; type: SourceType }>;
+  rentType: SourceType;
+  regions: Region[];
+  /** True while the file holds sample figures rather than fetched data. */
+  sample: boolean;
+  updated: string;
+  sources: Source[];
+}
+
+export type BenefitType = 'meal' | 'eco' | 'car' | 'phone' | 'commute' | 'other';
+
+export interface Benefit {
+  key: number;
+  type: BenefitType;
+  /** Monthly value, as typed (may be an empty string while editing). */
+  amount: string;
+}
+
+export interface Inputs {
+  salary: string;
+  savings: string;
+  share: 'alone' | 'two';
+  benefits: Benefit[];
+  /** Costs the user typed in themselves, by row key. Rent is keyed per city. */
+  overrides: Record<string, string>;
+}

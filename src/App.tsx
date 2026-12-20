@@ -1,0 +1,356 @@
+import { useEffect, useMemo, useState } from 'react';
+import type { BenefitType, CountryData, Inputs, Lang } from './types';
+import { BENEFIT_EFFECT, evaluate, moneyIn, moveIn, num, type RowKey, type RowTag } from './calc';
+import { dict, initialLang } from './i18n';
+
+const COUNTRIES = [
+  { file: 'be', code: 'BE' },
+  { file: 'ca', code: 'CA' },
+  { file: 'kr', code: 'KR' },
+] as const;
+
+const ROW_COLORS: Record<RowKey, string> = {
+  rent: '#E2663B', util: '#F2A07B', energy: '#F4C77A', internet: '#9DB8EC',
+  mobile: '#6E92DB', food: '#B9A3E6', transport: '#6CC3D0', other: '#C8C0B3',
+};
+
+const BENEFIT_DEFAULTS: Partial<Record<BenefitType, Record<string, number>>> = {
+  meal: { BE: 176, CA: 0, KR: 200000 },
+  eco: { BE: 21, CA: 0, KR: 0 },
+  commute: { BE: 40, CA: 50, KR: 50000 },
+};
+
+const BENEFIT_TYPES: BenefitType[] = ['meal', 'eco', 'car', 'phone', 'commute', 'other'];
+
+function freshInputs(data: CountryData): Inputs {
+  return {
+    salary: String(data.defaults.salary),
+    savings: String(data.defaults.savings),
+    share: 'alone',
+    benefits: data.code === 'BE' ? [{ key: 1, type: 'meal', amount: '176' }] : [],
+    overrides: {},
+  };
+}
+
+export default function App() {
+  const [lang, setLang] = useState<Lang>(initialLang);
+  const t = dict[lang];
+  const [countryFile, setCountryFile] = useState<string>('be');
+  const [cache, setCache] = useState<Record<string, CountryData>>({});
+  const [error, setError] = useState(false);
+  const data = cache[countryFile];
+
+  const [regionId, setRegionId] = useState('');
+  const [selected, setSelected] = useState<string[]>([]);
+  const [focusId, setFocusId] = useState('');
+  const [query, setQuery] = useState('');
+  const [inputs, setInputs] = useState<Inputs | null>(null);
+  const [nextKey, setNextKey] = useState(2);
+
+  useEffect(() => {
+    document.documentElement.lang = lang;
+    localStorage.setItem('livora.lang', lang);
+  }, [lang]);
+
+  useEffect(() => {
+    if (cache[countryFile]) return;
+    setError(false);
+    fetch(`./data/${countryFile}.json`)
+      .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+      .then((d: CountryData) => setCache((c) => ({ ...c, [countryFile]: d })))
+      .catch(() => setError(true));
+  }, [countryFile, cache]);
+
+  // Start each country on its first region with its first three places ticked.
+  useEffect(() => {
+    if (!data) return;
+    const region = data.regions[0];
+    setRegionId(region.id);
+    setSelected(region.cities.slice(0, 3).map((c) => c.id));
+    setFocusId(region.cities[0].id);
+    setQuery('');
+    setInputs(freshInputs(data));
+  }, [data]);
+
+  const region = data?.regions.find((r) => r.id === regionId) ?? data?.regions[0];
+
+  const fmt = useMemo(() => {
+    if (!data) return null;
+    const nf = new Intl.NumberFormat(data.locale, { style: 'currency', currency: data.currency, maximumFractionDigits: 0 });
+    const symbol = nf.formatToParts(0).find((p) => p.type === 'currency')?.value ?? data.currency;
+    return { money: (n: number) => nf.format(Math.round(n)), symbol };
+  }, [data]);
+
+  if (error) return <Shell lang={lang} setLang={setLang}><p className="card notice">{t.loadError}</p></Shell>;
+  if (!data || !region || !inputs || !fmt) return <Shell lang={lang} setLang={setLang}><p className="card notice">{t.loading}</p></Shell>;
+
+  const money = fmt.money;
+  const kr = data.code === 'KR';
+  const rowText = (key: RowKey) => (kr && t.rowsKR[key]) || t.rows[key];
+  const income = moneyIn(inputs);
+  const chosen = region.cities.filter((c) => selected.includes(c.id));
+  const results = chosen.map((c) => evaluate(data, region, c, inputs));
+  const focus = results.find((r) => r.city.id === focusId) ?? results[0];
+  const visible = region.cities.filter((c) => c.name.toLowerCase().includes(query.trim().toLowerCase()));
+
+  const set = (patch: Partial<Inputs>) => setInputs({ ...inputs, ...patch });
+  const pickRegion = (id: string) => {
+    const r = data.regions.find((x) => x.id === id)!;
+    setRegionId(r.id);
+    setSelected(r.cities.slice(0, 3).map((c) => c.id));
+    setFocusId(r.cities[0].id);
+    setQuery('');
+  };
+  const toggleCity = (id: string) => {
+    if (selected.includes(id)) setSelected(selected.filter((x) => x !== id));
+    else {
+      setSelected([...selected, id]);
+      if (!selected.length) setFocusId(id);
+    }
+  };
+  const addBenefit = (type: BenefitType) => {
+    const amount = BENEFIT_DEFAULTS[type]?.[data.code] ?? 0;
+    set({ benefits: [...inputs.benefits, { key: nextKey, type, amount: String(amount) }] });
+    setNextKey(nextKey + 1);
+  };
+
+  return (
+    <Shell lang={lang} setLang={setLang}>
+      <h1 className="title">{t.title1}<span className="accent">{t.title2}</span>{t.title3}</h1>
+      <p className="intro">{t.intro}</p>
+      {data.sample && <p className="sample">{t.sampleNotice}</p>}
+
+      <div className="layout">
+        <form className="card form" onSubmit={(e) => e.preventDefault()}>
+          <section className="stack">
+            <h2 className="step"><span className="step-no">1</span>{t.where}</h2>
+            <label>
+              <span className="lbl">{t.country}</span>
+              <select className="in" value={countryFile} onChange={(e) => setCountryFile(e.target.value)}>
+                {COUNTRIES.map((c) => (
+                  <option key={c.file} value={c.file}>{cache[c.file]?.name[lang] ?? { BE: lang === 'nl' ? 'België' : 'Belgium', CA: 'Canada', KR: lang === 'nl' ? 'Zuid-Korea' : 'South Korea' }[c.code]}</option>
+                ))}
+              </select>
+            </label>
+            <label>
+              <span className="lbl">{data.regionLabel[lang]}</span>
+              <select className="in" value={region.id} onChange={(e) => pickRegion(e.target.value)}>
+                {data.regions.map((r) => <option key={r.id} value={r.id}>{r.name}</option>)}
+              </select>
+            </label>
+            <div>
+              <label>
+                <span className="lbl">{t.citiesLabel}</span>
+                <input className="in" type="search" placeholder={t.search(region.cities.length, region.name)} value={query} onChange={(e) => setQuery(e.target.value)} />
+              </label>
+              <div className="list-bar">
+                <span>{t.selected(chosen.length)}</span>
+                <span>
+                  <button type="button" className="lnk" onClick={() => { setSelected(region.cities.map((c) => c.id)); if (!selected.length) setFocusId(region.cities[0].id); }}>{t.selectAll}</button>
+                  <button type="button" className="lnk" onClick={() => setSelected([])}>{t.clear}</button>
+                </span>
+              </div>
+              <div className="city-list">
+                {visible.map((c) => (
+                  <label key={c.id} className="chk">
+                    <input type="checkbox" checked={selected.includes(c.id)} onChange={() => toggleCity(c.id)} />
+                    <span className="grow">{c.name}</span>
+                    <span className="num muted small">{money(c.rent)}</span>
+                  </label>
+                ))}
+                {!visible.length && <p className="muted small pad">{t.noMatch}</p>}
+              </div>
+            </div>
+          </section>
+
+          <section className="stack">
+            <h2 className="step"><span className="step-no">2</span>{t.income}</h2>
+            <label>
+              <span className="lbl">{t.salary} ({fmt.symbol})</span>
+              <input className="in num" type="number" inputMode="decimal" min="0" value={inputs.salary} onChange={(e) => set({ salary: e.target.value })} />
+            </label>
+            <div>
+              <span className="lbl">{t.benefits}</span>
+              {inputs.benefits.map((b) => {
+                const [name, note] = t.benefitNames[b.type];
+                return (
+                  <div key={b.key} className="benefit">
+                    <div className="grow"><strong>{name}</strong><div className="muted small">{note}</div></div>
+                    {BENEFIT_EFFECT[b.type] === 'add' && (
+                      <input className="in num benefit-amt" type="number" inputMode="decimal" min="0" value={b.amount} aria-label={t.perMonth(name)}
+                        onChange={(e) => set({ benefits: inputs.benefits.map((x) => (x.key === b.key ? { ...x, amount: e.target.value } : x)) })} />
+                    )}
+                    <button type="button" className="icon-btn" aria-label={`${t.remove} ${name}`} onClick={() => set({ benefits: inputs.benefits.filter((x) => x.key !== b.key) })}>
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+                    </button>
+                  </div>
+                );
+              })}
+              <select className="in add-benefit" value="" aria-label={t.addBenefit} onChange={(e) => e.target.value && addBenefit(e.target.value as BenefitType)}>
+                <option value="">{t.addBenefit}</option>
+                {BENEFIT_TYPES.map((b) => <option key={b} value={b}>{t.benefitNames[b][0]}</option>)}
+              </select>
+            </div>
+            <label>
+              <span className="lbl">{t.living}</span>
+              <select className="in" value={inputs.share} onChange={(e) => set({ share: e.target.value as Inputs['share'] })}>
+                <option value="alone">{t.alone}</option>
+                <option value="two">{t.shared}</option>
+              </select>
+            </label>
+            <label>
+              <span className="lbl">{t.savings} ({fmt.symbol})</span>
+              <input className="in num" type="number" inputMode="decimal" min="0" value={inputs.savings} onChange={(e) => set({ savings: e.target.value })} />
+            </label>
+          </section>
+        </form>
+
+        <section className="results" aria-label="Results" aria-live="polite">
+          {!focus ? (
+            <div className="card notice">{t.pickCity}</div>
+          ) : (
+            renderResults()
+          )}
+        </section>
+      </div>
+    </Shell>
+  );
+
+  // A plain render function, not a component: a component defined inside App
+  // would remount on every keystroke and the inputs would lose focus.
+  function renderResults() {
+    const f = focus!;
+    const base = Math.max(income.total, f.costs) || 1;
+    const segments = f.rows.filter((r) => r.value > 0).map((r) => ({ key: r.key, label: rowText(r.key)[0], color: ROW_COLORS[r.key], share: r.value / base }));
+    if (f.left > 0) segments.push({ key: 'left' as RowKey, label: t.leftOver, color: '#5FBF86', share: f.left / base });
+    const rent = f.rows[0].value;
+    const move = moveIn(data, region!, rent, inputs!);
+    const savings = num(inputs!.savings);
+    const depositNote = data.deposit.kind === 'amount'
+      ? t.depositAmount(money(move.deposit))
+      : region!.deposit ? t.depositMonths(region!.deposit) : t.noDeposit;
+    const tips: string[] = [];
+    const cheapest = [...region!.cities].sort((a, b) => a.rent - b.rent)[0];
+    const factor = inputs!.share === 'two' ? 0.5 : 1;
+    if (cheapest.id !== f.city.id && cheapest.rent < f.city.rent) tips.push(t.tipCheaper(cheapest.name, money((f.city.rent - cheapest.rent) * factor), f.city.name));
+    if (inputs!.share === 'alone') {
+      const shareable = f.rows.filter((r) => ['rent', 'util', 'energy', 'internet'].includes(r.key)).reduce((s, r) => s + r.value, 0);
+      tips.push(t.tipShare(money(shareable / 2)));
+    }
+    if (savings < move.total) tips.push(t.tipSave(money(move.total - savings), f.left > 0 ? Math.ceil((move.total - savings) / f.left) : null));
+
+    return (
+      <>
+        <div className="hero">
+          <div className="hero-top">
+            <div>
+              <div className="hero-lead">{f.left >= 0 ? t.youWouldHave(f.city.name) : t.youWouldBeShort(f.city.name)}</div>
+              <div className="hero-num num">{money(Math.abs(f.left))}</div>
+              <div className="hero-lead">{t.afterBills}</div>
+            </div>
+            <span className={`pill v-${f.verdict}`}>{t.verdict[f.verdict]}</span>
+          </div>
+          <p className="hero-text">{t.verdictText[f.verdict]}</p>
+          <div className="bar" role="img" aria-label={segments.map((s) => `${s.label} ${Math.round(s.share * 100)}%`).join(', ')}>
+            {segments.map((s) => <div key={s.key} style={{ width: `${s.share * 100}%`, background: s.color }} />)}
+          </div>
+          <div className="legend">
+            {segments.map((s) => <span key={s.key}><i style={{ background: s.color }} />{s.label}</span>)}
+          </div>
+          <div className="tiles">
+            <div className="tile"><div className="tile-lbl">{t.moneyIn}</div><div className="tile-num num">{money(income.total)}</div><div className="tile-sub">{t.salaryPlus(money(income.benefits))}</div></div>
+            <div className="tile"><div className="tile-lbl">{t.costsMonth}</div><div className="tile-num num">{money(f.costs)}</div><div className="tile-sub">{t.ofMoneyIn(income.total ? `${Math.round((f.costs / income.total) * 100)}%` : '–')}</div></div>
+            <div className="tile"><div className="tile-lbl">{t.moveIn}</div><div className="tile-num num">{money(move.total)}</div><div className={`tile-sub ${savings >= move.total ? 'ok' : 'warn'}`}>{depositNote}{t.plusFirstRent}</div></div>
+          </div>
+        </div>
+
+        {results.length > 1 && (
+          <div>
+            <h2 className="h2">{t.compareTitle}</h2>
+            <p className="muted hint">{t.compareHint}</p>
+            <div className="compare">
+              {results.map((r) => (
+                <label key={r.city.id} className={`city-card ${r.city.id === f.city.id ? 'on' : ''}`}>
+                  <span className="city-card-top"><strong>{r.city.name}</strong>
+                    <input type="radio" name="focus" checked={r.city.id === f.city.id} onChange={() => setFocusId(r.city.id)} />
+                  </span>
+                  <span className={`city-card-num num v-text-${r.verdict}`}>{money(r.left)}</span>
+                  <span className="muted small">{t.left} · {t.rent} {money(r.rows[0].value)}</span>
+                  <span className="mini"><span className={`v-bg-${r.verdict}`} style={{ width: `${Math.min(100, (r.costs / (income.total || 1)) * 100)}%` }} /></span>
+                  <span className={`small strong v-text-${r.verdict}`}>{t.verdict[r.verdict]}</span>
+                </label>
+              ))}
+            </div>
+          </div>
+        )}
+
+        <div className="card">
+          <h2 className="h2">{t.breakdownTitle(f.city.name)}</h2>
+          <p className="muted hint">{t.breakdownHint(new Date(data.updated).toLocaleDateString(lang === 'nl' ? 'nl-BE' : 'en-GB', { month: 'long', year: 'numeric' }))}</p>
+          {f.rows.map((r) => {
+            const [label, note] = rowText(r.key);
+            const shown = r.covered ? '0' : r.edited ? inputs!.overrides[r.overrideKey] : String(Math.round(r.estimate));
+            return (
+              <div key={r.key} className="row">
+                <span className="dot" style={{ background: ROW_COLORS[r.key] }} />
+                <div><div className="strong">{label}</div><div className="muted small">{note}</div></div>
+                <span className={`tag tag-${r.tag}`}>{t.tags[r.tag as RowTag]}</span>
+                <div className="money-in">
+                  <span aria-hidden="true">{fmt!.symbol}</span>
+                  <input className="in num" type="number" inputMode="decimal" min="0" value={shown} disabled={r.covered} aria-label={t.perMonth(label)}
+                    onChange={(e) => set({ overrides: { ...inputs!.overrides, [r.overrideKey]: e.target.value } })} />
+                </div>
+                <span>{r.edited && (
+                  <button type="button" className="lnk" aria-label={t.resetLabel(label)} onClick={() => {
+                    const { [r.overrideKey]: _drop, ...rest } = inputs!.overrides;
+                    set({ overrides: rest });
+                  }}>{t.reset}</button>
+                )}</span>
+              </div>
+            );
+          })}
+          <div className="total-row"><span>{t.totalMonth}</span><span className="num">{money(f.costs)}</span></div>
+          <div className="tag-help">
+            {(['official', 'yearly', 'estimate', 'yours'] as RowTag[]).map((k) => <span key={k}><b className={`tag-text-${k}`}>{t.tags[k]}</b> {t.tagHelp[k]}</span>)}
+          </div>
+        </div>
+
+        {tips.length > 0 && (
+          <div className="tips">
+            <h2 className="h3">{t.tipsTitle}</h2>
+            {tips.map((tip) => <p key={tip}>{tip}</p>)}
+          </div>
+        )}
+
+        {data.sources.length > 0 && (
+          <div className="sources">
+            <h2 className="h3">{t.sources}</h2>
+            <ul>{data.sources.map((s) => <li key={s.url}><a href={s.url} target="_blank" rel="noreferrer">{s.name}</a>: {s.covers}</li>)}</ul>
+          </div>
+        )}
+      </>
+    );
+  }
+}
+
+function Shell({ lang, setLang, children }: { lang: Lang; setLang: (l: Lang) => void; children: React.ReactNode }) {
+  return (
+    <div className="page">
+      <header className="header">
+        <div className="brand">
+          <div className="logo" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4A77F" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M4 21V5a2 2 0 0 1 2-2h9l5 5v13" /><path d="M2 21h20" /><circle cx="14.5" cy="13" r="1" /></svg>
+          </div>
+          <span className="brand-name">Livora</span>
+        </div>
+        <div className="lang" role="group" aria-label="Language">
+          {(['en', 'nl'] as Lang[]).map((l) => (
+            <button key={l} type="button" aria-pressed={lang === l} className={lang === l ? 'on' : ''} onClick={() => setLang(l)}>{l.toUpperCase()}</button>
+          ))}
+        </div>
+      </header>
+      <main className="main">{children}</main>
+      <footer className="footer">{dict[lang].footer}</footer>
+    </div>
+  );
+}

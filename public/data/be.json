@@ -1,0 +1,915 @@
+{
+ "code": "BE",
+ "name": {
+  "en": "Belgium",
+  "nl": "België"
+ },
+ "currency": "EUR",
+ "locale": "nl-BE",
+ "regionLabel": {
+  "en": "Province",
+  "nl": "Provincie"
+ },
+ "deposit": {
+  "kind": "months"
+ },
+ "furnishing": 1500,
+ "defaults": {
+  "salary": 2300,
+  "savings": 4000
+ },
+ "costs": {
+  "util": {
+   "value": 45,
+   "type": "estimate"
+  },
+  "energy": {
+   "value": 140,
+   "type": "yearly"
+  },
+  "internet": {
+   "value": 50,
+   "type": "yearly"
+  },
+  "mobile": {
+   "value": 20,
+   "type": "yearly"
+  },
+  "food": {
+   "value": 360,
+   "type": "estimate"
+  },
+  "transport": {
+   "value": 35,
+   "type": "yearly"
+  }
+ },
+ "rentType": "official",
+ "regions": [
+  {
+   "id": "antwerp",
+   "name": "Antwerp",
+   "deposit": 3,
+   "cities": [
+    {
+     "id": "antwerp",
+     "name": "Antwerp",
+     "rent": 960
+    },
+    {
+     "id": "mechelen",
+     "name": "Mechelen",
+     "rent": 830
+    },
+    {
+     "id": "lier",
+     "name": "Lier",
+     "rent": 880
+    },
+    {
+     "id": "turnhout",
+     "name": "Turnhout",
+     "rent": 890
+    },
+    {
+     "id": "mol",
+     "name": "Mol",
+     "rent": 760
+    },
+    {
+     "id": "herentals",
+     "name": "Herentals",
+     "rent": 810
+    },
+    {
+     "id": "geel",
+     "name": "Geel",
+     "rent": 760
+    },
+    {
+     "id": "boom",
+     "name": "Boom",
+     "rent": 940
+    },
+    {
+     "id": "kapellen",
+     "name": "Kapellen",
+     "rent": 930
+    },
+    {
+     "id": "schoten",
+     "name": "Schoten",
+     "rent": 900
+    },
+    {
+     "id": "brasschaat",
+     "name": "Brasschaat",
+     "rent": 880
+    },
+    {
+     "id": "mortsel",
+     "name": "Mortsel",
+     "rent": 930
+    },
+    {
+     "id": "kontich",
+     "name": "Kontich",
+     "rent": 810
+    },
+    {
+     "id": "edegem",
+     "name": "Edegem",
+     "rent": 940
+    },
+    {
+     "id": "heist-op-den-berg",
+     "name": "Heist-op-den-Berg",
+     "rent": 870
+    },
+    {
+     "id": "hoogstraten",
+     "name": "Hoogstraten",
+     "rent": 860
+    },
+    {
+     "id": "westerlo",
+     "name": "Westerlo",
+     "rent": 770
+    },
+    {
+     "id": "willebroek",
+     "name": "Willebroek",
+     "rent": 790
+    }
+   ]
+  },
+  {
+   "id": "east-flanders",
+   "name": "East Flanders",
+   "deposit": 3,
+   "cities": [
+    {
+     "id": "ghent",
+     "name": "Ghent",
+     "rent": 930
+    },
+    {
+     "id": "aalst",
+     "name": "Aalst",
+     "rent": 760
+    },
+    {
+     "id": "sint-niklaas",
+     "name": "Sint-Niklaas",
+     "rent": 900
+    },
+    {
+     "id": "dendermonde",
+     "name": "Dendermonde",
+     "rent": 910
+    },
+    {
+     "id": "oudenaarde",
+     "name": "Oudenaarde",
+     "rent": 860
+    },
+    {
+     "id": "lokeren",
+     "name": "Lokeren",
+     "rent": 890
+    },
+    {
+     "id": "ninove",
+     "name": "Ninove",
+     "rent": 750
+    },
+    {
+     "id": "geraardsbergen",
+     "name": "Geraardsbergen",
+     "rent": 720
+    },
+    {
+     "id": "ronse",
+     "name": "Ronse",
+     "rent": 900
+    },
+    {
+     "id": "eeklo",
+     "name": "Eeklo",
+     "rent": 860
+    },
+    {
+     "id": "wetteren",
+     "name": "Wetteren",
+     "rent": 800
+    },
+    {
+     "id": "deinze",
+     "name": "Deinze",
+     "rent": 850
+    },
+    {
+     "id": "zele",
+     "name": "Zele",
+     "rent": 880
+    },
+    {
+     "id": "temse",
+     "name": "Temse",
+     "rent": 710
+    },
+    {
+     "id": "merelbeke-melle",
+     "name": "Merelbeke-Melle",
+     "rent": 850
+    }
+   ]
+  },
+  {
+   "id": "west-flanders",
+   "name": "West Flanders",
+   "deposit": 3,
+   "cities": [
+    {
+     "id": "bruges",
+     "name": "Bruges",
+     "rent": 850
+    },
+    {
+     "id": "kortrijk",
+     "name": "Kortrijk",
+     "rent": 710
+    },
+    {
+     "id": "ostend",
+     "name": "Ostend",
+     "rent": 790
+    },
+    {
+     "id": "roeselare",
+     "name": "Roeselare",
+     "rent": 750
+    },
+    {
+     "id": "ypres",
+     "name": "Ypres",
+     "rent": 740
+    },
+    {
+     "id": "waregem",
+     "name": "Waregem",
+     "rent": 660
+    },
+    {
+     "id": "knokke-heist",
+     "name": "Knokke-Heist",
+     "rent": 680
+    },
+    {
+     "id": "menen",
+     "name": "Menen",
+     "rent": 770
+    },
+    {
+     "id": "izegem",
+     "name": "Izegem",
+     "rent": 720
+    },
+    {
+     "id": "tielt",
+     "name": "Tielt",
+     "rent": 730
+    },
+    {
+     "id": "torhout",
+     "name": "Torhout",
+     "rent": 680
+    },
+    {
+     "id": "poperinge",
+     "name": "Poperinge",
+     "rent": 680
+    },
+    {
+     "id": "diksmuide",
+     "name": "Diksmuide",
+     "rent": 730
+    },
+    {
+     "id": "harelbeke",
+     "name": "Harelbeke",
+     "rent": 800
+    },
+    {
+     "id": "blankenberge",
+     "name": "Blankenberge",
+     "rent": 730
+    },
+    {
+     "id": "wevelgem",
+     "name": "Wevelgem",
+     "rent": 760
+    }
+   ]
+  },
+  {
+   "id": "flemish-brabant",
+   "name": "Flemish Brabant",
+   "deposit": 3,
+   "cities": [
+    {
+     "id": "leuven",
+     "name": "Leuven",
+     "rent": 1010
+    },
+    {
+     "id": "vilvoorde",
+     "name": "Vilvoorde",
+     "rent": 820
+    },
+    {
+     "id": "halle",
+     "name": "Halle",
+     "rent": 980
+    },
+    {
+     "id": "tienen",
+     "name": "Tienen",
+     "rent": 770
+    },
+    {
+     "id": "zaventem",
+     "name": "Zaventem",
+     "rent": 810
+    },
+    {
+     "id": "aarschot",
+     "name": "Aarschot",
+     "rent": 820
+    },
+    {
+     "id": "diest",
+     "name": "Diest",
+     "rent": 800
+    },
+    {
+     "id": "dilbeek",
+     "name": "Dilbeek",
+     "rent": 870
+    },
+    {
+     "id": "grimbergen",
+     "name": "Grimbergen",
+     "rent": 810
+    },
+    {
+     "id": "asse",
+     "name": "Asse",
+     "rent": 900
+    },
+    {
+     "id": "machelen",
+     "name": "Machelen",
+     "rent": 950
+    },
+    {
+     "id": "overijse",
+     "name": "Overijse",
+     "rent": 860
+    },
+    {
+     "id": "tervuren",
+     "name": "Tervuren",
+     "rent": 950
+    },
+    {
+     "id": "kraainem",
+     "name": "Kraainem",
+     "rent": 910
+    },
+    {
+     "id": "landen",
+     "name": "Landen",
+     "rent": 900
+    }
+   ]
+  },
+  {
+   "id": "limburg",
+   "name": "Limburg",
+   "deposit": 3,
+   "cities": [
+    {
+     "id": "hasselt",
+     "name": "Hasselt",
+     "rent": 840
+    },
+    {
+     "id": "genk",
+     "name": "Genk",
+     "rent": 680
+    },
+    {
+     "id": "sint-truiden",
+     "name": "Sint-Truiden",
+     "rent": 710
+    },
+    {
+     "id": "tongeren-borgloon",
+     "name": "Tongeren-Borgloon",
+     "rent": 650
+    },
+    {
+     "id": "beringen",
+     "name": "Beringen",
+     "rent": 740
+    },
+    {
+     "id": "lommel",
+     "name": "Lommel",
+     "rent": 680
+    },
+    {
+     "id": "maasmechelen",
+     "name": "Maasmechelen",
+     "rent": 740
+    },
+    {
+     "id": "bilzen-hoeselt",
+     "name": "Bilzen-Hoeselt",
+     "rent": 820
+    },
+    {
+     "id": "heusden-zolder",
+     "name": "Heusden-Zolder",
+     "rent": 710
+    },
+    {
+     "id": "houthalen-helchteren",
+     "name": "Houthalen-Helchteren",
+     "rent": 830
+    },
+    {
+     "id": "diepenbeek",
+     "name": "Diepenbeek",
+     "rent": 780
+    },
+    {
+     "id": "maaseik",
+     "name": "Maaseik",
+     "rent": 750
+    },
+    {
+     "id": "pelt",
+     "name": "Pelt",
+     "rent": 670
+    },
+    {
+     "id": "bree",
+     "name": "Bree",
+     "rent": 810
+    }
+   ]
+  },
+  {
+   "id": "brussels",
+   "name": "Brussels-Capital",
+   "deposit": 2,
+   "cities": [
+    {
+     "id": "brussels-city",
+     "name": "Brussels City",
+     "rent": 1100
+    },
+    {
+     "id": "anderlecht",
+     "name": "Anderlecht",
+     "rent": 920
+    },
+    {
+     "id": "auderghem",
+     "name": "Auderghem",
+     "rent": 900
+    },
+    {
+     "id": "berchem-sainte-agathe",
+     "name": "Berchem-Sainte-Agathe",
+     "rent": 850
+    },
+    {
+     "id": "etterbeek",
+     "name": "Etterbeek",
+     "rent": 960
+    },
+    {
+     "id": "evere",
+     "name": "Evere",
+     "rent": 900
+    },
+    {
+     "id": "forest",
+     "name": "Forest",
+     "rent": 920
+    },
+    {
+     "id": "ganshoren",
+     "name": "Ganshoren",
+     "rent": 1010
+    },
+    {
+     "id": "ixelles",
+     "name": "Ixelles",
+     "rent": 1040
+    },
+    {
+     "id": "jette",
+     "name": "Jette",
+     "rent": 890
+    },
+    {
+     "id": "koekelberg",
+     "name": "Koekelberg",
+     "rent": 990
+    },
+    {
+     "id": "molenbeek-saint-jean",
+     "name": "Molenbeek-Saint-Jean",
+     "rent": 1040
+    },
+    {
+     "id": "saint-gilles",
+     "name": "Saint-Gilles",
+     "rent": 1080
+    },
+    {
+     "id": "saint-josse-ten-noode",
+     "name": "Saint-Josse-ten-Noode",
+     "rent": 950
+    },
+    {
+     "id": "schaerbeek",
+     "name": "Schaerbeek",
+     "rent": 940
+    },
+    {
+     "id": "uccle",
+     "name": "Uccle",
+     "rent": 920
+    },
+    {
+     "id": "watermael-boitsfort",
+     "name": "Watermael-Boitsfort",
+     "rent": 880
+    },
+    {
+     "id": "woluwe-saint-lambert",
+     "name": "Woluwe-Saint-Lambert",
+     "rent": 920
+    },
+    {
+     "id": "woluwe-saint-pierre",
+     "name": "Woluwe-Saint-Pierre",
+     "rent": 960
+    }
+   ]
+  },
+  {
+   "id": "walloon-brabant",
+   "name": "Walloon Brabant",
+   "deposit": 2,
+   "cities": [
+    {
+     "id": "wavre",
+     "name": "Wavre",
+     "rent": 990
+    },
+    {
+     "id": "ottignies-louvain-la-neuve",
+     "name": "Ottignies-Louvain-la-Neuve",
+     "rent": 890
+    },
+    {
+     "id": "nivelles",
+     "name": "Nivelles",
+     "rent": 950
+    },
+    {
+     "id": "braine-l-alleud",
+     "name": "Braine-l'Alleud",
+     "rent": 910
+    },
+    {
+     "id": "waterloo",
+     "name": "Waterloo",
+     "rent": 950
+    },
+    {
+     "id": "tubize",
+     "name": "Tubize",
+     "rent": 820
+    },
+    {
+     "id": "rixensart",
+     "name": "Rixensart",
+     "rent": 830
+    },
+    {
+     "id": "jodoigne",
+     "name": "Jodoigne",
+     "rent": 790
+    },
+    {
+     "id": "genappe",
+     "name": "Genappe",
+     "rent": 910
+    },
+    {
+     "id": "court-saint-etienne",
+     "name": "Court-Saint-Étienne",
+     "rent": 920
+    },
+    {
+     "id": "la-hulpe",
+     "name": "La Hulpe",
+     "rent": 920
+    },
+    {
+     "id": "perwez",
+     "name": "Perwez",
+     "rent": 970
+    }
+   ]
+  },
+  {
+   "id": "hainaut",
+   "name": "Hainaut",
+   "deposit": 2,
+   "cities": [
+    {
+     "id": "charleroi",
+     "name": "Charleroi",
+     "rent": 720
+    },
+    {
+     "id": "mons",
+     "name": "Mons",
+     "rent": 620
+    },
+    {
+     "id": "la-louviere",
+     "name": "La Louvière",
+     "rent": 590
+    },
+    {
+     "id": "tournai",
+     "name": "Tournai",
+     "rent": 630
+    },
+    {
+     "id": "mouscron",
+     "name": "Mouscron",
+     "rent": 690
+    },
+    {
+     "id": "binche",
+     "name": "Binche",
+     "rent": 630
+    },
+    {
+     "id": "ath",
+     "name": "Ath",
+     "rent": 630
+    },
+    {
+     "id": "soignies",
+     "name": "Soignies",
+     "rent": 630
+    },
+    {
+     "id": "chatelet",
+     "name": "Châtelet",
+     "rent": 630
+    },
+    {
+     "id": "thuin",
+     "name": "Thuin",
+     "rent": 560
+    },
+    {
+     "id": "braine-le-comte",
+     "name": "Braine-le-Comte",
+     "rent": 590
+    },
+    {
+     "id": "enghien",
+     "name": "Enghien",
+     "rent": 650
+    },
+    {
+     "id": "fleurus",
+     "name": "Fleurus",
+     "rent": 570
+    },
+    {
+     "id": "chimay",
+     "name": "Chimay",
+     "rent": 700
+    }
+   ]
+  },
+  {
+   "id": "liege",
+   "name": "Liège",
+   "deposit": 2,
+   "cities": [
+    {
+     "id": "liege",
+     "name": "Liège",
+     "rent": 760
+    },
+    {
+     "id": "verviers",
+     "name": "Verviers",
+     "rent": 620
+    },
+    {
+     "id": "seraing",
+     "name": "Seraing",
+     "rent": 610
+    },
+    {
+     "id": "herstal",
+     "name": "Herstal",
+     "rent": 710
+    },
+    {
+     "id": "huy",
+     "name": "Huy",
+     "rent": 650
+    },
+    {
+     "id": "spa",
+     "name": "Spa",
+     "rent": 630
+    },
+    {
+     "id": "waremme",
+     "name": "Waremme",
+     "rent": 580
+    },
+    {
+     "id": "eupen",
+     "name": "Eupen",
+     "rent": 630
+    },
+    {
+     "id": "ans",
+     "name": "Ans",
+     "rent": 670
+    },
+    {
+     "id": "vise",
+     "name": "Visé",
+     "rent": 590
+    },
+    {
+     "id": "malmedy",
+     "name": "Malmedy",
+     "rent": 670
+    },
+    {
+     "id": "chaudfontaine",
+     "name": "Chaudfontaine",
+     "rent": 650
+    },
+    {
+     "id": "flemalle",
+     "name": "Flémalle",
+     "rent": 720
+    }
+   ]
+  },
+  {
+   "id": "luxembourg",
+   "name": "Luxembourg",
+   "deposit": 2,
+   "cities": [
+    {
+     "id": "arlon",
+     "name": "Arlon",
+     "rent": 750
+    },
+    {
+     "id": "bastogne",
+     "name": "Bastogne",
+     "rent": 710
+    },
+    {
+     "id": "marche-en-famenne",
+     "name": "Marche-en-Famenne",
+     "rent": 660
+    },
+    {
+     "id": "libramont-chevigny",
+     "name": "Libramont-Chevigny",
+     "rent": 610
+    },
+    {
+     "id": "virton",
+     "name": "Virton",
+     "rent": 650
+    },
+    {
+     "id": "neufchateau",
+     "name": "Neufchâteau",
+     "rent": 740
+    },
+    {
+     "id": "durbuy",
+     "name": "Durbuy",
+     "rent": 660
+    },
+    {
+     "id": "bouillon",
+     "name": "Bouillon",
+     "rent": 640
+    },
+    {
+     "id": "la-roche-en-ardenne",
+     "name": "La Roche-en-Ardenne",
+     "rent": 640
+    },
+    {
+     "id": "aubange",
+     "name": "Aubange",
+     "rent": 680
+    }
+   ]
+  },
+  {
+   "id": "namur",
+   "name": "Namur",
+   "deposit": 2,
+   "cities": [
+    {
+     "id": "namur",
+     "name": "Namur",
+     "rent": 770
+    },
+    {
+     "id": "dinant",
+     "name": "Dinant",
+     "rent": 630
+    },
+    {
+     "id": "gembloux",
+     "name": "Gembloux",
+     "rent": 750
+    },
+    {
+     "id": "andenne",
+     "name": "Andenne",
+     "rent": 600
+    },
+    {
+     "id": "ciney",
+     "name": "Ciney",
+     "rent": 750
+    },
+    {
+     "id": "sambreville",
+     "name": "Sambreville",
+     "rent": 700
+    },
+    {
+     "id": "philippeville",
+     "name": "Philippeville",
+     "rent": 720
+    },
+    {
+     "id": "couvin",
+     "name": "Couvin",
+     "rent": 620
+    },
+    {
+     "id": "rochefort",
+     "name": "Rochefort",
+     "rent": 710
+    },
+    {
+     "id": "fosses-la-ville",
+     "name": "Fosses-la-Ville",
+     "rent": 750
+    },
+    {
+     "id": "eghezee",
+     "name": "Eghezée",
+     "rent": 610
+    }
+   ]
+  }
+ ],
+ "sample": true,
+ "updated": "2026-12-19",
+ "sources": []
+}

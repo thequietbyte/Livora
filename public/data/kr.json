@@ -1,0 +1,882 @@
+{
+ "code": "KR",
+ "name": {
+  "en": "South Korea",
+  "nl": "Zuid-Korea"
+ },
+ "currency": "KRW",
+ "locale": "ko-KR",
+ "regionLabel": {
+  "en": "Province or city",
+  "nl": "Provincie of stad"
+ },
+ "deposit": {
+  "kind": "amount"
+ },
+ "furnishing": 1500000,
+ "defaults": {
+  "salary": 2800000,
+  "savings": 15000000
+ },
+ "costs": {
+  "util": {
+   "value": 80000,
+   "type": "estimate"
+  },
+  "energy": {
+   "value": 90000,
+   "type": "estimate"
+  },
+  "internet": {
+   "value": 30000,
+   "type": "estimate"
+  },
+  "mobile": {
+   "value": 45000,
+   "type": "estimate"
+  },
+  "food": {
+   "value": 450000,
+   "type": "yearly"
+  },
+  "transport": {
+   "value": 65000,
+   "type": "estimate"
+  }
+ },
+ "rentType": "official",
+ "regions": [
+  {
+   "id": "seoul",
+   "name": "Seoul",
+   "deposit": 10000000,
+   "cities": [
+    {
+     "id": "gangnam-gu",
+     "name": "Gangnam-gu",
+     "rent": 690000
+    },
+    {
+     "id": "gangdong-gu",
+     "name": "Gangdong-gu",
+     "rent": 590000
+    },
+    {
+     "id": "gangbuk-gu",
+     "name": "Gangbuk-gu",
+     "rent": 530000
+    },
+    {
+     "id": "gangseo-gu",
+     "name": "Gangseo-gu",
+     "rent": 650000
+    },
+    {
+     "id": "gwanak-gu",
+     "name": "Gwanak-gu",
+     "rent": 610000
+    },
+    {
+     "id": "gwangjin-gu",
+     "name": "Gwangjin-gu",
+     "rent": 660000
+    },
+    {
+     "id": "guro-gu",
+     "name": "Guro-gu",
+     "rent": 530000
+    },
+    {
+     "id": "geumcheon-gu",
+     "name": "Geumcheon-gu",
+     "rent": 570000
+    },
+    {
+     "id": "nowon-gu",
+     "name": "Nowon-gu",
+     "rent": 630000
+    },
+    {
+     "id": "dobong-gu",
+     "name": "Dobong-gu",
+     "rent": 580000
+    },
+    {
+     "id": "dongdaemun-gu",
+     "name": "Dongdaemun-gu",
+     "rent": 660000
+    },
+    {
+     "id": "dongjak-gu",
+     "name": "Dongjak-gu",
+     "rent": 660000
+    },
+    {
+     "id": "mapo-gu",
+     "name": "Mapo-gu",
+     "rent": 600000
+    },
+    {
+     "id": "seodaemun-gu",
+     "name": "Seodaemun-gu",
+     "rent": 660000
+    },
+    {
+     "id": "seocho-gu",
+     "name": "Seocho-gu",
+     "rent": 640000
+    },
+    {
+     "id": "seongdong-gu",
+     "name": "Seongdong-gu",
+     "rent": 660000
+    },
+    {
+     "id": "seongbuk-gu",
+     "name": "Seongbuk-gu",
+     "rent": 680000
+    },
+    {
+     "id": "songpa-gu",
+     "name": "Songpa-gu",
+     "rent": 630000
+    },
+    {
+     "id": "yangcheon-gu",
+     "name": "Yangcheon-gu",
+     "rent": 620000
+    },
+    {
+     "id": "yeongdeungpo-gu",
+     "name": "Yeongdeungpo-gu",
+     "rent": 600000
+    },
+    {
+     "id": "yongsan-gu",
+     "name": "Yongsan-gu",
+     "rent": 610000
+    },
+    {
+     "id": "eunpyeong-gu",
+     "name": "Eunpyeong-gu",
+     "rent": 640000
+    },
+    {
+     "id": "jongno-gu",
+     "name": "Jongno-gu",
+     "rent": 630000
+    },
+    {
+     "id": "jung-gu",
+     "name": "Jung-gu",
+     "rent": 640000
+    },
+    {
+     "id": "jungnang-gu",
+     "name": "Jungnang-gu",
+     "rent": 590000
+    }
+   ]
+  },
+  {
+   "id": "busan",
+   "name": "Busan",
+   "deposit": 5000000,
+   "cities": [
+    {
+     "id": "haeundae-gu",
+     "name": "Haeundae-gu",
+     "rent": 480000
+    },
+    {
+     "id": "suyeong-gu",
+     "name": "Suyeong-gu",
+     "rent": 380000
+    },
+    {
+     "id": "busanjin-gu",
+     "name": "Busanjin-gu",
+     "rent": 430000
+    },
+    {
+     "id": "dongnae-gu",
+     "name": "Dongnae-gu",
+     "rent": 470000
+    },
+    {
+     "id": "nam-gu",
+     "name": "Nam-gu",
+     "rent": 390000
+    },
+    {
+     "id": "yeonje-gu",
+     "name": "Yeonje-gu",
+     "rent": 460000
+    },
+    {
+     "id": "saha-gu",
+     "name": "Saha-gu",
+     "rent": 390000
+    },
+    {
+     "id": "sasang-gu",
+     "name": "Sasang-gu",
+     "rent": 460000
+    },
+    {
+     "id": "buk-gu",
+     "name": "Buk-gu",
+     "rent": 390000
+    },
+    {
+     "id": "geumjeong-gu",
+     "name": "Geumjeong-gu",
+     "rent": 420000
+    },
+    {
+     "id": "gangseo-gu",
+     "name": "Gangseo-gu",
+     "rent": 450000
+    },
+    {
+     "id": "jung-gu",
+     "name": "Jung-gu",
+     "rent": 450000
+    },
+    {
+     "id": "seo-gu",
+     "name": "Seo-gu",
+     "rent": 380000
+    },
+    {
+     "id": "dong-gu",
+     "name": "Dong-gu",
+     "rent": 430000
+    },
+    {
+     "id": "yeongdo-gu",
+     "name": "Yeongdo-gu",
+     "rent": 440000
+    },
+    {
+     "id": "gijang-gun",
+     "name": "Gijang-gun",
+     "rent": 430000
+    }
+   ]
+  },
+  {
+   "id": "daegu",
+   "name": "Daegu",
+   "deposit": 4000000,
+   "cities": [
+    {
+     "id": "suseong-gu",
+     "name": "Suseong-gu",
+     "rent": 450000
+    },
+    {
+     "id": "jung-gu",
+     "name": "Jung-gu",
+     "rent": 420000
+    },
+    {
+     "id": "dong-gu",
+     "name": "Dong-gu",
+     "rent": 400000
+    },
+    {
+     "id": "seo-gu",
+     "name": "Seo-gu",
+     "rent": 350000
+    },
+    {
+     "id": "nam-gu",
+     "name": "Nam-gu",
+     "rent": 360000
+    },
+    {
+     "id": "buk-gu",
+     "name": "Buk-gu",
+     "rent": 360000
+    },
+    {
+     "id": "dalseo-gu",
+     "name": "Dalseo-gu",
+     "rent": 380000
+    },
+    {
+     "id": "dalseong-gun",
+     "name": "Dalseong-gun",
+     "rent": 380000
+    },
+    {
+     "id": "gunwi-gun",
+     "name": "Gunwi-gun",
+     "rent": 400000
+    }
+   ]
+  },
+  {
+   "id": "incheon",
+   "name": "Incheon",
+   "deposit": 5000000,
+   "cities": [
+    {
+     "id": "yeonsu-gu",
+     "name": "Yeonsu-gu",
+     "rent": 500000
+    },
+    {
+     "id": "jung-gu",
+     "name": "Jung-gu",
+     "rent": 470000
+    },
+    {
+     "id": "dong-gu",
+     "name": "Dong-gu",
+     "rent": 450000
+    },
+    {
+     "id": "michuhol-gu",
+     "name": "Michuhol-gu",
+     "rent": 410000
+    },
+    {
+     "id": "namdong-gu",
+     "name": "Namdong-gu",
+     "rent": 410000
+    },
+    {
+     "id": "bupyeong-gu",
+     "name": "Bupyeong-gu",
+     "rent": 390000
+    },
+    {
+     "id": "gyeyang-gu",
+     "name": "Gyeyang-gu",
+     "rent": 470000
+    },
+    {
+     "id": "seo-gu",
+     "name": "Seo-gu",
+     "rent": 400000
+    },
+    {
+     "id": "ganghwa-gun",
+     "name": "Ganghwa-gun",
+     "rent": 420000
+    }
+   ]
+  },
+  {
+   "id": "gwangju",
+   "name": "Gwangju",
+   "deposit": 3000000,
+   "cities": [
+    {
+     "id": "seo-gu",
+     "name": "Seo-gu",
+     "rent": 410000
+    },
+    {
+     "id": "dong-gu",
+     "name": "Dong-gu",
+     "rent": 370000
+    },
+    {
+     "id": "nam-gu",
+     "name": "Nam-gu",
+     "rent": 340000
+    },
+    {
+     "id": "buk-gu",
+     "name": "Buk-gu",
+     "rent": 340000
+    },
+    {
+     "id": "gwangsan-gu",
+     "name": "Gwangsan-gu",
+     "rent": 390000
+    }
+   ]
+  },
+  {
+   "id": "daejeon",
+   "name": "Daejeon",
+   "deposit": 3000000,
+   "cities": [
+    {
+     "id": "yuseong-gu",
+     "name": "Yuseong-gu",
+     "rent": 430000
+    },
+    {
+     "id": "dong-gu",
+     "name": "Dong-gu",
+     "rent": 380000
+    },
+    {
+     "id": "jung-gu",
+     "name": "Jung-gu",
+     "rent": 400000
+    },
+    {
+     "id": "seo-gu",
+     "name": "Seo-gu",
+     "rent": 330000
+    },
+    {
+     "id": "daedeok-gu",
+     "name": "Daedeok-gu",
+     "rent": 370000
+    }
+   ]
+  },
+  {
+   "id": "ulsan",
+   "name": "Ulsan",
+   "deposit": 3000000,
+   "cities": [
+    {
+     "id": "nam-gu",
+     "name": "Nam-gu",
+     "rent": 450000
+    },
+    {
+     "id": "jung-gu",
+     "name": "Jung-gu",
+     "rent": 420000
+    },
+    {
+     "id": "dong-gu",
+     "name": "Dong-gu",
+     "rent": 400000
+    },
+    {
+     "id": "buk-gu",
+     "name": "Buk-gu",
+     "rent": 360000
+    },
+    {
+     "id": "ulju-gun",
+     "name": "Ulju-gun",
+     "rent": 420000
+    }
+   ]
+  },
+  {
+   "id": "sejong",
+   "name": "Sejong",
+   "deposit": 3000000,
+   "cities": [
+    {
+     "id": "sejong-city",
+     "name": "Sejong City",
+     "rent": 470000
+    }
+   ]
+  },
+  {
+   "id": "gyeonggi",
+   "name": "Gyeonggi-do",
+   "deposit": 7000000,
+   "cities": [
+    {
+     "id": "seongnam",
+     "name": "Seongnam",
+     "rent": 580000
+    },
+    {
+     "id": "suwon",
+     "name": "Suwon",
+     "rent": 530000
+    },
+    {
+     "id": "goyang",
+     "name": "Goyang",
+     "rent": 550000
+    },
+    {
+     "id": "yongin",
+     "name": "Yongin",
+     "rent": 510000
+    },
+    {
+     "id": "bucheon",
+     "name": "Bucheon",
+     "rent": 530000
+    },
+    {
+     "id": "ansan",
+     "name": "Ansan",
+     "rent": 510000
+    },
+    {
+     "id": "anyang",
+     "name": "Anyang",
+     "rent": 510000
+    },
+    {
+     "id": "namyangju",
+     "name": "Namyangju",
+     "rent": 530000
+    },
+    {
+     "id": "hwaseong",
+     "name": "Hwaseong",
+     "rent": 500000
+    },
+    {
+     "id": "pyeongtaek",
+     "name": "Pyeongtaek",
+     "rent": 570000
+    },
+    {
+     "id": "uijeongbu",
+     "name": "Uijeongbu",
+     "rent": 450000
+    },
+    {
+     "id": "siheung",
+     "name": "Siheung",
+     "rent": 470000
+    },
+    {
+     "id": "paju",
+     "name": "Paju",
+     "rent": 500000
+    },
+    {
+     "id": "gimpo",
+     "name": "Gimpo",
+     "rent": 540000
+    },
+    {
+     "id": "gwangmyeong",
+     "name": "Gwangmyeong",
+     "rent": 470000
+    },
+    {
+     "id": "gwangju",
+     "name": "Gwangju",
+     "rent": 530000
+    },
+    {
+     "id": "hanam",
+     "name": "Hanam",
+     "rent": 540000
+    },
+    {
+     "id": "gunpo",
+     "name": "Gunpo",
+     "rent": 560000
+    },
+    {
+     "id": "osan",
+     "name": "Osan",
+     "rent": 540000
+    },
+    {
+     "id": "icheon",
+     "name": "Icheon",
+     "rent": 510000
+    }
+   ]
+  },
+  {
+   "id": "gangwon",
+   "name": "Gangwon",
+   "deposit": 2000000,
+   "cities": [
+    {
+     "id": "chuncheon",
+     "name": "Chuncheon",
+     "rent": 370000
+    },
+    {
+     "id": "wonju",
+     "name": "Wonju",
+     "rent": 310000
+    },
+    {
+     "id": "gangneung",
+     "name": "Gangneung",
+     "rent": 330000
+    },
+    {
+     "id": "donghae",
+     "name": "Donghae",
+     "rent": 300000
+    },
+    {
+     "id": "sokcho",
+     "name": "Sokcho",
+     "rent": 290000
+    },
+    {
+     "id": "samcheok",
+     "name": "Samcheok",
+     "rent": 330000
+    },
+    {
+     "id": "taebaek",
+     "name": "Taebaek",
+     "rent": 330000
+    }
+   ]
+  },
+  {
+   "id": "north-chungcheong",
+   "name": "North Chungcheong",
+   "deposit": 2000000,
+   "cities": [
+    {
+     "id": "cheongju",
+     "name": "Cheongju",
+     "rent": 380000
+    },
+    {
+     "id": "chungju",
+     "name": "Chungju",
+     "rent": 360000
+    },
+    {
+     "id": "jecheon",
+     "name": "Jecheon",
+     "rent": 360000
+    },
+    {
+     "id": "eumseong",
+     "name": "Eumseong",
+     "rent": 310000
+    },
+    {
+     "id": "jincheon",
+     "name": "Jincheon",
+     "rent": 330000
+    }
+   ]
+  },
+  {
+   "id": "south-chungcheong",
+   "name": "South Chungcheong",
+   "deposit": 2000000,
+   "cities": [
+    {
+     "id": "cheonan",
+     "name": "Cheonan",
+     "rent": 390000
+    },
+    {
+     "id": "asan",
+     "name": "Asan",
+     "rent": 350000
+    },
+    {
+     "id": "seosan",
+     "name": "Seosan",
+     "rent": 320000
+    },
+    {
+     "id": "dangjin",
+     "name": "Dangjin",
+     "rent": 330000
+    },
+    {
+     "id": "gongju",
+     "name": "Gongju",
+     "rent": 320000
+    },
+    {
+     "id": "nonsan",
+     "name": "Nonsan",
+     "rent": 350000
+    },
+    {
+     "id": "boryeong",
+     "name": "Boryeong",
+     "rent": 320000
+    }
+   ]
+  },
+  {
+   "id": "north-jeolla",
+   "name": "North Jeolla",
+   "deposit": 2000000,
+   "cities": [
+    {
+     "id": "jeonju",
+     "name": "Jeonju",
+     "rent": 360000
+    },
+    {
+     "id": "iksan",
+     "name": "Iksan",
+     "rent": 340000
+    },
+    {
+     "id": "gunsan",
+     "name": "Gunsan",
+     "rent": 310000
+    },
+    {
+     "id": "jeongeup",
+     "name": "Jeongeup",
+     "rent": 280000
+    },
+    {
+     "id": "namwon",
+     "name": "Namwon",
+     "rent": 280000
+    },
+    {
+     "id": "gimje",
+     "name": "Gimje",
+     "rent": 340000
+    }
+   ]
+  },
+  {
+   "id": "south-jeolla",
+   "name": "South Jeolla",
+   "deposit": 2000000,
+   "cities": [
+    {
+     "id": "suncheon",
+     "name": "Suncheon",
+     "rent": 360000
+    },
+    {
+     "id": "yeosu",
+     "name": "Yeosu",
+     "rent": 340000
+    },
+    {
+     "id": "mokpo",
+     "name": "Mokpo",
+     "rent": 350000
+    },
+    {
+     "id": "gwangyang",
+     "name": "Gwangyang",
+     "rent": 330000
+    },
+    {
+     "id": "naju",
+     "name": "Naju",
+     "rent": 350000
+    }
+   ]
+  },
+  {
+   "id": "north-gyeongsang",
+   "name": "North Gyeongsang",
+   "deposit": 2000000,
+   "cities": [
+    {
+     "id": "pohang",
+     "name": "Pohang",
+     "rent": 370000
+    },
+    {
+     "id": "gumi",
+     "name": "Gumi",
+     "rent": 340000
+    },
+    {
+     "id": "gyeongju",
+     "name": "Gyeongju",
+     "rent": 360000
+    },
+    {
+     "id": "andong",
+     "name": "Andong",
+     "rent": 330000
+    },
+    {
+     "id": "gimcheon",
+     "name": "Gimcheon",
+     "rent": 300000
+    },
+    {
+     "id": "gyeongsan",
+     "name": "Gyeongsan",
+     "rent": 290000
+    },
+    {
+     "id": "yeongju",
+     "name": "Yeongju",
+     "rent": 310000
+    }
+   ]
+  },
+  {
+   "id": "south-gyeongsang",
+   "name": "South Gyeongsang",
+   "deposit": 3000000,
+   "cities": [
+    {
+     "id": "changwon",
+     "name": "Changwon",
+     "rent": 400000
+    },
+    {
+     "id": "gimhae",
+     "name": "Gimhae",
+     "rent": 370000
+    },
+    {
+     "id": "jinju",
+     "name": "Jinju",
+     "rent": 310000
+    },
+    {
+     "id": "yangsan",
+     "name": "Yangsan",
+     "rent": 350000
+    },
+    {
+     "id": "geoje",
+     "name": "Geoje",
+     "rent": 310000
+    },
+    {
+     "id": "tongyeong",
+     "name": "Tongyeong",
+     "rent": 320000
+    },
+    {
+     "id": "sacheon",
+     "name": "Sacheon",
+     "rent": 350000
+    },
+    {
+     "id": "miryang",
+     "name": "Miryang",
+     "rent": 370000
+    }
+   ]
+  },
+  {
+   "id": "jeju",
+   "name": "Jeju",
+   "deposit": 3000000,
+   "cities": [
+    {
+     "id": "jeju-city",
+     "name": "Jeju City",
+     "rent": 500000
+    },
+    {
+     "id": "seogwipo",
+     "name": "Seogwipo",
+     "rent": 480000
+    }
+   ]
+  }
+ ],
+ "sample": true,
+ "updated": "2026-12-19",
+ "sources": []
+}

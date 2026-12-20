@@ -1,0 +1,160 @@
+import type { BenefitType, Lang } from './types';
+import type { RowKey, RowTag, Verdict } from './calc';
+
+type Dict = {
+  title1: string; title2: string; title3: string; intro: string;
+  where: string; income: string; country: string; citiesLabel: string;
+  search: (n: number, region: string) => string; selected: (n: number) => string;
+  selectAll: string; clear: string; noMatch: string;
+  salary: string; benefits: string; addBenefit: string; remove: string;
+  living: string; alone: string; shared: string; savings: string;
+  pickCity: string; youWouldHave: (city: string) => string; youWouldBeShort: (city: string) => string;
+  afterBills: string; moneyIn: string; salaryPlus: (b: string) => string; costsMonth: string;
+  ofMoneyIn: (pct: string) => string; moveIn: string;
+  depositMonths: (m: number) => string; depositAmount: (a: string) => string; noDeposit: string;
+  plusFirstRent: string; leftOver: string;
+  compareTitle: string; compareHint: string; left: string; rent: string;
+  breakdownTitle: (city: string) => string; breakdownHint: (date: string) => string;
+  totalMonth: string; reset: string; resetLabel: (row: string) => string;
+  tipsTitle: string; tipCheaper: (city: string, amount: string, focus: string) => string;
+  tipShare: (amount: string) => string; tipSave: (amount: string, months: number | null) => string;
+  sampleNotice: string; footer: string; sources: string; loading: string; loadError: string;
+  verdict: Record<Verdict, string>;
+  verdictText: Record<Verdict, string>;
+  tags: Record<RowTag, string>;
+  tagHelp: Record<RowTag, string>;
+  rows: Record<RowKey, [string, string]>;
+  rowsKR: Partial<Record<RowKey, [string, string]>>;
+  benefitNames: Record<BenefitType, [string, string]>;
+  perMonth: (label: string) => string;
+};
+
+const en: Dict = {
+  title1: 'Can you afford your ', title2: 'own place', title3: '?',
+  intro: "Choose where you'd like to live and tell us what you earn. We fill in rent and living costs from official price data, and you can correct anything you already know.",
+  where: 'Where', income: 'Your income', country: 'Country', citiesLabel: "Cities you're considering",
+  search: (n, r) => `Search ${n} places in ${r}`, selected: (n) => `${n} selected`,
+  selectAll: 'Select all', clear: 'Clear', noMatch: 'No places match your search.',
+  salary: 'Net monthly salary', benefits: 'Benefits from your employer', addBenefit: '+ Add a benefit', remove: 'Remove',
+  living: 'Living', alone: 'Alone', shared: 'With a partner or roommate (split rent and bills)', savings: 'Savings for the move',
+  pickCity: 'Pick at least one city on the left to see your costs.',
+  youWouldHave: (c) => `In ${c} you would have`, youWouldBeShort: (c) => `In ${c} you would be short`,
+  afterBills: 'each month after all bills', moneyIn: 'Money in', salaryPlus: (b) => `Salary + ${b} benefits`,
+  costsMonth: 'Costs per month', ofMoneyIn: (p) => `${p} of money in`, moveIn: 'Needed to move in',
+  depositMonths: (m) => `${m} month${m === 1 ? '' : 's'} deposit`, depositAmount: (a) => `${a} deposit`, noDeposit: 'No deposit',
+  plusFirstRent: ' + first rent + basics', leftOver: 'Left over',
+  compareTitle: 'Your cities side by side', compareHint: 'Choose a city to see its full breakdown.', left: 'left', rent: 'rent',
+  breakdownTitle: (c) => `Monthly costs in ${c}`,
+  breakdownHint: (d) => `Know what you'd pay? Type over our figure. Prices updated ${d}.`,
+  totalMonth: 'Total per month', reset: 'Reset', resetLabel: (r) => `Reset ${r} to our figure`,
+  tipsTitle: 'Worth knowing',
+  tipCheaper: (c, a, f) => `Rent in ${c} is about ${a} a month lower than in ${f}.`,
+  tipShare: (a) => `Sharing with one other person would save you about ${a} a month.`,
+  tipSave: (a, m) => `You need about ${a} more saved before moving${m ? `, around ${m} month${m === 1 ? '' : 's'} at your current surplus` : ''}.`,
+  sampleNotice: 'Early version: the prices below are sample figures while we connect the official data sources.',
+  footer: 'Livora gives an estimate, not financial advice. Prices come from official statistics where available.',
+  sources: 'Sources', loading: 'Loading prices…', loadError: "We couldn't load the price data. Please try again.",
+  verdict: { comfortable: 'Comfortable', tight: 'Tight', notYet: 'Not yet' },
+  verdictText: {
+    comfortable: 'You cover every bill and keep a healthy buffer.',
+    tight: 'The bills are covered, but there is little room for surprises.',
+    notYet: 'Your costs are too close to, or above, what comes in.',
+  },
+  tags: { official: 'Official data', yearly: 'Yearly figure', estimate: 'Estimate', yours: 'Yours', covered: 'Covered' },
+  tagHelp: {
+    official: 'fetched from government statistics', yearly: 'official yearly average', estimate: 'our best average',
+    yours: 'you typed it', covered: 'paid by your employer',
+  },
+  rows: {
+    rent: ['Rent', 'One-bedroom home, typical rent'],
+    util: ['Water, insurance, local taxes', 'Tenant insurance, water, waste tax'],
+    energy: ['Electricity and heating', 'Average for a small home'],
+    internet: ['Internet', 'Home connection'],
+    mobile: ['Phone', 'Mobile subscription'],
+    food: ['Groceries', 'One adult cooking at home'],
+    transport: ['Transport', 'Monthly public transport pass'],
+    other: ['Other fixed costs', 'Loans, subscriptions, gym, pets'],
+  },
+  rowsKR: {
+    rent: ['Rent', 'Monthly rent (wolse), one-room'],
+    util: ['Maintenance fee', 'Gwanribi, often includes water'],
+  },
+  benefitNames: {
+    meal: ['Meal vouchers', 'Can only be spent on food'],
+    eco: ['Eco vouchers', 'Yearly amount ÷ 12'],
+    car: ['Company car with fuel card', 'Transport cost set to 0'],
+    phone: ['Phone and internet paid by employer', 'Phone and internet set to 0'],
+    commute: ['Commuting allowance', 'Per month'],
+    other: ['Other benefit', 'Per month'],
+  },
+  perMonth: (l) => `${l} per month`,
+};
+
+const nl: Dict = {
+  title1: 'Kun je een ', title2: 'eigen plek', title3: ' betalen?',
+  intro: 'Kies waar je wilt wonen en vul in wat je verdient. Wij vullen huur en levenskosten in op basis van officiële prijsgegevens, en je kunt alles aanpassen wat je zelf al weet.',
+  where: 'Waar', income: 'Je inkomen', country: 'Land', citiesLabel: 'Gemeenten die je overweegt',
+  search: (n, r) => `Zoek in ${n} plaatsen in ${r}`, selected: (n) => `${n} geselecteerd`,
+  selectAll: 'Alles selecteren', clear: 'Wissen', noMatch: 'Geen plaatsen gevonden.',
+  salary: 'Netto maandloon', benefits: 'Extralegale voordelen', addBenefit: '+ Voordeel toevoegen', remove: 'Verwijderen',
+  living: 'Wonen', alone: 'Alleen', shared: 'Met partner of huisgenoot (huur en rekeningen delen)', savings: 'Spaargeld voor de verhuis',
+  pickCity: 'Kies links minstens één gemeente om je kosten te zien.',
+  youWouldHave: (c) => `In ${c} hou je over`, youWouldBeShort: (c) => `In ${c} kom je tekort`,
+  afterBills: 'per maand na alle rekeningen', moneyIn: 'Inkomsten', salaryPlus: (b) => `Loon + ${b} voordelen`,
+  costsMonth: 'Kosten per maand', ofMoneyIn: (p) => `${p} van je inkomsten`, moveIn: 'Nodig om te verhuizen',
+  depositMonths: (m) => `${m} maand${m === 1 ? '' : 'en'} waarborg`, depositAmount: (a) => `${a} waarborg`, noDeposit: 'Geen waarborg',
+  plusFirstRent: ' + eerste huur + basisinrichting', leftOver: 'Over',
+  compareTitle: 'Je gemeenten naast elkaar', compareHint: 'Kies een gemeente om alle kosten te zien.', left: 'over', rent: 'huur',
+  breakdownTitle: (c) => `Maandelijkse kosten in ${c}`,
+  breakdownHint: (d) => `Weet je wat je zou betalen? Typ over ons bedrag. Prijzen bijgewerkt op ${d}.`,
+  totalMonth: 'Totaal per maand', reset: 'Herstel', resetLabel: (r) => `Zet ${r} terug naar ons bedrag`,
+  tipsTitle: 'Goed om te weten',
+  tipCheaper: (c, a, f) => `De huur in ${c} ligt ongeveer ${a} per maand lager dan in ${f}.`,
+  tipShare: (a) => `Samenwonen met één andere persoon bespaart je ongeveer ${a} per maand.`,
+  tipSave: (a, m) => `Je moet nog ongeveer ${a} sparen voor je verhuist${m ? `, ongeveer ${m} maand${m === 1 ? '' : 'en'} aan je huidige overschot` : ''}.`,
+  sampleNotice: 'Vroege versie: de prijzen hieronder zijn voorbeeldbedragen terwijl we de officiële gegevensbronnen koppelen.',
+  footer: 'Livora geeft een schatting, geen financieel advies. Prijzen komen waar mogelijk uit officiële statistieken.',
+  sources: 'Bronnen', loading: 'Prijzen laden…', loadError: 'De prijsgegevens konden niet geladen worden. Probeer het opnieuw.',
+  verdict: { comfortable: 'Comfortabel', tight: 'Krap', notYet: 'Nog niet' },
+  verdictText: {
+    comfortable: 'Je betaalt alle rekeningen en houdt een gezonde buffer over.',
+    tight: 'De rekeningen zijn betaald, maar er is weinig ruimte voor onverwachte kosten.',
+    notYet: 'Je kosten liggen te dicht bij of boven wat er binnenkomt.',
+  },
+  tags: { official: 'Officiële data', yearly: 'Jaarcijfer', estimate: 'Schatting', yours: 'Van jou', covered: 'Gedekt' },
+  tagHelp: {
+    official: 'uit overheidsstatistieken', yearly: 'officieel jaargemiddelde', estimate: 'ons beste gemiddelde',
+    yours: 'zelf ingevuld', covered: 'betaald door je werkgever',
+  },
+  rows: {
+    rent: ['Huur', 'Woning met één slaapkamer, gangbare huur'],
+    util: ['Water, verzekering, gemeentebelasting', 'Brandverzekering huurder, water, afvalbelasting'],
+    energy: ['Elektriciteit en verwarming', 'Gemiddelde voor een kleine woning'],
+    internet: ['Internet', 'Thuisaansluiting'],
+    mobile: ['Gsm', 'Gsm-abonnement'],
+    food: ['Boodschappen', 'Eén volwassene die thuis kookt'],
+    transport: ['Vervoer', 'Maandabonnement openbaar vervoer'],
+    other: ['Andere vaste kosten', 'Leningen, abonnementen, sport, huisdieren'],
+  },
+  rowsKR: {
+    rent: ['Huur', 'Maandhuur (wolse), studio'],
+    util: ['Beheerkosten', 'Gwanribi, vaak inclusief water'],
+  },
+  benefitNames: {
+    meal: ['Maaltijdcheques', 'Alleen voor voeding'],
+    eco: ['Ecocheques', 'Jaarbedrag ÷ 12'],
+    car: ['Bedrijfswagen met tankkaart', 'Vervoerskosten op 0 gezet'],
+    phone: ['Gsm en internet van je werkgever', 'Gsm en internet op 0 gezet'],
+    commute: ['Woon-werkvergoeding', 'Per maand'],
+    other: ['Ander voordeel', 'Per maand'],
+  },
+  perMonth: (l) => `${l} per maand`,
+};
+
+export const dict: Record<Lang, Dict> = { en, nl };
+
+export function initialLang(): Lang {
+  const saved = typeof localStorage !== 'undefined' ? localStorage.getItem('livora.lang') : null;
+  if (saved === 'en' || saved === 'nl') return saved;
+  return typeof navigator !== 'undefined' && navigator.language?.toLowerCase().startsWith('nl') ? 'nl' : 'en';
+}
