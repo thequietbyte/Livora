@@ -9,59 +9,32 @@ jobs:
   explore:
     runs-on: ubuntu-latest
     steps:
-      - name: Belgian sale prices and mortgage rates
+      - name: Statbel sale prices file
         run: |
           python3 - <<'PY'
-          import json, re, urllib.request
-          def get(url, n=400):
-              req = urllib.request.Request(url, headers={"User-Agent": "livora-data/1.0"})
-              try:
-                  with urllib.request.urlopen(req, timeout=120) as r:
-                      b = r.read()
-                      print('=====', url, r.status, r.headers.get('Content-Type'), len(b))
-                      return b
-              except Exception as e:
-                  print('=====', url, 'ERR', e)
-                  return b''
-          # FPS Finance catalogue: anything about sales / buyers / prices
-          cat = json.loads(get('https://opendata.fin.belgium.be/download/JSON/config_EN.json') or b'[]')
-          seen = set()
-          for e in cat:
-              t = json.dumps(e)[:4000]
-              key = (e.get('UUID'), e.get('Format'))
-              name = e.get('Title') or e.get('Name') or ''
-              if key in seen: continue
-              seen.add(key)
-              print('CAT', e.get('UUID'), e.get('Format'), e.get('versionID'), name, [k for k in e.keys()])
-          for e in cat:
-              if re.search(r'(?i)sale|buyer|price|sold|transaction', json.dumps(e)):
-                  print('MATCH', json.dumps(e)[:2500])
-                  break
-          # Statbel open data pages and files
-          for u in ['https://statbel.fgov.be/en/open-data/real-estate-sales-according-nature-property-deed-sale-municipalities',
-                    'https://statbel.fgov.be/nl/open-data/vastgoedverkopen-volgens-de-aard-van-het-goed-de-verkoopakte-gemeenten',
-                    'https://statbel.fgov.be/en/open-data/real-estate-sales-according-nature-property-deed-sale-belgium',
-                    'https://statbel.fgov.be/sites/default/files/files/opendata/immo/vastgoed_2010_9999.zip',
-                    'https://statbel.fgov.be/robots.txt']:
-              b = get(u)
-              txt = b[:200000].decode('utf-8', 'replace')
-              print('  captcha?', 'What code is in the image' in txt or 'support ID' in txt)
-              for m in sorted(set(re.findall(r'href="([^"]+\.(?:zip|xlsx|txt|csv))"', txt)))[:40]:
-                  print('  LINK', m)
-          # be.STAT public API
-          for u in ['https://bestat.statbel.fgov.be/bestat/api/views/fa9b51ee-1887-43a7-8954-96a5c73425b5/result/CSV',
-                    'https://bestat.statbel.fgov.be/bestat/api/views/fa9b51ee-1887-43a7-8954-96a5c73425b5',
-                    'https://bestat.statbel.fgov.be/bestat/api/views']:
-              b = get(u)
-              print(b[:1500].decode('utf-8', 'replace'))
-          # Mortgage rates: ECB data portal (figures compiled by the NBB) and NBB.Stat
-          for k in ['M.BE.B.A2C.A.R.A.2250.EUR.N', 'M.BE.B.A2C.O.R.A.2250.EUR.N', 'M.BE.B.A2C.F.R.A.2250.EUR.N', 'M.BE.B.A2C.A.I.A.2250.EUR.R', 'M.BE.B.A2C.AM.R.A.2250.EUR.N']:
-              b = get(f'https://data-api.ecb.europa.eu/service/data/MIR/{k}?format=csvdata&lastNObservations=2')
-              lines = b.decode('utf-8', 'replace').splitlines()
-              if lines:
-                  h = lines[0].split(',')
-                  for l in lines[1:]:
-                      v = dict(zip(h, l.split(',')))
-                      print('  ', v.get('TIME_PERIOD'), v.get('OBS_VALUE'), v.get('TITLE', '')[:150])
-          get('https://nsidisseminate-stat.nbb.be/rest/dataflow/all/all/latest')
+          import csv, io, urllib.request, zipfile, collections
+          def get(u):
+              req = urllib.request.Request(u, headers={"User-Agent": "livora-data/1.0"})
+              with urllib.request.urlopen(req, timeout=300) as r:
+                  return r.read()
+          print(get('https://statbel.fgov.be/robots.txt').decode())
+          z = zipfile.ZipFile(io.BytesIO(get('https://statbel.fgov.be/sites/default/files/files/opendata/immo/vastgoed_2010_9999.zip')))
+          print(z.namelist())
+          name = z.namelist()[0]
+          raw = z.read(name)
+          text = raw.decode('utf-8-sig', 'replace')
+          print(text[:1500])
+          delim = '|' if text.count('|') > text.count(';') else ';'
+          rows = list(csv.DictReader(io.StringIO(text), delimiter=delim))
+          print(len(rows), list(rows[0].keys()))
+          for k in rows[0].keys():
+              vals = collections.Counter(r[k] for r in rows)
+              if len(vals) < 60: print(k, vals.most_common(60))
+              else: print(k, len(vals), list(vals)[:8])
+          last = [r for r in rows if r.get('CD_YEAR') == max(x.get('CD_YEAR','') for x in rows)]
+          print('LAST YEAR rows', len(last))
+          for r in last[:40]: print(r)
+          for r in rows:
+              if r.get('CD_REFNIS') in ('11002', '44021', '21004', '62063', '24062'):
+                  if r.get('CD_YEAR') >= '2024': print(r)
           PY
