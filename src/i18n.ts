@@ -49,7 +49,7 @@ type Dict = {
   totalMonth: string; reset: string; resetLabel: (row: string) => string;
   tipsTitle: string; tipCheaper: (city: string, amount: string, focus: string) => string;
   tipShare: (amount: string) => string; tipSave: (amount: string, months: number | null) => string;
-  sampleNotice: string; footer: string; sources: string; loading: string; loadError: string;
+  sampleNotice: string; footer: string; support: string; supportAria: string; supportFooter: string; sources: string; loading: string; loadError: string;
   verdict: Record<Verdict, string>;
   verdictText: Record<Verdict, string>;
   tags: Record<RowTag, string>;
@@ -106,6 +106,9 @@ const en: Dict = {
   tipSave: (a, m) => `You need about ${a} more saved before moving${m ? `, around ${m} month${m === 1 ? '' : 's'} at your current surplus` : ''}.`,
   sampleNotice: 'Early version: the prices below are sample figures while we connect the official data sources.',
   footer: 'Livora gives an estimate, not financial advice. Prices come from official statistics where available.',
+  support: 'Buy me a coffee',
+  supportAria: 'Buy me a coffee (opens in a new tab)',
+  supportFooter: 'Livora is free. If it helped you, you can buy me a coffee.',
   sources: 'Sources', loading: 'Loading prices…', loadError: "We couldn't load the price data. Please try again.",
   verdict: { comfortable: 'Comfortable', tight: 'Tight', notYet: 'Not yet' },
   verdictText: {
@@ -270,6 +273,9 @@ const nl: Dict = {
   tipSave: (a, m) => `Je moet nog ongeveer ${a} sparen voor je verhuist${m ? `, ongeveer ${m} maand${m === 1 ? '' : 'en'} aan je huidige overschot` : ''}.`,
   sampleNotice: 'Vroege versie: de prijzen hieronder zijn voorbeeldbedragen terwijl we de officiële gegevensbronnen koppelen.',
   footer: 'Livora geeft een schatting, geen financieel advies. Prijzen komen waar mogelijk uit officiële statistieken.',
+  support: 'Trakteer op een koffie',
+  supportAria: 'Trakteer op een koffie (opent in een nieuw tabblad)',
+  supportFooter: 'Livora is gratis. Heeft het je geholpen? Trakteer me dan op een koffie.',
   sources: 'Bronnen', loading: 'Prijzen laden…', loadError: 'De prijsgegevens konden niet geladen worden. Probeer het opnieuw.',
   verdict: { comfortable: 'Comfortabel', tight: 'Krap', notYet: 'Nog niet' },
   verdictText: {

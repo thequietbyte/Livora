@@ -588,6 +588,16 @@ export default function App() {
   }
 }
 
+const COFFEE_URL = 'https://buymeacoffee.com/thequietbyte';
+
+function CoffeeIcon() {
+  return (
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M17 8h1a4 4 0 0 1 0 8h-1" /><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8z" /><path d="M6 2v2" /><path d="M10 2v2" /><path d="M14 2v2" />
+    </svg>
+  );
+}
+
 function Shell({ lang, setLang, children }: { lang: Lang; setLang: (l: Lang) => void; children: React.ReactNode }) {
   return (
     <div className="page">
@@ -598,14 +608,23 @@ function Shell({ lang, setLang, children }: { lang: Lang; setLang: (l: Lang) => 
           </div>
           <span className="brand-name">Livora</span>
         </div>
-        <div className="lang" role="group" aria-label="Language">
-          {(['en', 'nl'] as Lang[]).map((l) => (
-            <button key={l} type="button" aria-pressed={lang === l} className={lang === l ? 'on' : ''} onClick={() => setLang(l)}>{l.toUpperCase()}</button>
-          ))}
+        <div className="header-actions">
+          <a className="coffee" href={COFFEE_URL} target="_blank" rel="noopener noreferrer" aria-label={dict[lang].supportAria}>
+            <CoffeeIcon />
+            <span className="coffee-label">{dict[lang].support}</span>
+          </a>
+          <div className="lang" role="group" aria-label="Language">
+            {(['en', 'nl'] as Lang[]).map((l) => (
+              <button key={l} type="button" aria-pressed={lang === l} className={lang === l ? 'on' : ''} onClick={() => setLang(l)}>{l.toUpperCase()}</button>
+            ))}
+          </div>
         </div>
       </header>
       <main className="main">{children}</main>
-      <footer className="footer">{dict[lang].footer}</footer>
+      <footer className="footer">
+        <p>{dict[lang].footer}</p>
+        <p><a href={COFFEE_URL} target="_blank" rel="noopener noreferrer">{dict[lang].supportFooter}</a></p>
+      </footer>
     </div>
   );
 }
