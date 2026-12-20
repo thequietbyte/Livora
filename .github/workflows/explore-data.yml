@@ -10,7 +10,9 @@ permissions:
 
 jobs:
   explore:
-    ru      - uses: actions/checkout@v4
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
       - name: Belgian sale prices and mortgage rate (one-off run on this branch)
         run: |
           python3 scripts/fetch_be_buy.py
