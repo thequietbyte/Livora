@@ -9,20 +9,38 @@ jobs:
   explore:
     runs-on: ubuntu-latest
     steps:
-      - name: rt.molit.go.kr download page details
+      - name: rt.molit.go.kr test download
         run: |
-          curl -sS -L --max-time 60 -A "Mozilla/5.0" "https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=" -o xls.html
           python3 - <<'PY'
-          import re
-          s = open('xls.html', encoding='utf-8', errors='replace').read()
-          for fn in ('fnValidation', 'fnCSVDown', 'fnDownDataCheck', 'fnSetThing', 'fnChange'):
-              i = s.find('function ' + fn)
-              if i >= 0:
-                  print('=====', fn); print(s[i:i+2500])
-          for m in re.finditer(r'<select[^>]*>.*?</select>', s, re.S):
-              print('=====', re.sub(r'\s+', ' ', m.group(0))[:1500])
-          for m in re.finditer(r'<input[^>]*(radio|hidden)[^>]*>', s):
-              print(m.group(0))
-          i = s.find('frm_xls'); print('===== form area'); print(re.sub(r'\n\s*\n', '\n', s[i:i+6000]))
+          import re, urllib.request, urllib.parse, http.cookiejar, json, io, csv
+          jar = http.cookiejar.CookieJar()
+          op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))
+          op.addheaders = [('User-Agent', 'Mozilla/5.0 livora-data'), ('Referer', 'https://rt.molit.go.kr/pt/xls/xls.do?mobileAt=')]
+          base = 'https://rt.molit.go.kr'
+          page = op.open(base + '/pt/xls/xls.do?mobileAt=', timeout=60).read().decode('utf-8', 'replace')
+          print('cmm urls:', sorted(set(re.findall(r'/cmm/\w+\.do', page))))
+          i = page.find('srhSidoCd'); 
+          for m in re.finditer(r'.{0,300}(Sido|sido)List.{0,300}', page): print('CTX', m.group(0)[:600])
+          def post(path, form):
+              data = urllib.parse.urlencode(form).encode()
+              return op.open(base + path, data=data, timeout=300).read()
+          form = dict(srhThingNo='D', srhDelngSecd='2', srhAddrGbn='1', srhLfstsSecd='1', srhSidoCd='', srhSggCd='', srhEmdCd='', srhLoadCd='', srhHsmpCd='', srhArea='', srhLrArea='', srhFromAmount='', srhToAmount='', srhNewRonSecd='', srhFromDt='2026-10-01', srhToDt='2026-10-31', sidoNm='', sggNm='', emdNm='', loadNm='', areaNm='', hsmpNm='', mobileAt='')
+          for path in ('/cmm/ptSidoList.do', '/cmm/ptSggList.do'):
+              try:
+                  out = post(path, form | {'srhSidoCd': '11000'} if 'Sgg' in path else form)
+                  print(path, out[:800])
+              except Exception as e:
+                  print(path, 'ERR', e)
+          print('check', post('/pt/xls/ptXlsDownDataCheck.do', form)[:300])
+          raw = post('/pt/xls/ptXlsCSVDown.do', form)
+          print('csv bytes', len(raw))
+          for enc in ('cp949', 'utf-8-sig'):
+              try:
+                  text = raw.decode(enc); print('encoding', enc); break
+              except UnicodeDecodeError:
+                  pass
+          lines = text.splitlines()
+          print('\n'.join(lines[:30]))
+          print('lines', len(lines))
           PY
 
