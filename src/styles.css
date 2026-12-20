@@ -162,3 +162,16 @@ button { font: inherit; }
 .share-ok { color: var(--ok) !important; font-weight: 600; }
 .warn { color: var(--bad); }
 .small { font-size: 13px; }
+
+/* Currency conversion note under the salary */
+.cur { font-weight: 500; color: var(--muted); }
+.fx { margin: -4px 0 0; padding: 12px 14px; border-radius: 10px; background: #EEF3FD; border-left: 4px solid #6E92DB; color: var(--ink-2); font-size: 14px; }
+.fx-warn { background: #FBF1DC; border-left-color: #E2A33B; color: #6E4B08; }
+.fx-head { font-weight: 700; margin-bottom: 6px; }
+.fx-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; font-size: 18px; margin-bottom: 6px; text-align: left; }
+.fx-from { color: var(--muted); }
+.fx-arrow { color: #6E92DB; font-weight: 700; }
+.fx-to { font-weight: 700; color: var(--ink); }
+.fx-small { margin: 2px 0 0; font-size: 13px; color: var(--muted); }
+.fx-small a { color: inherit; }
+.hero-fx { margin-top: 4px; font-size: 14px; opacity: .8; }

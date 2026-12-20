@@ -33,6 +33,12 @@ type Dict = {
   rentAdjusted: (official: string) => string;
   rentHand: string;
   sharedAlso: (n: number, amount: string) => string;
+  inCurrency: (name: string, symbol: string) => string;
+  fx: {
+    title: string; rate: (r: string) => string; source: (name: string, date: string) => string;
+    benefitsToo: string; edit: string; savingsFrom: (from: string, to: string) => string;
+    about: (amount: string) => string; salaryWas: (amount: string) => string; failed: (from: string, to: string) => string;
+  };
   share: {
     title: string; intro: (city: string) => string; sent: string; never: string;
     agree: string; button: string; sending: string; thanks: string; already: (date: string) => string;
@@ -105,6 +111,18 @@ const en: Dict = {
   rentAdjusted: (o) => `Current tenants pay ${o} on average; new leases cost more, so we raised it by the gap seen in the province's big cities`,
   rentHand: 'No official rent figure for this place, so this is our own estimate. Change it if you know better',
   sharedAlso: (n, a) => `${n} people living here shared a median of ${a}`,
+  inCurrency: (n, s) => `in ${n} (${s})`,
+  fx: {
+    title: 'We converted your salary to the local currency',
+    rate: (r) => `Rate used: ${r}`,
+    source: (n, d) => `${n}, ${d}`,
+    benefitsToo: 'Your benefits were converted at the same rate.',
+    edit: 'Will you earn a different amount there? Just type it over.',
+    savingsFrom: (f, to) => `Converted from ${f} to ${to}, same rate as above.`,
+    about: (a) => `That's about ${a}`,
+    salaryWas: (a) => `Your salary: ${a}, converted`,
+    failed: (f, to) => `We couldn't get an exchange rate to convert your ${f} amounts, so we put in a typical salary instead. Please type yours in ${to}.`,
+  },
   share: {
     title: 'Help others in your area',
     intro: (c) => `Typed in what you really pay? You can share those costs anonymously to make the estimates for ${c} more accurate.`,
@@ -183,6 +201,18 @@ const nl: Dict = {
   rentAdjusted: (o) => `Huidige huurders betalen gemiddeld ${o}; een nieuw huurcontract kost meer, dus we tellen het verschil uit de grote steden van de provincie erbij`,
   rentHand: 'Geen officieel huurcijfer voor deze plaats, dus dit is onze eigen schatting. Pas het aan als je het beter weet',
   sharedAlso: (n, a) => `${n} mensen die hier wonen deelden een mediaan van ${a}`,
+  inCurrency: (n, s) => `in ${n} (${s})`,
+  fx: {
+    title: 'We hebben je loon omgerekend naar de lokale munt',
+    rate: (r) => `Gebruikte koers: ${r}`,
+    source: (n, d) => `${n}, ${d}`,
+    benefitsToo: 'Je voordelen zijn aan dezelfde koers omgerekend.',
+    edit: 'Verdien je daar een ander bedrag? Typ het gewoon over.',
+    savingsFrom: (f, to) => `Omgerekend van ${f} naar ${to}, zelfde koers als hierboven.`,
+    about: (a) => `Dat is ongeveer ${a}`,
+    salaryWas: (a) => `Je loon: ${a}, omgerekend`,
+    failed: (f, to) => `We konden geen wisselkoers ophalen om je bedragen in ${f} om te rekenen, dus vulden we een gangbaar loon in. Typ het jouwe in ${to}.`,
+  },
   share: {
     title: 'Help anderen in je buurt',
     intro: (c) => `Heb je ingevuld wat je echt betaalt? Deel die kosten anoniem, zodat de schattingen voor ${c} nauwkeuriger worden.`,
