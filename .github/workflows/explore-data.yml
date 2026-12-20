@@ -9,46 +9,30 @@ jobs:
   explore:
     runs-on: ubuntu-latest
     steps:
-      - name: Philippines, PSA OpenSTAT tables
+      - name: Philippines, table variables
         run: |
           python3 - <<'PY'
           import json, urllib.request
           base = 'https://openstat.psa.gov.ph/PXWeb/api/v1/en/DB/'
-          def get(p):
-              req = urllib.request.Request(base + p, headers={'User-Agent': 'livora-data'})
-              with urllib.request.urlopen(req, timeout=60) as r:
-                  return json.load(r)
-          def walk(p, depth=0):
+          for t in ('1E/IE/0071E3ATME0.px', '1E/IE/0101E3ATIE0.px', '2M/PI/CPI/2018NEW/0012M4ACP22.px'):
               try:
-                  items = get(p)
-              except Exception as e:
-                  print('  ' * depth, p, 'ERR', e); return
-              for it in items:
-                  if it.get('type') == 'l':
-                      print('  ' * depth, '[', it['id'], ']', it['text'])
-                      if depth < 3: walk(p + it['id'] + '/', depth + 1)
-                  else:
-                      print('  ' * depth, '-', p + it['id'], '|', it['text'])
-          for p in ('1E/', '2M/PI/', '2M/NRP/', '3G/', '3M/', '1F/', '1G/', '3S/'):
-              print('=====', p); walk(p)
-          PY
-      - name: Philippines, CPI table variables
-        run: |
-          python3 - <<'PY'
-          import json, urllib.request
-          url = 'https://openstat.psa.gov.ph/PXWeb/api/v1/en/DB/2M/PI/CPI/2018/0012M4ACP09.px'
-          for u in (url, url.replace('/2M/PI/CPI/2018/', '/2M/PI/CPI/2018NEW/')):
-              try:
-                  with urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'livora-data'}), timeout=60) as r:
+                  with urllib.request.urlopen(urllib.request.Request(base + t, headers={'User-Agent': 'livora-data'}), timeout=60) as r:
                       d = json.load(r)
               except Exception as e:
-                  print(u, 'ERR', e); continue
-              print('=====', u, d.get('title'))
+                  print(t, 'ERR', e); continue
+              print('=====', t, d.get('title'))
               for v in d['variables']:
-                  print('  ', v['code'], len(v['values']), list(zip(v['values'], v['valueTexts']))[:130])
+                  print('  ', v['code'], len(v['values']), list(zip(v['values'], v['valueTexts']))[:400])
           PY
-      - name: Philippines, other sites reachable?
+      - name: Philippines, Meralco rates page
         run: |
-          for u in https://company.meralco.com.ph/news-and-advisories/rates-archives https://psa.gov.ph/statistics/income-expenditure/fies https://www.bsp.gov.ph/statistics/external/day99_data.aspx https://www.erc.gov.ph; do
-            echo "$u -> $(curl -s -o /dev/null -m 30 -A 'Mozilla/5.0 livora-data' -w '%{http_code}' "$u")"
-          done
+          curl -sL -m 60 -A 'Mozilla/5.0 livora-data' -o m.html -w '%{http_code} %{url_effective}\n' https://company.meralco.com.ph/news-and-advisories/rates-archives
+          python3 - <<'PY'
+          import re, html
+          s = open('m.html', encoding='utf-8', errors='replace').read()
+          t = re.sub(r'<script.*?</script>|<style.*?</style>', ' ', s, flags=re.S)
+          t = html.unescape(re.sub(r'<[^>]+>', ' ', t))
+          t = re.sub(r'\s+', ' ', t)
+          print(len(s)); print(t[:3000])
+          for m in re.finditer(r'href="([^"]*rate[^"]*)"', s): print(m.group(1))
+          PY
