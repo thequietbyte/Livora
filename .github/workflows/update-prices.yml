@@ -24,6 +24,8 @@ jobs:
           python-version: '3.12'
       - name: Belgium, rent per municipality
         run: python3 scripts/fetch_be.py
+      - name: Canada, rent per city
+        run: python3 scripts/fetch_ca.py
       - name: Commit new prices
         run: |
           if git diff --quiet -- public/data; then

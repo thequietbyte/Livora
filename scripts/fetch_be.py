@@ -8,8 +8,9 @@ any kind of landlord, rented by a private person, and take the median.
 Municipalities with too few leases have no published figures. They get their
 province's median, labelled as an estimate. In student towns (Leuven,
 Louvain-la-Neuve, Diepenbeek...) cheap student rooms pull the median far below
-what a flat costs, so where the median is under 75% of the province's we also
-use the province median, again labelled, and keep the official figure.
+what a flat costs, so in those campus towns, where the median is under 75% of
+the province's, we also use the province median, again labelled, and keep the
+official figure.
 
 Usage:
   python3 scripts/fetch_be.py                 # download the newest version

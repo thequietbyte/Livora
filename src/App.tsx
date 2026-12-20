@@ -1,11 +1,14 @@
 import { useEffect, useMemo, useState } from 'react';
-import type { BenefitType, CountryData, Inputs, Lang } from './types';
+import type { BenefitType, City, CountryData, Inputs, Lang } from './types';
 import { BENEFIT_EFFECT, evaluate, moneyIn, moveIn, num, type RowKey, type RowTag } from './calc';
 import { dict, initialLang } from './i18n';
 
 /** The three places with the most leases (the main towns), else the first three. */
-function defaultPicks(cities: { id: string; leases?: number }[]) {
-  const ranked = [...cities].sort((a, b) => (b.leases ?? 0) - (a.leases ?? 0));
+// Start with the places that have the most data behind them: most leases, or
+// else an official figure rather than an estimate.
+function defaultPicks(cities: City[]) {
+  const weight = (c: City) => c.leases ?? (c.estimated ? 0 : 1);
+  const ranked = [...cities].sort((a, b) => weight(b) - weight(a));
   return ranked.slice(0, 3).map((c) => c.id);
 }
 
@@ -298,8 +301,18 @@ export default function App() {
           {f.rows.map((r) => {
             const [label, baseNote] = rowText(r.key);
             const range = f.city.range;
+            const rentNoteFor = (c: City) => {
+              const official = money(c.official ?? 0);
+              switch (c.estimated) {
+                case 'rooms': return t.rentRooms(official);
+                case 'adjusted': return t.rentAdjusted(official);
+                case 'none': return t.rentHand;
+                case 'few': return t.rentEstimated;
+                default: return data.rentNote?.[lang] ?? baseNote;
+              }
+            };
             const note = r.key === 'rent' && !r.edited
-              ? [f.city.estimated === 'rooms' ? t.rentRooms(money(f.city.official ?? 0)) : f.city.estimated ? t.rentEstimated : data.rentNote?.[lang] ?? baseNote, range ? t.rentRange(money(range[0] * (inputs!.share === 'two' ? 0.5 : 1)), money(range[1] * (inputs!.share === 'two' ? 0.5 : 1))) : ''].filter(Boolean).join('. ')
+              ? [rentNoteFor(f.city), range ? t.rentRange(money(range[0] * (inputs!.share === 'two' ? 0.5 : 1)), money(range[1] * (inputs!.share === 'two' ? 0.5 : 1))) : ''].filter(Boolean).join('. ')
               : baseNote;
             const shown = r.covered ? '0' : r.edited ? inputs!.overrides[r.overrideKey] : String(Math.round(r.estimate));
             return (

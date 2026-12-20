@@ -17,10 +17,13 @@ export interface City {
   range?: [number, number];
   /** Number of leases the figure is based on. */
   leases?: number;
-  /** Set when the place uses its region's figure: too few leases, or so many
-   *  student rooms that the official median says little about a flat. */
-  estimated?: 'few' | 'rooms';
-  /** The official median, kept when we show a different figure. */
+  /** Set when the rent shown is our estimate rather than the official figure:
+   *  few: too few leases, so the region's figure is used;
+   *  rooms: student rooms pull the median far below what a flat costs;
+   *  adjusted: an average of current tenants' rents, raised to new-lease level;
+   *  none: no official figure at all, a hand estimate. */
+  estimated?: 'few' | 'rooms' | 'adjusted' | 'none';
+  /** The official figure, kept when we show a different one. */
   official?: number;
 }
 

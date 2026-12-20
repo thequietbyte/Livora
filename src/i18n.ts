@@ -30,6 +30,8 @@ type Dict = {
   rentRange: (lo: string, hi: string) => string;
   rentEstimated: string;
   rentRooms: (official: string) => string;
+  rentAdjusted: (official: string) => string;
+  rentHand: string;
 };
 
 const en: Dict = {
@@ -94,6 +96,8 @@ const en: Dict = {
   rentRange: (lo, hi) => `Most rents here are between ${lo} and ${hi}`,
   rentEstimated: 'Too few registered leases here, so we use the province figure',
   rentRooms: (o) => `Student rooms pull the official median down to ${o}, so we use the province figure for a flat`,
+  rentAdjusted: (o) => `Current tenants pay ${o} on average; new leases cost more, so we raised it by the gap seen in the province's big cities`,
+  rentHand: 'No official rent figure for this place, so this is our own estimate. Change it if you know better',
 };
 
 const nl: Dict = {
@@ -158,6 +162,8 @@ const nl: Dict = {
   rentRange: (lo, hi) => `De meeste huurprijzen liggen hier tussen ${lo} en ${hi}`,
   rentEstimated: 'Te weinig geregistreerde huurcontracten, dus we gebruiken het cijfer van de provincie',
   rentRooms: (o) => `Studentenkoten trekken de officiële mediaan omlaag tot ${o}, dus we gebruiken het provinciecijfer voor een appartement`,
+  rentAdjusted: (o) => `Huidige huurders betalen gemiddeld ${o}; een nieuw huurcontract kost meer, dus we tellen het verschil uit de grote steden van de provincie erbij`,
+  rentHand: 'Geen officieel huurcijfer voor deze plaats, dus dit is onze eigen schatting. Pas het aan als je het beter weet',
 };
 
 export const dict: Record<Lang, Dict> = { en, nl };

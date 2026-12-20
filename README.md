@@ -14,16 +14,23 @@ Countries so far: Belgium, Canada, South Korea. Languages: English, Dutch.
 
 Rent and living costs come from official statistics and open government data,
 refreshed three times a year. Each figure in the app is labelled as *Official
-data*, *Yearly figure* or *Estimate*. The current files in `public/data/` are
-**sample figures** (marked `"sample": true`) until the data pipeline is
-connected. The planned sources per country are:
+data*, *Yearly figure* or *Estimate*.
 
-- **Belgium:** FOD Financiën open data (registered lease rents per municipality),
-  Brussels and Walloon rent grids, regulator energy prices, BIPT telecom prices.
-- **Canada:** Statistics Canada quarterly rent statistics, CMHC Rental Market
-  Survey, Market Basket Measure (table 11-10-0066), CRTC price data.
-- **South Korea:** MOLIT rental transaction API (data.go.kr), household
-  spending survey via KOSIS.
+`.github/workflows/update-prices.yml` runs the fetch scripts on 15 January, May
+and September (or by hand from the Actions tab) and commits the new files.
+
+- **Belgium (live):** `scripts/fetch_be.py`. Median registered rent per
+  municipality, FOD Financiën open data. Campus towns and places with too few
+  leases use the province median, labelled.
+- **Canada (live):** `scripts/fetch_ca.py`. Average asking rent of a
+  one-bedroom in 42 big cities (Statistics Canada table 46-10-0092), and the
+  CMHC average rent (table 34-10-0133) raised to new-lease level for about 160
+  smaller centres, labelled. The territories use hand estimates where neither
+  table has a figure.
+- **South Korea (sample):** planned: MOLIT rental transaction API (data.go.kr,
+  needs a `DATA_GO_KR_KEY` repository secret), spending survey via KOSIS.
+
+Costs other than rent are still country-wide estimates in the data files.
 
 ## Develop
 
