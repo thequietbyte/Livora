@@ -13,6 +13,12 @@ contracts may be reported up to 30 days late). Per city or district we take the
 median monthly rent and the median deposit. Places with fewer than 10 such
 contracts use their province's median, labelled as an estimate.
 
+That mix of small homes is the default home type. Each kind is also kept on
+its own per place under "types", along with small apartments (up to 60 m²),
+using the same rules. Goshiwon rooms are not in MOLIT's data at all; the site
+scales the small-home rent for them by a hand-set ratio, labelled as an
+estimate, as it does for any kind a place has too few contracts of.
+
 Usage:
   python3 scripts/fetch_kr.py                  # download from rt.molit.go.kr
   python3 scripts/fetch_kr.py --csv A.csv ...  # use local downloads instead
@@ -39,8 +45,34 @@ BASE = "https://rt.molit.go.kr"
 PAGE = BASE + "/pt/xls/xls.do?mobileAt="
 
 # Officetel, villa (연립/다세대), detached / multi-household house (단독/다가구).
-KINDS = {"D": "officetel", "B": "villa", "C": "house"}
+KINDS = {"D": "officetel", "B": "villa", "C": "house", "A": "apartment"}
+# Kinds in the default "small home" mix; apartments are a home type of their own.
+SMALL_HOME_KINDS = ("D", "B", "C")
 MAX_AREA = 50.0     # m²
+MAX_AREA_APARTMENT = 60.0   # m², the common "24-pyeong" small apartment fits
+
+# Home types: (id, kind code or None, English, Dutch, hint EN, hint NL).
+# The first, the mix of small homes, is the default.
+HOME_TYPES = [
+    ("small", None, "Any small home (up to 50 m²)", "Eender welke kleine woning (tot 50 m²)",
+     "Officetels, villas and one-room flats together", "Officetels, villa's en eenkamerwoningen samen"),
+    ("goshiwon", None, "Goshiwon room", "Goshiwon-kamer",
+     "A tiny furnished room, often with shared kitchen; usually no or a small deposit",
+     "Een heel kleine gemeubelde kamer, vaak met gedeelde keuken; meestal weinig of geen waarborg"),
+    ("officetel", "D", "Officetel", "Officetel",
+     "Studio in a mixed office and housing building", "Studio in een gebouw met kantoren en woningen"),
+    ("oneroom", "C", "One-room in a house (dagagu)", "Eenkamerwoning in een huis (dagagu)",
+     "A studio in a multi-household house", "Een studio in een huis met meerdere wooneenheden"),
+    ("villa", "B", "Villa (small flat)", "Villa (klein appartement)",
+     "A flat in a low-rise building of up to 4 floors", "Een appartement in een laag gebouw van max. 4 verdiepingen"),
+    ("apartment", "A", "Apartment (up to 60 m²)", "Appartement (tot 60 m²)",
+     "A flat in a large apartment complex", "Een appartement in een groot appartementscomplex"),
+]
+# Goshiwon rent compared with the small-home median: around ₩400,000 a month
+# in Seoul against a small-home median near ₩650,000 (our estimate).
+GOSHIWON_RATIO = 0.6
+# Goshiwons ask little or no deposit; ₩500,000 is common.
+GOSHIWON_DEPOSIT = 500_000
 MIN_CONTRACTS = 10
 MONTHS = 6
 
@@ -240,16 +272,19 @@ def city_of(address: str) -> tuple[str, str] | None:
     return sido, parts[1]
 
 
-def build_regions(rows: list[dict]) -> tuple[list[dict], dict]:
+def build_regions(rows: list[dict], kinds: tuple[str, ...] = SMALL_HOME_KINDS,
+                  max_area: float = MAX_AREA) -> tuple[list[dict], dict]:
     groups: dict[str, dict[str, list[tuple[float, float]]]] = {}
     for r in rows:
+        if r.get("_kind", kinds[0]) not in kinds:
+            continue
         if r.get("전월세구분") != "월세":
             continue
         if r.get("계약구분", "신규") not in ("신규", ""):
             continue
         area_key = next((k for k in r if k and "면적" in k), None)
         area = to_num(r.get(area_key, "")) if area_key else None
-        if area is None or area > MAX_AREA:
+        if area is None or area > max_area:
             continue
         rent, deposit = to_num(r.get("월세금(만원)", "")), to_num(r.get("보증금(만원)", ""))
         if not rent or deposit is None:
@@ -298,6 +333,47 @@ def build_regions(rows: list[dict]) -> tuple[list[dict], dict]:
     return regions, stats
 
 
+def add_home_types(regions: list[dict], rows: list[dict]) -> dict[str, float]:
+    """Add each kind's own rent per place under "types"; return each home
+    type's national ratio to the small-home rent."""
+    by_place = {(r["id"], c["id"]): c for r in regions for c in r["cities"]}
+    ratios: dict[str, float] = {"small": 1.0, "goshiwon": GOSHIWON_RATIO}
+    for tid, kind, *_ in HOME_TYPES:
+        if not kind:
+            continue
+        kind_regions, _ = build_regions(rows, (kind,), MAX_AREA_APARTMENT if kind == "A" else MAX_AREA)
+        pairs = []
+        for kr in kind_regions:
+            for kc in kr["cities"]:
+                city = by_place.get((kr["id"], kc["id"]))
+                if not city:
+                    continue
+                typed = {k: kc[k] for k in ("rent", "range", "leases", "deposit", "estimated") if k in kc}
+                city.setdefault("types", {})[tid] = typed
+                if "estimated" not in kc and "estimated" not in city:
+                    pairs.append(kc["rent"] / city["rent"])
+        ratios[tid] = round(statistics.median(pairs), 3) if pairs else 1.0
+        print(f"  {tid}: {len(pairs)} places with their own figure, ratio to small homes {ratios[tid]:.2f}")
+    return ratios
+
+
+def home_types(ratios: dict[str, float], first: str, last: str) -> list[dict]:
+    out = []
+    for tid, kind, en, nl, hint_en, hint_nl in HOME_TYPES:
+        h = {"id": tid, "name": {"en": en, "nl": nl}, "hint": {"en": hint_en, "nl": hint_nl}, "ratio": ratios.get(tid, 1.0)}
+        if kind:
+            h["note"] = {"en": f"Median monthly rent of new leases: {en.lower()}, {first} to {last}",
+                         "nl": f"Mediane maandhuur van nieuwe huurcontracten: {nl.lower()}, {first} tot {last}"}
+            h["ratioNote"] = {"en": f"Across Korea this costs {ratios.get(tid, 1.0):.2f} times the small-home median",
+                              "nl": f"In heel Korea kost dit {ratios.get(tid, 1.0):.2f} keer de mediaan van kleine woningen"}
+        else:
+            h["deposit"] = GOSHIWON_DEPOSIT
+            h["ratioNote"] = {"en": "MOLIT has no goshiwon data; we take about 60% of the small-home median (goshiwon rooms in Seoul go for around ₩400,000)",
+                              "nl": "MOLIT heeft geen cijfers over goshiwons; we nemen ongeveer 60% van de mediaan van kleine woningen (een goshiwon-kamer in Seoel kost rond ₩400.000)"}
+        out.append(h)
+    return out
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--csv", nargs="*", help="local rt.molit.go.kr CSV downloads")
@@ -305,14 +381,20 @@ def main() -> None:
 
     ranges = month_ranges(date.today())
     if args.csv:
-        texts = [open(p, encoding="cp949", errors="replace").read() for p in args.csv]
+        # Local files carry no kind: the apartment file has a 주택유형 column.
+        files = [("", open(p, encoding="cp949", errors="replace").read()) for p in args.csv]
     else:
         print(f"Downloading {len(KINDS) * len(ranges)} files from rt.molit.go.kr ({ranges[0][0]} to {ranges[-1][1]})")
-        texts = [t for _, t in download(KINDS, ranges)]
-    rows = [r for t in texts for r in parse(t)]
+        files = download(KINDS, ranges)
+    rows = []
+    for kind, text in files:
+        for r in parse(text):
+            r["_kind"] = kind or ("A" if r.get("주택유형") == "아파트" else "")
+            rows.append(r)
     if not rows:
         sys.exit("No contracts parsed; the download format may have changed.")
     regions, stats = build_regions(rows)
+    ratios = add_home_types(regions, rows)
     if len(regions) < 10:
         sys.exit(f"Only {len(regions)} provinces found; something is off, keeping the old file.")
 
@@ -322,6 +404,7 @@ def main() -> None:
     data["sample"] = False
     data["updated"] = date.today().isoformat()
     data["rentType"] = "official"
+    data["homeTypes"] = home_types(ratios, first, last)
     data["rentNote"] = {
         "en": f"Median monthly rent of new leases for small homes (officetels, villas, one-room houses up to 50 m²), {first} to {last}",
         "nl": f"Mediane maandhuur van nieuwe huurcontracten voor kleine woningen (officetels, villa's, eenkamerwoningen tot 50 m²), {first} tot {last}",
@@ -329,7 +412,7 @@ def main() -> None:
     data["sources"] = [s for s in data.get("sources", []) if not s["name"].startswith("MOLIT")] + [
         {"name": "MOLIT real transaction price system (국토교통부 실거래가 공개시스템)",
          "url": PAGE,
-         "covers": f"Reported monthly-rent contracts {first} to {last}: rent and deposit per city or district"},
+         "covers": f"Reported monthly-rent contracts {first} to {last}: rent and deposit per city or district, by kind of home (officetel, villa, one-room house, apartment)"},
     ]
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"Wrote {OUT.relative_to(ROOT)}: {len(regions)} provinces, {stats['places']} places "

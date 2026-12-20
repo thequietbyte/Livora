@@ -9,6 +9,14 @@ Sources (Statistics Canada, open data, no key needed):
     people or more. These are rents of current tenants, many of whom signed
     years ago, so they run below what a new lease costs.
 
+Both tables split rents by home type: the asking rents into rooms, studios,
+apartments by bedrooms and houses by bedrooms; CMHC into bachelor (studio)
+and 1, 2 and 3 bedroom units. The one-bedroom apartment is the default home
+type; the others are kept per city under "types" where a table has them.
+Where neither has a figure for a type (rooms and houses outside the big
+cities), the site scales the one-bedroom rent by the national ratio between
+them, labelled as an estimate.
+
 Big cities use the asking rent. Other centres take their CMHC average raised
 by the gap between asking and CMHC rents in the big cities of the same
 province (the national gap where a province has none), labelled as an
@@ -61,6 +69,24 @@ PROVINCES = [
     ("yukon", "Yukon", 1),
 ]
 PROVINCE_ID = {name: pid for pid, name, _ in PROVINCES}
+
+# Home types: (id, English, Dutch, asking-rent unit type, CMHC unit type, hint EN, hint NL).
+# The first is the default one, the rent each city shows first.
+HOME_TYPES = [
+    ("1br", "Apartment, 1 bedroom", "Appartement, 1 slaapkamer", "Apartment - 1 bedroom", "One bedroom units",
+     "A flat with a separate bedroom", "Een appartement met een aparte slaapkamer"),
+    ("room", "Room in a shared home", "Kamer in een gedeelde woning", "Room", None,
+     "Your own bedroom; kitchen and bathroom shared", "Een eigen slaapkamer; keuken en badkamer gedeeld"),
+    ("studio", "Studio (bachelor)", "Studio", "Apartment - No bedroom", "Bachelor units",
+     "One room with a kitchen corner and own bathroom", "Eén ruimte met kitchenette en eigen badkamer"),
+    ("2br", "Apartment, 2 bedrooms", "Appartement, 2 slaapkamers", "Apartment - 2 bedrooms", "Two bedroom units", None, None),
+    ("3br", "Apartment, 3+ bedrooms", "Appartement, 3+ slaapkamers", "Apartment - 3 or more bedrooms", "Three bedroom units", None, None),
+    ("house-2br", "House, 2 bedrooms", "Huis, 2 slaapkamers", "House - 2 bedrooms", None,
+     "A whole house, including townhouses", "Een volledig huis, ook rijwoningen"),
+    ("house-3br", "House, 3+ bedrooms", "Huis, 3+ slaapkamers", "House - 3 or more bedrooms", None,
+     "A whole house, including townhouses", "Een volledig huis, ook rijwoningen"),
+]
+BASE = HOME_TYPES[0][0]
 
 # Hand estimates (one-bedroom, CAD per month) for places neither table covers.
 # Used only when the tables have no figure for them.
@@ -125,29 +151,31 @@ def value(row: dict) -> float | None:
     return v if v and row.get("STATUS") not in ("F", "..", "x") else None
 
 
-def asking_rents(rows: list[dict]) -> tuple[str, dict[str, float]]:
-    """Latest quarter and {centre key: average asking rent of a 1-bedroom}."""
-    rows = [r for r in rows if r["Rental unit type"] == "Apartment - 1 bedroom"
+def asking_rents(rows: list[dict]) -> tuple[str, dict[str, dict[str, float]]]:
+    """Latest quarter and {home type: {centre key: average asking rent}}."""
+    unit_types = {h[3]: h[0] for h in HOME_TYPES}
+    rows = [r for r in rows if r["Rental unit type"] in unit_types
             and r["Estimates"] == "Average asking rent"]
-    if not rows:
+    if not any(r["Rental unit type"] == HOME_TYPES[0][3] for r in rows):
         sys.exit("No one-bedroom asking rents found; table 46-10-0092 may have changed.")
     latest = max(r["REF_DATE"] for r in rows)
-    out = {}
+    out: dict[str, dict[str, float]] = {h[0]: {} for h in HOME_TYPES}
     for r in rows:
         v = value(r)
         if r["REF_DATE"] == latest and v and "Census metropolitan area" in r["GEO"]:
-            out[key(r["GEO"].split(", Census metropolitan area")[0])] = v
+            out[unit_types[r["Rental unit type"]]][key(r["GEO"].split(", Census metropolitan area")[0])] = v
     return latest, out
 
 
-def cmhc_rents(rows: list[dict]) -> tuple[str, list[tuple[str, str, str, float | None]]]:
-    """Latest survey year and [(province id, display name, key, 1-bedroom rent)]."""
-    rows = [r for r in rows if r["Type of unit"] == "One bedroom units"
+def cmhc_rents(rows: list[dict]) -> tuple[str, list[tuple[str, str, str, dict[str, float | None]]]]:
+    """Latest survey year and [(province id, display name, key, {home type: rent})]."""
+    unit_types = {h[4]: h[0] for h in HOME_TYPES if h[4]}
+    rows = [r for r in rows if r["Type of unit"] in unit_types
             and r["Type of structure"] == "Row and apartment structures of three units and over"]
     if not rows:
         sys.exit("No one-bedroom CMHC rents found; table 34-10-0133 may have changed.")
     latest = max(r["REF_DATE"] for r in rows)
-    out = []
+    out, seen = [], {}
     for r in rows:
         if r["REF_DATE"] != latest:
             continue
@@ -164,16 +192,23 @@ def cmhc_rents(rows: list[dict]) -> tuple[str, list[tuple[str, str, str, float |
             continue
         k = key(name)
         display = RENAME.get(k) or re.sub(r" (Ontario|Quebec|New Brunswick|Alberta|Saskatchewan) part$", "", name)
-        out.append((PROVINCE_ID[province], display, k, value(r)))
+        entry = (PROVINCE_ID[province], k)
+        if entry not in seen:
+            seen[entry] = (PROVINCE_ID[province], display, k, {})
+            out.append(seen[entry])
+        seen[entry][3][unit_types[r["Type of unit"]]] = value(r)
     return latest, out
 
 
-def build_regions(asking: dict[str, float], cmhc: list) -> tuple[list[dict], dict]:
+def build_regions(asking: dict[str, dict[str, float]], cmhc: list) -> tuple[list[dict], dict, dict[str, float]]:
+    """Regions with their cities, counts, and per home type its national ratio
+    to a one-bedroom apartment (for places with no figure for that type)."""
+    base_asking = asking[BASE]
     # Match big-city asking rents to CMHC centres: by full name, else by the
     # first part of a hyphenated name ('belleville-quinte west' -> 'belleville').
-    by_key = {k: (pid, display, rent) for pid, display, k, rent in cmhc}
+    by_key = {k: (pid, display, rents) for pid, display, k, rents in cmhc}
     matched: dict[str, str] = {}
-    for ak in asking:
+    for ak in base_asking:
         if ak in by_key:
             matched[ak] = ak
         else:
@@ -184,43 +219,68 @@ def build_regions(asking: dict[str, float], cmhc: list) -> tuple[list[dict], dic
             else:
                 print(f"  asking rent for '{ak}' has no CMHC centre; left out")
 
-    # Gap between asking and CMHC rents, per province and nationally.
-    gaps: dict[str, list[float]] = {}
-    for ck, ak in matched.items():
-        pid, _, rent = by_key[ck]
-        if rent:
-            gaps.setdefault(pid, []).append(asking[ak] / rent)
-    all_gaps = [g for v in gaps.values() for g in v]
-    if not all_gaps:
+    # Gap between asking and CMHC rents, per home type, per province and nationally.
+    gap: dict[str, dict[str, float]] = {}
+    national: dict[str, float] = {}
+    for tid, *_ in HOME_TYPES:
+        per: dict[str, list[float]] = {}
+        for ck, ak in matched.items():
+            pid, _, rents = by_key[ck]
+            if rents.get(tid) and asking[tid].get(ak):
+                per.setdefault(pid, []).append(asking[tid][ak] / rents[tid])
+        every = [g for v in per.values() for g in v]
+        if every:
+            national[tid] = statistics.median(every)
+            gap[tid] = {pid: statistics.median(v) for pid, v in per.items()}
+    if BASE not in national:
         sys.exit("Could not match any big city between the two tables.")
-    national = statistics.median(all_gaps)
-    gap = {pid: statistics.median(v) for pid, v in gaps.items()}
-    print("  asking/CMHC gap: national %.2f, " % national
-          + ", ".join(f"{pid} {g:.2f}" for pid, g in sorted(gap.items())))
+    print("  asking/CMHC gap for a one-bedroom: national %.2f, " % national[BASE]
+          + ", ".join(f"{pid} {g:.2f}" for pid, g in sorted(gap[BASE].items())))
 
-    stats = {"asking": 0, "adjusted": 0, "hand": 0, "skipped": 0}
+    # National ratio of each home type to a one-bedroom, from the big cities.
+    ratios = {}
+    for tid, *_ in HOME_TYPES:
+        pairs = [asking[tid][ak] / base_asking[ak] for ak in base_asking if asking[tid].get(ak)]
+        if pairs:
+            ratios[tid] = round(statistics.median(pairs), 3)
+    print("  ratio to a one-bedroom: " + ", ".join(f"{t} {r:.2f}" for t, r in ratios.items()))
+
+    def typed(pid: str, ak: str | None, rents: dict, tid: str) -> dict | None:
+        """The rent of one home type in one place, or None."""
+        if ak and asking[tid].get(ak):
+            out = {"rent": round(asking[tid][ak])}
+            if rents.get(tid):
+                out["official"] = round(rents[tid])
+            return out
+        if rents.get(tid) and tid in national:
+            return {"rent": round(rents[tid] * gap[tid].get(pid, national[tid]) / 10) * 10,
+                    "official": round(rents[tid]), "estimated": "adjusted"}
+        return None
+
+    stats = {"asking": 0, "adjusted": 0, "hand": 0, "skipped": 0, "typed": 0}
     regions = []
     for pid, name, deposit in PROVINCES:
         cities, seen = [], set()
-        for cpid, display, k, rent in cmhc:
+        for cpid, display, k, rents in cmhc:
             if cpid != pid:
                 continue
             ak = matched.get(k)
-            if ak:
-                city = {"id": slug(display), "name": display, "rent": round(asking[ak])}
-                if rent:
-                    city["official"] = round(rent)
-                stats["asking"] += 1
-            elif rent:
-                city = {"id": slug(display), "name": display,
-                        "rent": round(rent * gap.get(pid, national) / 10) * 10,
-                        "official": round(rent), "estimated": "adjusted"}
-                stats["adjusted"] += 1
-            else:
+            base = typed(pid, ak, rents, BASE)
+            if not base:
                 stats["skipped"] += 1
                 continue
+            city = {"id": slug(display), "name": display, **base}
             if city["id"] in seen:
                 continue
+            stats["adjusted" if base.get("estimated") else "asking"] += 1
+            types = {}
+            for tid, *_ in HOME_TYPES[1:]:
+                t = typed(pid, ak, rents, tid)
+                if t:
+                    types[tid] = t
+                    stats["typed"] += 1
+            if types:
+                city["types"] = types
             seen.add(city["id"])
             cities.append(city)
         for display, rent in HAND_ESTIMATES.get(pid, {}).items():
@@ -232,7 +292,21 @@ def build_regions(asking: dict[str, float], cmhc: list) -> tuple[list[dict], dic
             sys.exit(f"No places at all for {name}.")
         cities.sort(key=lambda c: c["name"])
         regions.append({"id": pid, "name": name, "deposit": deposit, "cities": cities})
-    return regions, stats
+    return regions, stats, ratios
+
+
+def home_types(ratios: dict[str, float], q: str, year: str) -> list[dict]:
+    out = []
+    for tid, en, nl, unit, cmhc_unit, hint_en, hint_nl in HOME_TYPES:
+        h = {"id": tid, "name": {"en": en, "nl": nl}, "ratio": ratios.get(tid, 1.0),
+             "note": {"en": f"Average asking rent: {en.lower()}, {q}" + (f"; smaller places: CMHC average rent (October {year}) raised to new-lease level" if cmhc_unit else ""),
+                      "nl": f"Gemiddelde vraaghuur: {nl.lower()}, {q}" + (f"; kleinere plaatsen: gemiddelde CMHC-huur (oktober {year}) opgetrokken tot het niveau van nieuwe huurcontracten" if cmhc_unit else "")},
+             "ratioNote": {"en": f"In Canada's big cities this costs {ratios.get(tid, 1.0):.2f} times a one-bedroom apartment (asking rents, {q})",
+                           "nl": f"In de grote Canadese steden kost dit {ratios.get(tid, 1.0):.2f} keer een appartement met één slaapkamer (vraaghuren, {q})"}}
+        if hint_en:
+            h["hint"] = {"en": hint_en, "nl": hint_nl}
+        out.append(h)
+    return out
 
 
 def quarter_label(ref: str) -> str:
@@ -250,7 +324,7 @@ def main() -> None:
     cmhc_rows = read_csv(args.cmhc) if args.cmhc else fetch_table(CMHC_TABLE)
     quarter, asking = asking_rents(asking_rows)
     year, cmhc = cmhc_rents(cmhc_rows)
-    regions, stats = build_regions(asking, cmhc)
+    regions, stats, ratios = build_regions(asking, cmhc)
 
     q = quarter_label(quarter)
     data = json.loads(OUT.read_text(encoding="utf-8"))
@@ -258,6 +332,7 @@ def main() -> None:
     data["sample"] = False
     data["updated"] = date.today().isoformat()
     data["rentType"] = "official"
+    data["homeTypes"] = home_types(ratios, q, year)
     data["rentNote"] = {
         "en": f"Average asking rent of a one-bedroom apartment, {q}",
         "nl": f"Gemiddelde vraaghuur van een appartement met één slaapkamer, {q}",
@@ -265,15 +340,16 @@ def main() -> None:
     data["sources"] = [
         {"name": "Statistics Canada, table 46-10-0092-01: Quarterly rent statistics",
          "url": TABLE_PAGE.format(ASKING_TABLE),
-         "covers": f"Asking rent in big cities ({q})"},
+         "covers": f"Asking rent in big cities by home type: rooms, studios, apartments and houses ({q})"},
         {"name": "Statistics Canada, table 34-10-0133-01: CMHC average rents",
          "url": TABLE_PAGE.format(CMHC_TABLE),
-         "covers": f"Average rent in smaller centres (October {year})"},
+         "covers": f"Average rent in smaller centres, studios and 1 to 3 bedroom apartments (October {year})"},
     ]
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"Wrote {OUT.relative_to(ROOT)}: {stats['asking']} cities with asking rents, "
           f"{stats['adjusted']} estimated from CMHC rents, {stats['hand']} hand estimates, "
-          f"{stats['skipped']} centres without a figure left out.")
+          f"{stats['skipped']} centres without a figure left out; "
+          f"{stats['typed']} figures for other home types.")
 
 
 if __name__ == "__main__":

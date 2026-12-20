@@ -9,79 +9,24 @@ jobs:
   explore:
     runs-on: ubuntu-latest
     steps:
-      - name: Belgium lease statistics, columns and values
+      - name: Eurostat household budget and prices for Belgium
         run: |
           python3 - <<'PY'
-          import json, urllib.request, zipfile, io, csv, collections
-          def get(u):
-              return urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent':'livora-data/1.0'}), timeout=300).read()
-          cat = json.loads(get('https://opendata.fin.belgium.be/download/JSON/config_EN.json'))
-          uu = 'fb6485c0-5ed8-11ee-b9b4-0050569393d1'
-          vs = [e for e in cat if e.get('UUID') == uu]
-          print('versions', [(e.get('versionID'), e.get('Format')) for e in vs])
-          new = max([e for e in vs if e.get('Format') == 'csv'], key=lambda e: e['versionID'])
-          print(json.dumps(new['DistributionLinks'], indent=1)[:3000])
-          for e in cat:
-              t = json.dumps(e).lower()
-              if 'lease' in t or 'huur' in t or 'rent' in t:
-                  print('DATASET', e.get('UUID'), e.get('Title') or e.get('title') or list(e.keys())[:8], e.get('versionID'), e.get('Format'))
-          url = new['DistributionLinks'][0]['Province']['Links'][0]['Municipality']['URL']
-          z = zipfile.ZipFile(io.BytesIO(get(url)))
-          print('files', z.namelist())
-          for n in z.namelist():
-              if not n.endswith('.csv'): continue
-              txt = z.read(n).decode('utf-8-sig')
-              rows = list(csv.DictReader(io.StringIO(txt), delimiter=';'))
-              print('=====', n, len(rows), list(rows[0].keys()))
-              for k in rows[0]:
-                  vals = collections.Counter(r[k] for r in rows)
-                  if len(vals) < 30: print('  ', k, dict(vals))
-              for r in rows[:3]: print('  ', r)
-              for r in rows:
-                  if r.get('NISCode') in ('11002', '44021', '21004', '24062'): print('  CITY', r)
-          PY
-      - name: Canada rent tables, unit and structure types
-        run: |
-          python3 - <<'PY'
-          import urllib.request, zipfile, io, csv, collections
-          for t in ('46100092', '34100133'):
-              raw = urllib.request.urlopen(urllib.request.Request(f'https://www150.statcan.gc.ca/n1/tbl/csv/{t}-eng.zip', headers={'User-Agent':'livora-data/1.0'}), timeout=300).read()
-              z = zipfile.ZipFile(io.BytesIO(raw))
-              n = next(n for n in z.namelist() if n.endswith('.csv') and 'MetaData' not in n)
-              rows = list(csv.DictReader(io.StringIO(z.read(n).decode('utf-8-sig'))))
-              print('=====', t, len(rows), list(rows[0].keys()))
-              for k in rows[0]:
-                  if k in ('VALUE', 'COORDINATE', 'VECTOR', 'GEO', 'DGUID', 'REF_DATE'): continue
-                  print('  ', k, dict(collections.Counter(r[k] for r in rows)))
-              latest = max(r['REF_DATE'] for r in rows)
-              for r in rows:
-                  if r['REF_DATE'] == latest and r['GEO'].startswith(('Toronto', 'Halifax', 'Moncton')):
-                      print('  ', {k: v for k, v in r.items() if k not in ('DGUID', 'UOM_ID', 'SCALAR_ID', 'VECTOR', 'COORDINATE', 'SYMBOL', 'TERMINATED', 'DECIMALS', 'SCALAR_FACTOR')})
-          PY
-      - name: Korea MOLIT, one month of apartment and officetel rentals
-        continue-on-error: true
-        run: |
-          python3 - <<'PY'
-          import urllib.request, urllib.parse, http.cookiejar, csv, io, collections
-          BASE = 'https://rt.molit.go.kr'; PAGE = BASE + '/pt/xls/xls.do?mobileAt='
-          jar = http.cookiejar.CookieJar()
-          op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))
-          op.addheaders = [('User-Agent', 'Mozilla/5.0 (livora-data)'), ('Referer', PAGE)]
-          op.open(PAGE, timeout=120).read()
-          for kind in ('A', 'D'):
-              form = {'srhThingNo': kind, 'srhDelngSecd': '2', 'srhAddrGbn': '1', 'srhLfstsSecd': '1',
-                      'srhSidoCd': '', 'srhSggCd': '', 'srhEmdCd': '', 'srhLoadCd': '', 'srhHsmpCd': '',
-                      'srhArea': '', 'srhLrArea': '', 'srhFromAmount': '', 'srhToAmount': '', 'srhNewRonSecd': '',
-                      'srhFromDt': '2026-10-01', 'srhToDt': '2026-10-31', 'sidoNm': '', 'sggNm': '', 'emdNm': '', 'loadNm': '',
-                      'areaNm': '', 'hsmpNm': '', 'mobileAt': ''}
-              raw = op.open(BASE + '/pt/xls/ptXlsCSVDown.do', data=urllib.parse.urlencode(form).encode(), timeout=600).read()
-              text = raw.decode('cp949', errors='replace'); lines = text.splitlines()
-              s = next((i for i, l in enumerate(lines) if l.startswith('"NO"')), None)
-              print('=====', kind, len(lines), 'header at', s)
-              rows = list(csv.DictReader(io.StringIO('\n'.join(lines[s:]))))
-              print(list(rows[0].keys()))
-              for r in rows[:3]: print(r)
-              ak = next(k for k in rows[0] if '면적' in k)
-              m = [r for r in rows if r.get('전월세구분') == '월세']
-              print('monthly', len(m), 'area bands', collections.Counter(int(float(r[ak])//10*10) for r in m if r[ak]).most_common(15))
+          import json, urllib.request
+          base = 'https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/'
+          def get(q):
+              with urllib.request.urlopen(base + q, timeout=120) as r:
+                  return json.load(r)
+          for ds in ('hbs_exp_t133?geo=BE&lang=en', 'hbs_exp_t135?geo=BE&lang=en', 'nrg_pc_204?geo=BE&lang=en', 'nrg_pc_202?geo=BE&lang=en', 'prc_hicp_midx?geo=BE&lang=en&unit=I15&sinceTimePeriod=2025-01'):
+              try:
+                  d = get(ds)
+              except Exception as e:
+                  print('=====', ds, 'ERR', e); continue
+              print('=====', ds, d.get('label'))
+              for dim in d['id']:
+                  cat = d['dimension'][dim]['category']
+                  labels = cat.get('label', {})
+                  idx = cat['index']
+                  keys = sorted(idx, key=lambda k: idx[k])
+                  print('  ', dim, len(keys), [(k, labels.get(k)) for k in keys[:70]])
           PY

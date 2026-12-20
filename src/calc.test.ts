@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { costFor, evaluate, moneyIn, moveIn, num, verdict } from './calc';
-import type { CountryData, Inputs } from './types';
+import { cityFor, costFor, evaluate, moneyIn, moveIn, num, rentKey, verdict } from './calc';
+import type { City, CountryData, Inputs } from './types';
 
 const data: CountryData = {
   code: 'BE', name: { en: 'Belgium', nl: 'België' }, currency: 'EUR', locale: 'nl-BE',
@@ -80,5 +80,47 @@ describe('calc', () => {
     expect(costFor(data, r2, c2, 'transport')).toMatchObject({ value: 60, type: 'yearly' });
     expect(costFor(data, r2, c2, 'food')).toMatchObject({ value: 280, type: 'shared' });
     expect(costFor(data, r2, city, 'food')).toMatchObject({ value: 300, type: 'estimate' });
+  });
+});
+
+describe('home types', () => {
+  const homeData = {
+    ...({} as CountryData),
+    rentType: 'official',
+    homeTypes: [
+      { id: 'any', name: { en: 'Any', nl: 'Eender' }, ratio: 1 },
+      { id: 'studio', name: { en: 'Studio', nl: 'Studio' }, ratio: 0.75 },
+      { id: 'room', name: { en: 'Room', nl: 'Kamer' }, ratio: 0.5, deposit: 100 },
+    ],
+    regions: [],
+  } as unknown as CountryData;
+  const city: City = { id: 'x', name: 'X', rent: 1000, range: [800, 1200], leases: 50, deposit: 5000,
+    shared: { rent: { median: 900, reports: 6 }, food: { median: 300, reports: 6 } },
+    types: { studio: { rent: 700, leases: 20 } } };
+
+  it('keeps the city as it is for the default type', () => {
+    expect(cityFor(homeData, city, 'any')).toBe(city);
+  });
+  it("uses the type's own figure where there is one", () => {
+    const c = cityFor(homeData, city, 'studio');
+    expect(c.rent).toBe(700);
+    expect(c.leases).toBe(20);
+    expect(c.range).toBeUndefined();
+    expect(c.estimated).toBeUndefined();
+    expect(c.shared?.rent).toBeUndefined();
+    expect(c.shared?.food?.median).toBe(300);
+    expect(c.deposit).toBe(5000);
+  });
+  it('scales the usual rent as an estimate where the type has no figure', () => {
+    const c = cityFor(homeData, city, 'room');
+    expect(c.rent).toBe(500);
+    expect(c.estimated).toBe('scaled');
+    expect(c.official).toBe(1000);
+    expect(c.deposit).toBe(100);
+  });
+  it('keeps a typed rent per home type', () => {
+    const region = { id: 'r', name: 'R', deposit: 2, cities: [] };
+    expect(rentKey(region, city)).toBe('rent:r/x');
+    expect(rentKey(region, cityFor(homeData, city, 'room'))).toBe('rent:r/x@room');
   });
 });
