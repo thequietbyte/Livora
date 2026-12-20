@@ -3983,14 +3983,13 @@
      "id": "rebecq",
      "name": "Rebecq",
      "nis": "25123",
-     "rent": 955,
+     "rent": 700,
      "range": [
       500,
       950
      ],
      "leases": 155,
-     "official": 700,
-     "estimated": "rooms"
+     "official": 700
     },
     {
      "id": "rixensart",
@@ -6868,14 +6867,13 @@
      "id": "vresse-sur-semois",
      "name": "Vresse-sur-Semois",
      "nis": "91143",
-     "rent": 750,
+     "rent": 550,
      "range": [
       405,
       650
      ],
      "leases": 25,
-     "official": 550,
-     "estimated": "rooms"
+     "official": 550
     },
     {
      "id": "walcourt",
