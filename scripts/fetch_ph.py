@@ -215,13 +215,14 @@ def fies() -> dict[str, dict[str, float]]:
         total = next((v for k, v in row.items() if k.startswith(FIES_TOTAL)), None)
         food = row.get(gtext[groups[FIES_FOOD]])
         trans = row.get(gtext[groups[FIES_TRANSPORT]])
-        if rid == "ncr":
-            print(f"  FIES groups for NCR: {row}")
         if not (spend and total and food and trans):
             print(f"  FIES: incomplete for {rid}: {spend} {total} {food} {trans}", file=sys.stderr)
             continue
-        out[rid] = {"spend": spend * 1000, "food": food / total, "transport": trans / total}
-        print(f"  FIES {rid}: one person PHP {spend * 1000:,.0f}/yr, food at home {food / total:.1%}, transport {trans / total:.1%}")
+        # Table 7 gives the groups as a percentage of the total (the total
+        # itself is in millions of pesos).
+        share = lambda x: x / 100 if x <= 100 else x / total  # noqa: E731
+        out[rid] = {"spend": spend * 1000, "food": share(food), "transport": share(trans)}
+        print(f"  FIES {rid}: one person PHP {spend * 1000:,.0f}/yr, food at home {out[rid]['food']:.1%}, transport {out[rid]['transport']:.1%}")
     return out
 
 
@@ -286,6 +287,30 @@ def meralco_rate() -> tuple[float, str] | None:
     return max(found), (f"{month.group(1).capitalize()} {month.group(2)}" if month else "")
 
 
+MONTHS_NL = {"January": "januari", "February": "februari", "March": "maart", "April": "april", "May": "mei",
+             "June": "juni", "July": "juli", "August": "augustus", "September": "september",
+             "October": "oktober", "November": "november", "December": "december"}
+MONTHS_EN = {m[:3]: m for m in MONTHS_NL}
+
+
+def month_en(label: str | None) -> str:
+    """'Nov 2026' or 'november 2026' -> 'November 2026'."""
+    if not label:
+        return ""
+    m, _, y = label.partition(" ")
+    return f"{MONTHS_EN.get(m[:3].capitalize(), m)} {y}".strip()
+
+
+def month_nl(label: str | None) -> str:
+    m, _, y = month_en(label).partition(" ")
+    return f"{MONTHS_NL.get(m, m)} {y}".strip()
+
+
+def num_nl(text: str) -> str:
+    """English number formatting to Dutch: 1,234.5 -> 1.234,5."""
+    return text.replace(",", "\0").replace(".", ",").replace("\0", ".")
+
+
 def slug(s: str) -> str:
     s = s.lower().replace("ñ", "n")
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
@@ -341,26 +366,26 @@ def main() -> None:
             tr_up = ratio(rid, "transport", "2023") or 1.0
             food = r100(fr["spend"] * fr["food"] / 12 * food_up)
             trans = r100(fr["spend"] * fr["transport"] / 12 * tr_up)
-            when = f" at {cpi_month} prices" if cpi_month else ""
-            when_nl = f" aan prijzen van {cpi_month}" if cpi_month else ""
+            when = f" at {month_en(cpi_month)} prices" if cpi_month else ""
+            when_nl = f" aan prijzen van {month_nl(cpi_month)}" if cpi_month else ""
             costs["food"] = {"value": food, "type": "yearly", "note": {
                 "en": f"What people living alone in {name} spend on food eaten at home: {fr['food']:.1%} of PHP {fr['spend']:,.0f} a year (PSA Family Income and Expenditure Survey 2023){when}",
-                "nl": f"Wat alleenwonenden in {name} uitgeven aan voeding thuis: {fr['food']:.1%} van PHP {fr['spend']:,.0f} per jaar (PSA-gezinsbudgetonderzoek 2023){when_nl}"}}
+                "nl": f"Wat alleenwonenden in {name} uitgeven aan voeding thuis: {num_nl(f"{fr['food']:.1%}")} van PHP {num_nl(f"{fr['spend']:,.0f}")} per jaar (PSA-gezinsbudgetonderzoek 2023){when_nl}"}}
             costs["transport"] = {"value": trans, "type": "yearly", "note": {
                 "en": f"What people living alone in {name} spend on transport: {fr['transport']:.1%} of their spending (PSA Family Income and Expenditure Survey 2023){when}",
-                "nl": f"Wat alleenwonenden in {name} uitgeven aan vervoer: {fr['transport']:.1%} van hun uitgaven (PSA-gezinsbudgetonderzoek 2023){when_nl}"}}
+                "nl": f"Wat alleenwonenden in {name} uitgeven aan vervoer: {num_nl(f"{fr['transport']:.1%}")} van hun uitgaven (PSA-gezinsbudgetonderzoek 2023){when_nl}"}}
         elif rid in old_regions:
             costs.update({k: v for k, v in old_regions[rid].get("costs", {}).items() if k in ("food", "transport")})
         # Electricity: Meralco's published rate, or our rate kept in step with the index.
         if kwh_rate is None and mer:
             costs["energy"] = {"value": r100(mer[0] * KWH), "type": "estimate", "note": {
-                "en": f"Meralco's rate for a typical household ({mer[1]}: PHP {mer[0]:.2f}/kWh, all in) for {KWH} kWh a month, typical for one person in a small flat",
-                "nl": f"Tarief van Meralco voor een gewoon gezin ({mer[1]}: PHP {mer[0]:.2f}/kWh, alles inbegrepen) voor {KWH} kWh per maand, gangbaar voor één persoon in een klein appartement"}}
+                "en": f"Meralco's rate for a typical household ({month_en(mer[1])}: PHP {mer[0]:.2f}/kWh, all in) for {KWH} kWh a month, typical for one person in a small flat",
+                "nl": f"Tarief van Meralco voor een gewoon gezin ({month_nl(mer[1])}: PHP {num_nl(f"{mer[0]:.2f}")}/kWh, alles inbegrepen) voor {KWH} kWh per maand, gangbaar voor één persoon in een klein appartement"}}
         else:
             rate = (kwh_rate or 13.0) * (ratio(rid, "electricity", "base") or 1.0)
             costs["energy"] = {"value": r100(rate * KWH), "type": "estimate", "note": {
                 "en": f"About PHP {rate:.2f}/kWh from the local power distributor, for {KWH} kWh a month",
-                "nl": f"Ongeveer PHP {rate:.2f}/kWh bij de lokale stroomleverancier, voor {KWH} kWh per maand"}}
+                "nl": f"Ongeveer PHP {num_nl(f"{rate:.2f}")}/kWh bij de lokale stroomleverancier, voor {KWH} kWh per maand"}}
         out_cities = []
         for cname, base in cities:
             cid = slug(cname)
@@ -393,8 +418,8 @@ def main() -> None:
         },
         "rentType": "estimate",
         "rentNote": {
-            "en": f"Typical monthly rent of a studio or one-bedroom flat. The Philippines publishes no official rents: these are our estimates from public listing reports (November 2026), moved along with PSA's rent index{f' to {cpi_month}' if cpi_month else ''}",
-            "nl": f"Gangbare maandhuur van een studio of appartement met één slaapkamer. De Filipijnen publiceren geen officiële huurprijzen: dit zijn onze schattingen op basis van openbare advertentierapporten (november 2026), bijgewerkt met de huurindex van PSA{f' tot {cpi_month}' if cpi_month else ''}"},
+            "en": f"Typical monthly rent of a studio or one-bedroom flat. The Philippines publishes no official rents: these are our estimates from public listing reports (November 2026), moved along with PSA's rent index{f' to {month_en(cpi_month)}' if cpi_month else ''}",
+            "nl": f"Gangbare maandhuur van een studio of appartement met één slaapkamer. De Filipijnen publiceren geen officiële huurprijzen: dit zijn onze schattingen op basis van openbare advertentierapporten (november 2026), bijgewerkt met de huurindex van PSA{f' tot {month_nl(cpi_month)}' if cpi_month else ''}"},
         "regions": regions,
         "sample": False,
         "updated": date.today().isoformat(),
@@ -404,7 +429,7 @@ def main() -> None:
              "covers": "Spending of one-person families and the shares of food and transport, per region"},
             {"name": "Philippine Statistics Authority, Consumer Price Index 2018=100 (OpenSTAT)",
              "url": "https://openstat.psa.gov.ph/Database/Prices/Price-Indices",
-             "covers": f"Food, transport, rent and electricity prices per region{f', up to {cpi_month}' if cpi_month else ''}"},
+             "covers": f"Food, transport, rent and electricity prices per region{f', up to {month_en(cpi_month)}' if cpi_month else ''}"},
             {"name": "Meralco rates and charges",
              "url": "https://www.meralco.com.ph/residential/rates-and-charges",
              "covers": f"Electricity rate in Metro Manila, Central Luzon and Calabarzon{f' ({mer[1]})' if mer else ''}"},
