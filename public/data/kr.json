@@ -49,1306 +49,1306 @@
   {
    "id": "seoul",
    "name": "Seoul",
-   "deposit": 10000000.0,
+   "deposit": 10000000,
    "cities": [
     {
      "id": "dobong-gu",
      "name": "Dobong-gu",
      "local": "도봉구",
      "leases": 1505,
-     "rent": 450000.0,
+     "rent": 450000,
      "range": [
-      350000.0,
-      600000.0
+      350000,
+      600000
      ],
-     "deposit": 10000000.0
+     "deposit": 10000000
     },
     {
      "id": "dongdaemun-gu",
      "name": "Dongdaemun-gu",
      "local": "동대문구",
      "leases": 4759,
-     "rent": 580000.0,
+     "rent": 580000,
      "range": [
-      430000.0,
-      740000.0
+      430000,
+      740000
      ],
-     "deposit": 10000000.0
+     "deposit": 10000000
     },
     {
      "id": "dongjak-gu",
      "name": "Dongjak-gu",
      "local": "동작구",
      "leases": 4558,
-     "rent": 500000.0,
+     "rent": 500000,
      "range": [
-      400000.0,
-      610000.0
+      400000,
+      610000
      ],
-     "deposit": 10000000.0
+     "deposit": 10000000
     },
     {
      "id": "eunpyeong-gu",
      "name": "Eunpyeong-gu",
      "local": "은평구",
      "leases": 3104,
-     "rent": 500000.0,
+     "rent": 500000,
      "range": [
-      350000.0,
-      650000.0
+      350000,
+      650000
      ],
-     "deposit": 15000000.0
+     "deposit": 15000000
     },
     {
      "id": "gangbuk-gu",
      "name": "Gangbuk-gu",
      "local": "강북구",
      "leases": 2432,
-     "rent": 450000.0,
+     "rent": 450000,
      "range": [
-      350000.0,
-      600000.0
+      350000,
+      600000
      ],
-     "deposit": 10000000.0
+     "deposit": 10000000
     },
     {
      "id": "gangdong-gu",
      "name": "Gangdong-gu",
      "local": "강동구",
      "leases": 4395,
-     "rent": 500000.0,
+     "rent": 500000,
      "range": [
-      350000.0,
-      700000.0
+      350000,
+      700000
      ],
-     "deposit": 20000000.0
+     "deposit": 20000000
     },
     {
      "id": "gangnam-gu",
      "name": "Gangnam-gu",
      "local": "강남구",
      "leases": 4501,
-     "rent": 780000.0,
+     "rent": 780000,
      "range": [
-      550000.0,
-      1000000.0
+      550000,
+      1000000
      ],
-     "deposit": 10000000.0
+     "deposit": 10000000
     },
     {
      "id": "gangseo-gu",
      "name": "Gangseo-gu",
      "local": "강서구",
      "leases": 6750,
-     "rent": 540000.0,
+     "rent": 540000,
      "range": [
-      280000.0,
-      750000.0
+      280000,
+      750000
      ],
-     "deposit": 20000000.0
+     "deposit": 20000000
     },
     {
      "id": "geumcheon-gu",
      "name": "Geumcheon-gu",
      "local": "금천구",
      "leases": 3656,
-     "rent": 500000.0,
+     "rent": 500000,
      "range": [
-      300000.0,
-      670000.0
+      300000,
+      670000
      ],
-     "deposit": 10000000.0
+     "deposit": 10000000
     },
     {
      "id": "guro-gu",
      "name": "Guro-gu",
      "local": "구로구",
      "leases": 3518,
-     "rent": 485000.0,
+     "rent": 485000,
      "range": [
-      350000.0,
-      600000.0
+      350000,
+      600000
      ],
-     "deposit": 10000000.0
+     "deposit": 10000000
     },
     {
      "id": "gwanak-gu",
      "name": "Gwanak-gu",
      "local": "관악구",
      "leases": 8920,
-     "rent": 500000.0,
+     "rent": 500000,
      "range": [
-      400000.0,
-      650000.0
+      400000,
+      650000
      ],
-     "deposit": 10000000.0
+     "deposit": 10000000
     },
     {
      "id": "gwangjin-gu",
      "name": "Gwangjin-gu",
      "local": "광진구",
      "leases": 6129,
-     "rent": 550000.0,
+     "rent": 550000,
      "range": [
-      400000.0,
-      750000.0
+      400000,
+      750000
      ],
-     "deposit": 10000000.0
+     "deposit": 10000000
     },
     {
      "id": "jongno-gu",
      "name": "Jongno-gu",
      "local": "종로구",
      "leases": 1943,
-     "rent": 620000.0,
+     "rent": 620000,
      "range": [
-      490000.0,
-      850000.0
+      490000,
+      850000
      ],
-     "deposit": 10000000.0
+     "deposit": 10000000
     },
     {
      "id": "jung-gu",
      "name": "Jung-gu",
      "local": "중구",
      "leases": 1349,
-     "rent": 650000.0,
+     "rent": 650000,
      "range": [
-      450000.0,
-      895000.0
+      450000,
+      895000
      ],
-     "deposit": 10000000.0
+     "deposit": 10000000
     },
     {
      "id": "jungnang-gu",
      "name": "Jungnang-gu",
      "local": "중랑구",
      "leases": 3316,
-     "rent": 450000.0,
+     "rent": 450000,
      "range": [
-      300000.0,
-      600000.0
+      300000,
+      600000
      ],
-     "deposit": 10000000.0
+     "deposit": 10000000
     },
     {
      "id": "mapo-gu",
      "name": "Mapo-gu",
      "local": "마포구",
      "leases": 4856,
-     "rent": 650000.0,
+     "rent": 650000,
      "range": [
-      500000.0,
-      830000.0
+      500000,
+      830000
      ],
-     "deposit": 10000000.0
+     "deposit": 10000000
     },
     {
      "id": "nowon-gu",
      "name": "Nowon-gu",
      "local": "노원구",
      "leases": 1393,
-     "rent": 450000.0,
+     "rent": 450000,
      "range": [
-      350000.0,
-      550000.0
+      350000,
+      550000
      ],
-     "deposit": 10000000.0
+     "deposit": 10000000
     },
     {
      "id": "seocho-gu",
      "name": "Seocho-gu",
      "local": "서초구",
      "leases": 3014,
-     "rent": 670000.0,
+     "rent": 670000,
      "range": [
-      500000.0,
-      900000.0
+      500000,
+      900000
      ],
-     "deposit": 20000000.0
+     "deposit": 20000000
     },
     {
      "id": "seodaemun-gu",
      "name": "Seodaemun-gu",
      "local": "서대문구",
      "leases": 3599,
-     "rent": 580000.0,
+     "rent": 580000,
      "range": [
-      450000.0,
-      700000.0
+      450000,
+      700000
      ],
-     "deposit": 10000000.0
+     "deposit": 10000000
     },
     {
      "id": "seongbuk-gu",
      "name": "Seongbuk-gu",
      "local": "성북구",
      "leases": 2958,
-     "rent": 510000.0,
+     "rent": 510000,
      "range": [
-      400000.0,
-      650000.0
+      400000,
+      650000
      ],
-     "deposit": 10000000.0
+     "deposit": 10000000
     },
     {
      "id": "seongdong-gu",
      "name": "Seongdong-gu",
      "local": "성동구",
      "leases": 2300,
-     "rent": 570000.0,
+     "rent": 570000,
      "range": [
-      440000.0,
-      798000.0
+      440000,
+      798000
      ],
-     "deposit": 10000000.0
+     "deposit": 10000000
     },
     {
      "id": "songpa-gu",
      "name": "Songpa-gu",
      "local": "송파구",
      "leases": 6396,
-     "rent": 560000.0,
+     "rent": 560000,
      "range": [
-      300000.0,
-      850000.0
+      300000,
+      850000
      ],
-     "deposit": 30000000.0
+     "deposit": 30000000
     },
     {
      "id": "yangcheon-gu",
      "name": "Yangcheon-gu",
      "local": "양천구",
      "leases": 1990,
-     "rent": 500000.0,
+     "rent": 500000,
      "range": [
-      350000.0,
-      700000.0
+      350000,
+      700000
      ],
-     "deposit": 13500000.0
+     "deposit": 13500000
     },
     {
      "id": "yeongdeungpo-gu",
      "name": "Yeongdeungpo-gu",
      "local": "영등포구",
      "leases": 5556,
-     "rent": 500000.0,
+     "rent": 500000,
      "range": [
-      330000.0,
-      750000.0
+      330000,
+      750000
      ],
-     "deposit": 20000000.0
+     "deposit": 20000000
     },
     {
      "id": "yongsan-gu",
      "name": "Yongsan-gu",
      "local": "용산구",
      "leases": 1505,
-     "rent": 700000.0,
+     "rent": 700000,
      "range": [
-      500000.0,
-      1000000.0
+      500000,
+      1000000
      ],
-     "deposit": 20000000.0
+     "deposit": 20000000
     }
    ]
   },
   {
    "id": "busan",
    "name": "Busan",
-   "deposit": 5000000.0,
+   "deposit": 5000000,
    "cities": [
     {
      "id": "buk-gu",
      "name": "Buk-gu",
      "local": "북구",
      "leases": 398,
-     "rent": 350000.0,
+     "rent": 350000,
      "range": [
-      300000.0,
-      450000.0
+      300000,
+      450000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "busanjin-gu",
      "name": "Busanjin-gu",
      "local": "부산진구",
      "leases": 3282,
-     "rent": 430000.0,
+     "rent": 430000,
      "range": [
-      330000.0,
-      550000.0
+      330000,
+      550000
      ],
-     "deposit": 10000000.0
+     "deposit": 10000000
     },
     {
      "id": "dong-gu",
      "name": "Dong-gu",
      "local": "동구",
      "leases": 693,
-     "rent": 450000.0,
+     "rent": 450000,
      "range": [
-      350000.0,
-      550000.0
+      350000,
+      550000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "dongnae-gu",
      "name": "Dongnae-gu",
      "local": "동래구",
      "leases": 983,
-     "rent": 380000.0,
+     "rent": 380000,
      "range": [
-      300000.0,
-      500000.0
+      300000,
+      500000
      ],
-     "deposit": 10000000.0
+     "deposit": 10000000
     },
     {
      "id": "gangseo-gu",
      "name": "Gangseo-gu",
      "local": "강서구",
      "leases": 657,
-     "rent": 450000.0,
+     "rent": 450000,
      "range": [
-      360000.0,
-      500000.0
+      360000,
+      500000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "geumjeong-gu",
      "name": "Geumjeong-gu",
      "local": "금정구",
      "leases": 797,
-     "rent": 330000.0,
+     "rent": 330000,
      "range": [
-      290000.0,
-      410000.0
+      290000,
+      410000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "gijang-gun",
      "name": "Gijang-gun",
      "local": "기장군",
      "leases": 590,
-     "rent": 380000.0,
+     "rent": 380000,
      "range": [
-      350000.0,
-      450000.0
+      350000,
+      450000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "haeundae-gu",
      "name": "Haeundae-gu",
      "local": "해운대구",
      "leases": 1491,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      340000.0,
-      500000.0
+      340000,
+      500000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "jung-gu",
      "name": "Jung-gu",
      "local": "중구",
      "leases": 603,
-     "rent": 430000.0,
+     "rent": 430000,
      "range": [
-      300000.0,
-      500000.0
+      300000,
+      500000
      ],
-     "deposit": 10000000.0
+     "deposit": 10000000
     },
     {
      "id": "nam-gu",
      "name": "Nam-gu",
      "local": "남구",
      "leases": 1213,
-     "rent": 370000.0,
+     "rent": 370000,
      "range": [
-      300000.0,
-      460000.0
+      300000,
+      460000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "saha-gu",
      "name": "Saha-gu",
      "local": "사하구",
      "leases": 759,
-     "rent": 350000.0,
+     "rent": 350000,
      "range": [
-      300000.0,
-      430000.0
+      300000,
+      430000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "sasang-gu",
      "name": "Sasang-gu",
      "local": "사상구",
      "leases": 878,
-     "rent": 370000.0,
+     "rent": 370000,
      "range": [
-      290000.0,
-      450000.0
+      290000,
+      450000
      ],
-     "deposit": 10000000.0
+     "deposit": 10000000
     },
     {
      "id": "seo-gu",
      "name": "Seo-gu",
      "local": "서구",
      "leases": 538,
-     "rent": 350000.0,
+     "rent": 350000,
      "range": [
-      300000.0,
-      410000.0
+      300000,
+      410000
      ],
-     "deposit": 10000000.0
+     "deposit": 10000000
     },
     {
      "id": "suyeong-gu",
      "name": "Suyeong-gu",
      "local": "수영구",
      "leases": 1999,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      300000.0,
-      500000.0
+      300000,
+      500000
      ],
-     "deposit": 10000000.0
+     "deposit": 10000000
     },
     {
      "id": "yeongdo-gu",
      "name": "Yeongdo-gu",
      "local": "영도구",
      "leases": 168,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      300000.0,
-      470000.0
+      300000,
+      470000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "yeonje-gu",
      "name": "Yeonje-gu",
      "local": "연제구",
      "leases": 1283,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      300000.0,
-      500000.0
+      300000,
+      500000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     }
    ]
   },
   {
    "id": "daegu",
    "name": "Daegu",
-   "deposit": 5000000.0,
+   "deposit": 5000000,
    "cities": [
     {
      "id": "buk-gu",
      "name": "Buk-gu",
      "local": "북구",
      "leases": 795,
-     "rent": 330000.0,
+     "rent": 330000,
      "range": [
-      300000.0,
-      460000.0
+      300000,
+      460000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "dalseo-gu",
      "name": "Dalseo-gu",
      "local": "달서구",
      "leases": 1374,
-     "rent": 350000.0,
+     "rent": 350000,
      "range": [
-      300000.0,
-      450000.0
+      300000,
+      450000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "dalseong-gun",
      "name": "Dalseong-gun",
      "local": "달성군",
      "leases": 361,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      300000.0,
-      455000.0
+      300000,
+      455000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "dong-gu",
      "name": "Dong-gu",
      "local": "동구",
      "leases": 944,
-     "rent": 380000.0,
+     "rent": 380000,
      "range": [
-      300000.0,
-      450000.0
+      300000,
+      450000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "gunwi-gun",
      "name": "Gunwi-gun",
      "local": "군위군",
      "leases": 45,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      350000.0,
-      500000.0
+      350000,
+      500000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "jung-gu",
      "name": "Jung-gu",
      "local": "중구",
      "leases": 980,
-     "rent": 450000.0,
+     "rent": 450000,
      "range": [
-      330000.0,
-      550000.0
+      330000,
+      550000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "nam-gu",
      "name": "Nam-gu",
      "local": "남구",
      "leases": 955,
-     "rent": 360000.0,
+     "rent": 360000,
      "range": [
-      300000.0,
-      450000.0
+      300000,
+      450000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "seo-gu",
      "name": "Seo-gu",
      "local": "서구",
      "leases": 263,
-     "rent": 300000.0,
+     "rent": 300000,
      "range": [
-      280000.0,
-      400000.0
+      280000,
+      400000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "suseong-gu",
      "name": "Suseong-gu",
      "local": "수성구",
      "leases": 1031,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      300000.0,
-      500000.0
+      300000,
+      500000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     }
    ]
   },
   {
    "id": "incheon",
    "name": "Incheon",
-   "deposit": 5000000.0,
+   "deposit": 5000000,
    "cities": [
     {
      "id": "bupyeong-gu",
      "name": "Bupyeong-gu",
      "local": "부평구",
      "leases": 1618,
-     "rent": 450000.0,
+     "rent": 450000,
      "range": [
-      370000.0,
-      550000.0
+      370000,
+      550000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "ganghwa-gun",
      "name": "Ganghwa-gun",
      "local": "강화군",
      "leases": 91,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      350000.0,
-      450000.0
+      350000,
+      450000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "geomdan-gu",
      "name": "Geomdan-gu",
      "local": "검단구",
      "leases": 921,
-     "rent": 440000.0,
+     "rent": 440000,
      "range": [
-      350000.0,
-      600000.0
+      350000,
+      600000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "gyeyang-gu",
      "name": "Gyeyang-gu",
      "local": "계양구",
      "leases": 1018,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      350000.0,
-      450000.0
+      350000,
+      450000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "jemulpo-gu",
      "name": "Jemulpo-gu",
      "local": "제물포구",
      "leases": 251,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      350000.0,
-      500000.0
+      350000,
+      500000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "michuhol-gu",
      "name": "Michuhol-gu",
      "local": "미추홀구",
      "leases": 1342,
-     "rent": 430000.0,
+     "rent": 430000,
      "range": [
-      350000.0,
-      500000.0
+      350000,
+      500000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "namdong-gu",
      "name": "Namdong-gu",
      "local": "남동구",
      "leases": 2022,
-     "rent": 430000.0,
+     "rent": 430000,
      "range": [
-      350000.0,
-      500000.0
+      350000,
+      500000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "ongjin-gun",
      "name": "Ongjin-gun",
      "local": "옹진군",
      "leases": 15,
-     "rent": 450000.0,
+     "rent": 450000,
      "range": [
-      350000.0,
-      550000.0
+      350000,
+      550000
      ],
-     "deposit": 2800000.0
+     "deposit": 2800000
     },
     {
      "id": "seohae-gu",
      "name": "Seohae-gu",
      "local": "서해구",
      "leases": 1981,
-     "rent": 450000.0,
+     "rent": 450000,
      "range": [
-      370000.0,
-      550000.0
+      370000,
+      550000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "yeongjong-gu",
      "name": "Yeongjong-gu",
      "local": "영종구",
      "leases": 1713,
-     "rent": 470000.0,
+     "rent": 470000,
      "range": [
-      370000.0,
-      600000.0
+      370000,
+      600000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "yeonsu-gu",
      "name": "Yeonsu-gu",
      "local": "연수구",
      "leases": 1606,
-     "rent": 540000.0,
+     "rent": 540000,
      "range": [
-      370000.0,
-      700000.0
+      370000,
+      700000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     }
    ]
   },
   {
    "id": "daejeon",
    "name": "Daejeon",
-   "deposit": 5000000.0,
+   "deposit": 5000000,
    "cities": [
     {
      "id": "daedeok-gu",
      "name": "Daedeok-gu",
      "local": "대덕구",
      "leases": 527,
-     "rent": 350000.0,
+     "rent": 350000,
      "range": [
-      300000.0,
-      450000.0
+      300000,
+      450000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "dong-gu",
      "name": "Dong-gu",
      "local": "동구",
      "leases": 1156,
-     "rent": 390000.0,
+     "rent": 390000,
      "range": [
-      300000.0,
-      480000.0
+      300000,
+      480000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "jung-gu",
      "name": "Jung-gu",
      "local": "중구",
      "leases": 1256,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      330000.0,
-      500000.0
+      330000,
+      500000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "seo-gu",
      "name": "Seo-gu",
      "local": "서구",
      "leases": 4412,
-     "rent": 420000.0,
+     "rent": 420000,
      "range": [
-      350000.0,
-      500000.0
+      350000,
+      500000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "yuseong-gu",
      "name": "Yuseong-gu",
      "local": "유성구",
      "leases": 2928,
-     "rent": 450000.0,
+     "rent": 450000,
      "range": [
-      350000.0,
-      530000.0
+      350000,
+      530000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     }
    ]
   },
   {
    "id": "ulsan",
    "name": "Ulsan",
-   "deposit": 4000000.0,
+   "deposit": 4000000,
    "cities": [
     {
      "id": "buk-gu",
      "name": "Buk-gu",
      "local": "북구",
      "leases": 613,
-     "rent": 430000.0,
+     "rent": 430000,
      "range": [
-      365000.0,
-      500000.0
+      365000,
+      500000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "dong-gu",
      "name": "Dong-gu",
      "local": "동구",
      "leases": 798,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      350000.0,
-      482000.0
+      350000,
+      482000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "jung-gu",
      "name": "Jung-gu",
      "local": "중구",
      "leases": 651,
-     "rent": 420000.0,
+     "rent": 420000,
      "range": [
-      350000.0,
-      530000.0
+      350000,
+      530000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "nam-gu",
      "name": "Nam-gu",
      "local": "남구",
      "leases": 2111,
-     "rent": 500000.0,
+     "rent": 500000,
      "range": [
-      400000.0,
-      600000.0
+      400000,
+      600000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "ulju-gun",
      "name": "Ulju-gun",
      "local": "울주군",
      "leases": 1122,
-     "rent": 450000.0,
+     "rent": 450000,
      "range": [
-      400000.0,
-      500000.0
+      400000,
+      500000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     }
    ]
   },
   {
    "id": "sejong",
    "name": "Sejong",
-   "deposit": 3000000.0,
+   "deposit": 3000000,
    "cities": [
     {
      "id": "sejong",
      "name": "Sejong",
      "local": "세종특별자치시",
      "leases": 1565,
-     "rent": 500000.0,
+     "rent": 500000,
      "range": [
-      370000.0,
-      550000.0
+      370000,
+      550000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     }
    ]
   },
   {
    "id": "gyeonggi",
    "name": "Gyeonggi-do",
-   "deposit": 5000000.0,
+   "deposit": 5000000,
    "cities": [
     {
      "id": "ansan",
      "name": "Ansan",
      "local": "안산시",
      "leases": 4933,
-     "rent": 430000.0,
+     "rent": 430000,
      "range": [
-      350000.0,
-      500000.0
+      350000,
+      500000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "anseong",
      "name": "Anseong",
      "local": "안성시",
      "leases": 840,
-     "rent": 450000.0,
+     "rent": 450000,
      "range": [
-      380000.0,
-      550000.0
+      380000,
+      550000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "anyang",
      "name": "Anyang",
      "local": "안양시",
      "leases": 2018,
-     "rent": 500000.0,
+     "rent": 500000,
      "range": [
-      350000.0,
-      632000.0
+      350000,
+      632000
      ],
-     "deposit": 10000000.0
+     "deposit": 10000000
     },
     {
      "id": "bucheon",
      "name": "Bucheon",
      "local": "부천시",
      "leases": 4030,
-     "rent": 450000.0,
+     "rent": 450000,
      "range": [
-      350000.0,
-      550000.0
+      350000,
+      550000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "dongducheon",
      "name": "Dongducheon",
      "local": "동두천시",
      "leases": 252,
-     "rent": 420000.0,
+     "rent": 420000,
      "range": [
-      350000.0,
-      500000.0
+      350000,
+      500000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "gapyeong-gun",
      "name": "Gapyeong-gun",
      "local": "가평군",
      "leases": 239,
-     "rent": 420000.0,
+     "rent": 420000,
      "range": [
-      350000.0,
-      500000.0
+      350000,
+      500000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "gimpo",
      "name": "Gimpo",
      "local": "김포시",
      "leases": 2899,
-     "rent": 450000.0,
+     "rent": 450000,
      "range": [
-      380000.0,
-      560000.0
+      380000,
+      560000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "goyang",
      "name": "Goyang",
      "local": "고양시",
      "leases": 5191,
-     "rent": 500000.0,
+     "rent": 500000,
      "range": [
-      400000.0,
-      600000.0
+      400000,
+      600000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "gunpo",
      "name": "Gunpo",
      "local": "군포시",
      "leases": 1073,
-     "rent": 450000.0,
+     "rent": 450000,
      "range": [
-      360000.0,
-      550000.0
+      360000,
+      550000
      ],
-     "deposit": 10000000.0
+     "deposit": 10000000
     },
     {
      "id": "guri",
      "name": "Guri",
      "local": "구리시",
      "leases": 930,
-     "rent": 450000.0,
+     "rent": 450000,
      "range": [
-      350000.0,
-      600000.0
+      350000,
+      600000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "gwacheon",
      "name": "Gwacheon",
      "local": "과천시",
      "leases": 275,
-     "rent": 550000.0,
+     "rent": 550000,
      "range": [
-      400000.0,
-      800000.0
+      400000,
+      800000
      ],
-     "deposit": 40000000.0
+     "deposit": 40000000
     },
     {
      "id": "gwangju",
      "name": "Gwangju",
      "local": "광주시",
      "leases": 2028,
-     "rent": 450000.0,
+     "rent": 450000,
      "range": [
-      400000.0,
-      550000.0
+      400000,
+      550000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "gwangmyeong",
      "name": "Gwangmyeong",
      "local": "광명시",
      "leases": 994,
-     "rent": 550000.0,
+     "rent": 550000,
      "range": [
-      380000.0,
-      700000.0
+      380000,
+      700000
      ],
-     "deposit": 10000000.0
+     "deposit": 10000000
     },
     {
      "id": "hanam",
      "name": "Hanam",
      "local": "하남시",
      "leases": 2560,
-     "rent": 600000.0,
+     "rent": 600000,
      "range": [
-      270000.0,
-      730000.0
+      270000,
+      730000
      ],
-     "deposit": 10000000.0
+     "deposit": 10000000
     },
     {
      "id": "hwaseong",
      "name": "Hwaseong",
      "local": "화성시",
      "leases": 5805,
-     "rent": 450000.0,
+     "rent": 450000,
      "range": [
-      350000.0,
-      550000.0
+      350000,
+      550000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "icheon",
      "name": "Icheon",
      "local": "이천시",
      "leases": 1921,
-     "rent": 470000.0,
+     "rent": 470000,
      "range": [
-      400000.0,
-      595000.0
+      400000,
+      595000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "namyangju",
      "name": "Namyangju",
      "local": "남양주시",
      "leases": 2080,
-     "rent": 500000.0,
+     "rent": 500000,
      "range": [
-      400000.0,
-      600000.0
+      400000,
+      600000
      ],
-     "deposit": 8000000.0
+     "deposit": 8000000
     },
     {
      "id": "osan",
      "name": "Osan",
      "local": "오산시",
      "leases": 1736,
-     "rent": 430000.0,
+     "rent": 430000,
      "range": [
-      350000.0,
-      530000.0
+      350000,
+      530000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "paju",
      "name": "Paju",
      "local": "파주시",
      "leases": 1822,
-     "rent": 500000.0,
+     "rent": 500000,
      "range": [
-      400000.0,
-      600000.0
+      400000,
+      600000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "pocheon",
      "name": "Pocheon",
      "local": "포천시",
      "leases": 453,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      350000.0,
-      450000.0
+      350000,
+      450000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "pyeongtaek",
      "name": "Pyeongtaek",
      "local": "평택시",
      "leases": 6523,
-     "rent": 520000.0,
+     "rent": 520000,
      "range": [
-      430000.0,
-      650000.0
+      430000,
+      650000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "seongnam",
      "name": "Seongnam",
      "local": "성남시",
      "leases": 6377,
-     "rent": 550000.0,
+     "rent": 550000,
      "range": [
-      400000.0,
-      750000.0
+      400000,
+      750000
      ],
-     "deposit": 10000000.0
+     "deposit": 10000000
     },
     {
      "id": "siheung",
      "name": "Siheung",
      "local": "시흥시",
      "leases": 2402,
-     "rent": 450000.0,
+     "rent": 450000,
      "range": [
-      350000.0,
-      530000.0
+      350000,
+      530000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "suwon",
      "name": "Suwon",
      "local": "수원시",
      "leases": 8692,
-     "rent": 450000.0,
+     "rent": 450000,
      "range": [
-      350000.0,
-      550000.0
+      350000,
+      550000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "uijeongbu",
      "name": "Uijeongbu",
      "local": "의정부시",
      "leases": 1593,
-     "rent": 420000.0,
+     "rent": 420000,
      "range": [
-      350000.0,
-      500000.0
+      350000,
+      500000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "uiwang",
      "name": "Uiwang",
      "local": "의왕시",
      "leases": 430,
-     "rent": 450000.0,
+     "rent": 450000,
      "range": [
-      380000.0,
-      562000.0
+      380000,
+      562000
      ],
-     "deposit": 10000000.0
+     "deposit": 10000000
     },
     {
      "id": "yangju",
      "name": "Yangju",
      "local": "양주시",
      "leases": 645,
-     "rent": 450000.0,
+     "rent": 450000,
      "range": [
-      350000.0,
-      515000.0
+      350000,
+      515000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "yangpyeong-gun",
      "name": "Yangpyeong-gun",
      "local": "양평군",
      "leases": 301,
-     "rent": 450000.0,
+     "rent": 450000,
      "range": [
-      400000.0,
-      500000.0
+      400000,
+      500000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "yeoju",
      "name": "Yeoju",
      "local": "여주시",
      "leases": 630,
-     "rent": 450000.0,
+     "rent": 450000,
      "range": [
-      390000.0,
-      500000.0
+      390000,
+      500000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "yeoncheon-gun",
      "name": "Yeoncheon-gun",
      "local": "연천군",
      "leases": 68,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      300000.0,
-      420000.0
+      300000,
+      420000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "yongin",
      "name": "Yongin",
      "local": "용인시",
      "leases": 5385,
-     "rent": 500000.0,
+     "rent": 500000,
      "range": [
-      400000.0,
-      650000.0
+      400000,
+      650000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     }
    ]
   },
   {
    "id": "gangwon",
    "name": "Gangwon",
-   "deposit": 3000000.0,
+   "deposit": 3000000,
    "cities": [
     {
      "id": "cheorwon-gun",
      "name": "Cheorwon-gun",
      "local": "철원군",
      "leases": 6,
-     "rent": 420000.0,
+     "rent": 420000,
      "estimated": "few"
     },
     {
@@ -1356,43 +1356,43 @@
      "name": "Chuncheon",
      "local": "춘천시",
      "leases": 1594,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      350000.0,
-      480000.0
+      350000,
+      480000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "donghae",
      "name": "Donghae",
      "local": "동해시",
      "leases": 191,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      350000.0,
-      450000.0
+      350000,
+      450000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "gangneung",
      "name": "Gangneung",
      "local": "강릉시",
      "leases": 815,
-     "rent": 450000.0,
+     "rent": 450000,
      "range": [
-      400000.0,
-      500000.0
+      400000,
+      500000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "goseong-gun",
      "name": "Goseong-gun",
      "local": "고성군",
      "leases": 5,
-     "rent": 420000.0,
+     "rent": 420000,
      "estimated": "few"
     },
     {
@@ -1400,31 +1400,31 @@
      "name": "Hoengseong-gun",
      "local": "횡성군",
      "leases": 11,
-     "rent": 500000.0,
+     "rent": 500000,
      "range": [
-      450000.0,
-      500000.0
+      450000,
+      500000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "hongcheon-gun",
      "name": "Hongcheon-gun",
      "local": "홍천군",
      "leases": 65,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      300000.0,
-      450000.0
+      300000,
+      450000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "hwacheon-gun",
      "name": "Hwacheon-gun",
      "local": "화천군",
      "leases": 8,
-     "rent": 420000.0,
+     "rent": 420000,
      "estimated": "few"
     },
     {
@@ -1432,19 +1432,19 @@
      "name": "Inje-gun",
      "local": "인제군",
      "leases": 14,
-     "rent": 450000.0,
+     "rent": 450000,
      "range": [
-      338000.0,
-      518000.0
+      338000,
+      518000
      ],
-     "deposit": 15000000.0
+     "deposit": 15000000
     },
     {
      "id": "jeongseon-gun",
      "name": "Jeongseon-gun",
      "local": "정선군",
      "leases": 7,
-     "rent": 420000.0,
+     "rent": 420000,
      "estimated": "few"
     },
     {
@@ -1452,7 +1452,7 @@
      "name": "Pyeongchang-gun",
      "local": "평창군",
      "leases": 6,
-     "rent": 420000.0,
+     "rent": 420000,
      "estimated": "few"
     },
     {
@@ -1460,55 +1460,55 @@
      "name": "Samcheok",
      "local": "삼척시",
      "leases": 67,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      380000.0,
-      500000.0
+      380000,
+      500000
      ],
-     "deposit": 1000000.0
+     "deposit": 1000000
     },
     {
      "id": "sokcho",
      "name": "Sokcho",
      "local": "속초시",
      "leases": 302,
-     "rent": 430000.0,
+     "rent": 430000,
      "range": [
-      350000.0,
-      500000.0
+      350000,
+      500000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "taebaek",
      "name": "Taebaek",
      "local": "태백시",
      "leases": 11,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      350000.0,
-      430000.0
+      350000,
+      430000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "wonju",
      "name": "Wonju",
      "local": "원주시",
      "leases": 1878,
-     "rent": 430000.0,
+     "rent": 430000,
      "range": [
-      350000.0,
-      500000.0
+      350000,
+      500000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "yanggu-gun",
      "name": "Yanggu-gun",
      "local": "양구군",
      "leases": 5,
-     "rent": 420000.0,
+     "rent": 420000,
      "estimated": "few"
     },
     {
@@ -1516,7 +1516,7 @@
      "name": "Yangyang-gun",
      "local": "양양군",
      "leases": 4,
-     "rent": 420000.0,
+     "rent": 420000,
      "estimated": "few"
     },
     {
@@ -1524,7 +1524,7 @@
      "name": "Yeongwol-gun",
      "local": "영월군",
      "leases": 4,
-     "rent": 420000.0,
+     "rent": 420000,
      "estimated": "few"
     }
    ]
@@ -1532,14 +1532,14 @@
   {
    "id": "north-chungcheong",
    "name": "North Chungcheong",
-   "deposit": 3000000.0,
+   "deposit": 3000000,
    "cities": [
     {
      "id": "boeun-gun",
      "name": "Boeun-gun",
      "local": "보은군",
      "leases": 9,
-     "rent": 450000.0,
+     "rent": 450000,
      "estimated": "few"
     },
     {
@@ -1547,31 +1547,31 @@
      "name": "Cheongju",
      "local": "청주시",
      "leases": 5281,
-     "rent": 450000.0,
+     "rent": 450000,
      "range": [
-      360000.0,
-      550000.0
+      360000,
+      550000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "chungju",
      "name": "Chungju",
      "local": "충주시",
      "leases": 506,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      330000.0,
-      450000.0
+      330000,
+      450000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "danyang-gun",
      "name": "Danyang-gun",
      "local": "단양군",
      "leases": 2,
-     "rent": 450000.0,
+     "rent": 450000,
      "estimated": "few"
     },
     {
@@ -1579,67 +1579,67 @@
      "name": "Eumseong-gun",
      "local": "음성군",
      "leases": 148,
-     "rent": 420000.0,
+     "rent": 420000,
      "range": [
-      360000.0,
-      500000.0
+      360000,
+      500000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "goesan-gun",
      "name": "Goesan-gun",
      "local": "괴산군",
      "leases": 14,
-     "rent": 350000.0,
+     "rent": 350000,
      "range": [
-      338000.0,
-      400000.0
+      338000,
+      400000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "jecheon",
      "name": "Jecheon",
      "local": "제천시",
      "leases": 311,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      350000.0,
-      450000.0
+      350000,
+      450000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "jeungpyeong-gun",
      "name": "Jeungpyeong-gun",
      "local": "증평군",
      "leases": 44,
-     "rent": 380000.0,
+     "rent": 380000,
      "range": [
-      300000.0,
-      458000.0
+      300000,
+      458000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "jincheon-gun",
      "name": "Jincheon-gun",
      "local": "진천군",
      "leases": 133,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      350000.0,
-      450000.0
+      350000,
+      450000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "okcheon-gun",
      "name": "Okcheon-gun",
      "local": "옥천군",
      "leases": 6,
-     "rent": 450000.0,
+     "rent": 450000,
      "estimated": "few"
     },
     {
@@ -1647,237 +1647,237 @@
      "name": "Yeongdong-gun",
      "local": "영동군",
      "leases": 15,
-     "rent": 350000.0,
+     "rent": 350000,
      "range": [
-      300000.0,
-      450000.0
+      300000,
+      450000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     }
    ]
   },
   {
    "id": "south-chungcheong",
    "name": "South Chungcheong",
-   "deposit": 3000000.0,
+   "deposit": 3000000,
    "cities": [
     {
      "id": "asan",
      "name": "Asan",
      "local": "아산시",
      "leases": 2154,
-     "rent": 410000.0,
+     "rent": 410000,
      "range": [
-      350000.0,
-      500000.0
+      350000,
+      500000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "boryeong",
      "name": "Boryeong",
      "local": "보령시",
      "leases": 299,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      350000.0,
-      480000.0
+      350000,
+      480000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "buyeo-gun",
      "name": "Buyeo-gun",
      "local": "부여군",
      "leases": 11,
-     "rent": 380000.0,
+     "rent": 380000,
      "range": [
-      300000.0,
-      400000.0
+      300000,
+      400000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "cheonan",
      "name": "Cheonan",
      "local": "천안시",
      "leases": 4620,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      350000.0,
-      500000.0
+      350000,
+      500000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "cheongyang-gun",
      "name": "Cheongyang-gun",
      "local": "청양군",
      "leases": 15,
-     "rent": 350000.0,
+     "rent": 350000,
      "range": [
-      300000.0,
-      430000.0
+      300000,
+      430000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "dangjin",
      "name": "Dangjin",
      "local": "당진시",
      "leases": 671,
-     "rent": 380000.0,
+     "rent": 380000,
      "range": [
-      300000.0,
-      450000.0
+      300000,
+      450000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "geumsan-gun",
      "name": "Geumsan-gun",
      "local": "금산군",
      "leases": 10,
-     "rent": 325000.0,
+     "rent": 325000,
      "range": [
-      250000.0,
-      372000.0
+      250000,
+      372000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "gongju",
      "name": "Gongju",
      "local": "공주시",
      "leases": 112,
-     "rent": 380000.0,
+     "rent": 380000,
      "range": [
-      350000.0,
-      450000.0
+      350000,
+      450000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "gyeryong",
      "name": "Gyeryong",
      "local": "계룡시",
      "leases": 73,
-     "rent": 450000.0,
+     "rent": 450000,
      "range": [
-      350000.0,
-      450000.0
+      350000,
+      450000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "hongseong-gun",
      "name": "Hongseong-gun",
      "local": "홍성군",
      "leases": 53,
-     "rent": 370000.0,
+     "rent": 370000,
      "range": [
-      320000.0,
-      400000.0
+      320000,
+      400000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "nonsan",
      "name": "Nonsan",
      "local": "논산시",
      "leases": 443,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      320000.0,
-      450000.0
+      320000,
+      450000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "seocheon-gun",
      "name": "Seocheon-gun",
      "local": "서천군",
      "leases": 17,
-     "rent": 350000.0,
+     "rent": 350000,
      "range": [
-      275000.0,
-      410000.0
+      275000,
+      410000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "seosan",
      "name": "Seosan",
      "local": "서산시",
      "leases": 728,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      350000.0,
-      450000.0
+      350000,
+      450000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "taean-gun",
      "name": "Taean-gun",
      "local": "태안군",
      "leases": 41,
-     "rent": 320000.0,
+     "rent": 320000,
      "range": [
-      275000.0,
-      410000.0
+      275000,
+      410000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "yesan-gun",
      "name": "Yesan-gun",
      "local": "예산군",
      "leases": 23,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      350000.0,
-      450000.0
+      350000,
+      450000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     }
    ]
   },
   {
    "id": "north-jeolla",
    "name": "North Jeolla",
-   "deposit": 3000000.0,
+   "deposit": 3000000,
    "cities": [
     {
      "id": "buan-gun",
      "name": "Buan-gun",
      "local": "부안군",
      "leases": 14,
-     "rent": 390000.0,
+     "rent": 390000,
      "range": [
-      322000.0,
-      400000.0
+      322000,
+      400000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "gimje",
      "name": "Gimje",
      "local": "김제시",
      "leases": 100,
-     "rent": 350000.0,
+     "rent": 350000,
      "range": [
-      300000.0,
-      420000.0
+      300000,
+      420000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "gochang-gun",
      "name": "Gochang-gun",
      "local": "고창군",
      "leases": 8,
-     "rent": 350000.0,
+     "rent": 350000,
      "estimated": "few"
     },
     {
@@ -1885,31 +1885,31 @@
      "name": "Gunsan",
      "local": "군산시",
      "leases": 274,
-     "rent": 360000.0,
+     "rent": 360000,
      "range": [
-      300000.0,
-      400000.0
+      300000,
+      400000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "iksan",
      "name": "Iksan",
      "local": "익산시",
      "leases": 413,
-     "rent": 380000.0,
+     "rent": 380000,
      "range": [
-      300000.0,
-      480000.0
+      300000,
+      480000
      ],
-     "deposit": 2000000.0
+     "deposit": 2000000
     },
     {
      "id": "imsil-gun",
      "name": "Imsil-gun",
      "local": "임실군",
      "leases": 3,
-     "rent": 350000.0,
+     "rent": 350000,
      "estimated": "few"
     },
     {
@@ -1917,7 +1917,7 @@
      "name": "Jangsu-gun",
      "local": "장수군",
      "leases": 7,
-     "rent": 350000.0,
+     "rent": 350000,
      "estimated": "few"
     },
     {
@@ -1925,31 +1925,31 @@
      "name": "Jeongeup",
      "local": "정읍시",
      "leases": 182,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      330000.0,
-      450000.0
+      330000,
+      450000
      ],
-     "deposit": 3500000.0
+     "deposit": 3500000
     },
     {
      "id": "jeonju",
      "name": "Jeonju",
      "local": "전주시",
      "leases": 2390,
-     "rent": 330000.0,
+     "rent": 330000,
      "range": [
-      300000.0,
-      450000.0
+      300000,
+      450000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "jinan-gun",
      "name": "Jinan-gun",
      "local": "진안군",
      "leases": 2,
-     "rent": 350000.0,
+     "rent": 350000,
      "estimated": "few"
     },
     {
@@ -1957,7 +1957,7 @@
      "name": "Muju-gun",
      "local": "무주군",
      "leases": 1,
-     "rent": 350000.0,
+     "rent": 350000,
      "estimated": "few"
     },
     {
@@ -1965,19 +1965,19 @@
      "name": "Namwon",
      "local": "남원시",
      "leases": 57,
-     "rent": 380000.0,
+     "rent": 380000,
      "range": [
-      350000.0,
-      450000.0
+      350000,
+      450000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "sunchang-gun",
      "name": "Sunchang-gun",
      "local": "순창군",
      "leases": 2,
-     "rent": 350000.0,
+     "rent": 350000,
      "estimated": "few"
     },
     {
@@ -1985,78 +1985,54 @@
      "name": "Wanju-gun",
      "local": "완주군",
      "leases": 37,
-     "rent": 370000.0,
+     "rent": 370000,
      "range": [
-      275000.0,
-      455000.0
+      275000,
+      455000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     }
    ]
   },
   {
    "id": "gwangju-south-jeolla",
    "name": "Gwangju & South Jeolla",
-   "deposit": 3000000.0,
+   "deposit": 3000000,
    "cities": [
     {
      "id": "boseong-gun",
      "name": "Boseong-gun",
      "local": "보성군",
      "leases": 3,
-     "rent": 400000.0,
+     "rent": 400000,
      "estimated": "few"
-    },
-    {
-     "id": "buk-gu",
-     "name": "Buk-gu",
-     "local": "북구",
-     "leases": 644,
-     "rent": 360000.0,
-     "range": [
-      300000.0,
-      450000.0
-     ],
-     "deposit": 2000000.0
     },
     {
      "id": "damyang-gun",
      "name": "Damyang-gun",
      "local": "담양군",
      "leases": 4,
-     "rent": 400000.0,
+     "rent": 400000,
      "estimated": "few"
-    },
-    {
-     "id": "dong-gu",
-     "name": "Dong-gu",
-     "local": "동구",
-     "leases": 387,
-     "rent": 450000.0,
-     "range": [
-      360000.0,
-      550000.0
-     ],
-     "deposit": 3000000.0
     },
     {
      "id": "gangjin-gun",
      "name": "Gangjin-gun",
      "local": "강진군",
      "leases": 12,
-     "rent": 430000.0,
+     "rent": 430000,
      "range": [
-      378000.0,
-      450000.0
+      378000,
+      450000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "goheung-gun",
      "name": "Goheung-gun",
      "local": "고흥군",
      "leases": 3,
-     "rent": 400000.0,
+     "rent": 400000,
      "estimated": "few"
     },
     {
@@ -2064,7 +2040,7 @@
      "name": "Gokseong-gun",
      "local": "곡성군",
      "leases": 1,
-     "rent": 400000.0,
+     "rent": 400000,
      "estimated": "few"
     },
     {
@@ -2072,51 +2048,99 @@
      "name": "Gurye-gun",
      "local": "구례군",
      "leases": 9,
-     "rent": 400000.0,
+     "rent": 400000,
      "estimated": "few"
     },
     {
-     "id": "gwangsan-gu",
-     "name": "Gwangsan-gu",
+     "id": "gwangju-buk-gu",
+     "name": "Gwangju Buk-gu",
+     "local": "북구",
+     "leases": 644,
+     "rent": 360000,
+     "range": [
+      300000,
+      450000
+     ],
+     "deposit": 2000000
+    },
+    {
+     "id": "gwangju-dong-gu",
+     "name": "Gwangju Dong-gu",
+     "local": "동구",
+     "leases": 387,
+     "rent": 450000,
+     "range": [
+      360000,
+      550000
+     ],
+     "deposit": 3000000
+    },
+    {
+     "id": "gwangju-gwangsan-gu",
+     "name": "Gwangju Gwangsan-gu",
      "local": "광산구",
      "leases": 1152,
-     "rent": 410000.0,
+     "rent": 410000,
      "range": [
-      350000.0,
-      500000.0
+      350000,
+      500000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
+    },
+    {
+     "id": "gwangju-nam-gu",
+     "name": "Gwangju Nam-gu",
+     "local": "남구",
+     "leases": 375,
+     "rent": 400000,
+     "range": [
+      350000,
+      490000
+     ],
+     "deposit": 3000000
+    },
+    {
+     "id": "gwangju-seo-gu",
+     "name": "Gwangju Seo-gu",
+     "local": "서구",
+     "leases": 1248,
+     "rent": 410000,
+     "range": [
+      350000,
+      500000
+     ],
+     "deposit": 3000000
     },
     {
      "id": "gwangyang",
      "name": "Gwangyang",
      "local": "광양시",
      "leases": 124,
-     "rent": 380000.0,
+     "rent": 380000,
      "range": [
-      340000.0,
-      428000.0
+      340000,
+      428000
      ],
-     "deposit": 2000000.0
+     "deposit": 2000000
     },
     {
      "id": "haenam-gun",
      "name": "Haenam-gun",
      "local": "해남군",
      "leases": 15,
-     "rent": 500000.0,
+     "rent": 500000,
      "range": [
-      350000.0,
-      700000.0
+      350000,
+      700000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "hampyeong-gun",
      "name": "Hampyeong-gun",
      "local": "함평군",
      "leases": 3,
-     "rent": 400000.0,
+     "rent": 400000,
      "estimated": "few"
     },
     {
@@ -2124,7 +2148,7 @@
      "name": "Hwasun-gun",
      "local": "화순군",
      "leases": 5,
-     "rent": 400000.0,
+     "rent": 400000,
      "estimated": "few"
     },
     {
@@ -2132,19 +2156,19 @@
      "name": "Jangheung-gun",
      "local": "장흥군",
      "leases": 68,
-     "rent": 355000.0,
+     "rent": 355000,
      "range": [
-      300000.0,
-      422000.0
+      300000,
+      422000
      ],
-     "deposit": 4000000.0
+     "deposit": 4000000
     },
     {
      "id": "jangseong-gun",
      "name": "Jangseong-gun",
      "local": "장성군",
      "leases": 9,
-     "rent": 400000.0,
+     "rent": 400000,
      "estimated": "few"
     },
     {
@@ -2152,7 +2176,7 @@
      "name": "Jindo-gun",
      "local": "진도군",
      "leases": 3,
-     "rent": 400000.0,
+     "rent": 400000,
      "estimated": "few"
     },
     {
@@ -2160,79 +2184,55 @@
      "name": "Mokpo",
      "local": "목포시",
      "leases": 244,
-     "rent": 380000.0,
+     "rent": 380000,
      "range": [
-      322000.0,
-      450000.0
+      322000,
+      450000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "muan-gun",
      "name": "Muan-gun",
      "local": "무안군",
      "leases": 132,
-     "rent": 380000.0,
+     "rent": 380000,
      "range": [
-      350000.0,
-      408000.0
+      350000,
+      408000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "naju",
      "name": "Naju",
      "local": "나주시",
      "leases": 415,
-     "rent": 430000.0,
+     "rent": 430000,
      "range": [
-      380000.0,
-      480000.0
+      380000,
+      480000
      ],
-     "deposit": 3000000.0
-    },
-    {
-     "id": "nam-gu",
-     "name": "Nam-gu",
-     "local": "남구",
-     "leases": 375,
-     "rent": 400000.0,
-     "range": [
-      350000.0,
-      490000.0
-     ],
-     "deposit": 3000000.0
-    },
-    {
-     "id": "seo-gu",
-     "name": "Seo-gu",
-     "local": "서구",
-     "leases": 1248,
-     "rent": 410000.0,
-     "range": [
-      350000.0,
-      500000.0
-     ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "suncheon",
      "name": "Suncheon",
      "local": "순천시",
      "leases": 572,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      350000.0,
-      480000.0
+      350000,
+      480000
      ],
-     "deposit": 2000000.0
+     "deposit": 2000000
     },
     {
      "id": "wando-gun",
      "name": "Wando-gun",
      "local": "완도군",
      "leases": 2,
-     "rent": 400000.0,
+     "rent": 400000,
      "estimated": "few"
     },
     {
@@ -2240,7 +2240,7 @@
      "name": "Yeongam-gun",
      "local": "영암군",
      "leases": 6,
-     "rent": 400000.0,
+     "rent": 400000,
      "estimated": "few"
     },
     {
@@ -2248,7 +2248,7 @@
      "name": "Yeonggwang-gun",
      "local": "영광군",
      "leases": 9,
-     "rent": 400000.0,
+     "rent": 400000,
      "estimated": "few"
     },
     {
@@ -2256,38 +2256,38 @@
      "name": "Yeosu",
      "local": "여수시",
      "leases": 506,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      350000.0,
-      500000.0
+      350000,
+      500000
      ],
-     "deposit": 2000000.0
+     "deposit": 2000000
     }
    ]
   },
   {
    "id": "north-gyeongsang",
    "name": "North Gyeongsang",
-   "deposit": 3000000.0,
+   "deposit": 3000000,
    "cities": [
     {
      "id": "andong",
      "name": "Andong",
      "local": "안동시",
      "leases": 395,
-     "rent": 450000.0,
+     "rent": 450000,
      "range": [
-      370000.0,
-      480000.0
+      370000,
+      480000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "bonghwa-gun",
      "name": "Bonghwa-gun",
      "local": "봉화군",
      "leases": 3,
-     "rent": 350000.0,
+     "rent": 350000,
      "estimated": "few"
     },
     {
@@ -2295,55 +2295,55 @@
      "name": "Cheongdo-gun",
      "local": "청도군",
      "leases": 15,
-     "rent": 350000.0,
+     "rent": 350000,
      "range": [
-      270000.0,
-      370000.0
+      270000,
+      370000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "cheongsong-gun",
      "name": "Cheongsong-gun",
      "local": "청송군",
      "leases": 19,
-     "rent": 430000.0,
+     "rent": 430000,
      "range": [
-      400000.0,
-      500000.0
+      400000,
+      500000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "chilgok-gun",
      "name": "Chilgok-gun",
      "local": "칠곡군",
      "leases": 160,
-     "rent": 300000.0,
+     "rent": 300000,
      "range": [
-      240000.0,
-      350000.0
+      240000,
+      350000
      ],
-     "deposit": 2000000.0
+     "deposit": 2000000
     },
     {
      "id": "gimcheon",
      "name": "Gimcheon",
      "local": "김천시",
      "leases": 419,
-     "rent": 440000.0,
+     "rent": 440000,
      "range": [
-      350000.0,
-      450000.0
+      350000,
+      450000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "goryeong-gun",
      "name": "Goryeong-gun",
      "local": "고령군",
      "leases": 3,
-     "rent": 350000.0,
+     "rent": 350000,
      "estimated": "few"
     },
     {
@@ -2351,91 +2351,91 @@
      "name": "Gumi",
      "local": "구미시",
      "leases": 1658,
-     "rent": 300000.0,
+     "rent": 300000,
      "range": [
-      260000.0,
-      400000.0
+      260000,
+      400000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "gyeongju",
      "name": "Gyeongju",
      "local": "경주시",
      "leases": 456,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      330000.0,
-      450000.0
+      330000,
+      450000
      ],
-     "deposit": 2000000.0
+     "deposit": 2000000
     },
     {
      "id": "gyeongsan",
      "name": "Gyeongsan",
      "local": "경산시",
      "leases": 665,
-     "rent": 300000.0,
+     "rent": 300000,
      "range": [
-      280000.0,
-      360000.0
+      280000,
+      360000
      ],
-     "deposit": 2000000.0
+     "deposit": 2000000
     },
     {
      "id": "mungyeong",
      "name": "Mungyeong",
      "local": "문경시",
      "leases": 158,
-     "rent": 395000.0,
+     "rent": 395000,
      "range": [
-      300000.0,
-      422000.0
+      300000,
+      422000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "pohang",
      "name": "Pohang",
      "local": "포항시",
      "leases": 1064,
-     "rent": 360000.0,
+     "rent": 360000,
      "range": [
-      300000.0,
-      430000.0
+      300000,
+      430000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "sangju",
      "name": "Sangju",
      "local": "상주시",
      "leases": 44,
-     "rent": 350000.0,
+     "rent": 350000,
      "range": [
-      300000.0,
-      395000.0
+      300000,
+      395000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "seongju-gun",
      "name": "Seongju-gun",
      "local": "성주군",
      "leases": 18,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      350000.0,
-      428000.0
+      350000,
+      428000
      ],
-     "deposit": 4000000.0
+     "deposit": 4000000
     },
     {
      "id": "uiseong-gun",
      "name": "Uiseong-gun",
      "local": "의성군",
      "leases": 2,
-     "rent": 350000.0,
+     "rent": 350000,
      "estimated": "few"
     },
     {
@@ -2443,19 +2443,19 @@
      "name": "Uljin-gun",
      "local": "울진군",
      "leases": 34,
-     "rent": 450000.0,
+     "rent": 450000,
      "range": [
-      350000.0,
-      500000.0
+      350000,
+      500000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "ulleung-gun",
      "name": "Ulleung-gun",
      "local": "울릉군",
      "leases": 3,
-     "rent": 350000.0,
+     "rent": 350000,
      "estimated": "few"
     },
     {
@@ -2463,55 +2463,55 @@
      "name": "Yecheon-gun",
      "local": "예천군",
      "leases": 30,
-     "rent": 470000.0,
+     "rent": 470000,
      "range": [
-      380000.0,
-      500000.0
+      380000,
+      500000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "yeongcheon",
      "name": "Yeongcheon",
      "local": "영천시",
      "leases": 95,
-     "rent": 320000.0,
+     "rent": 320000,
      "range": [
-      300000.0,
-      350000.0
+      300000,
+      350000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "yeongdeok-gun",
      "name": "Yeongdeok-gun",
      "local": "영덕군",
      "leases": 10,
-     "rent": 365000.0,
+     "rent": 365000,
      "range": [
-      300000.0,
-      380000.0
+      300000,
+      380000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "yeongju",
      "name": "Yeongju",
      "local": "영주시",
      "leases": 388,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      352000.0,
-      470000.0
+      352000,
+      470000
      ],
-     "deposit": 3000000.0
+     "deposit": 3000000
     },
     {
      "id": "yeongyang-gun",
      "name": "Yeongyang-gun",
      "local": "영양군",
      "leases": 6,
-     "rent": 350000.0,
+     "rent": 350000,
      "estimated": "few"
     }
    ]
@@ -2519,182 +2519,182 @@
   {
    "id": "south-gyeongsang",
    "name": "South Gyeongsang",
-   "deposit": 5000000.0,
+   "deposit": 5000000,
    "cities": [
     {
      "id": "changnyeong-gun",
      "name": "Changnyeong-gun",
      "local": "창녕군",
      "leases": 23,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      320000.0,
-      450000.0
+      320000,
+      450000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "changwon",
      "name": "Changwon",
      "local": "창원시",
      "leases": 3284,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      300000.0,
-      460000.0
+      300000,
+      460000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "geochang-gun",
      "name": "Geochang-gun",
      "local": "거창군",
      "leases": 57,
-     "rent": 400000.0,
+     "rent": 400000,
      "range": [
-      380000.0,
-      450000.0
+      380000,
+      450000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "geoje",
      "name": "Geoje",
      "local": "거제시",
      "leases": 785,
-     "rent": 370000.0,
+     "rent": 370000,
      "range": [
-      320000.0,
-      430000.0
+      320000,
+      430000
      ],
-     "deposit": 2000000.0
+     "deposit": 2000000
     },
     {
      "id": "gimhae",
      "name": "Gimhae",
      "local": "김해시",
      "leases": 1874,
-     "rent": 380000.0,
+     "rent": 380000,
      "range": [
-      300000.0,
-      450000.0
+      300000,
+      450000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "goseong-gun",
      "name": "Goseong-gun",
      "local": "고성군",
      "leases": 21,
-     "rent": 350000.0,
+     "rent": 350000,
      "range": [
-      350000.0,
-      415000.0
+      350000,
+      415000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "hadong-gun",
      "name": "Hadong-gun",
      "local": "하동군",
      "leases": 10,
-     "rent": 340000.0,
+     "rent": 340000,
      "range": [
-      165000.0,
-      400000.0
+      165000,
+      400000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "haman-gun",
      "name": "Haman-gun",
      "local": "함안군",
      "leases": 17,
-     "rent": 350000.0,
+     "rent": 350000,
      "range": [
-      300000.0,
-      420000.0
+      300000,
+      420000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "hamyang-gun",
      "name": "Hamyang-gun",
      "local": "함양군",
      "leases": 33,
-     "rent": 350000.0,
+     "rent": 350000,
      "range": [
-      350000.0,
-      400000.0
+      350000,
+      400000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "hapcheon-gun",
      "name": "Hapcheon-gun",
      "local": "합천군",
      "leases": 15,
-     "rent": 430000.0,
+     "rent": 430000,
      "range": [
-      350000.0,
-      490000.0
+      350000,
+      490000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "jinju",
      "name": "Jinju",
      "local": "진주시",
      "leases": 1085,
-     "rent": 380000.0,
+     "rent": 380000,
      "range": [
-      300000.0,
-      450000.0
+      300000,
+      450000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "miryang",
      "name": "Miryang",
      "local": "밀양시",
      "leases": 253,
-     "rent": 410000.0,
+     "rent": 410000,
      "range": [
-      350000.0,
-      500000.0
+      350000,
+      500000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "namhae-gun",
      "name": "Namhae-gun",
      "local": "남해군",
      "leases": 20,
-     "rent": 380000.0,
+     "rent": 380000,
      "range": [
-      350000.0,
-      488000.0
+      350000,
+      488000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "sacheon",
      "name": "Sacheon",
      "local": "사천시",
      "leases": 333,
-     "rent": 380000.0,
+     "rent": 380000,
      "range": [
-      300000.0,
-      420000.0
+      300000,
+      420000
      ],
-     "deposit": 4000000.0
+     "deposit": 4000000
     },
     {
      "id": "sancheong-gun",
      "name": "Sancheong-gun",
      "local": "산청군",
      "leases": 7,
-     "rent": 380000.0,
+     "rent": 380000,
      "estimated": "few"
     },
     {
@@ -2702,67 +2702,67 @@
      "name": "Tongyeong",
      "local": "통영시",
      "leases": 324,
-     "rent": 350000.0,
+     "rent": 350000,
      "range": [
-      300000.0,
-      430000.0
+      300000,
+      430000
      ],
-     "deposit": 4500000.0
+     "deposit": 4500000
     },
     {
      "id": "uiryeong-gun",
      "name": "Uiryeong-gun",
      "local": "의령군",
      "leases": 15,
-     "rent": 320000.0,
+     "rent": 320000,
      "range": [
-      250000.0,
-      370000.0
+      250000,
+      370000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     },
     {
      "id": "yangsan",
      "name": "Yangsan",
      "local": "양산시",
      "leases": 868,
-     "rent": 350000.0,
+     "rent": 350000,
      "range": [
-      300000.0,
-      450000.0
+      300000,
+      450000
      ],
-     "deposit": 5000000.0
+     "deposit": 5000000
     }
    ]
   },
   {
    "id": "jeju",
    "name": "Jeju",
-   "deposit": 2000000.0,
+   "deposit": 2000000,
    "cities": [
     {
      "id": "jeju",
      "name": "Jeju",
      "local": "제주시",
      "leases": 2740,
-     "rent": 500000.0,
+     "rent": 500000,
      "range": [
-      430000.0,
-      580000.0
+      430000,
+      580000
      ],
-     "deposit": 2000000.0
+     "deposit": 2000000
     },
     {
      "id": "seogwipo",
      "name": "Seogwipo",
      "local": "서귀포시",
      "leases": 803,
-     "rent": 450000.0,
+     "rent": 450000,
      "range": [
-      400000.0,
-      530000.0
+      400000,
+      530000
      ],
-     "deposit": 2000000.0
+     "deposit": 2000000
     }
    ]
   }
