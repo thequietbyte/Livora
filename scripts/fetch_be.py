@@ -54,6 +54,9 @@ PROVINCES = [
 
 # A median below this share of the province median signals many student rooms.
 STUDENT_ROOM_RATIO = 0.75
+# Only campus towns get that treatment; cheap rural towns keep their own figure.
+# NIS codes: Leuven, Ottignies-Louvain-la-Neuve, Diepenbeek (UHasselt).
+CAMPUS_TOWNS = {"24062", "25121", "71011"}
 
 # German-speaking municipalities use their German name.
 GERMAN = {"63001", "63012", "63013", "63023", "63040", "63048", "63061", "63067", "63087"}
@@ -127,7 +130,8 @@ def build_regions(rows: list[dict]) -> tuple[list[dict], dict]:
         fallback = round(statistics.median(known))
         cities = []
         for r, m in zip(members, medians):
-            rooms = bool(m) and m < STUDENT_ROOM_RATIO * fallback
+            rooms = (bool(m) and r["NISCode"] in CAMPUS_TOWNS
+                     and m < STUDENT_ROOM_RATIO * fallback)
             measured = bool(m) and not rooms
             city = {
                 "id": slug(display_name(r)),
