@@ -198,6 +198,11 @@ select.in { cursor: pointer; }
 .tile-sub.ok { color: var(--good); }
 .tile-sub.warn { color: var(--warn); }
 
+.note { display: flex; gap: 12px; align-items: flex-start; margin-top: 18px; padding: 14px 16px; border-radius: 10px; font-size: 15px; line-height: 1.45; }
+.note.warn { background: var(--warn-bg); border: 1px solid var(--warn-line); color: #3D2A00; }
+.note.warn > .ic { color: var(--warn); margin-top: 1px; }
+.note .tag { margin-left: 4px; vertical-align: middle; }
+
 /* Cities side by side */
 .cmp-list { display: flex; flex-direction: column; gap: 6px; }
 .cmp { display: grid; grid-template-columns: minmax(110px, 180px) minmax(60px, 1fr) auto; align-items: center; gap: 14px; min-height: 56px; padding: 6px 12px; border: 1.5px solid transparent; border-radius: 10px; cursor: pointer; }
