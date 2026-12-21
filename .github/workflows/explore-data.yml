@@ -9,43 +9,8 @@ jobs:
   explore:
     runs-on: ubuntu-latest
     steps:
-      - name: Romania, INS Tempo and Eurostat
+      - uses: actions/checkout@v4
+      - name: Romania price script
         run: |
-          python3 - <<'PY'
-          import json, urllib.request
-          def get(u, data=None):
-              req = urllib.request.Request(u, data=data, headers={'User-Agent': 'Mozilla/5.0', 'Content-Type': 'application/json'})
-              with urllib.request.urlopen(req, timeout=180) as r:
-                  return r.read().decode('utf-8', 'replace')
-          T = 'http://statistici.insse.ro:8077/tempo-ins/'
-          def meta(code):
-              return json.loads(get(T + 'matrix/' + code + '?lang=ro'))
-          def pivot(code, pick):
-              d = meta(code)
-              parts = []
-              for dim in d['dimensionsMap']:
-                  opts = dim['options']
-                  f = pick.get(dim['dimCode'])
-                  sel = [o for o in opts if f(o['label'])] if f else opts
-                  parts.append(','.join(str(o['nomItemId']) for o in sel))
-              body = {'language': 'ro', 'encQuery': ':'.join(parts), 'matCode': code,
-                      'matMaxDim': d['details']['matMaxDim'], 'matUMSpec': d['details']['matUMSpec'], 'matRegJ': d['details'].get('matRegJ', 0)}
-              return get(T + 'pivot', json.dumps(body).encode())
-          for code in ('IAPC102', 'IPC102C'):
-              d = meta(code)
-              print('=====', code, d.get('matrixName'), d.get('periodicitati'), d.get('ultimaActualizare'))
-              for dim in d.get('dimensionsMap', []):
-                  opts = dim.get('options', [])
-                  print('   dim', dim.get('dimCode'), dim.get('label'), len(opts), [(o.get('label'), o.get('nomItemId')) for o in opts[:80]], '...', [o.get('label') for o in opts[-4:]])
-          y = lambda l: '2024' in l or '2025' in l
-          for code, pick in (('BUF107J', {2: y}), ('BUF109J', {2: lambda l: '1 persoana' in l or l.strip() == 'Total', 3: y}),
-                             ('BUF107K', {1: lambda l: l.strip() == 'Total', 3: y}),
-                             ('BUF115J', {2: lambda l: l.strip() == 'Total', 3: lambda l: l.strip() == 'TOTAL', 4: lambda l: 'Anul 2025' in l}),
-                             ('FOM106G', {1: lambda l: l.strip() == 'TOTAL ECONOMIE'})):
-              try:
-                  s = pivot(code, pick)
-                  print('##### PIVOT', code)
-                  print(s[:6000])
-              except Exception as e:
-                  print('##### PIVOT', code, 'ERR', e)
-          PY
+          python3 scripts/fetch_ro.py
+          python3 -c "import json; d=json.load(open('public/data/ro.json')); print(json.dumps(d['fetched'])); print(json.dumps(d['costs'], ensure_ascii=False)); print(d['defaults'])"
