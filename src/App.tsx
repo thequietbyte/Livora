@@ -30,6 +30,9 @@ const BENEFIT_DEFAULTS: Partial<Record<BenefitType, Record<string, number>>> = {
   commute: { BE: 40, CA: 50, KR: 50000, PH: 1500 },
 };
 
+/** Landlords commonly ask for a net income of this many times the rent (rule of thumb, shown as an estimate). */
+const LANDLORD_FACTOR = 3;
+
 const BENEFIT_TYPES: BenefitType[] = ['meal', 'eco', 'car', 'phone', 'commute', 'other'];
 
 /** An amount the user typed, kept in the currency they typed it in, while
@@ -580,6 +583,12 @@ export default function App() {
               </li>
             ))}
           </ul>
+          {rent > 0 && num(inputs!.salary) < rent * LANDLORD_FACTOR && (
+            <div className="note warn" role="note">
+              <Icon name="warn" />
+              <div>{t.v2.landlord(money(rent * LANDLORD_FACTOR), money(num(inputs!.salary)))} <Tag tag="estimate" text={t.tags.estimate} /></div>
+            </div>
+          )}
           <div className="tiles">
             <div className="tile"><div className="tile-lbl">{t.moneyIn}</div><div className="tile-num num">{money(income.total)}</div><div className="tile-sub">{t.salaryPlus(money(income.benefits))}{conv.salary && <><br />{t.fx.salaryWas(fmtAny(num(conv.salary.value), conv.salary.currency))}</>}</div></div>
             <div className="tile"><div className="tile-lbl">{t.costsMonth}</div><div className="tile-num num">{money(f.costs)}</div><div className="tile-sub">{t.ofMoneyIn(income.total ? `${Math.round((f.costs / income.total) * 100)}%` : '–')}</div></div>
