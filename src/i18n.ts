@@ -74,6 +74,15 @@ type Dict = {
     benefitsToo: string; edit: string; savingsFrom: (from: string, to: string) => string;
     about: (amount: string) => string; salaryWas: (amount: string) => string; failed: (from: string, to: string) => string;
   };
+  /** Words added with the v2 layout. */
+  v2: {
+    homeStep: string; moneyStep: string; sharedShort: string; sharedHelp: string;
+    whereGoes: (amount: string) => string; step: (n: number, of: number) => string;
+    next: (what: string) => string; back: string; seeResults: string; editAnswers: string;
+    youKeep: string; perMonthShort: string; canBuyUpTo: string; results: string;
+    priceChart: string; priceChartHint: string; yourMax: (a: string) => string; median: string;
+    version: string;
+  };
   buy: BuyDict;
   share: {
     title: string; intro: (city: string) => string; sent: string; never: string;
@@ -170,6 +179,16 @@ const en: Dict = {
     about: (a) => `That's about ${a}`,
     salaryWas: (a) => `Your salary: ${a}, converted`,
     failed: (f, to) => `We couldn't get an exchange rate to convert your ${f} amounts, so we put in a typical salary instead. Please type yours in ${to}.`,
+  },
+  v2: {
+    homeStep: 'Your home', moneyStep: 'Your money', sharedShort: 'With someone',
+    sharedHelp: 'Living with a partner or roommate splits the rent and bills in two.',
+    whereGoes: (a) => `Where your ${a} goes each month`, step: (n, of) => `Step ${n} of ${of}`,
+    next: (w) => `Next: ${w.toLowerCase()}`, back: 'Back', seeResults: 'See my results', editAnswers: 'Change my answers',
+    youKeep: 'Left each month', perMonthShort: '/mo', canBuyUpTo: 'You could buy up to', results: 'Results',
+    priceChart: 'Your budget against real sale prices', priceChartHint: 'Bar: middle half of sales. Line: typical price. Green: the most you could pay.',
+    yourMax: (a) => `Your max ${a}`, median: 'typical price',
+    version: 'Livora v2',
   },
   buy: {
     modeLabel: 'I want to', rent: 'Rent', buy: 'Buy', onlyBelgium: 'Buying: Belgium only for now',
@@ -337,6 +356,16 @@ const nl: Dict = {
     about: (a) => `Dat is ongeveer ${a}`,
     salaryWas: (a) => `Je loon: ${a}, omgerekend`,
     failed: (f, to) => `We konden geen wisselkoers ophalen om je bedragen in ${f} om te rekenen, dus vulden we een gangbaar loon in. Typ het jouwe in ${to}.`,
+  },
+  v2: {
+    homeStep: 'Je woning', moneyStep: 'Je geld', sharedShort: 'Samen',
+    sharedHelp: 'Samenwonen met een partner of huisgenoot deelt de huur en rekeningen in twee.',
+    whereGoes: (a) => `Waar je ${a} elke maand naartoe gaat`, step: (n, of) => `Stap ${n} van ${of}`,
+    next: (w) => `Volgende: ${w.toLowerCase()}`, back: 'Terug', seeResults: 'Toon mijn resultaat', editAnswers: 'Mijn antwoorden aanpassen',
+    youKeep: 'Over per maand', perMonthShort: '/mnd', canBuyUpTo: 'Je kunt kopen tot', results: 'Resultaat',
+    priceChart: 'Je budget naast echte verkoopprijzen', priceChartHint: 'Balk: middelste helft van de verkopen. Lijn: gangbare prijs. Groen: het meeste dat je kunt betalen.',
+    yourMax: (a) => `Jouw max ${a}`, median: 'gangbare prijs',
+    version: 'Livora v2',
   },
   buy: {
     modeLabel: 'Ik wil', rent: 'Huren', buy: 'Kopen', onlyBelgium: 'Kopen: voorlopig enkel België',

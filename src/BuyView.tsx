@@ -3,6 +3,7 @@ import { beRegionOf, buyAt, maxPrice, type BuyAssumptions, type BuyResult } from
 import { num, verdict, type RowTag, type Verdict } from './calc';
 import type { BuyRow } from './i18n';
 import { dict } from './i18n';
+import { Icon, LEFT_COLOR, LIVING_COLOR, ONCE_COLORS, ROW_COLORS, Status, Tag, homeIcon } from './ui';
 
 /** What the user set for "Can I buy?". Optional fields: unset means our figure. */
 export interface BuyInputs {
@@ -105,7 +106,7 @@ export function BuyForm({ data, region, focus, b, set, lang, symbol, money }: Fo
     return (
       <div className="buy-field">
         <label>
-          <span className="lbl">{label} <b className={`tag tag-${value !== undefined ? 'yours' : tag}`}>{tags[value !== undefined ? 'yours' : tag]}</b></span>
+          <span className="lbl">{label} <Tag tag={value !== undefined ? 'yours' : tag} text={tags[value !== undefined ? 'yours' : tag]} /></span>
           <span className={unit ? 'money-in' : ''}>
             {unit && <span aria-hidden="true">{unit}</span>}
             <input className="in num" type="number" inputMode="decimal" min="0" step="any" value={value ?? String(ours)}
@@ -122,18 +123,24 @@ export function BuyForm({ data, region, focus, b, set, lang, symbol, money }: Fo
 
   return (
     <section className="stack">
-      <h2 className="step"><span className="step-no">3</span>{t.step}</h2>
-      <label>
-        <span className="lbl">{t.type}</span>
-        <select className="in" value={b.typeId} onChange={(e) => set({ ...b, typeId: e.target.value })}>
-          {buy.types.map((h) => <option key={h.id} value={h.id}>{h.name[lang]}</option>)}
-        </select>
-      </label>
+      <h2 className="step"><span className="step-no">4</span>{t.step}</h2>
+      <fieldset className="plain">
+        <legend className="lbl">{t.type}</legend>
+        <div className="tiles-pick">
+          {buy.types.map((h) => (
+            <label key={h.id} className={`pick ${h.id === b.typeId ? 'on' : ''}`}>
+              <input type="radio" name="buytype" className="sr" checked={h.id === b.typeId} onChange={() => set({ ...b, typeId: h.id })} />
+              <Icon name={homeIcon(h.id)} size={24} />
+              <span>{h.name[lang]}</span>
+            </label>
+          ))}
+        </div>
+      </fieldset>
       {focus && (
         <div>
           <label>
             <span className="lbl">{t.price} · {focus.name}</span>
-            <span className="money-in">
+            <span className={`money-in big ${typed !== undefined ? 'edited' : ''}`}>
               <span aria-hidden="true">{symbol}</span>
               <input className="in num" type="number" inputMode="decimal" min="0" step="1000" value={shownPrice}
                 onChange={(e) => set({ ...b, prices: { ...b.prices, [key]: e.target.value } })} />
@@ -177,7 +184,8 @@ interface ResultsProps {
   money: (n: number) => string;
 }
 
-const COLORS = { payment: '#E2663B', owner: '#F4C77A', living: '#9DB8EC', left: '#5FBF86' };
+// Housing stays blue and bills stay green-blue, as in the renting view.
+const COLORS = { payment: ROW_COLORS.rent, owner: ROW_COLORS.util, living: LIVING_COLOR, left: LEFT_COLOR };
 
 export function BuyResults({ ctx, places, focus: f, rent, set: ctxSet, setFocus, lang, symbol, money }: ResultsProps) {
   const T = dict[lang];
@@ -192,11 +200,11 @@ export function BuyResults({ ctx, places, focus: f, rent, set: ctxSet, setFocus,
 
   const base = Math.max(income, r.payment + f.owner + f.living) || 1;
   const segments = [
-    { key: 'payment', label: t.monthPayment, color: COLORS.payment, share: r.payment / base },
-    { key: 'owner', label: t.monthOwner, color: COLORS.owner, share: f.owner / base },
-    { key: 'living', label: t.monthLiving, color: COLORS.living, share: f.living / base },
+    { key: 'payment', label: t.monthPayment, color: COLORS.payment, value: r.payment, share: r.payment / base },
+    { key: 'owner', label: t.monthOwner, color: COLORS.owner, value: f.owner, share: f.owner / base },
+    { key: 'living', label: t.monthLiving, color: COLORS.living, value: f.living, share: f.living / base },
   ];
-  if (f.left > 0) segments.push({ key: 'left', label: T.leftOver, color: COLORS.left, share: f.left / base });
+  if (f.left > 0) segments.push({ key: 'left', label: T.leftOver, color: COLORS.left, value: f.left, share: f.left / base });
 
   const reasons: string[] = [];
   if (r.price > 0 && !r.ok) reasons.push(t.shortCash(money(r.cash - savings)));
@@ -209,10 +217,10 @@ export function BuyResults({ ctx, places, focus: f, rent, set: ctxSet, setFocus,
     const label = t.rows[k][0];
     return (
       <div key={k} className="row">
-        <span className="dot" style={{ background: k === 'duty' ? '#E2663B' : k === 'notary' ? '#B9A3E6' : '#6E92DB' }} />
-        <div><div className="strong">{label}</div><div className="muted small">{note}</div></div>
-        <span className={`tag tag-${typed !== undefined ? 'yours' : tag}`}>{T.tags[typed !== undefined ? 'yours' : tag]}</span>
-        <div className="money-in">
+        <span className="cbar" style={{ background: ONCE_COLORS[k] }} />
+        <div><div className="row-name">{label}</div><div className="muted small">{note}</div></div>
+        <Tag tag={typed !== undefined ? 'yours' : tag} text={T.tags[typed !== undefined ? 'yours' : tag]} />
+        <div className={`money-in ${typed !== undefined ? 'edited' : ''}`}>
           <span aria-hidden="true">{symbol}</span>
           <input className="in num" type="number" inputMode="decimal" min="0" value={shown} aria-label={label}
             onChange={(e) => ctxSet({ ...b, costs: { ...b.costs, [k]: e.target.value } })} />
@@ -235,56 +243,49 @@ export function BuyResults({ ctx, places, focus: f, rent, set: ctxSet, setFocus,
 
   return (
     <>
-      <div className="hero">
-        <div className="hero-top">
-          <div>
-            <div className="hero-lead">{f.max > 0 ? t.upTo(f.city.name) : t.cannot(f.city.name)}</div>
-            <div className="hero-num num">{money(f.max)}</div>
-            <div className="hero-lead">{t.upToSub}</div>
-          </div>
-          <span className={`pill v-${f.verdict}`}>{t.verdict[f.verdict]}</span>
+      <div className="card hero">
+        <div className="ctx">
+          <Icon name="pin" size={18} />
+          <span>{f.city.name}</span><span className="sep" aria-hidden="true">•</span><span>{typeName}</span>
         </div>
-        <p className="hero-text">{[t.verdictText[f.verdict], ...reasons].join(' ')}</p>
+        <div className="hero-lead">{f.max > 0 ? t.upTo(f.city.name) : t.cannot(f.city.name)}</div>
+        <div className="hero-line">
+          <span className="hero-num num">{money(f.max)}</span>
+          <span className="hero-per">{t.upToSub}</span>
+        </div>
+        <Status v={f.verdict} label={t.verdict[f.verdict]} text={[t.verdictText[f.verdict], ...reasons].join(' ')} />
+
+        {renderChart()}
+
+        <div className="sec-h">
+          <h2 className="h3">{T.v2.whereGoes(money(income))}</h2>
+          <span className="meta">{t.monthTitle}</span>
+        </div>
         <div className="bar" role="img" aria-label={segments.map((s) => `${s.label} ${Math.round(s.share * 100)}%`).join(', ')}>
-          {segments.map((s) => <div key={s.key} style={{ width: `${Math.max(0, s.share) * 100}%`, background: s.color }} />)}
+          {segments.map((s) => <div key={s.key} className={s.key === 'left' ? 'left' : ''} style={{ width: `${Math.max(0, s.share) * 100}%`, background: s.color }} />)}
         </div>
-        <div className="legend">
-          {segments.map((s) => <span key={s.key}><i style={{ background: s.color }} />{s.label}</span>)}
-        </div>
+        <ul className="legend">
+          {segments.map((s) => (
+            <li key={s.key} className={s.key === 'left' ? 'left' : ''}>
+              <i style={{ background: s.color }} />
+              <span><span className="lg-name">{s.label}</span><span className="lg-val num">{money(s.value)}<small>{Math.round(s.share * 100)}%</small></span></span>
+            </li>
+          ))}
+        </ul>
         <div className="tiles">
-          <div className="tile"><div className="tile-lbl">{t.cashNeeded}</div><div className="tile-num num">{money(r.cash)}</div><div className={`tile-sub ${r.ok ? 'ok' : 'warn'}`}>{t.youHave(money(savings))}</div></div>
+          <div className="tile"><div className="tile-lbl">{t.cashNeeded}</div><div className="tile-num num">{money(r.cash)}</div><div className={`tile-sub ${r.ok ? 'ok' : 'warn'}`}><Icon name={r.ok ? 'checkCircle' : 'warn'} size={16} />{t.youHave(money(savings))}</div></div>
           <div className="tile"><div className="tile-lbl">{t.loan}</div><div className="tile-num num">{money(r.loan)}</div><div className="tile-sub">{r.limitedBy === 'income' ? t.loanByIncome : t.loanByLtv(Math.round(a.maxLtv * 100))}</div></div>
           <div className="tile"><div className="tile-lbl">{t.payment}</div><div className="tile-num num">{money(r.payment)}</div><div className="tile-sub">{t.years2(years)} · {t.rentHere(money(rentHere))}</div></div>
         </div>
       </div>
 
-      {places.length > 1 && (
-        <div>
-          <h2 className="h2">{t.compareTitle}</h2>
-          <p className="muted hint">{t.compareHint}</p>
-          <div className="compare">
-            {places.map((p) => (
-              <label key={p.city.id} className={`city-card ${p.city.id === f.city.id ? 'on' : ''}`}>
-                <span className="city-card-top"><strong>{p.city.name}</strong>
-                  <input type="radio" name="focus" checked={p.city.id === f.city.id} onChange={() => setFocus(p.city.id)} />
-                </span>
-                <span className={`city-card-num num v-text-${p.verdict}`}>{money(p.price)}</span>
-                <span className="muted small">{typeName}, {t.typical}</span>
-                <span className="mini"><span className={`v-bg-${p.verdict}`} style={{ width: `${Math.min(100, p.price ? (p.max / p.price) * 100 : 0)}%` }} /></span>
-                <span className={`small strong v-text-${p.verdict}`}>{t.verdict[p.verdict]}</span>
-              </label>
-            ))}
-          </div>
-        </div>
-      )}
-
-      <div className="card">
-        <h2 className="h2">{t.breakdownTitle(f.city.name, money(r.price))}</h2>
+      <div className="card costs">
+        <h2 className="h3">{t.breakdownTitle(f.city.name, money(r.price))}</h2>
         <p className="muted hint">{t.breakdownHint} {t.note}</p>
         <div className="row">
-          <span className="dot" style={{ background: '#1D2B4F' }} />
-          <div><div className="strong">{t.rows.price[0]}</div><div className="muted small">{priceNote()}</div></div>
-          <span className={`tag tag-${f.priceTag}`}>{T.tags[f.priceTag]}</span>
+          <span className="cbar" style={{ background: ONCE_COLORS.price }} />
+          <div><div className="row-name">{t.rows.price[0]}</div><div className="muted small">{priceNote()}</div></div>
+          <Tag tag={f.priceTag} text={T.tags[f.priceTag]} />
           <div className="money-in num strong buy-static">{money(r.price)}</div>
           <span />
         </div>
@@ -302,8 +303,8 @@ export function BuyResults({ ctx, places, focus: f, rent, set: ctxSet, setFocus,
         </div>
       </div>
 
-      <div className="card">
-        <h2 className="h2">{t.monthTitle}</h2>
+      <div className="card costs">
+        <h2 className="h3">{t.monthTitle}</h2>
         <p className="muted hint">{t.vsRent(money(r.payment), money(rentHere), f.city.name)}</p>
         <div className="buy-sum">
           <div className="buy-line"><span>{t.monthPayment} <span className="muted small">({pct(a.rate / 100)}, {t.years2(years)})</span></span><span className="num">{money(r.payment)}</span></div>
@@ -315,11 +316,52 @@ export function BuyResults({ ctx, places, focus: f, rent, set: ctxSet, setFocus,
       </div>
 
       <div className="tips">
-        <h2 className="h3">{T.tipsTitle}</h2>
+        <h2 className="h3"><Icon name="bulb" />{T.tipsTitle}</h2>
         {tips.map((tip) => <p key={tip}>{tip}</p>)}
       </div>
     </>
   );
+
+  /** Each chosen place on one price scale: the middle half of sales, the
+   *  typical price, and the most you could pay there. Click a row to see it. */
+  function renderChart() {
+    const rows = places.map((p) => ({ p, sale: p.city.buy?.[b.typeId] }));
+    const top = Math.max(1, ...rows.flatMap(({ p, sale }) => [p.price, p.max, sale?.range?.[1] ?? 0]));
+    const step = niceStep(top / 4);
+    const end = Math.ceil((top * 1.08) / step) * step;
+    const x = (v: number) => `${Math.max(0, Math.min(100, (v / end) * 100))}%`;
+    const ticks: number[] = [];
+    for (let v = 0; v <= end; v += step) ticks.push(v);
+    const short = (v: number) => (v >= 1_000_000 ? `${Math.round(v / 100_000) / 10}M` : v >= 1000 ? `${Math.round(v / 1000)}k` : String(v));
+    return (
+      <div className="pchart">
+        <div className="sec-h">
+          <h2 className="h3">{T.v2.priceChart}</h2>
+        </div>
+        <p className="muted hint">{T.v2.priceChartHint}</p>
+        <div className="prows" role="radiogroup" aria-label={t.compareTitle}>
+          {rows.map(({ p, sale }) => (
+            <label key={p.city.id} className={`prow ${p.city.id === f.city.id ? 'on' : ''}`}>
+              <input type="radio" name="focus" className="sr" checked={p.city.id === f.city.id} onChange={() => setFocus(p.city.id)} />
+              <span className="prow-name"><strong>{p.city.name}</strong><small className={`v-num-${p.verdict}`}>{t.verdict[p.verdict]}</small></span>
+              <span className="ptrack" aria-label={`${p.city.name}: ${money(p.price)}, ${T.v2.yourMax(money(p.max))}`}>
+                <span className="pzone" style={{ width: x(p.max) }} />
+                {sale?.range && <span className="prange" style={{ left: x(sale.range[0]), width: `calc(${x(sale.range[1])} - ${x(sale.range[0])})` }} />}
+                {p.price > 0 && <span className="pmed" style={{ left: x(p.price) }} />}
+                <span className="pmax" style={{ left: x(p.max) }} />
+              </span>
+              <span className="prow-val num">{p.price > 0 ? money(p.price) : '–'}<small>{T.v2.yourMax(money(p.max))}</small></span>
+            </label>
+          ))}
+        </div>
+        <div className="paxis" aria-hidden="true">
+          <span />
+          <span className="ticks">{ticks.map((v) => <span key={v} style={{ left: x(v) }}>{short(v)}</span>)}</span>
+          <span />
+        </div>
+      </div>
+    );
+  }
 
   function priceNote() {
     const sale = f.city.buy?.[b.typeId];
@@ -337,4 +379,11 @@ export function BuyResults({ ctx, places, focus: f, rent, set: ctxSet, setFocus,
     }
     return other;
   }
+}
+
+/** A round step (1, 2 or 5 times a power of ten) near the given size. */
+function niceStep(raw: number) {
+  const p = 10 ** Math.floor(Math.log10(Math.max(raw, 1)));
+  const m = raw / p;
+  return (m < 1.5 ? 1 : m < 3.5 ? 2 : m < 7.5 ? 5 : 10) * p;
 }
