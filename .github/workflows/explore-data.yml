@@ -31,25 +31,21 @@ jobs:
               body = {'language': 'ro', 'encQuery': ':'.join(parts), 'matCode': code,
                       'matMaxDim': d['details']['matMaxDim'], 'matUMSpec': d['details']['matUMSpec'], 'matRegJ': d['details'].get('matRegJ', 0)}
               return get(T + 'pivot', json.dumps(body).encode())
-          for code in ('FOM106G', 'FOM106D', 'BUF107J', 'BUF107K', 'BUF109J', 'BUF106J'):
-              try:
-                  d = meta(code)
-                  print('=====', code, d.get('matrixName'), d.get('periodicitati'), d.get('ultimaActualizare'), d['details'])
-                  for dim in d.get('dimensionsMap', []):
-                      opts = dim.get('options', [])
-                      print('   dim', dim.get('dimCode'), dim.get('label'), len(opts), [(o.get('label'), o.get('nomItemId')) for o in opts[:45]], '...', [o.get('label') for o in opts[-6:]])
-              except Exception as e:
-                  print('=====', code, 'ERR', e)
-          last = lambda n: (lambda l: 'Anul 2025' in l or 'Anul 2024' in l)
-          for code, pick in (('BUF107J', {}), ('BUF109J', {}),
-                             ('BUF107K', {}),
-                             ('FOM106G', {1: lambda l: l.strip() == 'TOTAL', 2: lambda l: l.strip().startswith('Total')})):
+          for code in ('IAPC102', 'IPC102C'):
+              d = meta(code)
+              print('=====', code, d.get('matrixName'), d.get('periodicitati'), d.get('ultimaActualizare'))
+              for dim in d.get('dimensionsMap', []):
+                  opts = dim.get('options', [])
+                  print('   dim', dim.get('dimCode'), dim.get('label'), len(opts), [(o.get('label'), o.get('nomItemId')) for o in opts[:80]], '...', [o.get('label') for o in opts[-4:]])
+          y = lambda l: '2024' in l or '2025' in l
+          for code, pick in (('BUF107J', {2: y}), ('BUF109J', {2: lambda l: '1 persoana' in l or l.strip() == 'Total', 3: y}),
+                             ('BUF107K', {1: lambda l: l.strip() == 'Total', 3: y}),
+                             ('BUF115J', {2: lambda l: l.strip() == 'Total', 3: lambda l: l.strip() == 'TOTAL', 4: lambda l: 'Anul 2025' in l}),
+                             ('FOM106G', {1: lambda l: l.strip() == 'TOTAL ECONOMIE'})):
               try:
                   s = pivot(code, pick)
-                  lines = s.splitlines()
-                  print('##### PIVOT', code, len(lines))
-                  for l in lines[:12] + ['...'] + lines[-60:]:
-                      print('   ', l[:300])
+                  print('##### PIVOT', code)
+                  print(s[:6000])
               except Exception as e:
                   print('##### PIVOT', code, 'ERR', e)
           PY
