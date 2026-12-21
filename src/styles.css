@@ -173,7 +173,8 @@ select.in { cursor: pointer; }
 .in.num { font: 700 17px var(--display); text-align: right; }
 .money-in { position: relative; display: block; }
 .money-in > span { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); font-size: 15px; color: var(--muted); pointer-events: none; }
-.money-in .in { padding-left: 38px; }
+.money-in .in { padding-left: calc(28px + var(--sym, 1) * 10px); }
+.money-in.big .in { padding-left: calc(28px + var(--sym, 1) * 11px); }
 .money-in.big .in { text-align: left; font-size: 19px; }
 .money-in.edited .in { border-color: var(--focus); background: var(--edited-bg); }
 .lnk { min-height: 40px; padding: 0 8px; border: 0; background: none; color: var(--focus); font-weight: 700; font-size: 14px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }

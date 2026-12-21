@@ -3,7 +3,7 @@ import { beRegionOf, buyAt, maxPrice, type BuyAssumptions, type BuyResult } from
 import { num, verdict, type RowTag, type Verdict } from './calc';
 import type { BuyRow } from './i18n';
 import { dict } from './i18n';
-import { Icon, LEFT_COLOR, LIVING_COLOR, ONCE_COLORS, ROW_COLORS, Status, Tag, homeIcon } from './ui';
+import { Icon, LEFT_COLOR, LIVING_COLOR, ONCE_COLORS, ROW_COLORS, Status, Tag, homeIcon, symbolSpace } from './ui';
 
 /** What the user set for "Can I buy?". Optional fields: unset means our figure. */
 export interface BuyInputs {
@@ -107,7 +107,7 @@ export function BuyForm({ data, region, focus, b, set, lang, symbol, money }: Fo
       <div className="buy-field">
         <label>
           <span className="lbl">{label} <Tag tag={value !== undefined ? 'yours' : tag} text={tags[value !== undefined ? 'yours' : tag]} /></span>
-          <span className={unit ? 'money-in' : ''}>
+          <span className={unit ? 'money-in' : ''} style={unit ? symbolSpace(unit) : undefined}>
             {unit && <span aria-hidden="true">{unit}</span>}
             <input className="in num" type="number" inputMode="decimal" min="0" step="any" value={value ?? String(ours)}
               onChange={(e) => set({ ...b, [name]: e.target.value })} />
@@ -140,7 +140,7 @@ export function BuyForm({ data, region, focus, b, set, lang, symbol, money }: Fo
         <div>
           <label>
             <span className="lbl">{t.price} · {focus.name}</span>
-            <span className={`money-in big ${typed !== undefined ? 'edited' : ''}`}>
+            <span className={`money-in big ${typed !== undefined ? 'edited' : ''}`} style={symbolSpace(symbol)}>
               <span aria-hidden="true">{symbol}</span>
               <input className="in num" type="number" inputMode="decimal" min="0" step="1000" value={shownPrice}
                 onChange={(e) => set({ ...b, prices: { ...b.prices, [key]: e.target.value } })} />
@@ -220,7 +220,7 @@ export function BuyResults({ ctx, places, focus: f, rent, set: ctxSet, setFocus,
         <span className="cbar" style={{ background: ONCE_COLORS[k] }} />
         <div><div className="row-name">{label}</div><div className="muted small">{note}</div></div>
         <Tag tag={typed !== undefined ? 'yours' : tag} text={T.tags[typed !== undefined ? 'yours' : tag]} />
-        <div className={`money-in ${typed !== undefined ? 'edited' : ''}`}>
+        <div className={`money-in ${typed !== undefined ? 'edited' : ''}`} style={symbolSpace(symbol)}>
           <span aria-hidden="true">{symbol}</span>
           <input className="in num" type="number" inputMode="decimal" min="0" value={shown} aria-label={label}
             onChange={(e) => ctxSet({ ...b, costs: { ...b.costs, [k]: e.target.value } })} />

@@ -91,3 +91,9 @@ export function Status({ v, label, text }: { v: Verdict; label: string; text?: s
     </p>
   );
 }
+
+/** Room for the currency sign inside an amount field: "€" needs less than
+ *  "RON" or "CA$", so the typed number never runs into it. */
+export function symbolSpace(symbol: string) {
+  return { '--sym': [...symbol].length } as React.CSSProperties;
+}

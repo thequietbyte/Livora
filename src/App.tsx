@@ -5,7 +5,7 @@ import { BENEFIT_EFFECT, costFor, evaluate, homeTypeOf, moneyIn, moveIn, num, wi
 import { dict, initialLang } from './i18n';
 import { buildReport, markShared, sendReport, sharedOn } from './share';
 import { BuyForm, BuyResults, evaluateBuy, freshBuy, type BuyInputs } from './BuyView';
-import { Icon, LEFT_COLOR, ROW_COLORS, Status, Tag, homeIcon } from './ui';
+import { Icon, LEFT_COLOR, ROW_COLORS, Status, Tag, homeIcon, symbolSpace } from './ui';
 
 /** The three places with the most leases (the main towns), else the first three. */
 // Start with the places that have the most data behind them: most leases, or
@@ -333,7 +333,7 @@ export default function App() {
             <h2 className="step"><span className="step-no">3</span>{t.v2.moneyStep}</h2>
             <label>
               <span className="lbl">{t.salary} <span className="cur">{t.inCurrency(fmt.currencyName, fmt.symbol)}</span></span>
-              <span className="money-in big">
+              <span className="money-in big" style={symbolSpace(fmt.symbol)}>
                 <span aria-hidden="true">{fmt.symbol}</span>
                 <input className="in num" type="number" inputMode="decimal" min="0" value={inputs.salary} aria-describedby="fx-note"
                   onChange={(e) => { set({ salary: e.target.value }); setConv(({ salary: _s, ...rest }) => rest); }} />
@@ -348,7 +348,7 @@ export default function App() {
                   <div key={b.key} className="benefit">
                     <div className="grow"><strong>{name}</strong><div className="muted small">{note}</div></div>
                     {BENEFIT_EFFECT[b.type] === 'add' && (
-                      <span className="money-in benefit-amt">
+                      <span className="money-in benefit-amt" style={symbolSpace(fmt.symbol)}>
                         <span aria-hidden="true">{fmt.symbol}</span>
                         <input className="in num" type="number" inputMode="decimal" min="0" value={b.amount} aria-label={t.perMonth(name)}
                           onChange={(e) => set({ benefits: inputs.benefits.map((x) => (x.key === b.key ? { ...x, amount: e.target.value } : x)) })} />
@@ -367,7 +367,7 @@ export default function App() {
             </div>
             <label>
               <span className="lbl">{buying ? t.buy.savings : t.savings} <span className="cur">{t.inCurrency(fmt.currencyName, fmt.symbol)}</span></span>
-              <span className="money-in big">
+              <span className="money-in big" style={symbolSpace(fmt.symbol)}>
                 <span aria-hidden="true">{fmt.symbol}</span>
                 <input className="in num" type="number" inputMode="decimal" min="0" value={inputs.savings}
                   onChange={(e) => { set({ savings: e.target.value }); setConv(({ savings: _s, ...rest }) => rest); }} />
@@ -646,7 +646,7 @@ export default function App() {
                 <span className="cbar" style={{ background: ROW_COLORS[r.key] }} />
                 <div><div className="row-name">{label}</div><div className="muted small">{noteText}</div></div>
                 <Tag tag={r.tag} text={t.tags[r.tag as RowTag]} />
-                <div className={`money-in ${r.edited ? 'edited' : ''}`}>
+                <div className={`money-in ${r.edited ? 'edited' : ''}`} style={symbolSpace(fmt!.symbol)}>
                   <span aria-hidden="true">{fmt!.symbol}</span>
                   <input className="in num" type="number" inputMode="decimal" min="0" value={shown} disabled={r.covered} aria-label={t.perMonth(label)}
                     onChange={(e) => set({ overrides: { ...inputs!.overrides, [r.overrideKey]: e.target.value } })} />
