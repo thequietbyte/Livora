@@ -15,41 +15,41 @@ jobs:
           import json, urllib.request
           def get(u, data=None):
               req = urllib.request.Request(u, data=data, headers={'User-Agent': 'Mozilla/5.0', 'Content-Type': 'application/json'})
-              with urllib.request.urlopen(req, timeout=120) as r:
+              with urllib.request.urlopen(req, timeout=180) as r:
                   return r.read().decode('utf-8', 'replace')
           T = 'http://statistici.insse.ro:8077/tempo-ins/'
-          try:
-              ms = json.loads(get(T + 'matrix/matrices?lang=ro'))
-              print('matrices', len(ms))
-              for m in ms:
-                  n = (m.get('name') or '').lower()
-                  if any(k in n for k in ('cheltuieli', 'consum', 'castig', 'câștig', 'câştig', 'salarial', 'chiri', 'buget')):
-                      print('  ', m.get('code'), '|', m.get('name'))
-          except Exception as e:
-              print('TEMPO ERR', e)
-          for code in ('FOM106E', 'FOM107E', 'BUF104J', 'BUF105J', 'BUF110J', 'BUF115J'):
+          def meta(code):
+              return json.loads(get(T + 'matrix/' + code + '?lang=ro'))
+          def pivot(code, pick):
+              d = meta(code)
+              parts = []
+              for dim in d['dimensionsMap']:
+                  opts = dim['options']
+                  f = pick.get(dim['dimCode'])
+                  sel = [o for o in opts if f(o['label'])] if f else opts
+                  parts.append(','.join(str(o['nomItemId']) for o in sel))
+              body = {'language': 'ro', 'encQuery': ':'.join(parts), 'matCode': code,
+                      'matMaxDim': d['details']['matMaxDim'], 'matUMSpec': d['details']['matUMSpec'], 'matRegJ': d['details'].get('matRegJ', 0)}
+              return get(T + 'pivot', json.dumps(body).encode())
+          for code in ('FOM106G', 'FOM106D', 'BUF107J', 'BUF107K', 'BUF109J', 'BUF106J'):
               try:
-                  d = json.loads(get(T + 'matrix/' + code + '?lang=ro'))
-                  print('=====', code, d.get('matrixName'), d.get('periodicitati'), d.get('ultimaActualizare'))
+                  d = meta(code)
+                  print('=====', code, d.get('matrixName'), d.get('periodicitati'), d.get('ultimaActualizare'), d['details'])
                   for dim in d.get('dimensionsMap', []):
                       opts = dim.get('options', [])
-                      print('   dim', dim.get('dimCode'), dim.get('label'), len(opts), [(o.get('label'), o.get('nomItemId')) for o in opts[:60]])
+                      print('   dim', dim.get('dimCode'), dim.get('label'), len(opts), [(o.get('label'), o.get('nomItemId')) for o in opts[:45]], '...', [o.get('label') for o in opts[-6:]])
               except Exception as e:
                   print('=====', code, 'ERR', e)
-          E = 'https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/'
-          for q in ('nrg_pc_204?geo=RO&tax=I_TAX&currency=NAC&unit=KWH&lastTimePeriod=2',
-                    'nrg_pc_202?geo=RO&tax=I_TAX&currency=NAC&unit=KWH&lastTimePeriod=2',
-                    'prc_hicp_midx?geo=RO&unit=I15&coicop=CP01&lastTimePeriod=2',
-                    'hbs_str_t223?geo=RO&lastTimePeriod=1'):
+          last = lambda n: (lambda l: 'Anul 2025' in l or 'Anul 2024' in l)
+          for code, pick in (('BUF107J', {}), ('BUF109J', {}),
+                             ('BUF107K', {}),
+                             ('FOM106G', {1: lambda l: l.strip() == 'TOTAL', 2: lambda l: l.strip().startswith('Total')})):
               try:
-                  d = json.loads(get(E + q))
-                  dims = {k: list(d['dimension'][k]['category']['index']) for k in d['id']}
-                  print('=====', q, d.get('label'), {k: v[:20] for k, v in dims.items()}, list(d.get('value', {}).items())[:40])
+                  s = pivot(code, pick)
+                  lines = s.splitlines()
+                  print('##### PIVOT', code, len(lines))
+                  for l in lines[:12] + ['...'] + lines[-60:]:
+                      print('   ', l[:300])
               except Exception as e:
-                  print('=====', q, 'ERR', e)
-          for u in ('https://www.anre.ro/', 'https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml'):
-              try:
-                  s = get(u); print('=====', u, len(s), 'RON' in s)
-              except Exception as e:
-                  print('=====', u, 'ERR', e)
+                  print('##### PIVOT', code, 'ERR', e)
           PY
