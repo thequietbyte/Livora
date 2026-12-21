@@ -357,7 +357,7 @@ def main() -> None:
             region["costs"] = rcosts
         regions.append(region)
 
-    rate_en = f"{fx[0]:.4f}"
+    rate_en = f"{fx[0]:.2f}"
     data = {
         "code": "RO",
         "name": {"en": "Romania", "nl": "Roemenië"},

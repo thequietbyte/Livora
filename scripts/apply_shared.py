@@ -1,4 +1,4 @@
-"""Blend the costs visitors chose to share into public/data/{be,ca,kr,ph}.json.
+"""Blend the costs visitors chose to share into public/data/{be,ca,kr,ph,ro}.json.
 
 Run after the fetch scripts. The database (Supabase project "livora") only
 gives out medians per city and per region, and only where at least 5 people
@@ -28,7 +28,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "public" / "data"
 URL = "https://pycoilkxnvhjynqhnnsn.supabase.co/rest/v1/rpc/cost_summary"
 KEY = "sb_publishable_QkQftjFD5TtridYnMt2YoQ_ZecL9s4Q"  # public, can only add reports and read medians
-FILES = {"BE": "be.json", "CA": "ca.json", "KR": "kr.json", "PH": "ph.json"}
+FILES = {"BE": "be.json", "CA": "ca.json", "KR": "kr.json", "PH": "ph.json", "RO": "ro.json"}
 LINES = ("util", "energy", "internet", "mobile", "food", "transport")
 
 
