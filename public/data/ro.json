@@ -1,0 +1,1641 @@
+{
+ "code": "RO",
+ "name": {
+  "en": "Romania",
+  "nl": "Roemenië"
+ },
+ "currency": "RON",
+ "locale": "ro-RO",
+ "regionLabel": {
+  "en": "County",
+  "nl": "District (județ)"
+ },
+ "deposit": {
+  "kind": "months"
+ },
+ "furnishing": 8000,
+ "defaults": {
+  "salary": 5755,
+  "savings": 10000
+ },
+ "costs": {
+  "util": {
+   "value": 180,
+   "type": "estimate",
+   "note": {
+    "en": "Building fees (întreținere) for one person: water and sewage, rubbish collection, cleaning, lift and the repair fund",
+    "nl": "Gemeenschappelijke kosten (întreținere) voor één persoon: water en riolering, afvalophaling, schoonmaak, lift en het herstelfonds"
+   }
+  },
+  "energy": {
+   "value": 320,
+   "type": "estimate",
+   "note": {
+    "en": "Average Romanian household prices (2026-S1: electricity 1.49 lei/kWh, gas 0.31 lei/kWh, all in, Eurostat) for 1,300 kWh of power and 6,000 kWh of gas a year, typical for a small flat with its own gas boiler",
+    "nl": "Gemiddelde Roemeense prijzen voor gezinnen (2026-S1: elektriciteit 1,49 lei/kWh, gas 0,31 lei/kWh, alles inbegrepen, Eurostat) voor 1.300 kWh stroom en 6.000 kWh gas per jaar, gangbaar voor een klein appartement met een eigen gasketel"
+   }
+  },
+  "internet": {
+   "value": 55,
+   "type": "estimate",
+   "note": {
+    "en": "Home fibre from Digi, Orange or Vodafone (entry plans about 45 to 70 lei a month)",
+    "nl": "Glasvezel thuis bij Digi, Orange of Vodafone (instapformules ongeveer 45 tot 70 lei per maand)"
+   }
+  },
+  "mobile": {
+   "value": 30,
+   "type": "estimate",
+   "note": {
+    "en": "A basic plan with unlimited calls and plenty of data (Digi from about 5 euros, others 6 to 9 euros)",
+    "nl": "Een basisabonnement met onbeperkt bellen en ruim data (Digi vanaf ongeveer 5 euro, andere 6 tot 9 euro)"
+   }
+  },
+  "food": {
+   "value": 890,
+   "type": "yearly",
+   "note": {
+    "en": "People living alone in Romania spend 3,876 lei a month, 21.9% of it on food and drinks, eating out included (INS household budget survey 2025) at October 2026 prices",
+    "nl": "Alleenwonenden in Roemenië geven 3.876 lei per maand uit, waarvan 21,9% aan eten en drinken, uit eten inbegrepen (INS-gezinsbudgetonderzoek 2025) aan prijzen van oktober 2026"
+   }
+  },
+  "transport": {
+   "value": 90,
+   "type": "estimate",
+   "note": {
+    "en": "A monthly city bus pass, or a few tickets and taxi rides in a smaller town",
+    "nl": "Een maandabonnement voor de stadsbus, of enkele tickets en taxiritten in een kleinere stad"
+   }
+  }
+ },
+ "rentType": "estimate",
+ "homeTypes": [
+  {
+   "id": "2-rooms",
+   "name": {
+    "en": "Flat with 1 bedroom (2 rooms)",
+    "nl": "Appartement met 1 slaapkamer (2 kamers)"
+   },
+   "ratio": 1.0,
+   "hint": {
+    "en": "Apartament cu 2 camere: a living room and one bedroom",
+    "nl": "Apartament cu 2 camere: een woonkamer en één slaapkamer"
+   }
+  },
+  {
+   "id": "studio",
+   "name": {
+    "en": "Studio (garsonieră)",
+    "nl": "Studio (garsonieră)"
+   },
+   "ratio": 0.7,
+   "hint": {
+    "en": "One room with a small kitchen and bathroom",
+    "nl": "Eén kamer met een kleine keuken en badkamer"
+   },
+   "ratioNote": {
+    "en": "From public listing reports, this kind of home typically costs about 70% of a flat with one bedroom in the same city",
+    "nl": "Volgens openbare advertentierapporten kost deze soort woning doorgaans zo'n 70% van een appartement met één slaapkamer in dezelfde stad"
+   }
+  },
+  {
+   "id": "room",
+   "name": {
+    "en": "Room in a shared flat",
+    "nl": "Kamer in een gedeeld appartement"
+   },
+   "ratio": 0.45,
+   "hint": {
+    "en": "Your own bedroom, sharing kitchen and bathroom",
+    "nl": "Een eigen slaapkamer, keuken en badkamer gedeeld"
+   },
+   "ratioNote": {
+    "en": "From public listing reports, this kind of home typically costs about 45% of a flat with one bedroom in the same city",
+    "nl": "Volgens openbare advertentierapporten kost deze soort woning doorgaans zo'n 45% van een appartement met één slaapkamer in dezelfde stad"
+   }
+  },
+  {
+   "id": "3-rooms",
+   "name": {
+    "en": "Flat with 2 bedrooms (3 rooms)",
+    "nl": "Appartement met 2 slaapkamers (3 kamers)"
+   },
+   "ratio": 1.3,
+   "ratioNote": {
+    "en": "From public listing reports, this kind of home typically costs about 130% of a flat with one bedroom in the same city",
+    "nl": "Volgens openbare advertentierapporten kost deze soort woning doorgaans zo'n 130% van een appartement met één slaapkamer in dezelfde stad"
+   }
+  },
+  {
+   "id": "house",
+   "name": {
+    "en": "House",
+    "nl": "Huis"
+   },
+   "ratio": 1.6,
+   "hint": {
+    "en": "A whole house, mostly on the edge of town",
+    "nl": "Een volledig huis, meestal aan de rand van de stad"
+   },
+   "ratioNote": {
+    "en": "From public listing reports, this kind of home typically costs about 160% of a flat with one bedroom in the same city",
+    "nl": "Volgens openbare advertentierapporten kost deze soort woning doorgaans zo'n 160% van een appartement met één slaapkamer in dezelfde stad"
+   }
+  }
+ ],
+ "rentNote": {
+  "en": "Typical monthly rent of a flat with one bedroom (2 rooms). Romania publishes no official rents: these are our estimates from Storia and Imobiliare.ro listing reports (December 2026). Landlords usually ask in euros; converted at 5.35 lei to the euro (ECB)",
+  "nl": "Gangbare maandhuur van een appartement met één slaapkamer (2 kamers). Roemenië publiceert geen officiële huurprijzen: dit zijn onze schattingen op basis van advertentierapporten van Storia en Imobiliare.ro (december 2026). Verhuurders vragen meestal euro's; omgerekend aan 5,35 lei per euro (ECB)"
+ },
+ "regions": [
+  {
+   "id": "bucuresti",
+   "name": "București",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "sector-1",
+     "name": "Sector 1",
+     "rent": 3700,
+     "range": [
+      2800,
+      5350
+     ]
+    },
+    {
+     "id": "sector-2",
+     "name": "Sector 2",
+     "rent": 3550,
+     "range": [
+      2650,
+      5150
+     ]
+    },
+    {
+     "id": "sector-3",
+     "name": "Sector 3",
+     "rent": 3050,
+     "range": [
+      2300,
+      4400
+     ]
+    },
+    {
+     "id": "sector-4",
+     "name": "Sector 4",
+     "rent": 2750,
+     "range": [
+      2050,
+      4000
+     ]
+    },
+    {
+     "id": "sector-5",
+     "name": "Sector 5",
+     "rent": 3000,
+     "range": [
+      2250,
+      4350
+     ]
+    },
+    {
+     "id": "sector-6",
+     "name": "Sector 6",
+     "rent": 2800,
+     "range": [
+      2100,
+      4050
+     ]
+    }
+   ],
+   "costs": {
+    "transport": {
+     "value": 210,
+     "type": "estimate",
+     "note": {
+      "en": "Monthly pass for the metro, buses, trams and trains in Bucharest and Ilfov",
+      "nl": "Maandabonnement voor metro, bus, tram en trein in Boekarest en Ilfov"
+     }
+    }
+   }
+  },
+  {
+   "id": "ilfov",
+   "name": "Ilfov",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "voluntari-pipera",
+     "name": "Voluntari (Pipera)",
+     "rent": 3200,
+     "range": [
+      2400,
+      4650
+     ]
+    },
+    {
+     "id": "otopeni",
+     "name": "Otopeni",
+     "rent": 2800,
+     "range": [
+      2100,
+      4050
+     ]
+    },
+    {
+     "id": "popesti-leordeni",
+     "name": "Popești-Leordeni",
+     "rent": 2300,
+     "range": [
+      1700,
+      3350
+     ]
+    },
+    {
+     "id": "chiajna-militari-residence",
+     "name": "Chiajna (Militari Residence)",
+     "rent": 2250,
+     "range": [
+      1700,
+      3250
+     ]
+    },
+    {
+     "id": "bragadiru",
+     "name": "Bragadiru",
+     "rent": 2150,
+     "range": [
+      1600,
+      3100
+     ]
+    },
+    {
+     "id": "pantelimon",
+     "name": "Pantelimon",
+     "rent": 2100,
+     "range": [
+      1600,
+      3050
+     ]
+    },
+    {
+     "id": "buftea",
+     "name": "Buftea",
+     "rent": 2050,
+     "range": [
+      1550,
+      2950
+     ]
+    }
+   ],
+   "costs": {
+    "transport": {
+     "value": 210,
+     "type": "estimate",
+     "note": {
+      "en": "Monthly pass for the metro, buses, trams and trains in Bucharest and Ilfov",
+      "nl": "Maandabonnement voor metro, bus, tram en trein in Boekarest en Ilfov"
+     }
+    }
+   }
+  },
+  {
+   "id": "alba",
+   "name": "Alba",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "alba-iulia",
+     "name": "Alba Iulia",
+     "rent": 1950,
+     "range": [
+      1450,
+      2850
+     ]
+    },
+    {
+     "id": "sebes",
+     "name": "Sebeș",
+     "rent": 1600,
+     "range": [
+      1200,
+      2300
+     ]
+    },
+    {
+     "id": "aiud",
+     "name": "Aiud",
+     "rent": 1300,
+     "range": [
+      1000,
+      1900
+     ]
+    },
+    {
+     "id": "blaj",
+     "name": "Blaj",
+     "rent": 1300,
+     "range": [
+      1000,
+      1900
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arad",
+   "name": "Arad",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "arad",
+     "name": "Arad",
+     "rent": 2000,
+     "range": [
+      1500,
+      2900
+     ],
+     "costs": {
+      "transport": 110
+     }
+    },
+    {
+     "id": "lipova",
+     "name": "Lipova",
+     "rent": 1200,
+     "range": [
+      900,
+      1750
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arges",
+   "name": "Argeș",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "pitesti",
+     "name": "Pitești",
+     "rent": 2050,
+     "range": [
+      1550,
+      2950
+     ]
+    },
+    {
+     "id": "mioveni",
+     "name": "Mioveni",
+     "rent": 1550,
+     "range": [
+      1150,
+      2250
+     ]
+    },
+    {
+     "id": "campulung",
+     "name": "Câmpulung",
+     "rent": 1350,
+     "range": [
+      1000,
+      1950
+     ]
+    },
+    {
+     "id": "curtea-de-arges",
+     "name": "Curtea de Argeș",
+     "rent": 1350,
+     "range": [
+      1000,
+      1950
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bacau",
+   "name": "Bacău",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "bacau",
+     "name": "Bacău",
+     "rent": 1850,
+     "range": [
+      1400,
+      2700
+     ]
+    },
+    {
+     "id": "onesti",
+     "name": "Onești",
+     "rent": 1250,
+     "range": [
+      950,
+      1800
+     ]
+    },
+    {
+     "id": "moinesti",
+     "name": "Moinești",
+     "rent": 1100,
+     "range": [
+      800,
+      1600
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bihor",
+   "name": "Bihor",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "oradea",
+     "name": "Oradea",
+     "rent": 2150,
+     "range": [
+      1600,
+      3100
+     ],
+     "costs": {
+      "transport": 160
+     }
+    },
+    {
+     "id": "salonta",
+     "name": "Salonta",
+     "rent": 1250,
+     "range": [
+      950,
+      1800
+     ]
+    },
+    {
+     "id": "baile-felix",
+     "name": "Băile Felix",
+     "rent": 1750,
+     "range": [
+      1300,
+      2550
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bistrita-nasaud",
+   "name": "Bistrița-Năsăud",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "bistrita",
+     "name": "Bistrița",
+     "rent": 1750,
+     "range": [
+      1300,
+      2550
+     ]
+    },
+    {
+     "id": "beclean",
+     "name": "Beclean",
+     "rent": 1200,
+     "range": [
+      900,
+      1750
+     ]
+    }
+   ]
+  },
+  {
+   "id": "botosani",
+   "name": "Botoșani",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "botosani",
+     "name": "Botoșani",
+     "rent": 1500,
+     "range": [
+      1100,
+      2200
+     ]
+    },
+    {
+     "id": "dorohoi",
+     "name": "Dorohoi",
+     "rent": 1050,
+     "range": [
+      800,
+      1500
+     ]
+    }
+   ]
+  },
+  {
+   "id": "braila",
+   "name": "Brăila",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "braila",
+     "name": "Brăila",
+     "rent": 1700,
+     "range": [
+      1300,
+      2450
+     ]
+    }
+   ]
+  },
+  {
+   "id": "brasov",
+   "name": "Brașov",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "brasov",
+     "name": "Brașov",
+     "rent": 2800,
+     "range": [
+      2100,
+      4050
+     ],
+     "costs": {
+      "transport": 120
+     }
+    },
+    {
+     "id": "sacele",
+     "name": "Săcele",
+     "rent": 1850,
+     "range": [
+      1400,
+      2700
+     ]
+    },
+    {
+     "id": "rasnov",
+     "name": "Râșnov",
+     "rent": 1800,
+     "range": [
+      1350,
+      2600
+     ]
+    },
+    {
+     "id": "codlea",
+     "name": "Codlea",
+     "rent": 1600,
+     "range": [
+      1200,
+      2300
+     ]
+    },
+    {
+     "id": "fagaras",
+     "name": "Făgăraș",
+     "rent": 1600,
+     "range": [
+      1200,
+      2300
+     ]
+    }
+   ]
+  },
+  {
+   "id": "buzau",
+   "name": "Buzău",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "buzau",
+     "name": "Buzău",
+     "rent": 1700,
+     "range": [
+      1300,
+      2450
+     ]
+    },
+    {
+     "id": "ramnicu-sarat",
+     "name": "Râmnicu Sărat",
+     "rent": 1250,
+     "range": [
+      950,
+      1800
+     ]
+    }
+   ]
+  },
+  {
+   "id": "calarasi",
+   "name": "Călărași",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "calarasi",
+     "name": "Călărași",
+     "rent": 1500,
+     "range": [
+      1100,
+      2200
+     ]
+    },
+    {
+     "id": "oltenita",
+     "name": "Oltenița",
+     "rent": 1200,
+     "range": [
+      900,
+      1750
+     ]
+    }
+   ]
+  },
+  {
+   "id": "caras-severin",
+   "name": "Caraș-Severin",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "resita",
+     "name": "Reșița",
+     "rent": 1350,
+     "range": [
+      1000,
+      1950
+     ]
+    },
+    {
+     "id": "caransebes",
+     "name": "Caransebeș",
+     "rent": 1250,
+     "range": [
+      950,
+      1800
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cluj",
+   "name": "Cluj",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "cluj-napoca",
+     "name": "Cluj-Napoca",
+     "rent": 3200,
+     "range": [
+      2400,
+      4650
+     ],
+     "costs": {
+      "transport": 120
+     }
+    },
+    {
+     "id": "floresti",
+     "name": "Florești",
+     "rent": 2550,
+     "range": [
+      1900,
+      3700
+     ],
+     "costs": {
+      "transport": 120
+     }
+    },
+    {
+     "id": "turda",
+     "name": "Turda",
+     "rent": 1750,
+     "range": [
+      1300,
+      2550
+     ]
+    },
+    {
+     "id": "dej",
+     "name": "Dej",
+     "rent": 1600,
+     "range": [
+      1200,
+      2300
+     ]
+    },
+    {
+     "id": "campia-turzii",
+     "name": "Câmpia Turzii",
+     "rent": 1500,
+     "range": [
+      1100,
+      2200
+     ]
+    }
+   ]
+  },
+  {
+   "id": "constanta",
+   "name": "Constanța",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "constanta",
+     "name": "Constanța",
+     "rent": 2650,
+     "range": [
+      2000,
+      3850
+     ],
+     "costs": {
+      "transport": 120
+     }
+    },
+    {
+     "id": "navodari-mamaia-nord",
+     "name": "Năvodari (Mamaia Nord)",
+     "rent": 2300,
+     "range": [
+      1700,
+      3350
+     ]
+    },
+    {
+     "id": "ovidiu",
+     "name": "Ovidiu",
+     "rent": 1950,
+     "range": [
+      1450,
+      2850
+     ]
+    },
+    {
+     "id": "mangalia",
+     "name": "Mangalia",
+     "rent": 2050,
+     "range": [
+      1550,
+      2950
+     ]
+    },
+    {
+     "id": "medgidia",
+     "name": "Medgidia",
+     "rent": 1450,
+     "range": [
+      1100,
+      2100
+     ]
+    }
+   ]
+  },
+  {
+   "id": "covasna",
+   "name": "Covasna",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "sfantu-gheorghe",
+     "name": "Sfântu Gheorghe",
+     "rent": 1500,
+     "range": [
+      1100,
+      2200
+     ]
+    },
+    {
+     "id": "targu-secuiesc",
+     "name": "Târgu Secuiesc",
+     "rent": 1200,
+     "range": [
+      900,
+      1750
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dambovita",
+   "name": "Dâmbovița",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "targoviste",
+     "name": "Târgoviște",
+     "rent": 1750,
+     "range": [
+      1300,
+      2550
+     ]
+    },
+    {
+     "id": "moreni",
+     "name": "Moreni",
+     "rent": 1200,
+     "range": [
+      900,
+      1750
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dolj",
+   "name": "Dolj",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "craiova",
+     "name": "Craiova",
+     "rent": 2300,
+     "range": [
+      1700,
+      3350
+     ],
+     "costs": {
+      "transport": 110
+     }
+    },
+    {
+     "id": "calafat",
+     "name": "Calafat",
+     "rent": 1200,
+     "range": [
+      900,
+      1750
+     ]
+    },
+    {
+     "id": "bailesti",
+     "name": "Băilești",
+     "rent": 1050,
+     "range": [
+      800,
+      1500
+     ]
+    }
+   ]
+  },
+  {
+   "id": "galati",
+   "name": "Galați",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "galati",
+     "name": "Galați",
+     "rent": 2150,
+     "range": [
+      1600,
+      3100
+     ],
+     "costs": {
+      "transport": 110
+     }
+    },
+    {
+     "id": "tecuci",
+     "name": "Tecuci",
+     "rent": 1250,
+     "range": [
+      950,
+      1800
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giurgiu",
+   "name": "Giurgiu",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "giurgiu",
+     "name": "Giurgiu",
+     "rent": 1500,
+     "range": [
+      1100,
+      2200
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gorj",
+   "name": "Gorj",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "targu-jiu",
+     "name": "Târgu Jiu",
+     "rent": 1600,
+     "range": [
+      1200,
+      2300
+     ]
+    },
+    {
+     "id": "motru",
+     "name": "Motru",
+     "rent": 1050,
+     "range": [
+      800,
+      1500
+     ]
+    }
+   ]
+  },
+  {
+   "id": "harghita",
+   "name": "Harghita",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "miercurea-ciuc",
+     "name": "Miercurea Ciuc",
+     "rent": 1550,
+     "range": [
+      1150,
+      2250
+     ]
+    },
+    {
+     "id": "odorheiu-secuiesc",
+     "name": "Odorheiu Secuiesc",
+     "rent": 1600,
+     "range": [
+      1200,
+      2300
+     ]
+    },
+    {
+     "id": "gheorgheni",
+     "name": "Gheorgheni",
+     "rent": 1250,
+     "range": [
+      950,
+      1800
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hunedoara",
+   "name": "Hunedoara",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "deva",
+     "name": "Deva",
+     "rent": 1600,
+     "range": [
+      1200,
+      2300
+     ]
+    },
+    {
+     "id": "hunedoara",
+     "name": "Hunedoara",
+     "rent": 1350,
+     "range": [
+      1000,
+      1950
+     ]
+    },
+    {
+     "id": "petrosani",
+     "name": "Petroșani",
+     "rent": 1250,
+     "range": [
+      950,
+      1800
+     ]
+    },
+    {
+     "id": "orastie",
+     "name": "Orăștie",
+     "rent": 1250,
+     "range": [
+      950,
+      1800
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ialomita",
+   "name": "Ialomița",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "slobozia",
+     "name": "Slobozia",
+     "rent": 1450,
+     "range": [
+      1100,
+      2100
+     ]
+    },
+    {
+     "id": "urziceni",
+     "name": "Urziceni",
+     "rent": 1250,
+     "range": [
+      950,
+      1800
+     ]
+    },
+    {
+     "id": "fetesti",
+     "name": "Fetești",
+     "rent": 1200,
+     "range": [
+      900,
+      1750
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iasi",
+   "name": "Iași",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "iasi",
+     "name": "Iași",
+     "rent": 2450,
+     "range": [
+      1850,
+      3550
+     ],
+     "costs": {
+      "transport": 120
+     }
+    },
+    {
+     "id": "pascani",
+     "name": "Pașcani",
+     "rent": 1350,
+     "range": [
+      1000,
+      1950
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maramures",
+   "name": "Maramureș",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "baia-mare",
+     "name": "Baia Mare",
+     "rent": 1750,
+     "range": [
+      1300,
+      2550
+     ]
+    },
+    {
+     "id": "sighetu-marmatiei",
+     "name": "Sighetu Marmației",
+     "rent": 1350,
+     "range": [
+      1000,
+      1950
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mehedinti",
+   "name": "Mehedinți",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "drobeta-turnu-severin",
+     "name": "Drobeta-Turnu Severin",
+     "rent": 1500,
+     "range": [
+      1100,
+      2200
+     ]
+    },
+    {
+     "id": "orsova",
+     "name": "Orșova",
+     "rent": 1250,
+     "range": [
+      950,
+      1800
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mures",
+   "name": "Mureș",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "targu-mures",
+     "name": "Târgu Mureș",
+     "rent": 2050,
+     "range": [
+      1550,
+      2950
+     ]
+    },
+    {
+     "id": "sighisoara",
+     "name": "Sighișoara",
+     "rent": 1500,
+     "range": [
+      1100,
+      2200
+     ]
+    },
+    {
+     "id": "reghin",
+     "name": "Reghin",
+     "rent": 1350,
+     "range": [
+      1000,
+      1950
+     ]
+    }
+   ]
+  },
+  {
+   "id": "neamt",
+   "name": "Neamț",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "piatra-neamt",
+     "name": "Piatra Neamț",
+     "rent": 1700,
+     "range": [
+      1300,
+      2450
+     ]
+    },
+    {
+     "id": "roman",
+     "name": "Roman",
+     "rent": 1350,
+     "range": [
+      1000,
+      1950
+     ]
+    }
+   ]
+  },
+  {
+   "id": "olt",
+   "name": "Olt",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "slatina",
+     "name": "Slatina",
+     "rent": 1500,
+     "range": [
+      1100,
+      2200
+     ]
+    },
+    {
+     "id": "caracal",
+     "name": "Caracal",
+     "rent": 1200,
+     "range": [
+      900,
+      1750
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prahova",
+   "name": "Prahova",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "ploiesti",
+     "name": "Ploiești",
+     "rent": 2250,
+     "range": [
+      1700,
+      3250
+     ],
+     "costs": {
+      "transport": 110
+     }
+    },
+    {
+     "id": "campina",
+     "name": "Câmpina",
+     "rent": 1600,
+     "range": [
+      1200,
+      2300
+     ]
+    },
+    {
+     "id": "sinaia",
+     "name": "Sinaia",
+     "rent": 2250,
+     "range": [
+      1700,
+      3250
+     ]
+    },
+    {
+     "id": "busteni",
+     "name": "Bușteni",
+     "rent": 2050,
+     "range": [
+      1550,
+      2950
+     ]
+    }
+   ]
+  },
+  {
+   "id": "salaj",
+   "name": "Sălaj",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "zalau",
+     "name": "Zalău",
+     "rent": 1500,
+     "range": [
+      1100,
+      2200
+     ]
+    }
+   ]
+  },
+  {
+   "id": "satu-mare",
+   "name": "Satu Mare",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "satu-mare",
+     "name": "Satu Mare",
+     "rent": 1700,
+     "range": [
+      1300,
+      2450
+     ]
+    },
+    {
+     "id": "carei",
+     "name": "Carei",
+     "rent": 1250,
+     "range": [
+      950,
+      1800
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sibiu",
+   "name": "Sibiu",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "sibiu",
+     "name": "Sibiu",
+     "rent": 2250,
+     "range": [
+      1700,
+      3250
+     ],
+     "costs": {
+      "transport": 110
+     }
+    },
+    {
+     "id": "cisnadie",
+     "name": "Cisnădie",
+     "rent": 1750,
+     "range": [
+      1300,
+      2550
+     ]
+    },
+    {
+     "id": "medias",
+     "name": "Mediaș",
+     "rent": 1500,
+     "range": [
+      1100,
+      2200
+     ]
+    }
+   ]
+  },
+  {
+   "id": "suceava",
+   "name": "Suceava",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "suceava",
+     "name": "Suceava",
+     "rent": 1950,
+     "range": [
+      1450,
+      2850
+     ]
+    },
+    {
+     "id": "radauti",
+     "name": "Rădăuți",
+     "rent": 1300,
+     "range": [
+      1000,
+      1900
+     ]
+    },
+    {
+     "id": "falticeni",
+     "name": "Fălticeni",
+     "rent": 1250,
+     "range": [
+      950,
+      1800
+     ]
+    },
+    {
+     "id": "campulung-moldovenesc",
+     "name": "Câmpulung Moldovenesc",
+     "rent": 1300,
+     "range": [
+      1000,
+      1900
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teleorman",
+   "name": "Teleorman",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "alexandria",
+     "name": "Alexandria",
+     "rent": 1350,
+     "range": [
+      1000,
+      1950
+     ]
+    },
+    {
+     "id": "rosiori-de-vede",
+     "name": "Roșiori de Vede",
+     "rent": 1050,
+     "range": [
+      800,
+      1500
+     ]
+    },
+    {
+     "id": "turnu-magurele",
+     "name": "Turnu Măgurele",
+     "rent": 1050,
+     "range": [
+      800,
+      1500
+     ]
+    }
+   ]
+  },
+  {
+   "id": "timis",
+   "name": "Timiș",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "timisoara",
+     "name": "Timișoara",
+     "rent": 2400,
+     "range": [
+      1800,
+      3500
+     ],
+     "costs": {
+      "transport": 130
+     }
+    },
+    {
+     "id": "dumbravita",
+     "name": "Dumbrăvița",
+     "rent": 2400,
+     "range": [
+      1800,
+      3500
+     ],
+     "costs": {
+      "transport": 130
+     }
+    },
+    {
+     "id": "giroc",
+     "name": "Giroc",
+     "rent": 2250,
+     "range": [
+      1700,
+      3250
+     ],
+     "costs": {
+      "transport": 130
+     }
+    },
+    {
+     "id": "lugoj",
+     "name": "Lugoj",
+     "rent": 1500,
+     "range": [
+      1100,
+      2200
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tulcea",
+   "name": "Tulcea",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "tulcea",
+     "name": "Tulcea",
+     "rent": 1600,
+     "range": [
+      1200,
+      2300
+     ]
+    }
+   ]
+  },
+  {
+   "id": "valcea",
+   "name": "Vâlcea",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "ramnicu-valcea",
+     "name": "Râmnicu Vâlcea",
+     "rent": 1700,
+     "range": [
+      1300,
+      2450
+     ]
+    },
+    {
+     "id": "dragasani",
+     "name": "Drăgășani",
+     "rent": 1200,
+     "range": [
+      900,
+      1750
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vaslui",
+   "name": "Vaslui",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "vaslui",
+     "name": "Vaslui",
+     "rent": 1350,
+     "range": [
+      1000,
+      1950
+     ]
+    },
+    {
+     "id": "barlad",
+     "name": "Bârlad",
+     "rent": 1250,
+     "range": [
+      950,
+      1800
+     ]
+    },
+    {
+     "id": "husi",
+     "name": "Huși",
+     "rent": 1050,
+     "range": [
+      800,
+      1500
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vrancea",
+   "name": "Vrancea",
+   "deposit": 1,
+   "cities": [
+    {
+     "id": "focsani",
+     "name": "Focșani",
+     "rent": 1600,
+     "range": [
+      1200,
+      2300
+     ]
+    },
+    {
+     "id": "adjud",
+     "name": "Adjud",
+     "rent": 1050,
+     "range": [
+      800,
+      1500
+     ]
+    }
+   ]
+  }
+ ],
+ "sample": false,
+ "updated": "2026-12-21",
+ "sources": [
+  {
+   "name": "INS Romania, TEMPO-Online: average net wage (FOM106G)",
+   "url": "http://statistici.insse.ro:8077/tempo-online/",
+   "covers": "Suggested salary: the average net monthly wage (October 2026)"
+  },
+  {
+   "name": "INS Romania, household budget survey (ABF, TEMPO BUF107J and BUF109J) and consumer prices (IAPC102)",
+   "url": "http://statistici.insse.ro:8077/tempo-online/",
+   "covers": "What people living alone spend on food and drinks, brought to the latest food prices"
+  },
+  {
+   "name": "Eurostat: electricity and gas prices for household consumers (nrg_pc_204, nrg_pc_202)",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table",
+   "covers": "Energy prices per kWh in Romania (2026-S1)"
+  },
+  {
+   "name": "European Central Bank euro reference rates",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+   "covers": "Converting rents asked in euros to lei"
+  },
+  {
+   "name": "Storia and Imobiliare.ro rent reports (2026)",
+   "url": "https://www.storia.ro/",
+   "covers": "Starting point for our rent estimates per city (not official)"
+  }
+ ],
+ "fetched": {
+  "wage": [
+   5755,
+   [
+    2026,
+    10
+   ]
+  ],
+  "food": [
+   3876.36,
+   0.219,
+   2025
+  ],
+  "prices": [
+   1.0429086909057577,
+   [
+    2026,
+    10
+   ]
+  ],
+  "elec": [
+   1.4856,
+   "2026-S1"
+  ],
+  "gas": [
+   0.3093,
+   "2026-S1"
+  ],
+  "fx": [
+   5.3497,
+   "2026-12-18"
+  ]
+ }
+}

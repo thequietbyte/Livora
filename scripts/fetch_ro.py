@@ -1,0 +1,412 @@
+"""Build public/data/ro.json: rent and living costs in Romania.
+
+Romania publishes no official rent levels (rental contracts are registered
+with the tax office, ANAF, but the rents are not published), so this file
+mixes official statistics with our own estimates, and labels each line.
+
+Official, fetched here:
+  * INS (National Institute of Statistics) TEMPO-Online, open API, no key:
+    - FOM106G: average net monthly wage, latest month (the default salary);
+    - BUF107J + BUF109J: household budget survey (ABF), what people living
+      alone spend a month and the share that goes to food and drinks;
+    - IAPC102: harmonised consumer prices (2025=100), to bring the 2025
+      survey figure to the latest month's food prices.
+  * Eurostat (open API): electricity and gas prices households pay per kWh,
+    all taxes and network costs included, latest half-year, in lei.
+  * European Central Bank: the euro rate, since Romanian landlords ask rents
+    in euros and the site shows lei.
+
+Estimates, typed in this file (labelled "estimate" on the site):
+  * Rent per city: a typical two-room flat (living room and one bedroom) in
+    December 2026, in euros, from Storia and Imobiliare.ro listing reports
+    (2026) and the size of each city. They are NOT moved with INS's rent
+    index: since 2026 that index gives social housing a weight of about 26%,
+    and it jumped by a third in one month (April 2026) while asking rents on
+    the listing sites barely moved.
+  * Building fees and water (întreținere), internet, mobile, transport, and
+    the yearly use of power and gas behind the energy line.
+
+Usage: python3 scripts/fetch_ro.py
+"""
+
+from __future__ import annotations
+
+import json
+import re
+import sys
+import unicodedata
+import urllib.request
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "public" / "data" / "ro.json"
+TEMPO = "http://statistici.insse.ro:8077/tempo-ins/"
+EUROSTAT = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/"
+ECB = "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+UA = {"User-Agent": "Mozilla/5.0 (livora price update; +https://github.com/thequietbyte/livora)"}
+
+ELEC_KWH = 1300   # a year, one person in a small flat
+GAS_KWH = 6000    # a year, gas boiler (centrală) for heating and hot water in a small flat
+EUR_RON = 5.35    # fallback when the ECB can't be reached (BNR, December 2026)
+
+# Typical rent of a two-room flat (1 bedroom), euros a month, December 2026.
+# Big cities from Storia (March/April 2026) and Imobiliare.ro (September 2026)
+# reports; smaller towns are our own estimates from listings and city size.
+# County id, county name, [(place, rent in EUR)]. Bucharest first.
+REGIONS = [
+    ("bucuresti", "București", [
+        ("Sector 1", 690), ("Sector 2", 660), ("Sector 3", 570), ("Sector 4", 510),
+        ("Sector 5", 560), ("Sector 6", 520)]),
+    ("ilfov", "Ilfov", [
+        ("Voluntari (Pipera)", 600), ("Otopeni", 520), ("Popești-Leordeni", 430), ("Chiajna (Militari Residence)", 420),
+        ("Bragadiru", 400), ("Pantelimon", 390), ("Buftea", 380)]),
+    ("alba", "Alba", [("Alba Iulia", 360), ("Sebeș", 300), ("Aiud", 240), ("Blaj", 240)]),
+    ("arad", "Arad", [("Arad", 370), ("Lipova", 220)]),
+    ("arges", "Argeș", [("Pitești", 380), ("Mioveni", 290), ("Câmpulung", 250), ("Curtea de Argeș", 250)]),
+    ("bacau", "Bacău", [("Bacău", 350), ("Onești", 230), ("Moinești", 210)]),
+    ("bihor", "Bihor", [("Oradea", 400), ("Salonta", 230), ("Băile Felix", 330)]),
+    ("bistrita-nasaud", "Bistrița-Năsăud", [("Bistrița", 330), ("Beclean", 220)]),
+    ("botosani", "Botoșani", [("Botoșani", 280), ("Dorohoi", 200)]),
+    ("braila", "Brăila", [("Brăila", 320)]),
+    ("brasov", "Brașov", [("Brașov", 520), ("Săcele", 350), ("Râșnov", 340), ("Codlea", 300), ("Făgăraș", 300)]),
+    ("buzau", "Buzău", [("Buzău", 320), ("Râmnicu Sărat", 230)]),
+    ("calarasi", "Călărași", [("Călărași", 280), ("Oltenița", 220)]),
+    ("caras-severin", "Caraș-Severin", [("Reșița", 250), ("Caransebeș", 230)]),
+    ("cluj", "Cluj", [("Cluj-Napoca", 600), ("Florești", 480), ("Turda", 330), ("Dej", 300), ("Câmpia Turzii", 280)]),
+    ("constanta", "Constanța", [("Constanța", 500), ("Năvodari (Mamaia Nord)", 430), ("Ovidiu", 360), ("Mangalia", 380), ("Medgidia", 270)]),
+    ("covasna", "Covasna", [("Sfântu Gheorghe", 280), ("Târgu Secuiesc", 220)]),
+    ("dambovita", "Dâmbovița", [("Târgoviște", 330), ("Moreni", 220)]),
+    ("dolj", "Dolj", [("Craiova", 430), ("Calafat", 220), ("Băilești", 200)]),
+    ("galati", "Galați", [("Galați", 400), ("Tecuci", 230)]),
+    ("giurgiu", "Giurgiu", [("Giurgiu", 280)]),
+    ("gorj", "Gorj", [("Târgu Jiu", 300), ("Motru", 200)]),
+    ("harghita", "Harghita", [("Miercurea Ciuc", 290), ("Odorheiu Secuiesc", 300), ("Gheorgheni", 230)]),
+    ("hunedoara", "Hunedoara", [("Deva", 300), ("Hunedoara", 250), ("Petroșani", 230), ("Orăștie", 230)]),
+    ("ialomita", "Ialomița", [("Slobozia", 270), ("Urziceni", 230), ("Fetești", 220)]),
+    ("iasi", "Iași", [("Iași", 460), ("Pașcani", 250)]),
+    ("maramures", "Maramureș", [("Baia Mare", 330), ("Sighetu Marmației", 250)]),
+    ("mehedinti", "Mehedinți", [("Drobeta-Turnu Severin", 280), ("Orșova", 230)]),
+    ("mures", "Mureș", [("Târgu Mureș", 380), ("Sighișoara", 280), ("Reghin", 250)]),
+    ("neamt", "Neamț", [("Piatra Neamț", 320), ("Roman", 250)]),
+    ("olt", "Olt", [("Slatina", 280), ("Caracal", 220)]),
+    ("prahova", "Prahova", [("Ploiești", 420), ("Câmpina", 300), ("Sinaia", 420), ("Bușteni", 380)]),
+    ("salaj", "Sălaj", [("Zalău", 280)]),
+    ("satu-mare", "Satu Mare", [("Satu Mare", 320), ("Carei", 230)]),
+    ("sibiu", "Sibiu", [("Sibiu", 420), ("Cisnădie", 330), ("Mediaș", 280)]),
+    ("suceava", "Suceava", [("Suceava", 360), ("Rădăuți", 240), ("Fălticeni", 230), ("Câmpulung Moldovenesc", 240)]),
+    ("teleorman", "Teleorman", [("Alexandria", 250), ("Roșiori de Vede", 200), ("Turnu Măgurele", 200)]),
+    ("timis", "Timiș", [("Timișoara", 450), ("Dumbrăvița", 450), ("Giroc", 420), ("Lugoj", 280)]),
+    ("tulcea", "Tulcea", [("Tulcea", 300)]),
+    ("valcea", "Vâlcea", [("Râmnicu Vâlcea", 320), ("Drăgășani", 220)]),
+    ("vaslui", "Vaslui", [("Vaslui", 250), ("Bârlad", 230), ("Huși", 200)]),
+    ("vrancea", "Vrancea", [("Focșani", 300), ("Adjud", 200)]),
+]
+
+# A monthly public transport pass, lei (2026 fares, our estimate per place).
+TRANSPORT = {"bucuresti": 210, "ilfov": 210}
+TRANSPORT_CITY = {"Cluj-Napoca": 120, "Florești": 120, "Timișoara": 130, "Dumbrăvița": 130, "Giroc": 130,
+                  "Iași": 120, "Brașov": 120, "Constanța": 120, "Oradea": 160, "Sibiu": 110, "Craiova": 110,
+                  "Galați": 110, "Ploiești": 110, "Arad": 110}
+TRANSPORT_TOWN = 90  # other towns: a city pass, or a few bus tickets and taxi rides
+
+MONTHS_RO = ["ianuarie", "februarie", "martie", "aprilie", "mai", "iunie", "iulie", "august",
+             "septembrie", "octombrie", "noiembrie", "decembrie"]
+MONTHS_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September",
+             "October", "November", "December"]
+MONTHS_NL = ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september",
+             "oktober", "november", "december"]
+
+
+def http(url: str, body: dict | None = None, timeout: int = 180) -> str:
+    data = json.dumps(body).encode() if body is not None else None
+    headers = dict(UA, **({"Content-Type": "application/json"} if body is not None else {}))
+    with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=headers), timeout=timeout) as r:
+        return r.read().decode("utf-8-sig", errors="replace")
+
+
+def tempo(code: str, pick: dict[int, callable]) -> list[list[str]]:
+    """Rows of a TEMPO table, as [label of each dimension..., value]. `pick`
+    keeps, per dimension number (from 1), the options whose label passes."""
+    m = json.loads(http(TEMPO + "matrix/" + code + "?lang=ro"))
+    parts = []
+    for dim in m["dimensionsMap"]:
+        f = pick.get(dim["dimCode"])
+        sel = [o for o in dim["options"] if f(o["label"].strip())] if f else dim["options"]
+        if not sel:
+            raise ValueError(f"{code}: nothing picked in {dim['label']}")
+        parts.append(",".join(str(o["nomItemId"]) for o in sel))
+    d = m["details"]
+    body = {"language": "ro", "encQuery": ":".join(parts), "matCode": code,
+            "matMaxDim": d["matMaxDim"], "matUMSpec": d["matUMSpec"], "matRegJ": d.get("matRegJ", 0)}
+    text = http(TEMPO + "pivot", body)
+    rows = []
+    for line in text.splitlines()[1:]:
+        cells = [c.strip() for c in line.split(", ")]
+        if len(cells) < 2:
+            continue
+        try:
+            float(cells[-1])
+        except ValueError:
+            continue  # ":" or "-": no figure
+        rows.append(cells)
+    return rows
+
+
+def month_of(label: str) -> tuple[int, int] | None:
+    """'Luna octombrie 2026' -> (2026, 10)."""
+    m = re.search(r"([a-z]+) (\d{4})", label.lower())
+    if not m or m.group(1) not in MONTHS_RO:
+        return None
+    return int(m.group(2)), MONTHS_RO.index(m.group(1)) + 1
+
+
+def salary() -> tuple[int, tuple[int, int]]:
+    rows = tempo("FOM106G", {1: lambda l: l.startswith("TOTAL ECONOMIE")})
+    series = sorted((month_of(r[1]), float(r[-1])) for r in rows if month_of(r[1]))
+    print(f"  Net wage: {series[-3:]}")
+    return int(series[-1][1]), series[-1][0]
+
+
+def one_person_food() -> tuple[float, float, int]:
+    """Monthly spending of people living alone, and the share for food and
+    drinks, in the latest survey year."""
+    a = tempo("BUF107J", {1: lambda l: l == "1 persoana"})
+    years = sorted(int(re.search(r"\d{4}", r[1]).group()) for r in a)
+    year = years[-1]
+    spend = next(float(r[-1]) for r in a if str(year) in r[1])
+    b = tempo("BUF109J", {1: lambda l: "alimente si bauturi consumate" in l, 2: lambda l: l == "1 persoana",
+                          3: lambda l: str(year) in l})
+    share = float(b[0][-1]) / 100
+    print(f"  Living alone {year}: {spend:.0f} lei a month, food and drinks {share:.1%}")
+    return spend, share, year
+
+
+def food_prices(year: int) -> tuple[float, tuple[int, int]] | None:
+    """Food prices in the latest month compared with the survey year's average."""
+    rows = tempo("IAPC102", {1: lambda l: l.startswith("01.1. ") or l.startswith("01.1.  ")})
+    series = {month_of(r[1]): float(r[-1]) for r in rows if month_of(r[1])}
+    base = [v for (y, _), v in series.items() if y == year]
+    if len(base) < 12:
+        return None
+    latest = max(series)
+    print(f"  Food prices {latest}: {series[latest]} vs {year} average {sum(base) / 12:.2f}")
+    return series[latest] / (sum(base) / 12), latest
+
+
+def eurostat_price(dataset: str, band: str) -> tuple[float, str]:
+    q = f"{dataset}?geo=RO&nrg_cons={band}&tax=I_TAX&currency=NAC&unit=KWH&lastTimePeriod=1&lang=en"
+    d = json.loads(http(EUROSTAT + q))
+    values = d.get("value", {})
+    if not values:
+        raise ValueError(f"no price in {dataset} for {band}")
+    times = d["dimension"]["time"]["category"]["index"]
+    return float(next(iter(values.values()))), max(times, key=lambda k: times[k])
+
+
+def euro_rate() -> tuple[float, str]:
+    xml = http(ECB, timeout=60)
+    rate = re.search(r"currency=['\"]RON['\"]\s+rate=['\"]([\d.]+)", xml)
+    day = re.search(r"time=['\"](\d{4}-\d{2}-\d{2})", xml)
+    if not rate:
+        raise ValueError("no RON rate")
+    return float(rate.group(1)), day.group(1) if day else ""
+
+
+def en_month(ym: tuple[int, int]) -> str:
+    return f"{MONTHS_EN[ym[1] - 1]} {ym[0]}"
+
+
+def nl_month(ym: tuple[int, int]) -> str:
+    return f"{MONTHS_NL[ym[1] - 1]} {ym[0]}"
+
+
+def num_nl(text: str) -> str:
+    """English number formatting to Dutch: 1,234.5 -> 1.234,5."""
+    return text.replace(",", "\0").replace(".", ",").replace("\0", ".")
+
+
+def slug(s: str) -> str:
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+
+
+def r10(x: float) -> int:
+    return int(round(x / 10.0) * 10)
+
+
+def r50(x: float) -> int:
+    return int(round(x / 50.0) * 50)
+
+
+# Home types. Our city rents are for a two-room flat (garsonieră = studio is
+# one room; "2 camere" = living room and one bedroom). The other kinds are
+# scaled from it, all estimates. Ratios from the same listing reports (2026):
+# a studio is 0.6 to 0.8 of a two-room flat (Bucharest 400 vs 602 euros, Cluj
+# 400 vs 599, Iași 350 vs 450), three rooms 1.1 to 1.5 (Bucharest 903, Cluj
+# 700, Iași 550). A room in a shared flat and a house are our own estimates.
+HOME_TYPES = [
+    ("2-rooms", "Flat with 1 bedroom (2 rooms)", "Appartement met 1 slaapkamer (2 kamers)", 1.0,
+     "Apartament cu 2 camere: a living room and one bedroom",
+     "Apartament cu 2 camere: een woonkamer en één slaapkamer"),
+    ("studio", "Studio (garsonieră)", "Studio (garsonieră)", 0.7,
+     "One room with a small kitchen and bathroom",
+     "Eén kamer met een kleine keuken en badkamer"),
+    ("room", "Room in a shared flat", "Kamer in een gedeeld appartement", 0.45,
+     "Your own bedroom, sharing kitchen and bathroom",
+     "Een eigen slaapkamer, keuken en badkamer gedeeld"),
+    ("3-rooms", "Flat with 2 bedrooms (3 rooms)", "Appartement met 2 slaapkamers (3 kamers)", 1.3, None, None),
+    ("house", "House", "Huis", 1.6,
+     "A whole house, mostly on the edge of town",
+     "Een volledig huis, meestal aan de rand van de stad"),
+]
+
+
+def home_types() -> list[dict]:
+    out = []
+    for tid, en, nl, ratio, hint_en, hint_nl in HOME_TYPES:
+        h = {"id": tid, "name": {"en": en, "nl": nl}, "ratio": ratio}
+        if hint_en:
+            h["hint"] = {"en": hint_en, "nl": hint_nl}
+        if ratio != 1.0:
+            pct = round(ratio * 100)
+            h["ratioNote"] = {
+                "en": f"From public listing reports, this kind of home typically costs about {pct}% of a flat with one bedroom in the same city",
+                "nl": f"Volgens openbare advertentierapporten kost deze soort woning doorgaans zo'n {pct}% van een appartement met één slaapkamer in dezelfde stad",
+            }
+        out.append(h)
+    return out
+
+
+def main() -> None:
+    old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
+    keep = old.get("fetched", {})
+
+    def attempt(name, fn, *args):
+        try:
+            return fn(*args)
+        except Exception as e:  # keep last run's figure
+            print(f"{name} failed: {e}", file=sys.stderr)
+            return None
+
+    wage = attempt("Net wage", salary)
+    if wage is None and keep.get("wage"):
+        wage = (keep["wage"][0], tuple(keep["wage"][1]))
+    food = attempt("Household budget survey", one_person_food)
+    if food is None and keep.get("food"):
+        food = tuple(keep["food"])
+    prices = attempt("Food prices", food_prices, food[2]) if food else None
+    if prices is None and keep.get("prices"):
+        prices = (keep["prices"][0], tuple(keep["prices"][1]))
+    elec = attempt("Eurostat electricity", eurostat_price, "nrg_pc_204", "KWH1000-2499") or keep.get("elec")
+    gas = attempt("Eurostat gas", eurostat_price, "nrg_pc_202", "GJ_LT20") or keep.get("gas")
+    fx = attempt("ECB rate", euro_rate) or keep.get("fx") or (EUR_RON, "")
+    print(f"Wage {wage}; food {food}; prices {prices}; electricity {elec}; gas {gas}; euro {fx}")
+
+    costs = {
+        "util": {"value": 180, "type": "estimate", "note": {
+            "en": "Building fees (întreținere) for one person: water and sewage, rubbish collection, cleaning, lift and the repair fund",
+            "nl": "Gemeenschappelijke kosten (întreținere) voor één persoon: water en riolering, afvalophaling, schoonmaak, lift en het herstelfonds"}},
+        "energy": {"value": 320, "type": "estimate"},
+        "internet": {"value": 55, "type": "estimate", "note": {
+            "en": "Home fibre from Digi, Orange or Vodafone (entry plans about 45 to 70 lei a month)",
+            "nl": "Glasvezel thuis bij Digi, Orange of Vodafone (instapformules ongeveer 45 tot 70 lei per maand)"}},
+        "mobile": {"value": 30, "type": "estimate", "note": {
+            "en": "A basic plan with unlimited calls and plenty of data (Digi from about 5 euros, others 6 to 9 euros)",
+            "nl": "Een basisabonnement met onbeperkt bellen en ruim data (Digi vanaf ongeveer 5 euro, andere 6 tot 9 euro)"}},
+        "food": {"value": 900, "type": "estimate"},
+        "transport": {"value": TRANSPORT_TOWN, "type": "estimate", "note": {
+            "en": "A monthly city bus pass, or a few tickets and taxi rides in a smaller town",
+            "nl": "Een maandabonnement voor de stadsbus, of enkele tickets en taxiritten in een kleinere stad"}},
+    }
+    if food:
+        spend, share, year = food
+        up = prices[0] if prices else 1.0
+        when = f" at {en_month(prices[1])} prices" if prices else ""
+        when_nl = f" aan prijzen van {nl_month(prices[1])}" if prices else ""
+        costs["food"] = {"value": r10(spend * share * up), "type": "yearly", "note": {
+            "en": f"People living alone in Romania spend {spend:,.0f} lei a month, {share:.1%} of it on food and drinks, "
+                  f"eating out included (INS household budget survey {year}){when}",
+            "nl": f"Alleenwonenden in Roemenië geven {num_nl(f'{spend:,.0f}')} lei per maand uit, waarvan {num_nl(f'{share:.1%}')} aan eten en drinken, "
+                  f"uit eten inbegrepen (INS-gezinsbudgetonderzoek {year}){when_nl}"}}
+    if elec and gas:
+        monthly = (elec[0] * ELEC_KWH + gas[0] * GAS_KWH) / 12
+        costs["energy"] = {"value": r10(monthly), "type": "estimate", "note": {
+            "en": f"Average Romanian household prices ({elec[1]}: electricity {elec[0]:.2f} lei/kWh, gas {gas[0]:.2f} lei/kWh, all in, Eurostat) "
+                  f"for {ELEC_KWH:,} kWh of power and {GAS_KWH:,} kWh of gas a year, typical for a small flat with its own gas boiler",
+            "nl": f"Gemiddelde Roemeense prijzen voor gezinnen ({elec[1]}: elektriciteit {num_nl(f'{elec[0]:.2f}')} lei/kWh, gas {num_nl(f'{gas[0]:.2f}')} lei/kWh, alles inbegrepen, Eurostat) "
+                  f"voor {num_nl(f'{ELEC_KWH:,}')} kWh stroom en {num_nl(f'{GAS_KWH:,}')} kWh gas per jaar, gangbaar voor een klein appartement met een eigen gasketel"}}
+
+    old_regions = {r["id"]: r for r in old.get("regions", [])}
+    regions = []
+    for rid, name, cities in REGIONS:
+        rcosts = {}
+        if rid in TRANSPORT:
+            rcosts["transport"] = {"value": TRANSPORT[rid], "type": "estimate", "note": {
+                "en": "Monthly pass for the metro, buses, trams and trains in Bucharest and Ilfov",
+                "nl": "Maandabonnement voor metro, bus, tram en trein in Boekarest en Ilfov"}}
+        out_cities = []
+        for cname, eur in cities:
+            rent = r50(eur * fx[0])
+            city = {"id": slug(cname), "name": cname, "rent": rent, "range": [r50(rent * 0.75), r50(rent * 1.45)]}
+            if cname in TRANSPORT_CITY:
+                city["costs"] = {"transport": TRANSPORT_CITY[cname]}
+            out_cities.append(city)
+        region = {"id": rid, "name": name, "deposit": 1, "cities": out_cities}
+        if rcosts:
+            region["costs"] = rcosts
+        regions.append(region)
+
+    rate_en = f"{fx[0]:.2f}"
+    data = {
+        "code": "RO",
+        "name": {"en": "Romania", "nl": "Roemenië"},
+        "currency": "RON",
+        "locale": "ro-RO",
+        "regionLabel": {"en": "County", "nl": "District (județ)"},
+        "deposit": {"kind": "months"},
+        "furnishing": 8000,
+        "defaults": {"salary": wage[0] if wage else 5700, "savings": 10000},
+        "costs": costs,
+        "rentType": "estimate",
+        "homeTypes": home_types(),
+        "rentNote": {
+            "en": "Typical monthly rent of a flat with one bedroom (2 rooms). Romania publishes no official rents: these are our estimates "
+                  f"from Storia and Imobiliare.ro listing reports (December 2026). Landlords usually ask in euros; converted at {rate_en} lei to the euro (ECB)",
+            "nl": "Gangbare maandhuur van een appartement met één slaapkamer (2 kamers). Roemenië publiceert geen officiële huurprijzen: dit zijn onze schattingen "
+                  f"op basis van advertentierapporten van Storia en Imobiliare.ro (december 2026). Verhuurders vragen meestal euro's; omgerekend aan {num_nl(rate_en)} lei per euro (ECB)"},
+        "regions": regions,
+        "sample": False,
+        "updated": date.today().isoformat(),
+        "sources": [
+            {"name": "INS Romania, TEMPO-Online: average net wage (FOM106G)",
+             "url": "http://statistici.insse.ro:8077/tempo-online/",
+             "covers": f"Suggested salary: the average net monthly wage{f' ({en_month(wage[1])})' if wage else ''}"},
+            {"name": "INS Romania, household budget survey (ABF, TEMPO BUF107J and BUF109J) and consumer prices (IAPC102)",
+             "url": "http://statistici.insse.ro:8077/tempo-online/",
+             "covers": "What people living alone spend on food and drinks, brought to the latest food prices"},
+            {"name": "Eurostat: electricity and gas prices for household consumers (nrg_pc_204, nrg_pc_202)",
+             "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table",
+             "covers": f"Energy prices per kWh in Romania{f' ({elec[1]})' if elec else ''}"},
+            {"name": "European Central Bank euro reference rates",
+             "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+             "covers": "Converting rents asked in euros to lei"},
+            {"name": "Storia and Imobiliare.ro rent reports (2026)",
+             "url": "https://www.storia.ro/",
+             "covers": "Starting point for our rent estimates per city (not official)"},
+        ],
+        "fetched": {"wage": wage, "food": food, "prices": prices, "elec": elec, "gas": gas, "fx": fx},
+    }
+    # Keep what visitors shared from the previous run; apply_shared.py refreshes it.
+    for r in data["regions"]:
+        prev = {x["id"]: x for x in old_regions.get(r["id"], {}).get("cities", [])}
+        for city in r["cities"]:
+            if prev.get(city["id"], {}).get("shared"):
+                city["shared"] = prev[city["id"]]["shared"]
+    OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    n = sum(len(r["cities"]) for r in regions)
+    print(f"Wrote {OUT.name}: {len(regions)} counties, {n} places.")
+
+
+if __name__ == "__main__":
+    main()

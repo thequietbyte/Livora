@@ -57,6 +57,7 @@ type Dict = {
   rows: Record<RowKey, [string, string]>;
   rowsKR: Partial<Record<RowKey, [string, string]>>;
   rowsPH: Partial<Record<RowKey, [string, string]>>;
+  rowsRO: Partial<Record<RowKey, [string, string]>>;
   benefitNames: Record<BenefitType, [string, string]>;
   perMonth: (label: string) => string;
   rentRange: (lo: string, hi: string) => string;
@@ -151,6 +152,12 @@ const en: Dict = {
     util: ['Water and building fees', 'Water bill, association dues if not in the rent'],
     energy: ['Electricity', 'Average for a small flat'],
     transport: ['Transport', 'Jeepney, bus, MRT/LRT, tricycle'],
+  },
+  rowsRO: {
+    rent: ['Rent', 'Landlords usually ask in euros'],
+    util: ['Building fees and water', 'Întreținere: water, rubbish, cleaning, lift'],
+    energy: ['Electricity and gas', 'Average for a small flat'],
+    food: ['Food and drinks', 'One adult, eating out now and then'],
   },
   benefitNames: {
     meal: ['Meal vouchers', 'Can only be spent on food'],
@@ -330,6 +337,12 @@ const nl: Dict = {
     util: ['Water en gebouwkosten', 'Waterfactuur, gemeenschappelijke kosten als die niet in de huur zitten'],
     energy: ['Elektriciteit', 'Gemiddelde voor een klein appartement'],
     transport: ['Vervoer', 'Jeepney, bus, MRT/LRT, tricycle'],
+  },
+  rowsRO: {
+    rent: ['Huur', 'Verhuurders vragen meestal euro\'s'],
+    util: ['Gebouwkosten en water', 'Întreținere: water, afval, schoonmaak, lift'],
+    energy: ['Elektriciteit en gas', 'Gemiddelde voor een klein appartement'],
+    food: ['Eten en drinken', 'Eén volwassene, af en toe uit eten'],
   },
   benefitNames: {
     meal: ['Maaltijdcheques', 'Alleen voor voeding'],

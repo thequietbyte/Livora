@@ -114,7 +114,7 @@ export interface Source {
 }
 
 export interface CountryData {
-  code: 'BE' | 'CA' | 'KR' | 'PH';
+  code: 'BE' | 'CA' | 'KR' | 'PH' | 'RO';
   name: Localized;
   currency: string;
   locale: string;

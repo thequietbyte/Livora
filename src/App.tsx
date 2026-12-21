@@ -21,13 +21,14 @@ const COUNTRIES = [
   { file: 'ca', code: 'CA' },
   { file: 'kr', code: 'KR' },
   { file: 'ph', code: 'PH' },
+  { file: 'ro', code: 'RO' },
 ] as const;
 
 
 const BENEFIT_DEFAULTS: Partial<Record<BenefitType, Record<string, number>>> = {
-  meal: { BE: 176, CA: 0, KR: 200000, PH: 2000 },
-  eco: { BE: 21, CA: 0, KR: 0, PH: 0 },
-  commute: { BE: 40, CA: 50, KR: 50000, PH: 1500 },
+  meal: { BE: 176, CA: 0, KR: 200000, PH: 2000, RO: 800 },
+  eco: { BE: 21, CA: 0, KR: 0, PH: 0, RO: 0 },
+  commute: { BE: 40, CA: 50, KR: 50000, PH: 1500, RO: 0 },
 };
 
 /** Landlords commonly ask for a net income of this many times the rent (rule of thumb, shown as an estimate). */
@@ -182,7 +183,7 @@ export default function App() {
   const homeTypeLive = !!homeType && data.rentType !== 'estimate'
     && data.regions.some((r) => r.cities.some((c) => !c.estimated));
   const kr = data.code === 'KR';
-  const rowText = (key: RowKey) => (kr && t.rowsKR[key]) || (data.code === 'PH' && t.rowsPH[key]) || t.rows[key];
+  const rowText = (key: RowKey) => (kr && t.rowsKR[key]) || (data.code === 'PH' && t.rowsPH[key]) || (data.code === 'RO' && t.rowsRO[key]) || t.rows[key];
   const income = moneyIn(inputs);
   const chosen = region.cities.filter((c) => selected.includes(c.id));
   const results = chosen.map((c) => evaluate(data, region, c, inputs));
@@ -256,7 +257,7 @@ export default function App() {
                 <span className="lbl">{t.country}</span>
                 <select className="in" value={countryFile} onChange={(e) => switchCountry(e.target.value)}>
                   {COUNTRIES.map((c) => (
-                    <option key={c.file} value={c.file}>{cache[c.file]?.name[lang] ?? { BE: lang === 'nl' ? 'België' : 'Belgium', CA: 'Canada', KR: lang === 'nl' ? 'Zuid-Korea' : 'South Korea', PH: lang === 'nl' ? 'Filipijnen' : 'Philippines' }[c.code]}</option>
+                    <option key={c.file} value={c.file}>{cache[c.file]?.name[lang] ?? { BE: lang === 'nl' ? 'België' : 'Belgium', CA: 'Canada', KR: lang === 'nl' ? 'Zuid-Korea' : 'South Korea', PH: lang === 'nl' ? 'Filipijnen' : 'Philippines', RO: lang === 'nl' ? 'Roemenië' : 'Romania' }[c.code]}</option>
                   ))}
                 </select>
               </label>
