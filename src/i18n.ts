@@ -83,6 +83,7 @@ type Dict = {
     priceChart: string; priceChartHint: string; yourMax: (a: string) => string; median: string;
     version: string;
     landlord: (need: string, have: string) => string;
+    toDark: string; toLight: string;
   };
   buy: BuyDict;
   share: {
@@ -190,6 +191,7 @@ const en: Dict = {
     priceChart: 'Your budget against real sale prices', priceChartHint: 'Bar: middle half of sales. Line: typical price. Green: the most you could pay.',
     yourMax: (a) => `Your max ${a}`, median: 'typical price',
     version: 'Livora v2',
+    toDark: 'Switch to dark mode', toLight: 'Switch to light mode',
     landlord: (n, h) => `Heads-up: most landlords want a net income of at least 3× the rent (${n}). Your salary is ${h}, so have a recent payslip or a guarantor ready.`,
   },
   buy: {
@@ -368,6 +370,7 @@ const nl: Dict = {
     priceChart: 'Je budget naast echte verkoopprijzen', priceChartHint: 'Balk: middelste helft van de verkopen. Lijn: gangbare prijs. Groen: het meeste dat je kunt betalen.',
     yourMax: (a) => `Jouw max ${a}`, median: 'gangbare prijs',
     version: 'Livora v2',
+    toDark: 'Naar donkere modus', toLight: 'Naar lichte modus',
     landlord: (n, h) => `Let op: de meeste verhuurders vragen een netto-inkomen van minstens 3× de huur (${n}). Je loon is ${h}, dus houd een recente loonfiche of een borgsteller klaar.`,
   },
   buy: {

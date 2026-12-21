@@ -705,8 +705,23 @@ function Logo() {
   );
 }
 
+type Theme = 'light' | 'dark';
+/** The theme the visitor picked last time, else what their device prefers. */
+function initialTheme(): Theme {
+  const saved = localStorage.getItem('livora.theme');
+  if (saved === 'light' || saved === 'dark') return saved;
+  return window.matchMedia?.('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+}
+
 function Shell({ lang, setLang, nav, children }: { lang: Lang; setLang: (l: Lang) => void; nav?: React.ReactNode; children: React.ReactNode }) {
   const d = dict[lang];
+  const [theme, setTheme] = useState<Theme>(initialTheme);
+  useEffect(() => { document.documentElement.dataset.theme = theme; }, [theme]);
+  const flip = () => {
+    const next = theme === 'dark' ? 'light' : 'dark';
+    localStorage.setItem('livora.theme', next);
+    setTheme(next);
+  };
   return (
     <div className="page">
       <header className="header">
@@ -717,6 +732,9 @@ function Shell({ lang, setLang, nav, children }: { lang: Lang; setLang: (l: Lang
           </div>
           {nav && <div className="header-nav">{nav}</div>}
           <div className="header-actions">
+            <button type="button" className="theme-btn" onClick={flip} aria-label={theme === 'dark' ? d.v2.toLight : d.v2.toDark} title={theme === 'dark' ? d.v2.toLight : d.v2.toDark}>
+              <Icon name={theme === 'dark' ? 'sun' : 'moon'} />
+            </button>
             <div className="lang seg" role="group" aria-label="Language">
               {(['en', 'nl'] as Lang[]).map((l) => (
                 <button key={l} type="button" aria-pressed={lang === l} className={lang === l ? 'on' : ''} onClick={() => setLang(l)}>{l.toUpperCase()}</button>

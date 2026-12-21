@@ -3,23 +3,24 @@
 import type { RowKey, RowTag, Verdict } from './calc';
 
 /** One colour per kind of cost, used in the bar, the legend and the cost list.
- *  The order of ROW_ORDER was checked for colour-blind separation between
- *  neighbours (OKLab ΔE ≥ 8). Green is kept for "left over" only. */
+ *  The values live in styles.css (--c-*), with their own steps for dark mode;
+ *  both sets were checked in ROW_ORDER for colour-blind separation between
+ *  neighbours. Green is kept for "left over" only. */
 export const ROW_COLORS: Record<RowKey, string> = {
-  rent: '#257DE0',
-  util: '#00B894',
-  energy: '#F2A600',
-  internet: '#EE7FAC',
-  mobile: '#6A4CE2',
-  food: '#F47230',
-  transport: '#A0522D',
-  other: '#8A93A3',
+  rent: 'var(--c-rent)',
+  util: 'var(--c-util)',
+  energy: 'var(--c-energy)',
+  internet: 'var(--c-internet)',
+  mobile: 'var(--c-mobile)',
+  food: 'var(--c-food)',
+  transport: 'var(--c-transport)',
+  other: 'var(--c-other)',
 };
-export const LEFT_COLOR = '#008A17';
+export const LEFT_COLOR = 'var(--c-left)';
 /** "Other living costs" in the buy view: several kinds of cost added up. */
-export const LIVING_COLOR = '#8A93A3';
-/** Costs paid once when buying: shades of one slate, darkest first. */
-export const ONCE_COLORS = { price: '#141821', duty: '#3A4560', notary: '#6B7590', deed: '#A3ABBE' };
+export const LIVING_COLOR = 'var(--c-other)';
+/** Costs paid once when buying: shades of one slate, strongest first. */
+export const ONCE_COLORS = { price: 'var(--once-1)', duty: 'var(--once-2)', notary: 'var(--once-3)', deed: 'var(--once-4)' };
 
 const PATHS = {
   check: 'M5 12l5 5 9-10',
@@ -35,6 +36,8 @@ const PATHS = {
   calendar: 'M4 6h16v14H4zM4 10h16M8 3v4M16 3v4',
   gift: 'M4 10h16v10H4zM3 7h18v3H3zM12 7v13M12 7c-1-3-5-3-5-1s5 1 5 1zM12 7c1-3 5-3 5-1s-5 1-5 1z',
   pin: 'M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21zM12 7a2.5 2.5 0 100 5 2.5 2.5 0 000-5z',
+  sun: 'M12 8a4 4 0 100 8 4 4 0 000-8zM12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4',
+  moon: 'M20 14.5A8 8 0 019.5 4 8 8 0 1020 14.5z',
   bulb: 'M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0012 3z',
   coffee: 'M4 9h13v5a5 5 0 01-5 5H9a5 5 0 01-5-5zM17 11h1.5a2.5 2.5 0 010 5H17M8 3.5V6M12 3.5V6',
   house: 'M3 11l9-7 9 7M5 10v10h14V10M10 20v-5h4v5',
