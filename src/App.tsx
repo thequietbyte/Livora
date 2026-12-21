@@ -5,6 +5,7 @@ import { BENEFIT_EFFECT, costFor, evaluate, homeTypeOf, moneyIn, moveIn, num, wi
 import { dict, initialLang } from './i18n';
 import { buildReport, markShared, sendReport, sharedOn } from './share';
 import { BuyForm, BuyResults, evaluateBuy, freshBuy, type BuyInputs } from './BuyView';
+import { Icon, LEFT_COLOR, ROW_COLORS, Status, Tag, homeIcon } from './ui';
 
 /** The three places with the most leases (the main towns), else the first three. */
 // Start with the places that have the most data behind them: most leases, or
@@ -22,10 +23,6 @@ const COUNTRIES = [
   { file: 'ph', code: 'PH' },
 ] as const;
 
-const ROW_COLORS: Record<RowKey, string> = {
-  rent: '#E2663B', util: '#F2A07B', energy: '#F4C77A', internet: '#9DB8EC',
-  mobile: '#6E92DB', food: '#B9A3E6', transport: '#6CC3D0', other: '#C8C0B3',
-};
 
 const BENEFIT_DEFAULTS: Partial<Record<BenefitType, Record<string, number>>> = {
   meal: { BE: 176, CA: 0, KR: 200000, PH: 2000 },
@@ -71,6 +68,8 @@ export default function App() {
   const [nextKey, setNextKey] = useState(2);
   // Rent or buy. Buying is only offered where the data has sale prices.
   const [mode, setMode] = useState<'rent' | 'buy'>('rent');
+  // Phone layout: which step of the form is showing (the step after the last is the results).
+  const [mStep, setMStep] = useState(0);
   const [buyInputs, setBuyInputs] = useState<BuyInputs | null>(null);
   // Opt-in sharing: unticked by default, and reset whenever the city changes.
   const [shareAgree, setShareAgree] = useState(false);
@@ -216,50 +215,55 @@ export default function App() {
     setNextKey(nextKey + 1);
   };
 
+  // Phones show one step at a time; the last "step" is the results.
+  const steps = [t.where, t.v2.homeStep, t.v2.moneyStep, ...(buying ? [t.buy.step] : [])];
+  const mLast = steps.length;
+  const mNow = Math.min(mStep, mLast);
+  const go = (n: number) => { setMStep(n); window.scrollTo({ top: 0, behavior: 'smooth' }); };
+  const liveFocus = buying ? undefined : focus;
+
   return (
-    <Shell lang={lang} setLang={setLang}>
-      <h1 className="title">{t.title1}<span className="accent">{t.title2}</span>{t.title3}</h1>
-      <p className="intro">{buying ? t.buy.intro : t.intro}</p>
-      {data.buy && (
-        <div className="mode" role="group" aria-label={t.buy.modeLabel}>
-          <span className="mode-lbl">{t.buy.modeLabel}</span>
-          {(['rent', 'buy'] as const).map((m) => (
-            <button key={m} type="button" aria-pressed={mode === m} className={mode === m ? 'on' : ''} onClick={() => setMode(m)}>{t.buy[m]}</button>
-          ))}
+    <Shell lang={lang} setLang={setLang} nav={data.buy ? (
+      <div className="mode seg" role="group" aria-label={t.buy.modeLabel}>
+        {(['rent', 'buy'] as const).map((m) => (
+          <button key={m} type="button" aria-pressed={mode === m} className={mode === m ? 'on' : ''} onClick={() => setMode(m)}>
+            <Icon name={m === 'rent' ? 'studio' : 'house'} />{t.buy[m]}
+          </button>
+        ))}
+      </div>
+    ) : undefined}>
+      <div className="intro-row">
+        <div>
+          <h1 className="title">{t.title1}{t.title2}{t.title3}</h1>
+          <p className="intro">{buying ? t.buy.intro : t.intro}</p>
         </div>
-      )}
+      </div>
       {data.sample && <p className="sample">{t.sampleNotice}</p>}
 
-      <div className="layout">
+      <div className="layout" data-mstep={mNow} data-mlast={mNow === mLast ? 'yes' : 'no'}>
         <form className="card form" onSubmit={(e) => e.preventDefault()}>
-          <section className="stack">
+          <div className="m-progress" aria-hidden={mNow === mLast}>
+            <div className="m-progress-lbl"><span>{t.v2.step(mNow + 1, mLast)}</span><span>{steps[mNow]}</span></div>
+            <div className="m-progress-bar">{steps.map((s, i) => <b key={s} className={i <= mNow ? 'on' : ''} />)}</div>
+          </div>
+          <section className="step-sec" data-step="0">
             <h2 className="step"><span className="step-no">1</span>{t.where}</h2>
-            <label>
-              <span className="lbl">{t.country}</span>
-              <select className="in" value={countryFile} onChange={(e) => switchCountry(e.target.value)}>
-                {COUNTRIES.map((c) => (
-                  <option key={c.file} value={c.file}>{cache[c.file]?.name[lang] ?? { BE: lang === 'nl' ? 'België' : 'Belgium', CA: 'Canada', KR: lang === 'nl' ? 'Zuid-Korea' : 'South Korea', PH: lang === 'nl' ? 'Filipijnen' : 'Philippines' }[c.code]}</option>
-                ))}
-              </select>
-            </label>
-            <label>
-              <span className="lbl">{data.regionLabel[lang]}</span>
-              <select className="in" value={region.id} onChange={(e) => pickRegion(e.target.value)}>
-                {data.regions.map((r) => <option key={r.id} value={r.id}>{r.name}</option>)}
-              </select>
-            </label>
-            {homeType && (
+            <div className="two">
               <label>
-                <span className="lbl">{t.homeType}</span>
-                <select className="in" value={homeType.id} onChange={(e) => setHomeTypeId(e.target.value)}>
-                  {data.homeTypes!.map((h) => <option key={h.id} value={h.id}>{h.name[lang]}</option>)}
+                <span className="lbl">{t.country}</span>
+                <select className="in" value={countryFile} onChange={(e) => switchCountry(e.target.value)}>
+                  {COUNTRIES.map((c) => (
+                    <option key={c.file} value={c.file}>{cache[c.file]?.name[lang] ?? { BE: lang === 'nl' ? 'België' : 'Belgium', CA: 'Canada', KR: lang === 'nl' ? 'Zuid-Korea' : 'South Korea', PH: lang === 'nl' ? 'Filipijnen' : 'Philippines' }[c.code]}</option>
+                  ))}
                 </select>
-                <span className="muted small home-hint">
-                  {homeType.hint && <>{homeType.hint[lang]} </>}
-                  <b className={`tag-text-${homeTypeLive ? 'official' : 'estimate'}`}>{homeTypeLive ? t.homeTypeLive : t.homeTypeEstimate}</b>
-                </span>
               </label>
-            )}
+              <label>
+                <span className="lbl">{data.regionLabel[lang]}</span>
+                <select className="in" value={region.id} onChange={(e) => pickRegion(e.target.value)}>
+                  {data.regions.map((r) => <option key={r.id} value={r.id}>{r.name}</option>)}
+                </select>
+              </label>
+            </div>
             <div>
               <label>
                 <span className="lbl">{t.citiesLabel}</span>
@@ -274,7 +278,7 @@ export default function App() {
               </div>
               <div className="city-list">
                 {visible.map((c) => (
-                  <label key={c.id} className="chk">
+                  <label key={c.id} className={`chk ${selected.includes(c.id) ? 'on' : ''}`}>
                     <input type="checkbox" checked={selected.includes(c.id)} onChange={() => toggleCity(c.id)} />
                     <span className="grow">{c.name}{c.local && <span className="muted"> {c.local}</span>}</span>
                     <span className="num muted small">{buying ? (c.buy?.[buyInputs!.typeId] ? money(c.buy[buyInputs!.typeId].price) : '–') : money(c.rent)}</span>
@@ -285,12 +289,51 @@ export default function App() {
             </div>
           </section>
 
-          <section className="stack">
-            <h2 className="step"><span className="step-no">2</span>{t.income}</h2>
+          <section className="step-sec" data-step="1">
+            <h2 className="step"><span className="step-no">2</span>{t.v2.homeStep}</h2>
+            {homeType && (
+              <fieldset className="plain">
+                <legend className="lbl">{t.homeType}</legend>
+                <div className="tiles-pick">
+                  {data.homeTypes!.map((h) => (
+                    <label key={h.id} className={`pick ${h.id === homeType.id ? 'on' : ''}`}>
+                      <input type="radio" name="hometype" className="sr" checked={h.id === homeType.id} onChange={() => setHomeTypeId(h.id)} />
+                      <Icon name={homeIcon(h.id)} size={24} />
+                      <span>{h.name[lang]}</span>
+                    </label>
+                  ))}
+                </div>
+                <span className="help home-hint">
+                  {homeType.hint && <>{homeType.hint[lang]} </>}
+                  <Tag tag={homeTypeLive ? 'official' : 'estimate'} text={homeTypeLive ? t.homeTypeLive : t.homeTypeEstimate} />
+                </span>
+              </fieldset>
+            )}
+            {!buying && (
+              <fieldset className="plain">
+                <legend className="lbl">{t.living}</legend>
+                <div className="seg full" role="radiogroup" aria-label={t.living}>
+                  {(['alone', 'two'] as const).map((v) => (
+                    <label key={v} className={inputs.share === v ? 'on' : ''}>
+                      <input type="radio" name="living" className="sr" checked={inputs.share === v} onChange={() => set({ share: v })} />
+                      {v === 'alone' ? t.alone : t.v2.sharedShort}
+                    </label>
+                  ))}
+                </div>
+                <span className="help">{t.v2.sharedHelp}</span>
+              </fieldset>
+            )}
+          </section>
+
+          <section className="step-sec" data-step="2">
+            <h2 className="step"><span className="step-no">3</span>{t.v2.moneyStep}</h2>
             <label>
               <span className="lbl">{t.salary} <span className="cur">{t.inCurrency(fmt.currencyName, fmt.symbol)}</span></span>
-              <input className="in num" type="number" inputMode="decimal" min="0" value={inputs.salary} aria-describedby="fx-note"
-                onChange={(e) => { set({ salary: e.target.value }); setConv(({ salary: _s, ...rest }) => rest); }} />
+              <span className="money-in big">
+                <span aria-hidden="true">{fmt.symbol}</span>
+                <input className="in num" type="number" inputMode="decimal" min="0" value={inputs.salary} aria-describedby="fx-note"
+                  onChange={(e) => { set({ salary: e.target.value }); setConv(({ salary: _s, ...rest }) => rest); }} />
+              </span>
             </label>
             {renderConversion()}
             <div>
@@ -301,11 +344,14 @@ export default function App() {
                   <div key={b.key} className="benefit">
                     <div className="grow"><strong>{name}</strong><div className="muted small">{note}</div></div>
                     {BENEFIT_EFFECT[b.type] === 'add' && (
-                      <input className="in num benefit-amt" type="number" inputMode="decimal" min="0" value={b.amount} aria-label={t.perMonth(name)}
-                        onChange={(e) => set({ benefits: inputs.benefits.map((x) => (x.key === b.key ? { ...x, amount: e.target.value } : x)) })} />
+                      <span className="money-in benefit-amt">
+                        <span aria-hidden="true">{fmt.symbol}</span>
+                        <input className="in num" type="number" inputMode="decimal" min="0" value={b.amount} aria-label={t.perMonth(name)}
+                          onChange={(e) => set({ benefits: inputs.benefits.map((x) => (x.key === b.key ? { ...x, amount: e.target.value } : x)) })} />
+                      </span>
                     )}
                     <button type="button" className="icon-btn" aria-label={`${t.remove} ${name}`} onClick={() => set({ benefits: inputs.benefits.filter((x) => x.key !== b.key) })}>
-                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+                      <Icon name="x" />
                     </button>
                   </div>
                 );
@@ -315,29 +361,28 @@ export default function App() {
                 {BENEFIT_TYPES.map((b) => <option key={b} value={b}>{t.benefitNames[b][0]}</option>)}
               </select>
             </div>
-            {!buying && <label>
-              <span className="lbl">{t.living}</span>
-              <select className="in" value={inputs.share} onChange={(e) => set({ share: e.target.value as Inputs['share'] })}>
-                <option value="alone">{t.alone}</option>
-                <option value="two">{t.shared}</option>
-              </select>
-            </label>}
             <label>
               <span className="lbl">{buying ? t.buy.savings : t.savings} <span className="cur">{t.inCurrency(fmt.currencyName, fmt.symbol)}</span></span>
-              <input className="in num" type="number" inputMode="decimal" min="0" value={inputs.savings}
-                onChange={(e) => { set({ savings: e.target.value }); setConv(({ savings: _s, ...rest }) => rest); }} />
+              <span className="money-in big">
+                <span aria-hidden="true">{fmt.symbol}</span>
+                <input className="in num" type="number" inputMode="decimal" min="0" value={inputs.savings}
+                  onChange={(e) => { set({ savings: e.target.value }); setConv(({ savings: _s, ...rest }) => rest); }} />
+              </span>
             </label>
             {conv.savings && (
               <p className="fx-small">{t.fx.savingsFrom(fmtAny(num(conv.savings.value), conv.savings.currency), money(num(inputs.savings)))}</p>
             )}
           </section>
           {buying && (
-            <BuyForm data={data} region={region} focus={(chosen.find((c) => c.id === focusId) ?? chosen[0])} b={buyInputs!} set={setBuyInputs}
-              lang={lang} symbol={fmt.symbol} money={money} />
+            <div className="step-sec" data-step="3">
+              <BuyForm data={data} region={region} focus={(chosen.find((c) => c.id === focusId) ?? chosen[0])} b={buyInputs!} set={setBuyInputs}
+                lang={lang} symbol={fmt.symbol} money={money} />
+            </div>
           )}
         </form>
 
-        <section className="results" aria-label="Results" aria-live="polite">
+        <section className="results" aria-label={t.v2.results} aria-live="polite">
+          <button type="button" className="btn ghost m-only m-edit" onClick={() => go(0)}><Icon name="left" />{t.v2.editAnswers}</button>
           {!focus ? (
             <div className="card notice">{t.pickCity}</div>
           ) : buying ? (
@@ -346,6 +391,29 @@ export default function App() {
             renderResults()
           )}
         </section>
+
+        {mNow < mLast && (
+          <div className="m-bar">
+            {liveFocus && (
+              <>
+                <div className="m-live">
+                  <span>{t.v2.youKeep} · {liveFocus.city.name}</span>
+                  <strong className={`num v-num-${liveFocus.verdict}`}>{liveFocus.left < 0 ? '−' : ''}{money(Math.abs(liveFocus.left))}</strong>
+                </div>
+                <div className="m-minibar" aria-hidden="true">
+                  {liveFocus.rows.filter((r) => r.value > 0).map((r) => <b key={r.key} style={{ flex: r.value, background: ROW_COLORS[r.key] }} />)}
+                  {liveFocus.left > 0 && <b style={{ flex: liveFocus.left, background: LEFT_COLOR }} />}
+                </div>
+              </>
+            )}
+            <div className="m-actions">
+              {mNow > 0 && <button type="button" className="btn ghost" onClick={() => go(mNow - 1)}><Icon name="left" />{t.v2.back}</button>}
+              <button type="button" className="btn grow" onClick={() => go(mNow + 1)}>
+                {mNow + 1 < mLast ? t.v2.next(steps[mNow + 1]) : t.v2.seeResults}<Icon name="right" />
+              </button>
+            </div>
+          </div>
+        )}
       </div>
     </Shell>
   );
@@ -457,8 +525,8 @@ export default function App() {
   function renderResults() {
     const f = focus!;
     const base = Math.max(income.total, f.costs) || 1;
-    const segments = f.rows.filter((r) => r.value > 0).map((r) => ({ key: r.key, label: rowText(r.key)[0], color: ROW_COLORS[r.key], share: r.value / base }));
-    if (f.left > 0) segments.push({ key: 'left' as RowKey, label: t.leftOver, color: '#5FBF86', share: f.left / base });
+    const segments = f.rows.filter((r) => r.value > 0).map((r) => ({ key: r.key as RowKey | 'left', label: rowText(r.key)[0], color: ROW_COLORS[r.key], value: r.value, share: r.value / base }));
+    if (f.left > 0) segments.push({ key: 'left', label: t.leftOver, color: LEFT_COLOR, value: f.left, share: f.left / base });
     const rent = f.rows[0].value;
     const move = moveIn(data, region!, rent, inputs!, f.city);
     const savings = num(inputs!.savings);
@@ -477,54 +545,69 @@ export default function App() {
 
     return (
       <>
-        <div className="hero">
-          <div className="hero-top">
-            <div>
-              <div className="hero-lead">{f.left >= 0 ? t.youWouldHave(f.city.name) : t.youWouldBeShort(f.city.name)}</div>
-              <div className="hero-num num">{money(Math.abs(f.left))}</div>
-              <div className="hero-lead">{t.afterBills}</div>
-              {conv.salary && rate(fx, data!.currency, conv.salary.currency) && (
-                <div className="hero-fx">{t.fx.about(fmtAny(Math.abs(f.left) * rate(fx, data!.currency, conv.salary.currency)!, conv.salary.currency))}</div>
-              )}
-            </div>
-            <span className={`pill v-${f.verdict}`}>{t.verdict[f.verdict]}</span>
+        <div className="card hero">
+          <div className="ctx">
+            <Icon name="pin" size={18} />
+            <span>{f.city.name}</span>
+            {homeType && <><span className="sep" aria-hidden="true">•</span><span>{homeType.name[lang]}</span></>}
+            <span className="sep" aria-hidden="true">•</span><span>{inputs!.share === 'alone' ? t.alone : t.v2.sharedShort}</span>
           </div>
-          <p className="hero-text">{t.verdictText[f.verdict]}</p>
+          <div className="hero-lead">{f.left >= 0 ? t.youWouldHave(f.city.name) : t.youWouldBeShort(f.city.name)}</div>
+          <div className="hero-line">
+            <span className={`hero-num num v-num-${f.verdict}`}>{money(Math.abs(f.left))}</span>
+            <span className="hero-per">{t.afterBills}</span>
+          </div>
+          {conv.salary && rate(fx, data!.currency, conv.salary.currency) && (
+            <div className="hero-fx">{t.fx.about(fmtAny(Math.abs(f.left) * rate(fx, data!.currency, conv.salary.currency)!, conv.salary.currency))}</div>
+          )}
+          <Status v={f.verdict} label={t.verdict[f.verdict]} text={t.verdictText[f.verdict]} />
+
+          <div className="sec-h">
+            <h2 className="h3">{t.v2.whereGoes(money(income.total))}</h2>
+            <span className="meta">{t.salaryPlus(money(income.benefits))}</span>
+          </div>
           <div className="bar" role="img" aria-label={segments.map((s) => `${s.label} ${Math.round(s.share * 100)}%`).join(', ')}>
-            {segments.map((s) => <div key={s.key} style={{ width: `${s.share * 100}%`, background: s.color }} />)}
+            {segments.map((s) => <div key={s.key} className={s.key === 'left' ? 'left' : ''} style={{ width: `${s.share * 100}%`, background: s.color }} />)}
           </div>
-          <div className="legend">
-            {segments.map((s) => <span key={s.key}><i style={{ background: s.color }} />{s.label}</span>)}
-          </div>
+          <ul className="legend">
+            {segments.map((s) => (
+              <li key={s.key} className={s.key === 'left' ? 'left' : ''}>
+                <i style={{ background: s.color }} />
+                <span>
+                  <span className="lg-name">{s.label}</span>
+                  <span className="lg-val num">{money(s.value)}<small>{Math.round(s.share * 100)}%</small></span>
+                </span>
+              </li>
+            ))}
+          </ul>
           <div className="tiles">
             <div className="tile"><div className="tile-lbl">{t.moneyIn}</div><div className="tile-num num">{money(income.total)}</div><div className="tile-sub">{t.salaryPlus(money(income.benefits))}{conv.salary && <><br />{t.fx.salaryWas(fmtAny(num(conv.salary.value), conv.salary.currency))}</>}</div></div>
             <div className="tile"><div className="tile-lbl">{t.costsMonth}</div><div className="tile-num num">{money(f.costs)}</div><div className="tile-sub">{t.ofMoneyIn(income.total ? `${Math.round((f.costs / income.total) * 100)}%` : '–')}</div></div>
-            <div className="tile"><div className="tile-lbl">{t.moveIn}</div><div className="tile-num num">{money(move.total)}</div><div className={`tile-sub ${savings >= move.total ? 'ok' : 'warn'}`}>{depositNote}{t.plusFirstRent}</div></div>
+            <div className="tile"><div className="tile-lbl">{t.moveIn}</div><div className="tile-num num">{money(move.total)}</div><div className={`tile-sub ${savings >= move.total ? 'ok' : 'warn'}`}><Icon name={savings >= move.total ? 'checkCircle' : 'warn'} size={16} />{depositNote}{t.plusFirstRent}</div></div>
           </div>
         </div>
 
         {results.length > 1 && (
-          <div>
-            <h2 className="h2">{t.compareTitle}</h2>
+          <div className="card pad">
+            <h2 className="h3">{t.compareTitle}</h2>
             <p className="muted hint">{t.compareHint}</p>
-            <div className="compare">
+            <div className="cmp-list" role="radiogroup" aria-label={t.compareTitle}>
               {results.map((r) => (
-                <label key={r.city.id} className={`city-card ${r.city.id === f.city.id ? 'on' : ''}`}>
-                  <span className="city-card-top"><strong>{r.city.name}</strong>
-                    <input type="radio" name="focus" checked={r.city.id === f.city.id} onChange={() => setFocusId(r.city.id)} />
-                  </span>
-                  <span className={`city-card-num num v-text-${r.verdict}`}>{money(r.left)}</span>
-                  <span className="muted small">{t.left} · {t.rent} {money(r.rows[0].value)}</span>
-                  <span className="mini"><span className={`v-bg-${r.verdict}`} style={{ width: `${Math.min(100, (r.costs / (income.total || 1)) * 100)}%` }} /></span>
-                  <span className={`small strong v-text-${r.verdict}`}>{t.verdict[r.verdict]}</span>
+                <label key={r.city.id} className={`cmp ${r.city.id === f.city.id ? 'on' : ''}`}>
+                  <input type="radio" name="focus" className="sr" checked={r.city.id === f.city.id} onChange={() => setFocusId(r.city.id)} />
+                  <span className="cmp-name"><strong>{r.city.name}</strong><small>{t.rent} {money(r.rows[0].value)}</small></span>
+                  <span className="track"><span className={`v-bg-${r.verdict}`} style={{ width: `${Math.max(0, Math.min(100, (r.left / (income.total || 1)) * 100))}%` }} /></span>
+                  <span className={`cmp-val v-num-${r.verdict}`}><span className="num">{r.left < 0 ? '−' : ''}{money(Math.abs(r.left))}</span><small>{t.left} · {t.verdict[r.verdict]}</small></span>
                 </label>
               ))}
             </div>
           </div>
         )}
 
-        <div className="card">
-          <h2 className="h2">{t.breakdownTitle(f.city.name)}</h2>
+        <div className="card costs">
+          <div className="sec-h first">
+            <h2 className="h3">{t.breakdownTitle(f.city.name)}</h2>
+          </div>
           <p className="muted hint">{t.breakdownHint(new Date(data.updated).toLocaleDateString(lang === 'nl' ? 'nl-BE' : 'en-GB', { month: 'long', year: 'numeric' }))}</p>
           {f.rows.map((r) => {
             const [label, baseNote] = rowText(r.key);
@@ -550,10 +633,10 @@ export default function App() {
             const shown = r.covered ? '0' : r.edited ? inputs!.overrides[r.overrideKey] : String(Math.round(r.estimate));
             return (
               <div key={r.key} className="row">
-                <span className="dot" style={{ background: ROW_COLORS[r.key] }} />
-                <div><div className="strong">{label}</div><div className="muted small">{noteText}</div></div>
-                <span className={`tag tag-${r.tag}`}>{t.tags[r.tag as RowTag]}</span>
-                <div className="money-in">
+                <span className="cbar" style={{ background: ROW_COLORS[r.key] }} />
+                <div><div className="row-name">{label}</div><div className="muted small">{noteText}</div></div>
+                <Tag tag={r.tag} text={t.tags[r.tag as RowTag]} />
+                <div className={`money-in ${r.edited ? 'edited' : ''}`}>
                   <span aria-hidden="true">{fmt!.symbol}</span>
                   <input className="in num" type="number" inputMode="decimal" min="0" value={shown} disabled={r.covered} aria-label={t.perMonth(label)}
                     onChange={(e) => set({ overrides: { ...inputs!.overrides, [r.overrideKey]: e.target.value } })} />
@@ -568,8 +651,9 @@ export default function App() {
             );
           })}
           <div className="total-row"><span>{t.totalMonth}</span><span className="num">{money(f.costs)}</span></div>
+          <div className="total-row left"><span>{f.left >= 0 ? t.leftOver : t.youWouldBeShort(f.city.name)}</span><span className={`num v-num-${f.verdict}`}>{money(Math.abs(f.left))}</span></div>
           <div className="tag-help">
-            {(['official', 'yearly', 'estimate', 'shared', 'yours'] as RowTag[]).map((k) => <span key={k}><b className={`tag-text-${k}`}>{t.tags[k]}</b> {t.tagHelp[k]}</span>)}
+            {(['official', 'yearly', 'estimate', 'shared', 'yours'] as RowTag[]).map((k) => <span key={k}><Tag tag={k} text={t.tags[k]} /> {t.tagHelp[k]}</span>)}
           </div>
         </div>
 
@@ -577,7 +661,7 @@ export default function App() {
 
         {tips.length > 0 && (
           <div className="tips">
-            <h2 className="h3">{t.tipsTitle}</h2>
+            <h2 className="h3"><Icon name="bulb" />{t.tipsTitle}</h2>
             {tips.map((tip) => <p key={tip}>{tip}</p>)}
           </div>
         )}
@@ -598,32 +682,54 @@ function CoffeeIcon() {
   );
 }
 
-function Shell({ lang, setLang, children }: { lang: Lang; setLang: (l: Lang) => void; children: React.ReactNode }) {
+function Logo() {
+  // Four slices of a budget bar: rent, food, energy and what is left.
+  return (
+    <span className="logo" aria-hidden="true">
+      <span className="logo-bar">
+        <b style={{ width: '44%', background: ROW_COLORS.rent }} />
+        <b style={{ width: '18%', background: ROW_COLORS.food }} />
+        <b style={{ width: '10%', background: ROW_COLORS.energy }} />
+        <b style={{ flex: 1, background: '#2BB04A' }} />
+      </span>
+    </span>
+  );
+}
+
+function Shell({ lang, setLang, nav, children }: { lang: Lang; setLang: (l: Lang) => void; nav?: React.ReactNode; children: React.ReactNode }) {
+  const d = dict[lang];
   return (
     <div className="page">
       <header className="header">
-        <div className="brand">
-          <div className="logo" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F4A77F" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M4 21V5a2 2 0 0 1 2-2h9l5 5v13" /><path d="M2 21h20" /><circle cx="14.5" cy="13" r="1" /></svg>
+        <div className="header-in">
+          <div className="brand">
+            <Logo />
+            <span className="brand-name">Livora</span>
           </div>
-          <span className="brand-name">Livora</span>
-        </div>
-        <div className="header-actions">
-          <a className="coffee" href={COFFEE_URL} target="_blank" rel="noopener noreferrer" aria-label={dict[lang].supportAria}>
-            <CoffeeIcon />
-            <span className="coffee-label">{dict[lang].support}</span>
-          </a>
-          <div className="lang" role="group" aria-label="Language">
-            {(['en', 'nl'] as Lang[]).map((l) => (
-              <button key={l} type="button" aria-pressed={lang === l} className={lang === l ? 'on' : ''} onClick={() => setLang(l)}>{l.toUpperCase()}</button>
-            ))}
+          {nav && <div className="header-nav">{nav}</div>}
+          <div className="header-actions">
+            <div className="lang seg" role="group" aria-label="Language">
+              {(['en', 'nl'] as Lang[]).map((l) => (
+                <button key={l} type="button" aria-pressed={lang === l} className={lang === l ? 'on' : ''} onClick={() => setLang(l)}>{l.toUpperCase()}</button>
+              ))}
+            </div>
+            <a className="coffee" href={COFFEE_URL} target="_blank" rel="noopener noreferrer" aria-label={d.supportAria}>
+              <CoffeeIcon />
+              <span className="coffee-label">{d.support}</span>
+            </a>
           </div>
         </div>
       </header>
       <main className="main">{children}</main>
       <footer className="footer">
-        <p>{dict[lang].footer}</p>
-        <p><a href={COFFEE_URL} target="_blank" rel="noopener noreferrer">{dict[lang].supportFooter}</a></p>
+        <div>
+          <p>{d.footer}</p>
+          <p className="version">{d.v2.version}</p>
+        </div>
+        <a className="coffee" href={COFFEE_URL} target="_blank" rel="noopener noreferrer" aria-label={d.supportAria}>
+          <CoffeeIcon />
+          <span>{d.supportFooter}</span>
+        </a>
       </footer>
     </div>
   );

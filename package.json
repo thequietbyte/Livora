@@ -1,7 +1,7 @@
 {
   "name": "livora",
   "private": true,
-  "version": "0.1.0",
+  "version": "2.0.0",
   "type": "module",
   "description": "Livora: find out if you can afford to move out, anywhere.",
   "scripts": {
