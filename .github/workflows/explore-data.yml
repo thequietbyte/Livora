@@ -9,24 +9,47 @@ jobs:
   explore:
     runs-on: ubuntu-latest
     steps:
-      - name: Eurostat household budget and prices for Belgium
+      - name: Romania, INS Tempo and Eurostat
         run: |
           python3 - <<'PY'
           import json, urllib.request
-          base = 'https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/'
-          def get(q):
-              with urllib.request.urlopen(base + q, timeout=120) as r:
-                  return json.load(r)
-          for ds in ('hbs_exp_t133?geo=BE&lang=en', 'hbs_exp_t135?geo=BE&lang=en', 'nrg_pc_204?geo=BE&lang=en', 'nrg_pc_202?geo=BE&lang=en', 'prc_hicp_midx?geo=BE&lang=en&unit=I15&sinceTimePeriod=2025-01'):
+          def get(u, data=None):
+              req = urllib.request.Request(u, data=data, headers={'User-Agent': 'Mozilla/5.0', 'Content-Type': 'application/json'})
+              with urllib.request.urlopen(req, timeout=120) as r:
+                  return r.read().decode('utf-8', 'replace')
+          T = 'http://statistici.insse.ro:8077/tempo-ins/'
+          try:
+              ms = json.loads(get(T + 'matrix/matrices?lang=ro'))
+              print('matrices', len(ms))
+              for m in ms:
+                  n = (m.get('name') or '').lower()
+                  if any(k in n for k in ('cheltuieli', 'consum', 'castig', 'câștig', 'câştig', 'salarial', 'chiri', 'buget')):
+                      print('  ', m.get('code'), '|', m.get('name'))
+          except Exception as e:
+              print('TEMPO ERR', e)
+          for code in ('FOM106E', 'FOM107E', 'BUF104J', 'BUF105J', 'BUF110J', 'BUF115J'):
               try:
-                  d = get(ds)
+                  d = json.loads(get(T + 'matrix/' + code + '?lang=ro'))
+                  print('=====', code, d.get('matrixName'), d.get('periodicitati'), d.get('ultimaActualizare'))
+                  for dim in d.get('dimensionsMap', []):
+                      opts = dim.get('options', [])
+                      print('   dim', dim.get('dimCode'), dim.get('label'), len(opts), [(o.get('label'), o.get('nomItemId')) for o in opts[:60]])
               except Exception as e:
-                  print('=====', ds, 'ERR', e); continue
-              print('=====', ds, d.get('label'))
-              for dim in d['id']:
-                  cat = d['dimension'][dim]['category']
-                  labels = cat.get('label', {})
-                  idx = cat['index']
-                  keys = sorted(idx, key=lambda k: idx[k])
-                  print('  ', dim, len(keys), [(k, labels.get(k)) for k in keys[:70]])
+                  print('=====', code, 'ERR', e)
+          E = 'https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/'
+          for q in ('nrg_pc_204?geo=RO&tax=I_TAX&currency=NAC&unit=KWH&lastTimePeriod=2',
+                    'nrg_pc_202?geo=RO&tax=I_TAX&currency=NAC&unit=KWH&lastTimePeriod=2',
+                    'prc_hicp_midx?geo=RO&unit=I15&coicop=CP01&lastTimePeriod=2',
+                    'hbs_str_t223?geo=RO&lastTimePeriod=1'):
+              try:
+                  d = json.loads(get(E + q))
+                  dims = {k: list(d['dimension'][k]['category']['index']) for k in d['id']}
+                  print('=====', q, d.get('label'), {k: v[:20] for k, v in dims.items()}, list(d.get('value', {}).items())[:40])
+              except Exception as e:
+                  print('=====', q, 'ERR', e)
+          for u in ('https://www.anre.ro/', 'https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml'):
+              try:
+                  s = get(u); print('=====', u, len(s), 'RON' in s)
+              except Exception as e:
+                  print('=====', u, 'ERR', e)
           PY
