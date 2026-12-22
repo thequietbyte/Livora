@@ -26,16 +26,18 @@ jobs:
                   print('  ',c,v); n+=1
                   if n>150: break
           for g in ('RO','BE'):
-              for ds in ('hbs_exp_t133','hbs_exp_t134','hbs_exp_t135'):
-                  show(f'{ds}?geo={g}&lang=en&sinceTimePeriod=2015')
-              for ds in ('hbs_str_t223','hbs_str_t224','hbs_str_t225'):
-                  show(f'{ds}?geo={g}&lang=en&sinceTimePeriod=2015', lambda c: any(x in ('CP01','CP02','CP11','CP111','CP07','CP073','CP08','CP044') for x in c))
-              show(f'prc_hicp_midx?geo={g}&lang=en&unit=I15&coicop=CP01&sinceTimePeriod=2025-01')
-              show(f'prc_hicp_aind?geo={g}&lang=en&unit=INX_A_AVG&coicop=CP01&sinceTimePeriod=2018')
-          T='http://statistici.insse.ro:8077/tempo-ins/'
-          for code in ('BUF104J','BUF105J','BUF106J','BUF107J','BUF108J','BUF109J','BUF110J','BUF111J','BUF112J','BUF113J','BUF114J'):
+              for co in ('CP021','CP022','CP11','CP111','CP01','CP02'):
+                  show(f'hbs_str_t225?geo={g}&lang=en&sinceTimePeriod=2010&coicop={co}')
+              show(f'hbs_str_t224?geo={g}&lang=en&hhtyp=A1&sinceTimePeriod=2020&coicop=CP01')
+          show('prc_ppp_ind?geo=BE&na_item=PPP_EU27_2020&ppp_cat=E011&time=2020')
+          show('prc_ppp_ind?geo=BE&na_item=PPP_EU27_2020&ppp_cat=A01&time=2020')
+          show('prc_ppp_ind_1?geo=BE&indic_ppp=PPP_EU27_2020&ppp_cat18=A01&time=2020')
+          for ds in ('prc_hicp_minr','prc_hicp_midx'):
               try:
-                  m=json.loads(http(T+'matrix/'+code+'?lang=ro')); print('#####',code,m.get('matrixName'))
-                  for dim in m['dimensionsMap']: print('   ',dim['label'],len(dim['options']),[o['label'].strip() for o in dim['options']][:14])
-              except Exception as e: print('#####',code,'ERR',e)
+                  d=json.loads(http(base+ds+'?geo=BE&lang=en&sinceTimePeriod=2026-09'))
+                  print('=====',ds,d['label'],d['id'],d['size'],len(d['value']))
+                  for dim in d['id']: print('  ',dim,list(d['dimension'][dim]['category']['label'].items())[:12])
+              except Exception as e: print('=====',ds,'ERR',e)
+          show('prc_hicp_minr?geo=BE&lang=en&coicop18=CP01&sinceTimePeriod=2026-08')
+          show('prc_hicp_ainr?geo=BE&lang=en&coicop18=CP01&sinceTimePeriod=2019')
           PY
