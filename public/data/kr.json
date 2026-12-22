@@ -20,32 +20,52 @@
  },
  "costs": {
   "util": {
-   "value": 80000,
-   "type": "estimate"
+   "value": 70000,
+   "type": "estimate",
+   "note": {
+    "en": "Building maintenance fee (gwanribi), often with water. No published average outside Seoul: this is our estimate, a little below Seoul's",
+    "nl": "Onderhoudskosten van het gebouw (gwanribi), vaak met water. Buiten Seoel bestaat geen gepubliceerd gemiddelde: dit is onze schatting, iets onder die van Seoel"
+   }
   },
   "energy": {
-   "value": 90000,
-   "type": "estimate"
+   "value": 55000,
+   "type": "estimate",
+   "note": {
+    "en": "Yearly average for one person in a small home: about ₩30,000 of electricity (170 to 200 kWh) and ₩25,000 of city gas. Winter months cost more",
+    "nl": "Jaargemiddelde voor één persoon in een kleine woning: ongeveer ₩30.000 elektriciteit (170 tot 200 kWh) en ₩25.000 stadsgas. In de winter ligt dat hoger"
+   }
   },
   "internet": {
    "value": 30000,
-   "type": "estimate"
+   "type": "estimate",
+   "note": {
+    "en": "KT, SK and LG U+ all ask ₩22,000 for 100 Mbps and ₩33,000 for 500 Mbps on a three-year contract",
+    "nl": "KT, SK en LG U+ vragen alle drie ₩22.000 voor 100 Mbps en ₩33.000 voor 500 Mbps met een contract van drie jaar"
+   }
   },
   "mobile": {
-   "value": 45000,
-   "type": "estimate"
+   "value": 40000,
+   "type": "estimate",
+   "note": {
+    "en": "Customers of SK, KT and LG U+ bring in ₩29,000 to ₩36,000 a month on average (third quarter of 2026); we add a margin for tax. Budget carriers cost less",
+    "nl": "Klanten van SK, KT en LG U+ brengen gemiddeld ₩29.000 tot ₩36.000 per maand op (derde kwartaal van 2026); wij rekenen een marge voor btw. Budgetaanbieders zijn goedkoper"
+   }
   },
   "food": {
-   "value": 230000,
+   "value": 240000,
    "type": "yearly",
    "note": {
-    "en": "What people living alone in Korea spend on groceries and drinks: 13.6% of ₩1,689,000 a month (Statistics Korea, 2024 figures)",
-    "nl": "Wat alleenwonenden in Korea uitgeven aan voeding en dranken: 13,6% van ₩1.689.000 per maand (Statistics Korea, cijfers 2024)"
+    "en": "What people living alone in Korea spend on groceries and drinks: 13.6% of ₩1,757,000 a month (Statistics Korea, 2025 figures). Eating out is not included: they spend about ₩313,000 more on restaurants and lodging",
+    "nl": "Wat alleenwonenden in Korea uitgeven aan voeding en dranken: 13,6% van ₩1.757.000 per maand (Statistics Korea, cijfers 2025). Uit eten is niet inbegrepen: aan restaurants en overnachtingen geven ze nog ongeveer ₩313.000 uit"
    }
   },
   "transport": {
-   "value": 65000,
-   "type": "estimate"
+   "value": 55000,
+   "type": "estimate",
+   "note": {
+    "en": "With the K-Pass card, public transport above ₩55,000 a month is paid back outside the capital region (2026, adults)",
+    "nl": "Met de K-Pass-kaart krijg je buiten de hoofdstedelijke regio openbaar vervoer boven ₩55.000 per maand terugbetaald (2026, volwassenen)"
+   }
   }
  },
  "rentType": "official",
@@ -1305,7 +1325,25 @@
       }
      }
     }
-   ]
+   ],
+   "costs": {
+    "transport": {
+     "value": 62000,
+     "type": "estimate",
+     "note": {
+      "en": "Seoul's Climate Card, or the K-Pass card's monthly limit in the capital region (2026, adults)",
+      "nl": "De Climate Card van Seoel, of de maandgrens van de K-Pass-kaart in de hoofdstedelijke regio (2026, volwassenen)"
+     }
+    },
+    "util": {
+     "value": 84000,
+     "type": "estimate",
+     "note": {
+      "en": "Average maintenance fee (gwanribi) of one-room homes near Seoul's universities (Dabang, July 2026), often with water",
+      "nl": "Gemiddelde onderhoudskosten (gwanribi) van eenkamerwoningen bij de universiteiten van Seoel (Dabang, juli 2026), vaak met water"
+     }
+    }
+   }
   },
   {
    "id": "busan",
@@ -3052,7 +3090,17 @@
       }
      }
     }
-   ]
+   ],
+   "costs": {
+    "transport": {
+     "value": 62000,
+     "type": "estimate",
+     "note": {
+      "en": "Seoul's Climate Card, or the K-Pass card's monthly limit in the capital region (2026, adults)",
+      "nl": "De Climate Card van Seoel, of de maandgrens van de K-Pass-kaart in de hoofdstedelijke regio (2026, volwassenen)"
+     }
+    }
+   }
   },
   {
    "id": "daejeon",
@@ -5152,7 +5200,17 @@
       }
      }
     }
-   ]
+   ],
+   "costs": {
+    "transport": {
+     "value": 62000,
+     "type": "estimate",
+     "note": {
+      "en": "Seoul's Climate Card, or the K-Pass card's monthly limit in the capital region (2026, adults)",
+      "nl": "De Climate Card van Seoel, of de maandgrens van de K-Pass-kaart in de hoofdstedelijke regio (2026, volwassenen)"
+     }
+    }
+   }
   },
   {
    "id": "gangwon",
@@ -9913,9 +9971,34 @@
  "updated": "2026-12-20",
  "sources": [
   {
-   "name": "Statistics Korea, 2025 One-person households in statistics (2025 통계로 보는 1인 가구)",
-   "url": "https://mobile.newsis.com/view/NISX20251209_0003433761",
-   "covers": "Groceries for people living alone (2024 figures; updated by hand once a year)"
+   "name": "Statistics Korea, 2026 One-person households in statistics (2026 통계로 보는 1인가구)",
+   "url": "https://kbthink.com/news-list/view.html?newsId=20261215120038371",
+   "covers": "Groceries for people living alone (2025 figures; updated by hand once a year)"
+  },
+  {
+   "name": "Dabang: rents and maintenance fees near Seoul universities (July 2026)",
+   "url": "https://www.ajunews.com/view/20260811083341487",
+   "covers": "Maintenance fee in Seoul"
+  },
+  {
+   "name": "Household electricity and gas bills by use (2026 rates)",
+   "url": "https://www.homehappyhelper.com/2026/09/oneroom-october-utility-bill.html",
+   "covers": "Starting point for our energy estimate (not official)"
+  },
+  {
+   "name": "Internet prices of KT, SK Broadband and LG U+",
+   "url": "https://kkulbot.kr/internet",
+   "covers": "Home internet"
+  },
+  {
+   "name": "Average revenue per mobile customer, third quarter of 2026",
+   "url": "https://www.thebigdata.co.kr/view.php?ud=202612150005399799d0a8833aad_23",
+   "covers": "Starting point for our phone estimate"
+  },
+  {
+   "name": "K-Pass monthly limits by region (2026)",
+   "url": "https://uknowlaw.com/k-pass-modui-card/",
+   "covers": "Public transport"
   },
   {
    "name": "MOLIT real transaction price system (국토교통부 실거래가 공개시스템)",

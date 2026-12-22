@@ -39,6 +39,9 @@ jobs:
         continue-on-error: true
         timeout-minutes: 60
         run: python3 scripts/fetch_kr.py
+      - name: South Korea, living costs
+        # After the rent step, which rewrites the regions.
+        run: python3 scripts/fetch_kr_costs.py
       - name: Philippines, rent and living costs
         continue-on-error: true
         timeout-minutes: 20
