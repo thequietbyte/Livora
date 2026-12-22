@@ -52,11 +52,11 @@
    }
   },
   "food": {
-   "value": 950,
+   "value": 2050,
    "type": "estimate",
    "note": {
-    "en": "People living alone in Romania spend about 890 lei a month on food and drinks, eating out included (INS household budget survey 2025) at October 2026 prices. Over half of them are 65 or older and spend less, so we raised it to working age (Eurostat)",
-    "nl": "Alleenwonenden in Roemenië geven ongeveer 890 lei per maand uit aan eten en drinken, uit eten inbegrepen (INS-gezinsbudgetonderzoek 2025) aan prijzen van oktober 2026. Meer dan de helft van hen is 65 of ouder en geeft minder uit, dus hebben we het verhoogd naar de werkende leeftijd (Eurostat)"
+    "en": "All food, drinks and eating out in Romania comes to about 1,270 lei a month per person, children included (national accounts 2025, at October 2026 prices). Raised for a working-age adult living alone, who spends more than the average person (INS 2025, Eurostat). Cooking everything at home costs less, about 1,000 to 1,500 lei",
+    "nl": "Al het eten, drinken en uit eten in Roemenië komt neer op ongeveer 1.270 lei per maand per persoon, kinderen inbegrepen (nationale rekeningen 2025, aan prijzen van oktober 2026). Verhoogd voor een alleenwonende volwassene op werkende leeftijd, die meer uitgeeft dan gemiddeld (INS 2025, Eurostat). Alles thuis koken kost minder, ongeveer 1.000 tot 1.500 lei"
    }
   },
   "transport": {
@@ -1587,7 +1587,12 @@
   {
    "name": "INS Romania, household budget survey (ABF, TEMPO BUF107J and BUF109J) and consumer prices (IAPC102)",
    "url": "http://statistici.insse.ro:8077/tempo-online/",
-   "covers": "What people living alone spend on food and drinks, brought to the latest food prices"
+   "covers": "How food spending of people living alone compares with the average, and the latest food prices"
+  },
+  {
+   "name": "Eurostat national accounts: household consumption by purpose (nama_10_cp18)",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_cp18/default/table",
+   "covers": "Total spending on food, drinks and eating out in Romania"
   },
   {
    "name": "Eurostat household budget survey (hbs_exp_t135, hbs_str_t225)",
@@ -1629,8 +1634,12 @@
    ]
   ],
   "food": [
-   3876.36,
-   0.21899999999999997,
+   848.92284,
+   1.4999544407059968,
+   2025
+  ],
+  "nation": [
+   1216.5257384837905,
    2025
   ],
   "prices": [
@@ -1653,8 +1662,8 @@
    "2026-S1"
   ],
   "fx": [
-   5.3488,
-   "2026-12-21"
+   5.349,
+   "2026-12-22"
   ]
  }
 }
