@@ -345,9 +345,9 @@ def main() -> None:
     print(f"Wage {wage}; food {food}; prices {prices}; age {age}; electricity {elec}; gas {gas}; euro {fx}")
 
     costs = {
-        "util": {"value": 180, "type": "estimate", "note": {
-            "en": "Building fees (întreținere) for one person: water and sewage, rubbish collection, cleaning, lift and the repair fund",
-            "nl": "Gemeenschappelijke kosten (întreținere) voor één persoon: water en riolering, afvalophaling, schoonmaak, lift en het herstelfonds"}},
+        "util": {"value": 250, "type": "estimate", "note": {
+            "en": "Building fees (întreținere) for one person without heating: about 100 lei for water and sewage, and 150 lei for rubbish, cleaning, lift, administration and the repair fund. Heating is under energy",
+            "nl": "Gemeenschappelijke kosten (întreținere) voor één persoon zonder verwarming: ongeveer 100 lei voor water en riolering en 150 lei voor afval, schoonmaak, lift, beheer en het herstelfonds. Verwarming staat bij energie"}},
         "energy": {"value": 320, "type": "estimate"},
         "internet": {"value": 45, "type": "estimate", "note": {
             "en": "Home fibre from Digi, Orange or Vodafone (500 to 1,000 Mbps, about 35 to 70 lei a month)",
@@ -440,6 +440,12 @@ def main() -> None:
             {"name": "European Central Bank euro reference rates",
              "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
              "covers": "Converting rents asked in euros to lei"},
+            {"name": "B1TV: cost of living alone in Bucharest (May 2026)",
+             "url": "https://www.b1tv.ro/economic/cat-costa-sa-traiesti-singur-in-bucuresti-in-2026-calcul-complet-de-la-chirie-la-mancare-grafice-1695636.html",
+             "covers": "Starting point for building fees and water (not official)"},
+            {"name": "Monthly transport passes in big Romanian cities (October 2026)",
+             "url": "https://cristiangrosu.ro/abonament-de-transport-public-comparatie-de-preturi-in-marile-orase/",
+             "covers": "Public transport in Bucharest, Cluj-Napoca, Timișoara, Brașov, Iași and Sibiu"},
             {"name": "Storia and Imobiliare.ro rent reports (2026)",
              "url": "https://www.storia.ro/",
              "covers": "Starting point for our rent estimates per city (not official)"},

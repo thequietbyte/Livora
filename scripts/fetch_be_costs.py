@@ -5,7 +5,8 @@ household budget survey (hbs_exp_t134) times the share for food and
 non-alcoholic drinks (hbs_str_t224), turned from purchasing power units into
 euros (prc_ppp_ind_1) and brought to today's food prices (prc_hicp_minr).
 
-Transport: the full monthly fare of the region's own operator, typed here.
+Transport, water, tenant insurance, waste, internet and phone: published
+fares and prices, typed here with their source (December 2026).
 
 Energy, Eurostat: the average price households in Belgium
 pay per kWh, all taxes and network costs included, for the latest half-year:
@@ -92,6 +93,57 @@ def pass_cost(area: str) -> dict:
         "nl": f"Een maandabonnement van {operator} aan volle prijs (2026). Een jaarabonnement is goedkoper per maand"}}
 
 
+# Water, tenant insurance and waste for one person, euros a year.
+INSURANCE = 162  # average of 14 insurers, one-bedroom flat (brandverzekering-simulatie.be, November 2026)
+WATER_WASTE = {
+    # Water: 35 m3 at 2026 rates. Waste: Limburg.net charges a single 148 in
+    # 2026, most other places less; Brussels has no waste tax, only paid bags;
+    # Liège 106 and Namur 118 for a single in 2026.
+    "flanders": (290, 120),
+    "brussels": (245, 25),
+    "wallonia": (357, 112),
+}
+
+
+def util_cost(area: str) -> dict:
+    water, waste = WATER_WASTE[area]
+    return {"value": round((water + waste + INSURANCE) / 12), "type": "estimate", "note": {
+        "en": f"For one person a year: about €{water} for water (35 m³), €{INSURANCE} for tenant insurance and €{waste} for waste (tax and bags), at 2026 rates",
+        "nl": f"Voor één persoon per jaar: ongeveer €{water} voor water (35 m³), €{INSURANCE} voor de huurdersverzekering en €{waste} voor afval (belasting en zakken), aan tarieven van 2026"}}
+
+
+def fixed_costs(data: dict) -> None:
+    """The lines that come from published fares and prices, not from an API."""
+    data["costs"]["util"] = util_cost("flanders")
+    data["costs"]["transport"] = pass_cost("flanders")
+    data["costs"]["internet"] = {"value": 40, "type": "estimate", "note": {
+        "en": "Unlimited internet without TV, 100 Mbps or faster: about €34 to €55 a month at Scarlet, hey!, BASE, edpnet and Mobile Vikings. DIGI is cheaper where available",
+        "nl": "Onbeperkt internet zonder tv, 100 Mbps of sneller: ongeveer €34 tot €55 per maand bij Scarlet, hey!, BASE, edpnet en Mobile Vikings. DIGI is goedkoper waar beschikbaar"}}
+    data["costs"]["mobile"] = {"value": 20, "type": "estimate", "note": {
+        "en": "The average mobile bill is about €24 a month; plans with 15 to 30 GB start at about €5",
+        "nl": "De gemiddelde gsm-factuur is ongeveer €24 per maand; abonnementen met 15 tot 30 GB beginnen rond €5"}}
+    for region in data["regions"]:
+        area = AREA[region["name"]]
+        region.setdefault("costs", {}).update(transport=pass_cost(area), util=util_cost(area))
+    data["sources"] = [s for s in data["sources"] if s["url"] not in {x["url"] for x in PRICE_SOURCES}] + PRICE_SOURCES
+
+
+PRICE_SOURCES = [
+    {"name": "Water rates in Flanders, Brussels and Wallonia (2026)", "url": "https://callmepower.be/fr/eau/prix",
+     "covers": "Water for one person"},
+    {"name": "Tenant insurance for a one-bedroom flat, 14 insurers compared", "url": "https://www.brandverzekering-simulatie.be/tabel/appartement-huurder.html",
+     "covers": "Tenant insurance"},
+    {"name": "Limburg.net waste tax (Lanaken, 2026)", "url": "https://www.lanaken.be/afvalbelasting-limburg-net",
+     "covers": "Starting point for our waste estimate"},
+    {"name": "Selectra: internet plans in Belgium (December 2026)", "url": "https://selectra.be/nl/telecom/internet/goedkoopste-internet",
+     "covers": "Home internet"},
+    {"name": "CallMePower: mobile bills and BIPT's price comparison (2026)", "url": "https://callmepower.be/nl/telecom/nieuws/onderzoeken/besparen-op-gsm-factuur-bipt",
+     "covers": "Phone"},
+    {"name": "De Lijn, STIB/MIVB and TEC fares (2026)", "url": "https://www.delijn.be/nl/content/vervoerbewijzen/abonnementen/omnipas/",
+     "covers": "Monthly public transport pass"},
+]
+
+
 def nl(price: float) -> str:
     return f"{price:.2f}".replace(".", ",")
 
@@ -118,10 +170,7 @@ def main() -> None:
             "nl": f"Wat alleenwonenden in België uitgeven aan boodschappen (huishoudbudgetonderzoek {year}, Eurostat), aan voedingsprijzen van {month}. Uit eten niet inbegrepen"}}
     except Exception as e:  # keep last run's figure
         print(f"Groceries failed: {e}", file=sys.stderr)
-    data["costs"]["transport"] = pass_cost("flanders")
-    for region in data["regions"]:
-        region.setdefault("costs", {})["transport"] = pass_cost(AREA[region["name"]])
-
+    fixed_costs(data)
     data["sources"] = [s for s in data["sources"] if not s["name"].startswith("Eurostat")] + [
         {"name": "Eurostat: household budget survey, price levels and food prices (hbs_exp_t134, hbs_str_t224, prc_ppp_ind_1, prc_hicp_minr)",
          "url": "https://ec.europa.eu/eurostat/databrowser/view/hbs_exp_t134/default/table",

@@ -20,8 +20,12 @@
  },
  "costs": {
   "util": {
-   "value": 45,
-   "type": "estimate"
+   "value": 48,
+   "type": "estimate",
+   "note": {
+    "en": "For one person a year: about €290 for water (35 m³), €162 for tenant insurance and €120 for waste (tax and bags), at 2026 rates",
+    "nl": "Voor één persoon per jaar: ongeveer €290 voor water (35 m³), €162 voor de huurdersverzekering en €120 voor afval (belasting en zakken), aan tarieven van 2026"
+   }
   },
   "energy": {
    "value": 103,
@@ -32,12 +36,20 @@
    }
   },
   "internet": {
-   "value": 50,
-   "type": "estimate"
+   "value": 40,
+   "type": "estimate",
+   "note": {
+    "en": "Unlimited internet without TV, 100 Mbps or faster: about €34 to €55 a month at Scarlet, hey!, BASE, edpnet and Mobile Vikings. DIGI is cheaper where available",
+    "nl": "Onbeperkt internet zonder tv, 100 Mbps of sneller: ongeveer €34 tot €55 per maand bij Scarlet, hey!, BASE, edpnet en Mobile Vikings. DIGI is goedkoper waar beschikbaar"
+   }
   },
   "mobile": {
    "value": 20,
-   "type": "estimate"
+   "type": "estimate",
+   "note": {
+    "en": "The average mobile bill is about €24 a month; plans with 15 to 30 GB start at about €5",
+    "nl": "De gemiddelde gsm-factuur is ongeveer €24 per maand; abonnementen met 15 tot 30 GB beginnen rond €5"
+   }
   },
   "food": {
    "value": 385,
@@ -3100,6 +3112,14 @@
       "en": "A monthly De Lijn pass at full price (2026). A yearly pass is cheaper per month",
       "nl": "Een maandabonnement van De Lijn aan volle prijs (2026). Een jaarabonnement is goedkoper per maand"
      }
+    },
+    "util": {
+     "value": 48,
+     "type": "estimate",
+     "note": {
+      "en": "For one person a year: about €290 for water (35 m³), €162 for tenant insurance and €120 for waste (tax and bags), at 2026 rates",
+      "nl": "Voor één persoon per jaar: ongeveer €290 voor water (35 m³), €162 voor de huurdersverzekering en €120 voor afval (belasting en zakken), aan tarieven van 2026"
+     }
     }
    }
   },
@@ -5586,6 +5606,14 @@
      "note": {
       "en": "A monthly De Lijn pass at full price (2026). A yearly pass is cheaper per month",
       "nl": "Een maandabonnement van De Lijn aan volle prijs (2026). Een jaarabonnement is goedkoper per maand"
+     }
+    },
+    "util": {
+     "value": 48,
+     "type": "estimate",
+     "note": {
+      "en": "For one person a year: about €290 for water (35 m³), €162 for tenant insurance and €120 for waste (tax and bags), at 2026 rates",
+      "nl": "Voor één persoon per jaar: ongeveer €290 voor water (35 m³), €162 voor de huurdersverzekering en €120 voor afval (belasting en zakken), aan tarieven van 2026"
      }
     }
    }
@@ -8338,6 +8366,14 @@
      "note": {
       "en": "A monthly De Lijn pass at full price (2026). A yearly pass is cheaper per month",
       "nl": "Een maandabonnement van De Lijn aan volle prijs (2026). Een jaarabonnement is goedkoper per maand"
+     }
+    },
+    "util": {
+     "value": 48,
+     "type": "estimate",
+     "note": {
+      "en": "For one person a year: about €290 for water (35 m³), €162 for tenant insurance and €120 for waste (tax and bags), at 2026 rates",
+      "nl": "Voor één persoon per jaar: ongeveer €290 voor water (35 m³), €162 voor de huurdersverzekering en €120 voor afval (belasting en zakken), aan tarieven van 2026"
      }
     }
    }
@@ -11162,6 +11198,14 @@
       "en": "A monthly De Lijn pass at full price (2026). A yearly pass is cheaper per month",
       "nl": "Een maandabonnement van De Lijn aan volle prijs (2026). Een jaarabonnement is goedkoper per maand"
      }
+    },
+    "util": {
+     "value": 48,
+     "type": "estimate",
+     "note": {
+      "en": "For one person a year: about €290 for water (35 m³), €162 for tenant insurance and €120 for waste (tax and bags), at 2026 rates",
+      "nl": "Voor één persoon per jaar: ongeveer €290 voor water (35 m³), €162 voor de huurdersverzekering en €120 voor afval (belasting en zakken), aan tarieven van 2026"
+     }
     }
    }
   },
@@ -12869,6 +12913,14 @@
       "en": "A monthly De Lijn pass at full price (2026). A yearly pass is cheaper per month",
       "nl": "Een maandabonnement van De Lijn aan volle prijs (2026). Een jaarabonnement is goedkoper per maand"
      }
+    },
+    "util": {
+     "value": 48,
+     "type": "estimate",
+     "note": {
+      "en": "For one person a year: about €290 for water (35 m³), €162 for tenant insurance and €120 for waste (tax and bags), at 2026 rates",
+      "nl": "Voor één persoon per jaar: ongeveer €290 voor water (35 m³), €162 voor de huurdersverzekering en €120 voor afval (belasting en zakken), aan tarieven van 2026"
+     }
     }
    }
   },
@@ -13702,6 +13754,14 @@
      "note": {
       "en": "A monthly STIB/MIVB pass at full price (2026). A yearly pass is cheaper per month",
       "nl": "Een maandabonnement van STIB/MIVB aan volle prijs (2026). Een jaarabonnement is goedkoper per maand"
+     }
+    },
+    "util": {
+     "value": 36,
+     "type": "estimate",
+     "note": {
+      "en": "For one person a year: about €245 for water (35 m³), €162 for tenant insurance and €25 for waste (tax and bags), at 2026 rates",
+      "nl": "Voor één persoon per jaar: ongeveer €245 voor water (35 m³), €162 voor de huurdersverzekering en €25 voor afval (belasting en zakken), aan tarieven van 2026"
      }
     }
    }
@@ -14917,6 +14977,14 @@
      "note": {
       "en": "A monthly TEC pass at full price (2026). A yearly pass is cheaper per month",
       "nl": "Een maandabonnement van TEC aan volle prijs (2026). Een jaarabonnement is goedkoper per maand"
+     }
+    },
+    "util": {
+     "value": 53,
+     "type": "estimate",
+     "note": {
+      "en": "For one person a year: about €357 for water (35 m³), €162 for tenant insurance and €112 for waste (tax and bags), at 2026 rates",
+      "nl": "Voor één persoon per jaar: ongeveer €357 voor water (35 m³), €162 voor de huurdersverzekering en €112 voor afval (belasting en zakken), aan tarieven van 2026"
      }
     }
    }
@@ -17943,6 +18011,14 @@
      "note": {
       "en": "A monthly TEC pass at full price (2026). A yearly pass is cheaper per month",
       "nl": "Een maandabonnement van TEC aan volle prijs (2026). Een jaarabonnement is goedkoper per maand"
+     }
+    },
+    "util": {
+     "value": 53,
+     "type": "estimate",
+     "note": {
+      "en": "For one person a year: about €357 for water (35 m³), €162 for tenant insurance and €112 for waste (tax and bags), at 2026 rates",
+      "nl": "Voor één persoon per jaar: ongeveer €357 voor water (35 m³), €162 voor de huurdersverzekering en €112 voor afval (belasting en zakken), aan tarieven van 2026"
      }
     }
    }
@@ -21501,6 +21577,14 @@
       "en": "A monthly TEC pass at full price (2026). A yearly pass is cheaper per month",
       "nl": "Een maandabonnement van TEC aan volle prijs (2026). Een jaarabonnement is goedkoper per maand"
      }
+    },
+    "util": {
+     "value": 53,
+     "type": "estimate",
+     "note": {
+      "en": "For one person a year: about €357 for water (35 m³), €162 for tenant insurance and €112 for waste (tax and bags), at 2026 rates",
+      "nl": "Voor één persoon per jaar: ongeveer €357 voor water (35 m³), €162 voor de huurdersverzekering en €112 voor afval (belasting en zakken), aan tarieven van 2026"
+     }
     }
    }
   },
@@ -23283,6 +23367,14 @@
       "en": "A monthly TEC pass at full price (2026). A yearly pass is cheaper per month",
       "nl": "Een maandabonnement van TEC aan volle prijs (2026). Een jaarabonnement is goedkoper per maand"
      }
+    },
+    "util": {
+     "value": 53,
+     "type": "estimate",
+     "note": {
+      "en": "For one person a year: about €357 for water (35 m³), €162 for tenant insurance and €112 for waste (tax and bags), at 2026 rates",
+      "nl": "Voor één persoon per jaar: ongeveer €357 voor water (35 m³), €162 voor de huurdersverzekering en €112 voor afval (belasting en zakken), aan tarieven van 2026"
+     }
     }
    }
   },
@@ -24934,6 +25026,14 @@
       "en": "A monthly TEC pass at full price (2026). A yearly pass is cheaper per month",
       "nl": "Een maandabonnement van TEC aan volle prijs (2026). Een jaarabonnement is goedkoper per maand"
      }
+    },
+    "util": {
+     "value": 53,
+     "type": "estimate",
+     "note": {
+      "en": "For one person a year: about €357 for water (35 m³), €162 for tenant insurance and €112 for waste (tax and bags), at 2026 rates",
+      "nl": "Voor één persoon per jaar: ongeveer €357 voor water (35 m³), €162 voor de huurdersverzekering en €112 voor afval (belasting en zakken), aan tarieven van 2026"
+     }
     }
    }
   }
@@ -24965,6 +25065,36 @@
    "name": "Eurostat: electricity and gas prices for household consumers (nrg_pc_204, nrg_pc_202)",
    "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table",
    "covers": "Energy prices per kWh in Belgium (2026-S1)"
+  },
+  {
+   "name": "Water rates in Flanders, Brussels and Wallonia (2026)",
+   "url": "https://callmepower.be/fr/eau/prix",
+   "covers": "Water for one person"
+  },
+  {
+   "name": "Tenant insurance for a one-bedroom flat, 14 insurers compared",
+   "url": "https://www.brandverzekering-simulatie.be/tabel/appartement-huurder.html",
+   "covers": "Tenant insurance"
+  },
+  {
+   "name": "Limburg.net waste tax (Lanaken, 2026)",
+   "url": "https://www.lanaken.be/afvalbelasting-limburg-net",
+   "covers": "Starting point for our waste estimate"
+  },
+  {
+   "name": "Selectra: internet plans in Belgium (December 2026)",
+   "url": "https://selectra.be/nl/telecom/internet/goedkoopste-internet",
+   "covers": "Home internet"
+  },
+  {
+   "name": "CallMePower: mobile bills and BIPT's price comparison (2026)",
+   "url": "https://callmepower.be/nl/telecom/nieuws/onderzoeken/besparen-op-gsm-factuur-bipt",
+   "covers": "Phone"
+  },
+  {
+   "name": "De Lijn, STIB/MIVB and TEC fares (2026)",
+   "url": "https://www.delijn.be/nl/content/vervoerbewijzen/abonnementen/omnipas/",
+   "covers": "Monthly public transport pass"
   }
  ],
  "homeTypes": [
