@@ -9,6 +9,9 @@ Sources (Statistics Canada, open data, no key needed):
     - 11-10-0224-01: spending by household type, Canada. We scale each
       province's figures to a person living alone by the national ratio
       between one-person households and all households, line by line.
+  * National accounts, 36-10-0124-01, and population, 17-10-0005-01: what the
+    country spends on food, drinks and eating out in total. Households forget
+    part of that in the survey, so the food line is raised by the gap.
   * Consumer Price Index, 18-10-0004-01: brings the survey-year figures to
     today's prices, per province and per kind of spending.
   * Market Basket Measure, 11-10-0066-01: the cost of transport (transit
@@ -36,6 +39,7 @@ OUT = ROOT / "public" / "data" / "ca.json"
 TABLE_ZIP = "https://www150.statcan.gc.ca/n1/tbl/csv/{}-eng.zip"
 TABLE_PAGE = "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid={}01"
 SHS_PROV, SHS_TYPE, SHS_TERR, CPI, MBM = "11100222", "11100224", "11100233", "18100004", "11100066"
+ACCOUNTS, POPULATION = "36100124", "17100005"
 CAT = "Household expenditures, summary-level categories"
 
 # Survey lines that make up each cost line.
@@ -45,15 +49,20 @@ LINES = {
                "Other fuel for principal accommodation"],
     "internet": ["Internet access services"],
     "mobile": ["Cell phone and pager services"],
-    "food": ["Food purchased from stores"],
+    "food": ["Food purchased from stores", "Food purchased from restaurants", "Alcoholic beverages"],
 }
+GROCERIES = "Food purchased from stores"
+# The same spending in the national accounts.
+ACCOUNT_LINES = ["Food and non-alcoholic beverages", "Alcoholic beverages",
+                 "Food and non-alcoholic beverage services", "Alcoholic beverage services"]
+HOUSEHOLD = 2.4  # people per household (2021 Census)
 # Price index used to bring each line to today's prices (first one that exists).
 CPI_ITEM = {
     "util": ["Tenants' insurance premiums", "All-items"],
     "energy": ["Water, fuel and electricity", "All-items"],
     "internet": ["Internet access services (200212=100)", "Communications", "All-items"],
     "mobile": ["Cellular services (202304=100)", "Cellular services (2017=100)", "Communications", "All-items"],
-    "food": ["Food purchased from stores", "All-items"],
+    "food": ["Food", "All-items"],
 }
 # Region id -> (survey geography, price index geography, MBM province name).
 GEO = {
@@ -118,6 +127,25 @@ def spending(rows: list[dict], year: str, extra: tuple[str, str] | None = None) 
     return out
 
 
+def food_gap(year: str, every: dict[str, float]) -> float:
+    """How many times the survey's food, drinks and eating out the national
+    accounts show for the same year, per person."""
+    total = 0.0
+    for r in fetch_table(ACCOUNTS):
+        if (r["REF_DATE"].startswith(year) and r["GEO"] == "Canada" and r["Prices"] == "Current prices"
+                and r["Seasonal adjustment"] == "Unadjusted" and r["Estimates"] in ACCOUNT_LINES):
+            total += val(r) or 0
+    people = next(val(r) for r in fetch_table(POPULATION) if r["REF_DATE"] == year and r["GEO"] == "Canada"
+                  and r["Gender"].startswith("Total") and r["Age group"] == "All ages")
+    accounts = total * 1e6 / people
+    survey = sum(every[c] for c in LINES["food"]) / HOUSEHOLD
+    gap = accounts / survey
+    print(f"Food {year}: ${accounts / 12:.0f} a month per person in the accounts, ${survey / 12:.0f} in the survey: x {gap:.2f}")
+    if not 1 <= gap <= 1.6:
+        sys.exit("The gap between the accounts and the survey looks wrong.")
+    return gap
+
+
 def month_name(ref: str) -> tuple[str, str]:
     import calendar
     y, m = ref.split("-")
@@ -136,6 +164,8 @@ def main() -> None:
     by_geo = spending(shs_prov, year) | spending(shs_terr, year)
     if not single or not every or "Ontario" not in by_geo:
         sys.exit("Household spending tables look different than expected.")
+
+    gap = food_gap(year, every)
 
     # Price index: yearly average in the survey year, and the latest month.
     cpi: dict[tuple[str, str], dict[str, float]] = defaultdict(dict)
@@ -165,7 +195,12 @@ def main() -> None:
                 if c in spent and single.get(c) and every.get(c):
                     total += spent[c] * single[c] / every[c]
             out[line] = total / 12 * uplift(GEO_CPI.get(geo, geo), line)
+        out["food"] *= gap
         return out
+
+    def groceries(geo: str) -> float:
+        """Groceries alone, as the survey has them."""
+        return by_geo[geo][GROCERIES] * single[GROCERIES] / every[GROCERIES] / 12 * uplift(GEO_CPI.get(geo, geo), "food")
 
     GEO_CPI = {survey: cpi_geo for survey, cpi_geo, _ in GEO.values()}
 
@@ -191,13 +226,20 @@ def main() -> None:
     if data.get("sample"):
         sys.exit("Run fetch_ca.py first.")
 
-    def note(line: str, place_en: str, place_nl: str) -> dict:
+    def note(line: str, place_en: str, place_nl: str, geo: str) -> dict:
+        if line == "food":
+            home = round(groceries(geo) / 5) * 5
+            return {
+                "en": f"Food, drinks and eating out for one person living alone in {place_en} (Statistics Canada, {year}, raised to match the national accounts), at {when_en} prices. "
+                      f"If you always cook at home, count on about ${home}",
+                "nl": f"Eten, drinken en uit eten voor één alleenwonende in {place_nl} (Statistics Canada, {year}, verhoogd tot het niveau van de nationale rekeningen), aan prijzen van {when_nl}. "
+                      f"Kook je altijd thuis, reken dan op ongeveer ${home}",
+            }
         what = {
             "util": ("tenant insurance and water", "huurdersverzekering en water"),
             "energy": ("electricity and heating", "elektriciteit en verwarming"),
             "internet": ("internet", "internet"),
             "mobile": ("their phone plan", "hun gsm-abonnement"),
-            "food": ("groceries", "boodschappen"),
         }[line]
         return {
             "en": f"What people living alone in {place_en} spend on {what[0]} (Statistics Canada, {year}), at {when_en} prices",
@@ -206,8 +248,9 @@ def main() -> None:
 
     national = monthly("Canada")
     rounded = lambda v: max(1, round(v))  # noqa: E731
+    kind = lambda line: "estimate" if line == "food" else "yearly"  # noqa: E731  (food is our calculation)
     for line, v in national.items():
-        data["costs"][line] = {"value": rounded(v), "type": "yearly", "note": note(line, "Canada", "Canada")}
+        data["costs"][line] = {"value": rounded(v), "type": kind(line), "note": note(line, "Canada", "Canada", "Canada")}
 
     biggest_size = "population 100,000 to 499,999"
     for region in data["regions"]:
@@ -216,7 +259,7 @@ def main() -> None:
         if survey_geo in by_geo:
             for line, v in monthly(survey_geo).items():
                 if v > 0:
-                    costs[line] = {"value": rounded(v), "type": "yearly", "note": note(line, region["name"], region["name"])}
+                    costs[line] = {"value": rounded(v), "type": kind(line), "note": note(line, region["name"], region["name"], survey_geo)}
         capital = {"yukon": "Yukon, Whitehorse", "northwest-territories": "Northwest Territories, Yellowknife",
                    "nunavut": "Nunavut, Iqaluit"}.get(region["id"])
         region_transport = transport[capital] * mbm_uplift if capital in transport else mbm_for(mbm_prov, biggest_size)
@@ -248,10 +291,13 @@ def main() -> None:
         }
 
     data["sources"] = [s for s in data["sources"] if "Survey of Household Spending" not in s["name"]
-                       and "Market Basket" not in s["name"]] + [
+                       and "Market Basket" not in s["name"] and "National accounts" not in s["name"]] + [
         {"name": "Statistics Canada, Survey of Household Spending (tables 11-10-0222, 11-10-0224, 11-10-0233)",
          "url": TABLE_PAGE.format(SHS_TYPE),
-         "covers": f"Energy, internet, phone, groceries and insurance for people living alone ({year}), brought to {when_en} prices with the Consumer Price Index (18-10-0004)"},
+         "covers": f"Energy, internet, phone, food and insurance for people living alone ({year}), brought to {when_en} prices with the Consumer Price Index (18-10-0004)"},
+        {"name": "Statistics Canada, National accounts: household consumption (table 36-10-0124)",
+         "url": TABLE_PAGE.format(ACCOUNTS),
+         "covers": "Total spending on food, drinks and eating out"},
         {"name": "Statistics Canada, Market Basket Measure (table 11-10-0066)",
          "url": TABLE_PAGE.format(MBM),
          "covers": f"Transport costs by region and city size ({mbm_year})"},
