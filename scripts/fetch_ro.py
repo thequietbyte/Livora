@@ -7,10 +7,14 @@ mixes official statistics with our own estimates, and labels each line.
 Official, fetched here:
   * INS (National Institute of Statistics) TEMPO-Online, open API, no key:
     - FOM106G: average net monthly wage, latest month (the default salary);
-    - BUF107J + BUF109J: household budget survey (ABF), what people living
-      alone spend a month and the share that goes to food and drinks;
-    - IAPC102: harmonised consumer prices (2025=100), to bring the 2025
-      survey figure to the latest month's food prices.
+    - BUF107J + BUF109J: household budget survey (ABF), how much more people
+      living alone spend on food and drinks than the average person. The
+      amounts themselves are far too low (families forget part of what they
+      buy), so only this ratio is used;
+    - IAPC102: harmonised consumer prices (2025=100), to bring the food
+      figure to the latest month's prices.
+  * Eurostat national accounts (nama_10_cp18): everything the country spends
+    on food, drinks and eating out, the level of the food line.
   * Eurostat household budget survey (hbs_exp_t135, hbs_str_t225): how much
     more households under 60 spend on food than older ones. More than half of
     the people living alone in Romania are 65 or over, which pulls the
@@ -180,17 +184,32 @@ def salary() -> tuple[int, tuple[int, int]]:
 
 
 def one_person_food() -> tuple[float, float, int]:
-    """Monthly spending of people living alone, and the share for food and
-    drinks, in the latest survey year."""
-    a = tempo("BUF107J", {1: lambda l: l == "1 persoana"})
-    years = sorted(int(re.search(r"\d{4}", r[1]).group()) for r in a)
-    year = years[-1]
-    spend = next(float(r[-1]) for r in a if str(year) in r[1])
-    b = tempo("BUF109J", {1: lambda l: "alimente si bauturi consumate" in l, 2: lambda l: l == "1 persoana",
+    """Monthly food and drinks of people living alone in the latest survey
+    year, and how many times the average per person that is."""
+    a = tempo("BUF107J", {1: lambda l: l in ("1 persoana", "Total")})
+    year = max(int(re.search(r"\d{4}", r[1]).group()) for r in a)
+    spend = {r[0]: float(r[-1]) for r in a if str(year) in r[1]}
+    b = tempo("BUF109J", {1: lambda l: "alimente si bauturi consumate" in l, 2: lambda l: l in ("1 persoana", "Total"),
                           3: lambda l: str(year) in l})
-    share = float(b[0][-1]) / 100
-    print(f"  Living alone {year}: {spend:.0f} lei a month, food and drinks {share:.1%}")
-    return spend, share, year
+    share = {r[1]: float(r[-1]) / 100 for r in b}
+    alone, average = (spend[k] * share[k] for k in ("1 persoana", "Total"))
+    print(f"  Food and drinks {year}, survey: {alone:.0f} lei living alone, {average:.0f} lei per person on average")
+    return alone, alone / average, year
+
+
+def national_food() -> tuple[float, int]:
+    """What the whole country spends on food, drinks and eating out, per
+    person a month (national accounts, latest year)."""
+    total: dict[str, list[float]] = {}
+    for item in ("CP01", "CP021", "CP111"):  # food, alcoholic drinks, restaurants and cafés
+        rows = eurostat_cells(f"nama_10_cp18?geo=RO&coicop18={item}&unit=CP_MNAC&lastTimePeriod=3&lang=en")
+        for k, v in rows.items():
+            total.setdefault(k[-1], []).append(v)
+    people = {k[-1]: v for k, v in eurostat_cells("demo_pjan?geo=RO&age=TOTAL&sex=T&lastTimePeriod=4&lang=en").items()}
+    year = max(y for y, v in total.items() if len(v) == 3 and y in people)
+    value = sum(total[year]) * 1e6 / people[year] / 12
+    print(f"  Food, drinks and eating out {year}, national accounts: {value:.0f} lei per person a month")
+    return value, int(year)
 
 
 def food_prices(year: int) -> tuple[float, tuple[int, int]] | None:
@@ -335,14 +354,15 @@ def main() -> None:
     food = attempt("Household budget survey", one_person_food)
     if food is None and keep.get("food"):
         food = tuple(keep["food"])
-    prices = attempt("Food prices", food_prices, food[2]) if food else None
+    nation = attempt("National accounts", national_food) or keep.get("nation")
+    prices = attempt("Food prices", food_prices, nation[1]) if nation else None
     if prices is None and keep.get("prices"):
         prices = (keep["prices"][0], tuple(keep["prices"][1]))
     age = attempt("Food spending by age", working_age_food) or keep.get("age")
     elec = attempt("Eurostat electricity", eurostat_price, "nrg_pc_204", "KWH1000-2499") or keep.get("elec")
     gas = attempt("Eurostat gas", eurostat_price, "nrg_pc_202", "GJ_LT20") or keep.get("gas")
     fx = attempt("ECB rate", euro_rate) or keep.get("fx") or (EUR_RON, "")
-    print(f"Wage {wage}; food {food}; prices {prices}; age {age}; electricity {elec}; gas {gas}; euro {fx}")
+    print(f"Wage {wage}; food {food}; nation {nation}; prices {prices}; age {age}; electricity {elec}; gas {gas}; euro {fx}")
 
     costs = {
         "util": {"value": 250, "type": "estimate", "note": {
@@ -360,21 +380,19 @@ def main() -> None:
             "en": "A monthly city bus pass, or a few tickets and taxi rides in a smaller town",
             "nl": "Een maandabonnement voor de stadsbus, of enkele tickets en taxiritten in een kleinere stad"}},
     }
-    if food:
-        spend, share, year = food
+    if food and nation and age:
+        _, alone, survey = food
+        average, year = nation
         up = prices[0] if prices else 1.0
-        when = f" at {en_month(prices[1])} prices" if prices else ""
-        when_nl = f" aan prijzen van {nl_month(prices[1])}" if prices else ""
-        factor = age[0] if age else 1.0
-        average = r10(spend * share * up)
-        # With the age correction it's our calculation, no longer a published average.
-        costs["food"] = {"value": r10(spend * share * up * factor), "type": "estimate" if age else "yearly", "note": {
-            "en": f"People living alone in Romania spend about {average:,} lei a month on food and drinks, eating out included "
-                  f"(INS household budget survey {year}){when}"
-                  + (". Over half of them are 65 or older and spend less, so we raised it to working age (Eurostat)" if age else ""),
-            "nl": f"Alleenwonenden in Roemenië geven ongeveer {num_nl(f'{average:,}')} lei per maand uit aan eten en drinken, uit eten inbegrepen "
-                  f"(INS-gezinsbudgetonderzoek {year}){when_nl}"
-                  + (". Meer dan de helft van hen is 65 of ouder en geeft minder uit, dus hebben we het verhoogd naar de werkende leeftijd (Eurostat)" if age else "")}}
+        when = f", at {en_month(prices[1])} prices" if prices else ""
+        when_nl = f", aan prijzen van {nl_month(prices[1])}" if prices else ""
+        costs["food"] = {"value": r50(average * up * alone * age[0]), "type": "estimate", "note": {
+            "en": f"All food, drinks and eating out in Romania comes to about {r10(average * up):,} lei a month per person, children included "
+                  f"(national accounts {year}{when}). Raised for a working-age adult living alone, who spends more than the average person (INS {survey}, Eurostat). "
+                  "Cooking everything at home costs less, about 1,000 to 1,500 lei",
+            "nl": f"Al het eten, drinken en uit eten in Roemenië komt neer op ongeveer {num_nl(f'{r10(average * up):,}')} lei per maand per persoon, kinderen inbegrepen "
+                  f"(nationale rekeningen {year}{when_nl}). Verhoogd voor een alleenwonende volwassene op werkende leeftijd, die meer uitgeeft dan gemiddeld (INS {survey}, Eurostat). "
+                  "Alles thuis koken kost minder, ongeveer 1.000 tot 1.500 lei"}}
     if elec and gas:
         monthly = (elec[0] * ELEC_KWH + gas[0] * GAS_KWH) / 12
         costs["energy"] = {"value": r10(monthly), "type": "estimate", "note": {
@@ -430,7 +448,10 @@ def main() -> None:
              "covers": f"Suggested salary: the average net monthly wage{f' ({en_month(wage[1])})' if wage else ''}"},
             {"name": "INS Romania, household budget survey (ABF, TEMPO BUF107J and BUF109J) and consumer prices (IAPC102)",
              "url": "http://statistici.insse.ro:8077/tempo-online/",
-             "covers": "What people living alone spend on food and drinks, brought to the latest food prices"},
+             "covers": "How food spending of people living alone compares with the average, and the latest food prices"},
+            {"name": "Eurostat national accounts: household consumption by purpose (nama_10_cp18)",
+             "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_cp18/default/table",
+             "covers": "Total spending on food, drinks and eating out in Romania"},
             {"name": "Eurostat household budget survey (hbs_exp_t135, hbs_str_t225)",
              "url": "https://ec.europa.eu/eurostat/databrowser/view/hbs_exp_t135/default/table",
              "covers": "Food spending by age, to bring the average for people living alone to working age"},
@@ -450,7 +471,7 @@ def main() -> None:
              "url": "https://www.storia.ro/",
              "covers": "Starting point for our rent estimates per city (not official)"},
         ],
-        "fetched": {"wage": wage, "food": food, "prices": prices, "age": age, "elec": elec, "gas": gas, "fx": fx},
+        "fetched": {"wage": wage, "food": food, "nation": nation, "prices": prices, "age": age, "elec": elec, "gas": gas, "fx": fx},
     }
     # Keep what visitors shared from the previous run; apply_shared.py refreshes it.
     for r in data["regions"]:
