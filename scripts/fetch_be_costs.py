@@ -59,7 +59,6 @@ def cells(query: str) -> dict[tuple, float]:
 
 
 FOOD = ("CP01", "CP021", "CP111")  # food, alcoholic drinks, restaurants and cafés
-HOUSEHOLD = 2.3  # people per household in Belgium in the survey year (Eurostat, EU-SILC)
 
 
 def food() -> tuple[int, int, str, str]:
@@ -67,12 +66,13 @@ def food() -> tuple[int, int, str, str]:
     groceries in it, the year of the accounts and the month of the prices."""
     spend = {(k[-1], h): v for k, v in cells("hbs_exp_t134?geo=BE&unit=PPS_HH").items() for h in ("A1", "TOTAL") if h in k}
     survey = max(y for y, _ in spend)
+    household = next(iter(cells(f"ilc_lvph01?geo=BE&time={survey}").values()))  # people per household
     alone = everyone = home = 0.0
     for item in FOOD:
         share = next(v for k, v in cells(f"hbs_str_t224?geo=BE&coicop={item}&time={survey}").items() if "A1" in k) / 1000
         total = next(iter(cells(f"hbs_str_t211?geo=BE&coicop={item}&time={survey}").values())) / 1000
         alone += spend[survey, "A1"] * share
-        everyone += spend[survey, "TOTAL"] * total / HOUSEHOLD
+        everyone += spend[survey, "TOTAL"] * total / household
         if item == "CP01":
             home = spend[survey, "A1"] * share
     ratio = alone / everyone
@@ -99,7 +99,7 @@ def food() -> tuple[int, int, str, str]:
         raise ValueError(f"unexpected ratio for people living alone: {ratio:.2f}")
     value = person * ratio * since(year)
     groceries = home * ppp / 12 * since(survey)
-    print(f"Food: €{person:.0f} per person in {year} x {ratio:.2f} living alone, prices {latest} -> €{value:.0f} a month, groceries €{groceries:.0f}")
+    print(f"Food: €{person:.0f} per person in {year} x {ratio:.2f} living alone ({household} people per household), prices {latest} -> €{value:.0f} a month, groceries €{groceries:.0f}")
     return round(value / 5) * 5, round(groceries / 5) * 5, year, latest
 
 

@@ -55,7 +55,7 @@ KWH = 150  # a month's electricity for one person in a small flat with a fan and
 
 # Food and non-alcoholic drinks (PHP 7,659,928 million) plus restaurants and
 # hotels (PHP 1,843,384 million) in 2025, per person (113.9 million) a month:
-# PSA, National Accounts of the Philippines, Q1 2026 publication, table 5.1.
+# PSA OpenSTAT, annual national accounts, table 2B/NA/AN/2HFCE/0142B5BHFA1.
 # This is an average over everyone. People living alone spend more than that,
 # but the survey is too incomplete to say how much, so we don't add it.
 NATIONAL_FOOD, NATIONAL_YEAR = 6953, "2025"
@@ -494,8 +494,8 @@ def main() -> None:
             {"name": "Philippine Statistics Authority, Family Income and Expenditure Survey 2023 (OpenSTAT)",
              "url": "https://openstat.psa.gov.ph/Database/Income-and-Consumption",
              "covers": "Spending of one-person families and the shares of food and transport, per region"},
-            {"name": "Philippine Statistics Authority, National Accounts (Q1 2026 publication)",
-             "url": "https://psa.gov.ph/system/files/nap/Q1%202026%20NAP%20Publication.pdf",
+            {"name": "Philippine Statistics Authority, Annual National Accounts",
+             "url": "https://openstat.psa.gov.ph/Database/Economic-Accounts/National-Accounts-of-the-Philippines/Annual-National-Accounts",
              "covers": "Total spending on food and eating out in 2025"},
             {"name": "Philippine Statistics Authority, Consumer Price Index 2018=100 (OpenSTAT)",
              "url": "https://openstat.psa.gov.ph/Database/Prices/Price-Indices",

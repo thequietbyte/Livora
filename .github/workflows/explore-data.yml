@@ -10,8 +10,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          python3 scripts/fetch_be_costs.py > /tmp/be 2>&1 & python3 scripts/fetch_ca_costs.py > /tmp/ca 2>&1 & python3 scripts/fetch_ph.py > /tmp/ph 2>&1 &
-          python3 scripts/fetch_kr_costs.py; wait; cat /tmp/be /tmp/ca /tmp/ph
+          python3 scripts/fetch_be_costs.py > /tmp/be 2>&1 & python3 scripts/fetch_ph.py > /tmp/ph 2>&1 & wait; cat /tmp/be /tmp/ph
+          curl -s "https://www150.statcan.gc.ca/n1/daily-quotidien/220713/dq220713a-eng.htm" | sed 's/<[^>]*>//g' | grep -i "household size\|persons per household\|people per household" || true
+          curl -sL "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDList=2021A000011124&GENDERList=1&STATISTICList=1&HEADERList=0" | sed 's/<[^>]*>//g' | grep -i -A8 "average household size" | grep -v '^\s*$' | head -8 || true
       - run: |
           git config user.name "livora-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
