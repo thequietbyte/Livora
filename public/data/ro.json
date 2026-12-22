@@ -36,11 +36,11 @@
    }
   },
   "internet": {
-   "value": 55,
+   "value": 45,
    "type": "estimate",
    "note": {
-    "en": "Home fibre from Digi, Orange or Vodafone (entry plans about 45 to 70 lei a month)",
-    "nl": "Glasvezel thuis bij Digi, Orange of Vodafone (instapformules ongeveer 45 tot 70 lei per maand)"
+    "en": "Home fibre from Digi, Orange or Vodafone (500 to 1,000 Mbps, about 35 to 70 lei a month)",
+    "nl": "Glasvezel thuis bij Digi, Orange of Vodafone (500 tot 1.000 Mbps, ongeveer 35 tot 70 lei per maand)"
    }
   },
   "mobile": {
@@ -52,11 +52,11 @@
    }
   },
   "food": {
-   "value": 890,
-   "type": "yearly",
+   "value": 950,
+   "type": "estimate",
    "note": {
-    "en": "People living alone in Romania spend 3,876 lei a month, 21.9% of it on food and drinks, eating out included (INS household budget survey 2025) at October 2026 prices",
-    "nl": "Alleenwonenden in Roemenië geven 3.876 lei per maand uit, waarvan 21,9% aan eten en drinken, uit eten inbegrepen (INS-gezinsbudgetonderzoek 2025) aan prijzen van oktober 2026"
+    "en": "People living alone in Romania spend about 890 lei a month on food and drinks, eating out included (INS household budget survey 2025) at October 2026 prices. Over half of them are 65 or older and spend less, so we raised it to working age (Eurostat)",
+    "nl": "Alleenwonenden in Roemenië geven ongeveer 890 lei per maand uit aan eten en drinken, uit eten inbegrepen (INS-gezinsbudgetonderzoek 2025) aan prijzen van oktober 2026. Meer dan de helft van hen is 65 of ouder en geeft minder uit, dus hebben we het verhoogd naar de werkende leeftijd (Eurostat)"
    }
   },
   "transport": {
@@ -210,11 +210,11 @@
    ],
    "costs": {
     "transport": {
-     "value": 210,
+     "value": 160,
      "type": "estimate",
      "note": {
-      "en": "Monthly pass for the metro, buses, trams and trains in Bucharest and Ilfov",
-      "nl": "Maandabonnement voor metro, bus, tram en trein in Boekarest en Ilfov"
+      "en": "Monthly pass for the metro, buses and trams in Bucharest and Ilfov",
+      "nl": "Maandabonnement voor metro, bus en tram in Boekarest en Ilfov"
      }
     }
    }
@@ -290,11 +290,11 @@
    ],
    "costs": {
     "transport": {
-     "value": 210,
+     "value": 160,
      "type": "estimate",
      "note": {
-      "en": "Monthly pass for the metro, buses, trams and trains in Bucharest and Ilfov",
-      "nl": "Maandabonnement voor metro, bus, tram en trein in Boekarest en Ilfov"
+      "en": "Monthly pass for the metro, buses and trams in Bucharest and Ilfov",
+      "nl": "Maandabonnement voor metro, bus en tram in Boekarest en Ilfov"
      }
     }
    }
@@ -356,7 +356,7 @@
       2900
      ],
      "costs": {
-      "transport": 110
+      "transport": 20
      }
     },
     {
@@ -461,7 +461,7 @@
       3100
      ],
      "costs": {
-      "transport": 160
+      "transport": 110
      }
     },
     {
@@ -564,7 +564,7 @@
       4050
      ],
      "costs": {
-      "transport": 120
+      "transport": 110
      }
     },
     {
@@ -694,7 +694,7 @@
       4650
      ],
      "costs": {
-      "transport": 120
+      "transport": 213
      }
     },
     {
@@ -706,7 +706,7 @@
       3700
      ],
      "costs": {
-      "transport": 120
+      "transport": 213
      }
     },
     {
@@ -752,7 +752,7 @@
       3850
      ],
      "costs": {
-      "transport": 120
+      "transport": 150
      }
     },
     {
@@ -1074,7 +1074,7 @@
       3550
      ],
      "costs": {
-      "transport": 120
+      "transport": 130
      }
     },
     {
@@ -1236,7 +1236,7 @@
       3250
      ],
      "costs": {
-      "transport": 110
+      "transport": 131
      }
     },
     {
@@ -1323,7 +1323,7 @@
       3250
      ],
      "costs": {
-      "transport": 110
+      "transport": 90
      }
     },
     {
@@ -1437,7 +1437,7 @@
       3500
      ],
      "costs": {
-      "transport": 130
+      "transport": 160
      }
     },
     {
@@ -1449,7 +1449,7 @@
       3500
      ],
      "costs": {
-      "transport": 130
+      "transport": 160
      }
     },
     {
@@ -1461,7 +1461,7 @@
       3250
      ],
      "costs": {
-      "transport": 130
+      "transport": 160
      }
     },
     {
@@ -1577,7 +1577,7 @@
   }
  ],
  "sample": false,
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "sources": [
   {
    "name": "INS Romania, TEMPO-Online: average net wage (FOM106G)",
@@ -1588,6 +1588,11 @@
    "name": "INS Romania, household budget survey (ABF, TEMPO BUF107J and BUF109J) and consumer prices (IAPC102)",
    "url": "http://statistici.insse.ro:8077/tempo-online/",
    "covers": "What people living alone spend on food and drinks, brought to the latest food prices"
+  },
+  {
+   "name": "Eurostat household budget survey (hbs_exp_t135, hbs_str_t225)",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/hbs_exp_t135/default/table",
+   "covers": "Food spending by age, to bring the average for people living alone to working age"
   },
   {
    "name": "Eurostat: electricity and gas prices for household consumers (nrg_pc_204, nrg_pc_202)",
@@ -1615,7 +1620,7 @@
   ],
   "food": [
    3876.36,
-   0.219,
+   0.21899999999999997,
    2025
   ],
   "prices": [
@@ -1624,6 +1629,10 @@
     2026,
     10
    ]
+  ],
+  "age": [
+   1.0736652468290397,
+   "2020"
   ],
   "elec": [
    1.4856,
@@ -1634,8 +1643,8 @@
    "2026-S1"
   ],
   "fx": [
-   5.3497,
-   "2026-12-18"
+   5.3488,
+   "2026-12-21"
   ]
  }
 }
