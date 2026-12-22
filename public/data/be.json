@@ -52,11 +52,11 @@
    }
   },
   "food": {
-   "value": 385,
-   "type": "yearly",
+   "value": 590,
+   "type": "estimate",
    "note": {
-    "en": "What people living alone in Belgium spend on groceries (household budget survey 2020, Eurostat), at 2026-11 food prices. Eating out not included",
-    "nl": "Wat alleenwonenden in België uitgeven aan boodschappen (huishoudbudgetonderzoek 2020, Eurostat), aan voedingsprijzen van 2026-11. Uit eten niet inbegrepen"
+    "en": "Food, drinks and eating out for one person living alone, from what Belgium spends in total (national accounts 2025, Eurostat), at 2026-11 prices. If you always cook at home, count on about €385",
+    "nl": "Eten, drinken en uit eten voor één alleenwonende, op basis van wat heel België uitgeeft (nationale rekeningen 2025, Eurostat), aan prijzen van 2026-11. Kook je altijd thuis, reken dan op ongeveer €385"
    }
   },
   "transport": {
@@ -25057,16 +25057,6 @@
    "covers": "Mortgage rate, fixed for over 10 years (2026-10)"
   },
   {
-   "name": "Eurostat: household budget survey, price levels and food prices (hbs_exp_t134, hbs_str_t224, prc_ppp_ind_1, prc_hicp_minr)",
-   "url": "https://ec.europa.eu/eurostat/databrowser/view/hbs_exp_t134/default/table",
-   "covers": "Groceries for people living alone"
-  },
-  {
-   "name": "Eurostat: electricity and gas prices for household consumers (nrg_pc_204, nrg_pc_202)",
-   "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table",
-   "covers": "Energy prices per kWh in Belgium (2026-S1)"
-  },
-  {
    "name": "Water rates in Flanders, Brussels and Wallonia (2026)",
    "url": "https://callmepower.be/fr/eau/prix",
    "covers": "Water for one person"
@@ -25095,6 +25085,16 @@
    "name": "De Lijn, STIB/MIVB and TEC fares (2026)",
    "url": "https://www.delijn.be/nl/content/vervoerbewijzen/abonnementen/omnipas/",
    "covers": "Monthly public transport pass"
+  },
+  {
+   "name": "Eurostat: national accounts, household budget survey and food prices (nama_10_cp18, hbs_exp_t134, prc_hicp_minr)",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_cp18/default/table",
+   "covers": "Food, drinks and eating out for people living alone"
+  },
+  {
+   "name": "Eurostat: electricity and gas prices for household consumers (nrg_pc_204, nrg_pc_202)",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table",
+   "covers": "Energy prices per kWh in Belgium (2026-S1)"
   }
  ],
  "homeTypes": [

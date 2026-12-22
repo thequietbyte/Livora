@@ -48,7 +48,7 @@
    }
   },
   "food": {
-   "value": 6000,
+   "value": 7000,
    "type": "estimate"
   },
   "transport": {
@@ -158,11 +158,11 @@
    "deposit": 2,
    "costs": {
     "food": {
-     "value": 7300,
-     "type": "yearly",
+     "value": 11400,
+     "type": "estimate",
      "note": {
-      "en": "People living alone in Metro Manila (NCR) spend PHP 285,630 a year; families there spend 27.8% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
-      "nl": "Alleenwonenden in Metro Manila (NCR) geven PHP 285.630 per jaar uit; gezinnen daar besteden 27,8% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+      "en": "Food and eating out per person: the country's total spending (PSA national accounts 2025), adjusted to how much people in Metro Manila (NCR) spend on food compared with other regions at November 2026 prices. If you always cook at home, it can be well below this",
+      "nl": "Eten en uit eten per persoon: wat het hele land uitgeeft (nationale rekeningen 2025 van PSA), aangepast aan hoeveel mensen in Metro Manila (NCR) aan eten uitgeven tegenover andere regio's aan prijzen van november 2026. Kook je altijd thuis, dan kan het flink lager liggen"
      }
     },
     "transport": {
@@ -344,11 +344,11 @@
    "deposit": 2,
    "costs": {
     "food": {
-     "value": 4800,
-     "type": "yearly",
+     "value": 7400,
+     "type": "estimate",
      "note": {
-      "en": "People living alone in Cordillera (CAR) spend PHP 136,830 a year; families there spend 36.6% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
-      "nl": "Alleenwonenden in Cordillera (CAR) geven PHP 136.830 per jaar uit; gezinnen daar besteden 36,6% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+      "en": "Food and eating out per person: the country's total spending (PSA national accounts 2025), adjusted to how much people in Cordillera (CAR) spend on food compared with other regions at November 2026 prices. If you always cook at home, it can be well below this",
+      "nl": "Eten en uit eten per persoon: wat het hele land uitgeeft (nationale rekeningen 2025 van PSA), aangepast aan hoeveel mensen in Cordillera (CAR) aan eten uitgeven tegenover andere regio's aan prijzen van november 2026. Kook je altijd thuis, dan kan het flink lager liggen"
      }
     },
     "transport": {
@@ -413,11 +413,11 @@
    "deposit": 2,
    "costs": {
     "food": {
-     "value": 4200,
-     "type": "yearly",
+     "value": 6600,
+     "type": "estimate",
      "note": {
-      "en": "People living alone in Ilocos Region (I) spend PHP 122,860 a year; families there spend 36.8% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
-      "nl": "Alleenwonenden in Ilocos Region (I) geven PHP 122.860 per jaar uit; gezinnen daar besteden 36,8% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+      "en": "Food and eating out per person: the country's total spending (PSA national accounts 2025), adjusted to how much people in Ilocos Region (I) spend on food compared with other regions at November 2026 prices. If you always cook at home, it can be well below this",
+      "nl": "Eten en uit eten per persoon: wat het hele land uitgeeft (nationale rekeningen 2025 van PSA), aangepast aan hoeveel mensen in Ilocos Region (I) aan eten uitgeven tegenover andere regio's aan prijzen van november 2026. Kook je altijd thuis, dan kan het flink lager liggen"
      }
     },
     "transport": {
@@ -500,11 +500,11 @@
    "deposit": 2,
    "costs": {
     "food": {
-     "value": 3700,
-     "type": "yearly",
+     "value": 5800,
+     "type": "estimate",
      "note": {
-      "en": "People living alone in Cagayan Valley (II) spend PHP 107,880 a year; families there spend 37.1% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
-      "nl": "Alleenwonenden in Cagayan Valley (II) geven PHP 107.880 per jaar uit; gezinnen daar besteden 37,1% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+      "en": "Food and eating out per person: the country's total spending (PSA national accounts 2025), adjusted to how much people in Cagayan Valley (II) spend on food compared with other regions at November 2026 prices. If you always cook at home, it can be well below this",
+      "nl": "Eten en uit eten per persoon: wat het hele land uitgeeft (nationale rekeningen 2025 van PSA), aangepast aan hoeveel mensen in Cagayan Valley (II) aan eten uitgeven tegenover andere regio's aan prijzen van november 2026. Kook je altijd thuis, dan kan het flink lager liggen"
      }
     },
     "transport": {
@@ -578,11 +578,11 @@
    "deposit": 2,
    "costs": {
     "food": {
-     "value": 5400,
-     "type": "yearly",
+     "value": 8400,
+     "type": "estimate",
      "note": {
-      "en": "People living alone in Central Luzon (III) spend PHP 164,070 a year; families there spend 35.6% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
-      "nl": "Alleenwonenden in Central Luzon (III) geven PHP 164.070 per jaar uit; gezinnen daar besteden 35,6% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+      "en": "Food and eating out per person: the country's total spending (PSA national accounts 2025), adjusted to how much people in Central Luzon (III) spend on food compared with other regions at November 2026 prices. If you always cook at home, it can be well below this",
+      "nl": "Eten en uit eten per persoon: wat het hele land uitgeeft (nationale rekeningen 2025 van PSA), aangepast aan hoeveel mensen in Central Luzon (III) aan eten uitgeven tegenover andere regio's aan prijzen van november 2026. Kook je altijd thuis, dan kan het flink lager liggen"
      }
     },
     "transport": {
@@ -701,11 +701,11 @@
    "deposit": 2,
    "costs": {
     "food": {
-     "value": 4700,
-     "type": "yearly",
+     "value": 7300,
+     "type": "estimate",
      "note": {
-      "en": "People living alone in Calabarzon (IV-A) spend PHP 157,880 a year; families there spend 32.5% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
-      "nl": "Alleenwonenden in Calabarzon (IV-A) geven PHP 157.880 per jaar uit; gezinnen daar besteden 32,5% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+      "en": "Food and eating out per person: the country's total spending (PSA national accounts 2025), adjusted to how much people in Calabarzon (IV-A) spend on food compared with other regions at November 2026 prices. If you always cook at home, it can be well below this",
+      "nl": "Eten en uit eten per persoon: wat het hele land uitgeeft (nationale rekeningen 2025 van PSA), aangepast aan hoeveel mensen in Calabarzon (IV-A) aan eten uitgeven tegenover andere regio's aan prijzen van november 2026. Kook je altijd thuis, dan kan het flink lager liggen"
      }
     },
     "transport": {
@@ -869,11 +869,11 @@
    "deposit": 2,
    "costs": {
     "food": {
-     "value": 3700,
-     "type": "yearly",
+     "value": 5800,
+     "type": "estimate",
      "note": {
-      "en": "People living alone in Mimaropa (IV-B) spend PHP 103,160 a year; families there spend 39.2% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
-      "nl": "Alleenwonenden in Mimaropa (IV-B) geven PHP 103.160 per jaar uit; gezinnen daar besteden 39,2% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+      "en": "Food and eating out per person: the country's total spending (PSA national accounts 2025), adjusted to how much people in Mimaropa (IV-B) spend on food compared with other regions at November 2026 prices. If you always cook at home, it can be well below this",
+      "nl": "Eten en uit eten per persoon: wat het hele land uitgeeft (nationale rekeningen 2025 van PSA), aangepast aan hoeveel mensen in Mimaropa (IV-B) aan eten uitgeven tegenover andere regio's aan prijzen van november 2026. Kook je altijd thuis, dan kan het flink lager liggen"
      }
     },
     "transport": {
@@ -929,11 +929,11 @@
    "deposit": 2,
    "costs": {
     "food": {
-     "value": 3900,
-     "type": "yearly",
+     "value": 6000,
+     "type": "estimate",
      "note": {
-      "en": "People living alone in Bicol Region (V) spend PHP 101,290 a year; families there spend 41.0% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
-      "nl": "Alleenwonenden in Bicol Region (V) geven PHP 101.290 per jaar uit; gezinnen daar besteden 41,0% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+      "en": "Food and eating out per person: the country's total spending (PSA national accounts 2025), adjusted to how much people in Bicol Region (V) spend on food compared with other regions at November 2026 prices. If you always cook at home, it can be well below this",
+      "nl": "Eten en uit eten per persoon: wat het hele land uitgeeft (nationale rekeningen 2025 van PSA), aangepast aan hoeveel mensen in Bicol Region (V) aan eten uitgeven tegenover andere regio's aan prijzen van november 2026. Kook je altijd thuis, dan kan het flink lager liggen"
      }
     },
     "transport": {
@@ -1007,11 +1007,11 @@
    "deposit": 2,
    "costs": {
     "food": {
-     "value": 3700,
-     "type": "yearly",
+     "value": 5800,
+     "type": "estimate",
      "note": {
-      "en": "People living alone in Western Visayas (VI) spend PHP 105,740 a year; families there spend 37.8% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
-      "nl": "Alleenwonenden in Western Visayas (VI) geven PHP 105.740 per jaar uit; gezinnen daar besteden 37,8% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+      "en": "Food and eating out per person: the country's total spending (PSA national accounts 2025), adjusted to how much people in Western Visayas (VI) spend on food compared with other regions at November 2026 prices. If you always cook at home, it can be well below this",
+      "nl": "Eten en uit eten per persoon: wat het hele land uitgeeft (nationale rekeningen 2025 van PSA), aangepast aan hoeveel mensen in Western Visayas (VI) aan eten uitgeven tegenover andere regio's aan prijzen van november 2026. Kook je altijd thuis, dan kan het flink lager liggen"
      }
     },
     "transport": {
@@ -1076,11 +1076,11 @@
    "deposit": 2,
    "costs": {
     "food": {
-     "value": 3800,
-     "type": "yearly",
+     "value": 6100,
+     "type": "estimate",
      "note": {
-      "en": "People living alone in Negros Island Region (NIR) spend PHP 109,010 a year; families there spend 38.9% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
-      "nl": "Alleenwonenden in Negros Island Region (NIR) geven PHP 109.010 per jaar uit; gezinnen daar besteden 38,9% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+      "en": "Food and eating out per person: the country's total spending (PSA national accounts 2025), adjusted to how much people in Negros Island Region (NIR) spend on food compared with other regions at November 2026 prices. If you always cook at home, it can be well below this",
+      "nl": "Eten en uit eten per persoon: wat het hele land uitgeeft (nationale rekeningen 2025 van PSA), aangepast aan hoeveel mensen in Negros Island Region (NIR) aan eten uitgeven tegenover andere regio's aan prijzen van november 2026. Kook je altijd thuis, dan kan het flink lager liggen"
      }
     },
     "transport": {
@@ -1145,11 +1145,11 @@
    "deposit": 2,
    "costs": {
     "food": {
-     "value": 4200,
-     "type": "yearly",
+     "value": 6400,
+     "type": "estimate",
      "note": {
-      "en": "People living alone in Central Visayas (VII) spend PHP 111,280 a year; families there spend 37.4% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
-      "nl": "Alleenwonenden in Central Visayas (VII) geven PHP 111.280 per jaar uit; gezinnen daar besteden 37,4% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+      "en": "Food and eating out per person: the country's total spending (PSA national accounts 2025), adjusted to how much people in Central Visayas (VII) spend on food compared with other regions at November 2026 prices. If you always cook at home, it can be well below this",
+      "nl": "Eten en uit eten per persoon: wat het hele land uitgeeft (nationale rekeningen 2025 van PSA), aangepast aan hoeveel mensen in Central Visayas (VII) aan eten uitgeven tegenover andere regio's aan prijzen van november 2026. Kook je altijd thuis, dan kan het flink lager liggen"
      }
     },
     "transport": {
@@ -1232,11 +1232,11 @@
    "deposit": 2,
    "costs": {
     "food": {
-     "value": 3800,
-     "type": "yearly",
+     "value": 6000,
+     "type": "estimate",
      "note": {
-      "en": "People living alone in Eastern Visayas (VIII) spend PHP 97,150 a year; families there spend 42.5% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
-      "nl": "Alleenwonenden in Eastern Visayas (VIII) geven PHP 97.150 per jaar uit; gezinnen daar besteden 42,5% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+      "en": "Food and eating out per person: the country's total spending (PSA national accounts 2025), adjusted to how much people in Eastern Visayas (VIII) spend on food compared with other regions at November 2026 prices. If you always cook at home, it can be well below this",
+      "nl": "Eten en uit eten per persoon: wat het hele land uitgeeft (nationale rekeningen 2025 van PSA), aangepast aan hoeveel mensen in Eastern Visayas (VIII) aan eten uitgeven tegenover andere regio's aan prijzen van november 2026. Kook je altijd thuis, dan kan het flink lager liggen"
      }
     },
     "transport": {
@@ -1310,11 +1310,11 @@
    "deposit": 2,
    "costs": {
     "food": {
-     "value": 4000,
-     "type": "yearly",
+     "value": 6400,
+     "type": "estimate",
      "note": {
-      "en": "People living alone in Zamboanga Peninsula (IX) spend PHP 100,980 a year; families there spend 42.7% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
-      "nl": "Alleenwonenden in Zamboanga Peninsula (IX) geven PHP 100.980 per jaar uit; gezinnen daar besteden 42,7% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+      "en": "Food and eating out per person: the country's total spending (PSA national accounts 2025), adjusted to how much people in Zamboanga Peninsula (IX) spend on food compared with other regions at November 2026 prices. If you always cook at home, it can be well below this",
+      "nl": "Eten en uit eten per persoon: wat het hele land uitgeeft (nationale rekeningen 2025 van PSA), aangepast aan hoeveel mensen in Zamboanga Peninsula (IX) aan eten uitgeven tegenover andere regio's aan prijzen van november 2026. Kook je altijd thuis, dan kan het flink lager liggen"
      }
     },
     "transport": {
@@ -1379,11 +1379,11 @@
    "deposit": 2,
    "costs": {
     "food": {
-     "value": 3700,
-     "type": "yearly",
+     "value": 5900,
+     "type": "estimate",
      "note": {
-      "en": "People living alone in Northern Mindanao (X) spend PHP 106,200 a year; families there spend 38.9% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
-      "nl": "Alleenwonenden in Northern Mindanao (X) geven PHP 106.200 per jaar uit; gezinnen daar besteden 38,9% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+      "en": "Food and eating out per person: the country's total spending (PSA national accounts 2025), adjusted to how much people in Northern Mindanao (X) spend on food compared with other regions at November 2026 prices. If you always cook at home, it can be well below this",
+      "nl": "Eten en uit eten per persoon: wat het hele land uitgeeft (nationale rekeningen 2025 van PSA), aangepast aan hoeveel mensen in Northern Mindanao (X) aan eten uitgeven tegenover andere regio's aan prijzen van november 2026. Kook je altijd thuis, dan kan het flink lager liggen"
      }
     },
     "transport": {
@@ -1457,11 +1457,11 @@
    "deposit": 2,
    "costs": {
     "food": {
-     "value": 3900,
-     "type": "yearly",
+     "value": 6100,
+     "type": "estimate",
      "note": {
-      "en": "People living alone in Davao Region (XI) spend PHP 111,750 a year; families there spend 36.7% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
-      "nl": "Alleenwonenden in Davao Region (XI) geven PHP 111.750 per jaar uit; gezinnen daar besteden 36,7% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+      "en": "Food and eating out per person: the country's total spending (PSA national accounts 2025), adjusted to how much people in Davao Region (XI) spend on food compared with other regions at November 2026 prices. If you always cook at home, it can be well below this",
+      "nl": "Eten en uit eten per persoon: wat het hele land uitgeeft (nationale rekeningen 2025 van PSA), aangepast aan hoeveel mensen in Davao Region (XI) aan eten uitgeven tegenover andere regio's aan prijzen van november 2026. Kook je altijd thuis, dan kan het flink lager liggen"
      }
     },
     "transport": {
@@ -1544,11 +1544,11 @@
    "deposit": 2,
    "costs": {
     "food": {
-     "value": 3400,
-     "type": "yearly",
+     "value": 5500,
+     "type": "estimate",
      "note": {
-      "en": "People living alone in Soccsksargen (XII) spend PHP 97,550 a year; families there spend 38.7% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
-      "nl": "Alleenwonenden in Soccsksargen (XII) geven PHP 97.550 per jaar uit; gezinnen daar besteden 38,7% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+      "en": "Food and eating out per person: the country's total spending (PSA national accounts 2025), adjusted to how much people in Soccsksargen (XII) spend on food compared with other regions at November 2026 prices. If you always cook at home, it can be well below this",
+      "nl": "Eten en uit eten per persoon: wat het hele land uitgeeft (nationale rekeningen 2025 van PSA), aangepast aan hoeveel mensen in Soccsksargen (XII) aan eten uitgeven tegenover andere regio's aan prijzen van november 2026. Kook je altijd thuis, dan kan het flink lager liggen"
      }
     },
     "transport": {
@@ -1613,11 +1613,11 @@
    "deposit": 2,
    "costs": {
     "food": {
-     "value": 4400,
-     "type": "yearly",
+     "value": 7000,
+     "type": "estimate",
      "note": {
-      "en": "People living alone in Caraga (XIII) spend PHP 110,060 a year; families there spend 42.5% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
-      "nl": "Alleenwonenden in Caraga (XIII) geven PHP 110.060 per jaar uit; gezinnen daar besteden 42,5% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+      "en": "Food and eating out per person: the country's total spending (PSA national accounts 2025), adjusted to how much people in Caraga (XIII) spend on food compared with other regions at November 2026 prices. If you always cook at home, it can be well below this",
+      "nl": "Eten en uit eten per persoon: wat het hele land uitgeeft (nationale rekeningen 2025 van PSA), aangepast aan hoeveel mensen in Caraga (XIII) aan eten uitgeven tegenover andere regio's aan prijzen van november 2026. Kook je altijd thuis, dan kan het flink lager liggen"
      }
     },
     "transport": {
@@ -1691,11 +1691,11 @@
    "deposit": 2,
    "costs": {
     "food": {
-     "value": 5200,
-     "type": "yearly",
+     "value": 8400,
+     "type": "estimate",
      "note": {
-      "en": "People living alone in Bangsamoro (BARMM) spend PHP 102,030 a year; families there spend 54.3% of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023) at November 2026 prices",
-      "nl": "Alleenwonenden in Bangsamoro (BARMM) geven PHP 102.030 per jaar uit; gezinnen daar besteden 54,3% van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023) aan prijzen van november 2026"
+      "en": "Food and eating out per person: the country's total spending (PSA national accounts 2025), adjusted to how much people in Bangsamoro (BARMM) spend on food compared with other regions at November 2026 prices. If you always cook at home, it can be well below this",
+      "nl": "Eten en uit eten per persoon: wat het hele land uitgeeft (nationale rekeningen 2025 van PSA), aangepast aan hoeveel mensen in Bangsamoro (BARMM) aan eten uitgeven tegenover andere regio's aan prijzen van november 2026. Kook je altijd thuis, dan kan het flink lager liggen"
      }
     },
     "transport": {
@@ -1756,12 +1756,17 @@
   }
  ],
  "sample": false,
- "updated": "2026-12-20",
+ "updated": "2026-12-22",
  "sources": [
   {
    "name": "Philippine Statistics Authority, Family Income and Expenditure Survey 2023 (OpenSTAT)",
    "url": "https://openstat.psa.gov.ph/Database/Income-and-Consumption",
    "covers": "Spending of one-person families and the shares of food and transport, per region"
+  },
+  {
+   "name": "Philippine Statistics Authority, National Accounts (Q1 2026 publication)",
+   "url": "https://psa.gov.ph/system/files/nap/Q1%202026%20NAP%20Publication.pdf",
+   "covers": "Total spending on food and eating out in 2025"
   },
   {
    "name": "Philippine Statistics Authority, Consumer Price Index 2018=100 (OpenSTAT)",
