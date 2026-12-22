@@ -59,9 +59,9 @@ KWH = 150  # a month's electricity for one person in a small flat with a fan and
 # This is an average over everyone. People living alone spend more than that,
 # but the survey is too incomplete to say how much, so we don't add it.
 NATIONAL_FOOD, NATIONAL_YEAR = 6953, "2025"
-# Millions of people (2024 census, rounded), to average the regions.
+# Millions of people (2024 census, PSA; Sulu under BARMM, as in the survey), to average the regions.
 PEOPLE = {"ncr": 14.0, "car": 1.8, "ilocos": 5.3, "cagayan-valley": 3.8, "central-luzon": 13.0, "calabarzon": 16.9,
-          "mimaropa": 3.3, "bicol": 6.1, "western-visayas": 4.9, "negros": 4.9, "central-visayas": 6.6,
+          "mimaropa": 3.2, "bicol": 6.1, "western-visayas": 4.9, "negros": 4.9, "central-visayas": 6.6,
           "eastern-visayas": 4.6, "zamboanga": 3.9, "northern-mindanao": 5.2, "davao": 5.4, "soccsksargen": 4.5,
           "caraga": 2.9, "barmm": 5.7}
 

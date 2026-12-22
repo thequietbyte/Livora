@@ -55,7 +55,7 @@ GROCERIES = "Food purchased from stores"
 # The same spending in the national accounts.
 ACCOUNT_LINES = ["Food and non-alcoholic beverages", "Alcoholic beverages",
                  "Food and non-alcoholic beverage services", "Alcoholic beverage services"]
-HOUSEHOLD = 2.4  # people per household (2021 Census)
+HOUSEHOLD = 2.4  # people per household (2021 Census, Census Profile)
 # Price index used to bring each line to today's prices (first one that exists).
 CPI_ITEM = {
     "util": ["Tenants' insurance premiums", "All-items"],
