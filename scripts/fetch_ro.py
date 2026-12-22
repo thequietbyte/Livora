@@ -11,6 +11,10 @@ Official, fetched here:
       alone spend a month and the share that goes to food and drinks;
     - IAPC102: harmonised consumer prices (2025=100), to bring the 2025
       survey figure to the latest month's food prices.
+  * Eurostat household budget survey (hbs_exp_t135, hbs_str_t225): how much
+    more households under 60 spend on food than older ones. More than half of
+    the people living alone in Romania are 65 or over, which pulls the
+    average above down; this brings it to someone of working age.
   * Eurostat (open API): electricity and gas prices households pay per kWh,
     all taxes and network costs included, latest half-year, in lei.
   * European Central Bank: the euro rate, since Romanian landlords ask rents
@@ -31,6 +35,7 @@ Usage: python3 scripts/fetch_ro.py
 
 from __future__ import annotations
 
+import itertools
 import json
 import re
 import sys
@@ -103,11 +108,17 @@ REGIONS = [
     ("vrancea", "Vrancea", [("Focșani", 300), ("Adjud", 200)]),
 ]
 
-# A monthly public transport pass, lei (2026 fares, our estimate per place).
-TRANSPORT = {"bucuresti": 210, "ilfov": 210}
-TRANSPORT_CITY = {"Cluj-Napoca": 120, "Florești": 120, "Timișoara": 130, "Dumbrăvița": 130, "Giroc": 130,
-                  "Iași": 120, "Brașov": 120, "Constanța": 120, "Oradea": 160, "Sibiu": 110, "Craiova": 110,
-                  "Galați": 110, "Ploiești": 110, "Arad": 110}
+# Share of the people living alone who are 65 or over (INS living conditions
+# survey, 2023), used to take their lower food spending out of the average.
+ALONE_65 = 0.563
+UNDER_60 = ("Y_LT30", "Y30-44", "Y45-59")
+
+# A monthly public transport pass for all city lines, lei: published full
+# fares in late 2026. Craiova and Galați are our own estimates.
+TRANSPORT = {"bucuresti": 160, "ilfov": 160}
+TRANSPORT_CITY = {"Cluj-Napoca": 213, "Florești": 213, "Timișoara": 160, "Dumbrăvița": 160, "Giroc": 160,
+                  "Iași": 130, "Brașov": 110, "Constanța": 150, "Oradea": 110, "Sibiu": 90, "Craiova": 110,
+                  "Galați": 110, "Ploiești": 131, "Arad": 20}
 TRANSPORT_TOWN = 90  # other towns: a city pass, or a few bus tickets and taxi rides
 
 MONTHS_RO = ["ianuarie", "februarie", "martie", "aprilie", "mai", "iunie", "iulie", "august",
@@ -192,6 +203,35 @@ def food_prices(year: int) -> tuple[float, tuple[int, int]] | None:
     latest = max(series)
     print(f"  Food prices {latest}: {series[latest]} vs {year} average {sum(base) / 12:.2f}")
     return series[latest] / (sum(base) / 12), latest
+
+
+def eurostat_cells(query: str) -> dict[tuple, float]:
+    """{(code of each dimension...): value} of a Eurostat table."""
+    d = json.loads(http(EUROSTAT + query))
+    cats = []
+    for dim in d["id"]:
+        index = d["dimension"][dim]["category"]["index"]
+        cats.append(sorted(index, key=index.get))
+    return {codes: float(d["value"][str(i)]) for i, codes in enumerate(itertools.product(*cats)) if str(i) in d["value"]}
+
+
+def working_age_food() -> tuple[float, str]:
+    """How much more someone of working age living alone spends on food than
+    the average person living alone, from food spending per adult by age."""
+    spend = eurostat_cells("hbs_exp_t135?geo=RO&unit=PPS_AE&lastTimePeriod=1&lang=en")
+    year = max(k[-1] for k in spend)
+    per_adult = {k[1]: v for k, v in spend.items() if k[-1] == year}
+    share: dict[str, float] = {}
+    for item in ("CP01", "CP11"):  # food at home, and eating out
+        for k, v in eurostat_cells(f"hbs_str_t225?geo=RO&coicop={item}&time={year}&lang=en").items():
+            share[k[1]] = share.get(k[1], 0) + v / 1000
+    food = {age: per_adult[age] * share[age] for age in (*UNDER_60, "Y_GE60")}
+    older = food["Y_GE60"] / (sum(food[a] for a in UNDER_60) / len(UNDER_60))
+    factor = 1 / (ALONE_65 * older + 1 - ALONE_65)
+    if not 1 <= factor <= 1.3:
+        raise ValueError(f"unexpected age gap in food spending: {factor:.3f}")
+    print(f"  Food spending {year}: over 60 at {older:.1%} of under 60, so working age is {factor:.3f} times the average")
+    return factor, year
 
 
 def eurostat_price(dataset: str, band: str) -> tuple[float, str]:
@@ -298,19 +338,20 @@ def main() -> None:
     prices = attempt("Food prices", food_prices, food[2]) if food else None
     if prices is None and keep.get("prices"):
         prices = (keep["prices"][0], tuple(keep["prices"][1]))
+    age = attempt("Food spending by age", working_age_food) or keep.get("age")
     elec = attempt("Eurostat electricity", eurostat_price, "nrg_pc_204", "KWH1000-2499") or keep.get("elec")
     gas = attempt("Eurostat gas", eurostat_price, "nrg_pc_202", "GJ_LT20") or keep.get("gas")
     fx = attempt("ECB rate", euro_rate) or keep.get("fx") or (EUR_RON, "")
-    print(f"Wage {wage}; food {food}; prices {prices}; electricity {elec}; gas {gas}; euro {fx}")
+    print(f"Wage {wage}; food {food}; prices {prices}; age {age}; electricity {elec}; gas {gas}; euro {fx}")
 
     costs = {
         "util": {"value": 180, "type": "estimate", "note": {
             "en": "Building fees (întreținere) for one person: water and sewage, rubbish collection, cleaning, lift and the repair fund",
             "nl": "Gemeenschappelijke kosten (întreținere) voor één persoon: water en riolering, afvalophaling, schoonmaak, lift en het herstelfonds"}},
         "energy": {"value": 320, "type": "estimate"},
-        "internet": {"value": 55, "type": "estimate", "note": {
-            "en": "Home fibre from Digi, Orange or Vodafone (entry plans about 45 to 70 lei a month)",
-            "nl": "Glasvezel thuis bij Digi, Orange of Vodafone (instapformules ongeveer 45 tot 70 lei per maand)"}},
+        "internet": {"value": 45, "type": "estimate", "note": {
+            "en": "Home fibre from Digi, Orange or Vodafone (500 to 1,000 Mbps, about 35 to 70 lei a month)",
+            "nl": "Glasvezel thuis bij Digi, Orange of Vodafone (500 tot 1.000 Mbps, ongeveer 35 tot 70 lei per maand)"}},
         "mobile": {"value": 30, "type": "estimate", "note": {
             "en": "A basic plan with unlimited calls and plenty of data (Digi from about 5 euros, others 6 to 9 euros)",
             "nl": "Een basisabonnement met onbeperkt bellen en ruim data (Digi vanaf ongeveer 5 euro, andere 6 tot 9 euro)"}},
@@ -324,11 +365,16 @@ def main() -> None:
         up = prices[0] if prices else 1.0
         when = f" at {en_month(prices[1])} prices" if prices else ""
         when_nl = f" aan prijzen van {nl_month(prices[1])}" if prices else ""
-        costs["food"] = {"value": r10(spend * share * up), "type": "yearly", "note": {
-            "en": f"People living alone in Romania spend {spend:,.0f} lei a month, {share:.1%} of it on food and drinks, "
-                  f"eating out included (INS household budget survey {year}){when}",
-            "nl": f"Alleenwonenden in Roemenië geven {num_nl(f'{spend:,.0f}')} lei per maand uit, waarvan {num_nl(f'{share:.1%}')} aan eten en drinken, "
-                  f"uit eten inbegrepen (INS-gezinsbudgetonderzoek {year}){when_nl}"}}
+        factor = age[0] if age else 1.0
+        average = r10(spend * share * up)
+        # With the age correction it's our calculation, no longer a published average.
+        costs["food"] = {"value": r10(spend * share * up * factor), "type": "estimate" if age else "yearly", "note": {
+            "en": f"People living alone in Romania spend about {average:,} lei a month on food and drinks, eating out included "
+                  f"(INS household budget survey {year}){when}"
+                  + (". Over half of them are 65 or older and spend less, so we raised it to working age (Eurostat)" if age else ""),
+            "nl": f"Alleenwonenden in Roemenië geven ongeveer {num_nl(f'{average:,}')} lei per maand uit aan eten en drinken, uit eten inbegrepen "
+                  f"(INS-gezinsbudgetonderzoek {year}){when_nl}"
+                  + (". Meer dan de helft van hen is 65 of ouder en geeft minder uit, dus hebben we het verhoogd naar de werkende leeftijd (Eurostat)" if age else "")}}
     if elec and gas:
         monthly = (elec[0] * ELEC_KWH + gas[0] * GAS_KWH) / 12
         costs["energy"] = {"value": r10(monthly), "type": "estimate", "note": {
@@ -343,8 +389,8 @@ def main() -> None:
         rcosts = {}
         if rid in TRANSPORT:
             rcosts["transport"] = {"value": TRANSPORT[rid], "type": "estimate", "note": {
-                "en": "Monthly pass for the metro, buses, trams and trains in Bucharest and Ilfov",
-                "nl": "Maandabonnement voor metro, bus, tram en trein in Boekarest en Ilfov"}}
+                "en": "Monthly pass for the metro, buses and trams in Bucharest and Ilfov",
+                "nl": "Maandabonnement voor metro, bus en tram in Boekarest en Ilfov"}}
         out_cities = []
         for cname, eur in cities:
             rent = r50(eur * fx[0])
@@ -385,6 +431,9 @@ def main() -> None:
             {"name": "INS Romania, household budget survey (ABF, TEMPO BUF107J and BUF109J) and consumer prices (IAPC102)",
              "url": "http://statistici.insse.ro:8077/tempo-online/",
              "covers": "What people living alone spend on food and drinks, brought to the latest food prices"},
+            {"name": "Eurostat household budget survey (hbs_exp_t135, hbs_str_t225)",
+             "url": "https://ec.europa.eu/eurostat/databrowser/view/hbs_exp_t135/default/table",
+             "covers": "Food spending by age, to bring the average for people living alone to working age"},
             {"name": "Eurostat: electricity and gas prices for household consumers (nrg_pc_204, nrg_pc_202)",
              "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table",
              "covers": f"Energy prices per kWh in Romania{f' ({elec[1]})' if elec else ''}"},
@@ -395,7 +444,7 @@ def main() -> None:
              "url": "https://www.storia.ro/",
              "covers": "Starting point for our rent estimates per city (not official)"},
         ],
-        "fetched": {"wage": wage, "food": food, "prices": prices, "elec": elec, "gas": gas, "fx": fx},
+        "fetched": {"wage": wage, "food": food, "prices": prices, "age": age, "elec": elec, "gas": gas, "fx": fx},
     }
     # Keep what visitors shared from the previous run; apply_shared.py refreshes it.
     for r in data["regions"]:

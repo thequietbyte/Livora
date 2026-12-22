@@ -1,6 +1,13 @@
-"""Update Belgium's energy cost in public/data/be.json from official prices.
+"""Update Belgium's living costs (not rent) in public/data/be.json.
 
-Source: Eurostat (open API, no key): the average price households in Belgium
+Groceries, Eurostat (open API, no key): what people living alone spend in the
+household budget survey (hbs_exp_t134) times the share for food and
+non-alcoholic drinks (hbs_str_t224), turned from purchasing power units into
+euros (prc_ppp_ind_1) and brought to today's food prices (prc_hicp_minr).
+
+Transport: the full monthly fare of the region's own operator, typed here.
+
+Energy, Eurostat: the average price households in Belgium
 pay per kWh, all taxes and network costs included, for the latest half-year:
   * electricity, nrg_pc_204, consumption band DB (1,000 to 2,499 kWh a year);
   * natural gas, nrg_pc_202, consumption band D2 (20 to 199 GJ a year).
@@ -12,6 +19,7 @@ Usage: python3 scripts/fetch_be_costs.py
 
 from __future__ import annotations
 
+import itertools
 import json
 import sys
 import urllib.request
@@ -36,6 +44,54 @@ def latest_price(dataset: str, band: str) -> tuple[float, str]:
     return float(next(iter(values.values()))), period
 
 
+def cells(query: str) -> dict[tuple, float]:
+    """{(code of each dimension...): value} of a Eurostat table."""
+    with urllib.request.urlopen(API + query + "&lang=en", timeout=120) as r:
+        d = json.load(r)
+    cats = []
+    for dim in d["id"]:
+        index = d["dimension"][dim]["category"]["index"]
+        cats.append(sorted(index, key=index.get))
+    return {codes: float(d["value"][str(i)]) for i, codes in enumerate(itertools.product(*cats)) if str(i) in d["value"]}
+
+
+def groceries() -> tuple[int, str, str]:
+    """Monthly groceries of a person living alone, the survey year and the
+    month of the food prices."""
+    spend = {k[-1]: v for k, v in cells("hbs_exp_t134?geo=BE&unit=PPS_HH").items() if "A1" in k}
+    year = max(spend)
+    share = next(v for k, v in cells(f"hbs_str_t224?geo=BE&coicop=CP01&time={year}").items() if "A1" in k) / 1000
+    ppp = next(iter(cells(f"prc_ppp_ind_1?geo=BE&indic_ppp=PPP_EU27_2020&ppp_cat18=A01&time={year}").values()))
+    food = {k[-1]: v for k, v in cells(f"prc_hicp_minr?geo=BE&coicop18=CP01&unit=I25&sinceTimePeriod={year}-01").items()}
+    then = [v for month, v in food.items() if month.startswith(year)]
+    if len(then) != 12:
+        raise ValueError(f"no full year of food prices for {year}")
+    latest = max(food)
+    value = spend[year] * share * ppp / 12 * food[latest] / (sum(then) / 12)
+    print(f"Groceries: {spend[year]:.0f} PPS x {share:.1%} x {ppp:.3f} in {year}, food prices {latest} -> €{value:.0f} a month")
+    return round(value / 5) * 5, year, latest
+
+
+# Full fare of a monthly pass for adults (25 to 64), December 2026.
+PASSES = {
+    "flanders": (62, "De Lijn"),
+    "brussels": (56, "STIB/MIVB"),
+    "wallonia": (42, "TEC"),
+}
+AREA = {
+    "Antwerp": "flanders", "East Flanders": "flanders", "West Flanders": "flanders", "Flemish Brabant": "flanders",
+    "Limburg": "flanders", "Brussels-Capital": "brussels", "Walloon Brabant": "wallonia", "Hainaut": "wallonia",
+    "Liège": "wallonia", "Luxembourg": "wallonia", "Namur": "wallonia",
+}
+
+
+def pass_cost(area: str) -> dict:
+    fare, operator = PASSES[area]
+    return {"value": fare, "type": "estimate", "note": {
+        "en": f"A monthly {operator} pass at full price (2026). A yearly pass is cheaper per month",
+        "nl": f"Een maandabonnement van {operator} aan volle prijs (2026). Een jaarabonnement is goedkoper per maand"}}
+
+
 def nl(price: float) -> str:
     return f"{price:.2f}".replace(".", ",")
 
@@ -55,7 +111,21 @@ def main() -> None:
                   f"voor {ELEC_KWH:,} kWh stroom en {GAS_KWH:,} kWh gas per jaar, gangbaar voor een klein appartement".replace(f"{ELEC_KWH:,}", f"{ELEC_KWH:,}".replace(",", ".")).replace(f"{GAS_KWH:,}", f"{GAS_KWH:,}".replace(",", ".")),
         },
     }
+    try:
+        value, year, month = groceries()
+        data["costs"]["food"] = {"value": value, "type": "yearly", "note": {
+            "en": f"What people living alone in Belgium spend on groceries (household budget survey {year}, Eurostat), at {month} food prices. Eating out not included",
+            "nl": f"Wat alleenwonenden in België uitgeven aan boodschappen (huishoudbudgetonderzoek {year}, Eurostat), aan voedingsprijzen van {month}. Uit eten niet inbegrepen"}}
+    except Exception as e:  # keep last run's figure
+        print(f"Groceries failed: {e}", file=sys.stderr)
+    data["costs"]["transport"] = pass_cost("flanders")
+    for region in data["regions"]:
+        region.setdefault("costs", {})["transport"] = pass_cost(AREA[region["name"]])
+
     data["sources"] = [s for s in data["sources"] if not s["name"].startswith("Eurostat")] + [
+        {"name": "Eurostat: household budget survey, price levels and food prices (hbs_exp_t134, hbs_str_t224, prc_ppp_ind_1, prc_hicp_minr)",
+         "url": "https://ec.europa.eu/eurostat/databrowser/view/hbs_exp_t134/default/table",
+         "covers": "Groceries for people living alone"},
         {"name": "Eurostat: electricity and gas prices for household consumers (nrg_pc_204, nrg_pc_202)",
          "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table",
          "covers": f"Energy prices per kWh in Belgium ({period_e})"},

@@ -36,11 +36,11 @@
    "type": "estimate"
   },
   "food": {
-   "value": 230000,
+   "value": 240000,
    "type": "yearly",
    "note": {
-    "en": "What people living alone in Korea spend on groceries and drinks: 13.6% of ₩1,689,000 a month (Statistics Korea, 2024 figures)",
-    "nl": "Wat alleenwonenden in Korea uitgeven aan voeding en dranken: 13,6% van ₩1.689.000 per maand (Statistics Korea, cijfers 2024)"
+    "en": "What people living alone in Korea spend on groceries and drinks: 13.6% of ₩1,757,000 a month (Statistics Korea, 2025 figures). Eating out is not included: they spend about ₩313,000 more on restaurants and lodging",
+    "nl": "Wat alleenwonenden in Korea uitgeven aan voeding en dranken: 13,6% van ₩1.757.000 per maand (Statistics Korea, cijfers 2025). Uit eten is niet inbegrepen: aan restaurants en overnachtingen geven ze nog ongeveer ₩313.000 uit"
    }
   },
   "transport": {
@@ -9913,9 +9913,9 @@
  "updated": "2026-12-20",
  "sources": [
   {
-   "name": "Statistics Korea, 2025 One-person households in statistics (2025 통계로 보는 1인 가구)",
-   "url": "https://mobile.newsis.com/view/NISX20251209_0003433761",
-   "covers": "Groceries for people living alone (2024 figures; updated by hand once a year)"
+   "name": "Statistics Korea, 2026 One-person households in statistics (2026 통계로 보는 1인가구)",
+   "url": "https://kbthink.com/news-list/view.html?newsId=20261215120038371",
+   "covers": "Groceries for people living alone (2025 figures; updated by hand once a year)"
   },
   {
    "name": "MOLIT real transaction price system (국토교통부 실거래가 공개시스템)",

@@ -1,43 +1,18 @@
 name: Explore data sources
 on:
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   explore:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 10
     steps:
-      - name: Household budgets of people living alone
-        run: |
-          python3 - <<'PY'
-          import json, urllib.request, itertools
-          base='https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/'
-          def http(u,b=None):
-              r=urllib.request.Request(u,data=json.dumps(b).encode() if b else None,headers={'User-Agent':'Mozilla/5.0','Content-Type':'application/json'})
-              return urllib.request.urlopen(r,timeout=120).read().decode('utf-8-sig','replace')
-          def show(q,keep=None):
-              try: d=json.loads(http(base+q))
-              except Exception as e: print('=====',q,'ERR',e); return
-              print('=====',q,d.get('label'))
-              ids=d['id'];cats=[sorted(d['dimension'][i]['category']['index'],key=d['dimension'][i]['category']['index'].get) for i in ids]
-              n=0
-              for k,c in enumerate(itertools.product(*cats)):
-                  v=d['value'].get(str(k))
-                  if v is None or (keep and not keep(c)): continue
-                  print('  ',c,v); n+=1
-                  if n>150: break
-          for g in ('RO','BE'):
-              for co in ('CP021','CP022','CP11','CP111','CP01','CP02'):
-                  show(f'hbs_str_t225?geo={g}&lang=en&sinceTimePeriod=2010&coicop={co}')
-              show(f'hbs_str_t224?geo={g}&lang=en&hhtyp=A1&sinceTimePeriod=2020&coicop=CP01')
-          show('prc_ppp_ind?geo=BE&na_item=PPP_EU27_2020&ppp_cat=E011&time=2020')
-          show('prc_ppp_ind?geo=BE&na_item=PPP_EU27_2020&ppp_cat=A01&time=2020')
-          show('prc_ppp_ind_1?geo=BE&indic_ppp=PPP_EU27_2020&ppp_cat18=A01&time=2020')
-          for ds in ('prc_hicp_minr','prc_hicp_midx'):
-              try:
-                  d=json.loads(http(base+ds+'?geo=BE&lang=en&sinceTimePeriod=2026-09'))
-                  print('=====',ds,d['label'],d['id'],d['size'],len(d['value']))
-                  for dim in d['id']: print('  ',dim,list(d['dimension'][dim]['category']['label'].items())[:12])
-              except Exception as e: print('=====',ds,'ERR',e)
-          show('prc_hicp_minr?geo=BE&lang=en&coicop18=CP01&sinceTimePeriod=2026-08')
-          show('prc_hicp_ainr?geo=BE&lang=en&coicop18=CP01&sinceTimePeriod=2019')
-          PY
+      - uses: actions/checkout@v4
+      - run: python3 scripts/fetch_ro.py & python3 scripts/fetch_be_costs.py & wait
+      - run: |
+          git config user.name "livora-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data
+          git commit -m "Update Romania and Belgium costs from the sources"
+          git push
