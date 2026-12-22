@@ -8,7 +8,12 @@ Official, fetched here (PSA OpenSTAT, open PX-Web API, no key needed):
     - Table 10: average yearly spending of one-person families, per region;
     - Table 7: spending per expenditure group, per region. A region's share
       of food eaten at home and of transport, applied to what one-person
-      families there spend, gives groceries and transport for one person.
+      families there spend, gives transport for one person, and how food
+      spending differs between regions.
+  * National accounts 2025 (typed below): what the country spends on food and
+    eating out in total. The survey misses most of that, so the level of the
+    food line comes from the accounts and only the regional differences from
+    the survey.
   * Consumer Price Index (2018=100), per region and per item: brings the
     2023 survey figures to today's prices, and keeps our own rent and
     electricity estimates in step with prices since we set them.
@@ -47,6 +52,18 @@ UA = {"User-Agent": "Mozilla/5.0 (livora price update; +https://github.com/thequ
 # since then moves them along.
 BASE_YEAR, BASE_MONTH = "2026", "Nov"
 KWH = 150  # a month's electricity for one person in a small flat with a fan and some air-con
+
+# Food and non-alcoholic drinks (PHP 7,659,928 million) plus restaurants and
+# hotels (PHP 1,843,384 million) in 2025, per person (113.9 million) a month:
+# PSA OpenSTAT, annual national accounts, table 2B/NA/AN/2HFCE/0142B5BHFA1.
+# This is an average over everyone. People living alone spend more than that,
+# but the survey is too incomplete to say how much, so we don't add it.
+NATIONAL_FOOD, NATIONAL_YEAR = 6953, "2025"
+# Millions of people (2024 census, PSA; Sulu under BARMM, as in the survey), to average the regions.
+PEOPLE = {"ncr": 14.0, "car": 1.8, "ilocos": 5.3, "cagayan-valley": 3.8, "central-luzon": 13.0, "calabarzon": 16.9,
+          "mimaropa": 3.2, "bicol": 6.1, "western-visayas": 4.9, "negros": 4.9, "central-visayas": 6.6,
+          "eastern-visayas": 4.6, "zamboanga": 3.9, "northern-mindanao": 5.2, "davao": 5.4, "soccsksargen": 4.5,
+          "caraga": 2.9, "barmm": 5.7}
 
 # Region id, name, words that find it in the FIES and CPI tables, rate per kWh
 # (None: Meralco), cities: (name, typical rent).
@@ -239,7 +256,7 @@ def cpi() -> tuple[dict[str, dict[str, dict[str, float]]], str]:
         else:
             items[key] = code
     codes = {rid: find(geo["values"], geo["valueTexts"], words) for rid, _, words, _, _ in REGIONS}
-    years = [c for c, t in zip(yr["values"], yr["valueTexts"]) if t in ("2023", BASE_YEAR) or t >= BASE_YEAR]
+    years = [c for c, t in zip(yr["values"], yr["valueTexts"]) if t in ("2023", NATIONAL_YEAR, BASE_YEAR) or t >= BASE_YEAR]
     data = query(CPI, {geo["code"]: sorted({c for c in codes.values() if c}, key=int), com["code"]: list(items.values()),
                        yr["code"]: years, per["code"]: per["values"]})
     gtext = dict(zip(geo["values"], geo["valueTexts"]))
@@ -261,7 +278,7 @@ def cpi() -> tuple[dict[str, dict[str, dict[str, float]]], str]:
                             if g == gtext[code] and c == ct and p in months)
             if not series:
                 continue
-            out[rid][key] = {"2023": get("2023", "Ave"), "base": get(BASE_YEAR, BASE_MONTH), "now": series[-1][1]}
+            out[rid][key] = {"2023": get("2023", "Ave"), NATIONAL_YEAR: get(NATIONAL_YEAR, "Ave"), "base": get(BASE_YEAR, BASE_MONTH), "now": series[-1][1]}
     return out, label
 
 
@@ -396,24 +413,30 @@ def main() -> None:
             return None
         return v["now"] / v[frm]
 
+    # What a one-person family spends on food at home per region, and on average.
+    survey_food = {rid: x["spend"] * x["food"] for rid, x in f.items()}
+    if survey_food:
+        average_food = sum(v * PEOPLE[r] for r, v in survey_food.items()) / sum(PEOPLE[r] for r in survey_food)
+
     regions = []
     for rid, name, _, kwh_rate, cities in REGIONS:
         rent_up = ratio(rid, "rent", "base") or ratio(rid, "all", "base")
         if rent_up is None:  # no index this run: keep the last rents
             prev = {x["id"]: x["rent"] for x in old_regions.get(rid, {}).get("cities", [])}
         costs = {}
-        # Groceries and transport: one-person spending x regional share, at today's prices.
+        # Food: the national average, moved by how the region compares. Transport:
+        # one-person spending x regional share. Both at today's prices.
         fr = f.get(rid)
         if fr:
-            food_up = ratio(rid, "food", "2023") or 1.0
+            food_up = ratio(rid, "food", NATIONAL_YEAR) or 1.0
             tr_up = ratio(rid, "transport", "2023") or 1.0
-            food = r100(fr["spend"] * fr["food"] / 12 * food_up)
+            food = r100(NATIONAL_FOOD * survey_food[rid] / average_food * food_up)
             trans = r100(fr["spend"] * fr["transport"] / 12 * tr_up)
             when = f" at {month_en(cpi_month)} prices" if cpi_month else ""
             when_nl = f" aan prijzen van {month_nl(cpi_month)}" if cpi_month else ""
-            costs["food"] = {"value": food, "type": "yearly", "note": {
-                "en": f"People living alone in {name} spend PHP {fr['spend']:,.0f} a year; families there spend {fr['food']:.1%} of their budget on food eaten at home (PSA Family Income and Expenditure Survey 2023){when}",
-                "nl": f"Alleenwonenden in {name} geven PHP {num_nl(f"{fr['spend']:,.0f}")} per jaar uit; gezinnen daar besteden {num_nl(f"{fr['food']:.1%}")} van hun budget aan voeding thuis (PSA-gezinsbudgetonderzoek 2023){when_nl}"}}
+            costs["food"] = {"value": food, "type": "estimate", "note": {
+                "en": f"Food and eating out per person: the country's total spending (PSA national accounts {NATIONAL_YEAR}), adjusted to how much people in {name} spend on food compared with other regions{when}. If you always cook at home, it can be well below this",
+                "nl": f"Eten en uit eten per persoon: wat het hele land uitgeeft (nationale rekeningen {NATIONAL_YEAR} van PSA), aangepast aan hoeveel mensen in {name} aan eten uitgeven tegenover andere regio's{when_nl}. Kook je altijd thuis, dan kan het flink lager liggen"}}
             costs["transport"] = {"value": trans, "type": "yearly", "note": {
                 "en": f"People living alone in {name} spend PHP {fr['spend']:,.0f} a year; families there spend {fr['transport']:.1%} of their budget on transport (PSA Family Income and Expenditure Survey 2023){when}",
                 "nl": f"Alleenwonenden in {name} geven PHP {num_nl(f"{fr['spend']:,.0f}")} per jaar uit; gezinnen daar besteden {num_nl(f"{fr['transport']:.1%}")} van hun budget aan vervoer (PSA-gezinsbudgetonderzoek 2023){when_nl}"}}
@@ -456,7 +479,7 @@ def main() -> None:
             "mobile": {"value": 500, "type": "estimate", "note": {
                 "en": "A prepaid data promo or a basic postpaid plan",
                 "nl": "Een prepaid-databundel of een eenvoudig abonnement"}},
-            "food": {"value": 6000, "type": "estimate"},
+            "food": {"value": 7000, "type": "estimate"},
             "transport": {"value": 2000, "type": "estimate"},
         },
         "rentType": "estimate",
@@ -471,6 +494,9 @@ def main() -> None:
             {"name": "Philippine Statistics Authority, Family Income and Expenditure Survey 2023 (OpenSTAT)",
              "url": "https://openstat.psa.gov.ph/Database/Income-and-Consumption",
              "covers": "Spending of one-person families and the shares of food and transport, per region"},
+            {"name": "Philippine Statistics Authority, Annual National Accounts",
+             "url": "https://openstat.psa.gov.ph/Database/Economic-Accounts/National-Accounts-of-the-Philippines/Annual-National-Accounts",
+             "covers": "Total spending on food and eating out in 2025"},
             {"name": "Philippine Statistics Authority, Consumer Price Index 2018=100 (OpenSTAT)",
              "url": "https://openstat.psa.gov.ph/Database/Prices/Price-Indices",
              "covers": f"Food, transport, rent and electricity prices per region{f', up to {month_en(cpi_month)}' if cpi_month else ''}"},

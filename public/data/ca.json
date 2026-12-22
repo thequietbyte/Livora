@@ -52,11 +52,11 @@
    }
   },
   "food": {
-   "value": 420,
-   "type": "yearly",
+   "value": 864,
+   "type": "estimate",
    "note": {
-    "en": "What people living alone in Canada spend on groceries (Statistics Canada, 2023), at November 2026 prices",
-    "nl": "Wat alleenwonenden in Canada uitgeven aan boodschappen (Statistics Canada, 2023), aan prijzen van november 2026"
+    "en": "Food, drinks and eating out for one person living alone in Canada (Statistics Canada, 2023, raised to match the national accounts), at November 2026 prices. If you always cook at home, count on about $425",
+    "nl": "Eten, drinken en uit eten voor één alleenwonende in Canada (Statistics Canada, 2023, verhoogd tot het niveau van de nationale rekeningen), aan prijzen van november 2026. Kook je altijd thuis, reken dan op ongeveer $425"
    }
   },
   "transport": {
@@ -546,11 +546,11 @@
      }
     },
     "food": {
-     "value": 496,
-     "type": "yearly",
+     "value": 1044,
+     "type": "estimate",
      "note": {
-      "en": "What people living alone in Alberta spend on groceries (Statistics Canada, 2023), at November 2026 prices",
-      "nl": "Wat alleenwonenden in Alberta uitgeven aan boodschappen (Statistics Canada, 2023), aan prijzen van november 2026"
+      "en": "Food, drinks and eating out for one person living alone in Alberta (Statistics Canada, 2023, raised to match the national accounts), at November 2026 prices. If you always cook at home, count on about $490",
+      "nl": "Eten, drinken en uit eten voor één alleenwonende in Alberta (Statistics Canada, 2023, verhoogd tot het niveau van de nationale rekeningen), aan prijzen van november 2026. Kook je altijd thuis, reken dan op ongeveer $490"
      }
     },
     "transport": {
@@ -1257,11 +1257,11 @@
      }
     },
     "food": {
-     "value": 423,
-     "type": "yearly",
+     "value": 892,
+     "type": "estimate",
      "note": {
-      "en": "What people living alone in British Columbia spend on groceries (Statistics Canada, 2023), at November 2026 prices",
-      "nl": "Wat alleenwonenden in British Columbia uitgeven aan boodschappen (Statistics Canada, 2023), aan prijzen van november 2026"
+      "en": "Food, drinks and eating out for one person living alone in British Columbia (Statistics Canada, 2023, raised to match the national accounts), at November 2026 prices. If you always cook at home, count on about $420",
+      "nl": "Eten, drinken en uit eten voor één alleenwonende in British Columbia (Statistics Canada, 2023, verhoogd tot het niveau van de nationale rekeningen), aan prijzen van november 2026. Kook je altijd thuis, reken dan op ongeveer $420"
      }
     },
     "transport": {
@@ -1454,11 +1454,11 @@
      }
     },
     "food": {
-     "value": 473,
-     "type": "yearly",
+     "value": 896,
+     "type": "estimate",
      "note": {
-      "en": "What people living alone in Manitoba spend on groceries (Statistics Canada, 2023), at November 2026 prices",
-      "nl": "Wat alleenwonenden in Manitoba uitgeven aan boodschappen (Statistics Canada, 2023), aan prijzen van november 2026"
+      "en": "Food, drinks and eating out for one person living alone in Manitoba (Statistics Canada, 2023, raised to match the national accounts), at November 2026 prices. If you always cook at home, count on about $480",
+      "nl": "Eten, drinken en uit eten voor één alleenwonende in Manitoba (Statistics Canada, 2023, verhoogd tot het niveau van de nationale rekeningen), aan prijzen van november 2026. Kook je altijd thuis, reken dan op ongeveer $480"
      }
     },
     "transport": {
@@ -1688,11 +1688,11 @@
      }
     },
     "food": {
-     "value": 413,
-     "type": "yearly",
+     "value": 785,
+     "type": "estimate",
      "note": {
-      "en": "What people living alone in New Brunswick spend on groceries (Statistics Canada, 2023), at November 2026 prices",
-      "nl": "Wat alleenwonenden in New Brunswick uitgeven aan boodschappen (Statistics Canada, 2023), aan prijzen van november 2026"
+      "en": "Food, drinks and eating out for one person living alone in New Brunswick (Statistics Canada, 2023, raised to match the national accounts), at November 2026 prices. If you always cook at home, count on about $415",
+      "nl": "Eten, drinken en uit eten voor één alleenwonende in New Brunswick (Statistics Canada, 2023, verhoogd tot het niveau van de nationale rekeningen), aan prijzen van november 2026. Kook je altijd thuis, reken dan op ongeveer $415"
      }
     },
     "transport": {
@@ -1838,11 +1838,11 @@
      }
     },
     "food": {
-     "value": 526,
-     "type": "yearly",
+     "value": 942,
+     "type": "estimate",
      "note": {
-      "en": "What people living alone in Newfoundland and Labrador spend on groceries (Statistics Canada, 2023), at November 2026 prices",
-      "nl": "Wat alleenwonenden in Newfoundland and Labrador uitgeven aan boodschappen (Statistics Canada, 2023), aan prijzen van november 2026"
+      "en": "Food, drinks and eating out for one person living alone in Newfoundland and Labrador (Statistics Canada, 2023, raised to match the national accounts), at November 2026 prices. If you always cook at home, count on about $530",
+      "nl": "Eten, drinken en uit eten voor één alleenwonende in Newfoundland and Labrador (Statistics Canada, 2023, verhoogd tot het niveau van de nationale rekeningen), aan prijzen van november 2026. Kook je altijd thuis, reken dan op ongeveer $530"
      }
     },
     "transport": {
@@ -2030,11 +2030,11 @@
      }
     },
     "food": {
-     "value": 378,
-     "type": "yearly",
+     "value": 760,
+     "type": "estimate",
      "note": {
-      "en": "What people living alone in Nova Scotia spend on groceries (Statistics Canada, 2023), at November 2026 prices",
-      "nl": "Wat alleenwonenden in Nova Scotia uitgeven aan boodschappen (Statistics Canada, 2023), aan prijzen van november 2026"
+      "en": "Food, drinks and eating out for one person living alone in Nova Scotia (Statistics Canada, 2023, raised to match the national accounts), at November 2026 prices. If you always cook at home, count on about $385",
+      "nl": "Eten, drinken en uit eten voor één alleenwonende in Nova Scotia (Statistics Canada, 2023, verhoogd tot het niveau van de nationale rekeningen), aan prijzen van november 2026. Kook je altijd thuis, reken dan op ongeveer $385"
      }
     },
     "transport": {
@@ -3420,11 +3420,11 @@
      }
     },
     "food": {
-     "value": 388,
-     "type": "yearly",
+     "value": 836,
+     "type": "estimate",
      "note": {
-      "en": "What people living alone in Ontario spend on groceries (Statistics Canada, 2023), at November 2026 prices",
-      "nl": "Wat alleenwonenden in Ontario uitgeven aan boodschappen (Statistics Canada, 2023), aan prijzen van november 2026"
+      "en": "Food, drinks and eating out for one person living alone in Ontario (Statistics Canada, 2023, raised to match the national accounts), at November 2026 prices. If you always cook at home, count on about $395",
+      "nl": "Eten, drinken en uit eten voor één alleenwonende in Ontario (Statistics Canada, 2023, verhoogd tot het niveau van de nationale rekeningen), aan prijzen van november 2026. Kook je altijd thuis, reken dan op ongeveer $395"
      }
     },
     "transport": {
@@ -3526,11 +3526,11 @@
      }
     },
     "food": {
-     "value": 399,
-     "type": "yearly",
+     "value": 846,
+     "type": "estimate",
      "note": {
-      "en": "What people living alone in Prince Edward Island spend on groceries (Statistics Canada, 2023), at November 2026 prices",
-      "nl": "Wat alleenwonenden in Prince Edward Island uitgeven aan boodschappen (Statistics Canada, 2023), aan prijzen van november 2026"
+      "en": "Food, drinks and eating out for one person living alone in Prince Edward Island (Statistics Canada, 2023, raised to match the national accounts), at November 2026 prices. If you always cook at home, count on about $410",
+      "nl": "Eten, drinken en uit eten voor één alleenwonende in Prince Edward Island (Statistics Canada, 2023, verhoogd tot het niveau van de nationale rekeningen), aan prijzen van november 2026. Kook je altijd thuis, reken dan op ongeveer $410"
      }
     },
     "transport": {
@@ -4611,11 +4611,11 @@
      }
     },
     "food": {
-     "value": 416,
-     "type": "yearly",
+     "value": 817,
+     "type": "estimate",
      "note": {
-      "en": "What people living alone in Quebec spend on groceries (Statistics Canada, 2023), at November 2026 prices",
-      "nl": "Wat alleenwonenden in Quebec uitgeven aan boodschappen (Statistics Canada, 2023), aan prijzen van november 2026"
+      "en": "Food, drinks and eating out for one person living alone in Quebec (Statistics Canada, 2023, raised to match the national accounts), at November 2026 prices. If you always cook at home, count on about $420",
+      "nl": "Eten, drinken en uit eten voor één alleenwonende in Quebec (Statistics Canada, 2023, verhoogd tot het niveau van de nationale rekeningen), aan prijzen van november 2026. Kook je altijd thuis, reken dan op ongeveer $420"
      }
     },
     "transport": {
@@ -4916,11 +4916,11 @@
      }
     },
     "food": {
-     "value": 476,
-     "type": "yearly",
+     "value": 891,
+     "type": "estimate",
      "note": {
-      "en": "What people living alone in Saskatchewan spend on groceries (Statistics Canada, 2023), at November 2026 prices",
-      "nl": "Wat alleenwonenden in Saskatchewan uitgeven aan boodschappen (Statistics Canada, 2023), aan prijzen van november 2026"
+      "en": "Food, drinks and eating out for one person living alone in Saskatchewan (Statistics Canada, 2023, raised to match the national accounts), at November 2026 prices. If you always cook at home, count on about $480",
+      "nl": "Eten, drinken en uit eten voor één alleenwonende in Saskatchewan (Statistics Canada, 2023, verhoogd tot het niveau van de nationale rekeningen), aan prijzen van november 2026. Kook je altijd thuis, reken dan op ongeveer $480"
      }
     },
     "transport": {
@@ -5018,11 +5018,11 @@
      }
     },
     "food": {
-     "value": 636,
-     "type": "yearly",
+     "value": 1122,
+     "type": "estimate",
      "note": {
-      "en": "What people living alone in Northwest Territories spend on groceries (Statistics Canada, 2023), at November 2026 prices",
-      "nl": "Wat alleenwonenden in Northwest Territories uitgeven aan boodschappen (Statistics Canada, 2023), aan prijzen van november 2026"
+      "en": "Food, drinks and eating out for one person living alone in Northwest Territories (Statistics Canada, 2023, raised to match the national accounts), at November 2026 prices. If you always cook at home, count on about $635",
+      "nl": "Eten, drinken en uit eten voor één alleenwonende in Northwest Territories (Statistics Canada, 2023, verhoogd tot het niveau van de nationale rekeningen), aan prijzen van november 2026. Kook je altijd thuis, reken dan op ongeveer $635"
      }
     },
     "transport": {
@@ -5102,11 +5102,11 @@
      }
     },
     "food": {
-     "value": 688,
-     "type": "yearly",
+     "value": 1294,
+     "type": "estimate",
      "note": {
-      "en": "What people living alone in Nunavut spend on groceries (Statistics Canada, 2023), at November 2026 prices",
-      "nl": "Wat alleenwonenden in Nunavut uitgeven aan boodschappen (Statistics Canada, 2023), aan prijzen van november 2026"
+      "en": "Food, drinks and eating out for one person living alone in Nunavut (Statistics Canada, 2023, raised to match the national accounts), at November 2026 prices. If you always cook at home, count on about $695",
+      "nl": "Eten, drinken en uit eten voor één alleenwonende in Nunavut (Statistics Canada, 2023, verhoogd tot het niveau van de nationale rekeningen), aan prijzen van november 2026. Kook je altijd thuis, reken dan op ongeveer $695"
      }
     },
     "transport": {
@@ -5177,11 +5177,11 @@
      }
     },
     "food": {
-     "value": 492,
-     "type": "yearly",
+     "value": 986,
+     "type": "estimate",
      "note": {
-      "en": "What people living alone in Yukon spend on groceries (Statistics Canada, 2023), at November 2026 prices",
-      "nl": "Wat alleenwonenden in Yukon uitgeven aan boodschappen (Statistics Canada, 2023), aan prijzen van november 2026"
+      "en": "Food, drinks and eating out for one person living alone in Yukon (Statistics Canada, 2023, raised to match the national accounts), at November 2026 prices. If you always cook at home, count on about $505",
+      "nl": "Eten, drinken en uit eten voor één alleenwonende in Yukon (Statistics Canada, 2023, verhoogd tot het niveau van de nationale rekeningen), aan prijzen van november 2026. Kook je altijd thuis, reken dan op ongeveer $505"
      }
     },
     "transport": {
@@ -5211,7 +5211,12 @@
   {
    "name": "Statistics Canada, Survey of Household Spending (tables 11-10-0222, 11-10-0224, 11-10-0233)",
    "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110022401",
-   "covers": "Energy, internet, phone, groceries and insurance for people living alone (2023), brought to November 2026 prices with the Consumer Price Index (18-10-0004)"
+   "covers": "Energy, internet, phone, food and insurance for people living alone (2023), brought to November 2026 prices with the Consumer Price Index (18-10-0004)"
+  },
+  {
+   "name": "Statistics Canada, National accounts: household consumption (table 36-10-0124)",
+   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610012401",
+   "covers": "Total spending on food, drinks and eating out"
   },
   {
    "name": "Statistics Canada, Market Basket Measure (table 11-10-0066)",

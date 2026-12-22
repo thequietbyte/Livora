@@ -139,7 +139,7 @@ const en: Dict = {
     energy: ['Electricity and heating', 'Average for a small home'],
     internet: ['Internet', 'Home connection'],
     mobile: ['Phone', 'Mobile subscription'],
-    food: ['Groceries', 'One adult cooking at home'],
+    food: ['Food and drinks', 'One adult, eating out included'],
     transport: ['Transport', 'Monthly public transport pass'],
     other: ['Other fixed costs', 'Loans, subscriptions, gym, pets'],
   },
@@ -157,7 +157,6 @@ const en: Dict = {
     rent: ['Rent', 'Landlords usually ask in euros'],
     util: ['Building fees and water', 'Întreținere: water, rubbish, cleaning, lift'],
     energy: ['Electricity and gas', 'Average for a small flat'],
-    food: ['Food and drinks', 'One adult, eating out now and then'],
   },
   benefitNames: {
     meal: ['Meal vouchers', 'Can only be spent on food'],
@@ -324,7 +323,7 @@ const nl: Dict = {
     energy: ['Elektriciteit en verwarming', 'Gemiddelde voor een kleine woning'],
     internet: ['Internet', 'Thuisaansluiting'],
     mobile: ['Gsm', 'Gsm-abonnement'],
-    food: ['Boodschappen', 'Eén volwassene die thuis kookt'],
+    food: ['Eten en drinken', 'Eén volwassene, uit eten inbegrepen'],
     transport: ['Vervoer', 'Maandabonnement openbaar vervoer'],
     other: ['Andere vaste kosten', 'Leningen, abonnementen, sport, huisdieren'],
   },
@@ -342,7 +341,6 @@ const nl: Dict = {
     rent: ['Huur', 'Verhuurders vragen meestal euro\'s'],
     util: ['Gebouwkosten en water', 'Întreținere: water, afval, schoonmaak, lift'],
     energy: ['Elektriciteit en gas', 'Gemiddelde voor een klein appartement'],
-    food: ['Eten en drinken', 'Eén volwassene, af en toe uit eten'],
   },
   benefitNames: {
     meal: ['Maaltijdcheques', 'Alleen voor voeding'],

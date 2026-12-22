@@ -1,9 +1,11 @@
 """Update Belgium's living costs (not rent) in public/data/be.json.
 
-Groceries, Eurostat (open API, no key): what people living alone spend in the
-household budget survey (hbs_exp_t134) times the share for food and
-non-alcoholic drinks (hbs_str_t224), turned from purchasing power units into
-euros (prc_ppp_ind_1) and brought to today's food prices (prc_hicp_minr).
+Food, drinks and eating out, Eurostat (open API, no key): what the country
+spends in total per person (national accounts, nama_10_cp18), times how much
+more people living alone spend than the average person (household budget
+survey), at today's food prices (prc_hicp_minr). Households forget part of
+what they buy in the survey, so only the ratio comes from it. The survey's
+groceries for people living alone are named in the note.
 
 Transport, water, tenant insurance, waste, internet and phone: published
 fares and prices, typed here with their source (December 2026).
@@ -56,21 +58,49 @@ def cells(query: str) -> dict[tuple, float]:
     return {codes: float(d["value"][str(i)]) for i, codes in enumerate(itertools.product(*cats)) if str(i) in d["value"]}
 
 
-def groceries() -> tuple[int, str, str]:
-    """Monthly groceries of a person living alone, the survey year and the
-    month of the food prices."""
-    spend = {k[-1]: v for k, v in cells("hbs_exp_t134?geo=BE&unit=PPS_HH").items() if "A1" in k}
-    year = max(spend)
-    share = next(v for k, v in cells(f"hbs_str_t224?geo=BE&coicop=CP01&time={year}").items() if "A1" in k) / 1000
-    ppp = next(iter(cells(f"prc_ppp_ind_1?geo=BE&indic_ppp=PPP_EU27_2020&ppp_cat18=A01&time={year}").values()))
-    food = {k[-1]: v for k, v in cells(f"prc_hicp_minr?geo=BE&coicop18=CP01&unit=I25&sinceTimePeriod={year}-01").items()}
-    then = [v for month, v in food.items() if month.startswith(year)]
-    if len(then) != 12:
-        raise ValueError(f"no full year of food prices for {year}")
-    latest = max(food)
-    value = spend[year] * share * ppp / 12 * food[latest] / (sum(then) / 12)
-    print(f"Groceries: {spend[year]:.0f} PPS x {share:.1%} x {ppp:.3f} in {year}, food prices {latest} -> €{value:.0f} a month")
-    return round(value / 5) * 5, year, latest
+FOOD = ("CP01", "CP021", "CP111")  # food, alcoholic drinks, restaurants and cafés
+
+
+def food() -> tuple[int, int, str, str]:
+    """Monthly food, drinks and eating out of a person living alone, the
+    groceries in it, the year of the accounts and the month of the prices."""
+    spend = {(k[-1], h): v for k, v in cells("hbs_exp_t134?geo=BE&unit=PPS_HH").items() for h in ("A1", "TOTAL") if h in k}
+    survey = max(y for y, _ in spend)
+    household = next(iter(cells(f"ilc_lvph01?geo=BE&time={survey}").values()))  # people per household
+    alone = everyone = home = 0.0
+    for item in FOOD:
+        share = next(v for k, v in cells(f"hbs_str_t224?geo=BE&coicop={item}&time={survey}").items() if "A1" in k) / 1000
+        total = next(iter(cells(f"hbs_str_t211?geo=BE&coicop={item}&time={survey}").values())) / 1000
+        alone += spend[survey, "A1"] * share
+        everyone += spend[survey, "TOTAL"] * total / household
+        if item == "CP01":
+            home = spend[survey, "A1"] * share
+    ratio = alone / everyone
+    ppp = next(iter(cells(f"prc_ppp_ind_1?geo=BE&indic_ppp=PPP_EU27_2020&ppp_cat18=A01&time={survey}").values()))
+
+    totals: dict[str, list[float]] = {}
+    for item in FOOD:
+        for k, v in cells(f"nama_10_cp18?geo=BE&coicop18={item}&unit=CP_MNAC&lastTimePeriod=3").items():
+            totals.setdefault(k[-1], []).append(v)
+    people = {k[-1]: v for k, v in cells("demo_pjan?geo=BE&age=TOTAL&sex=T&lastTimePeriod=4").items()}
+    year = max(y for y, v in totals.items() if len(v) == len(FOOD) and y in people)
+    person = sum(totals[year]) * 1e6 / people[year] / 12
+
+    index = {k[-1]: v for k, v in cells(f"prc_hicp_minr?geo=BE&coicop18=CP01&unit=I25&sinceTimePeriod={survey}-01").items()}
+    latest = max(index)
+
+    def since(y: str) -> float:
+        months = [v for m, v in index.items() if m.startswith(y)]
+        if len(months) != 12:
+            raise ValueError(f"no full year of food prices for {y}")
+        return index[latest] / (sum(months) / 12)
+
+    if not 1 <= ratio <= 1.8:
+        raise ValueError(f"unexpected ratio for people living alone: {ratio:.2f}")
+    value = person * ratio * since(year)
+    groceries = home * ppp / 12 * since(survey)
+    print(f"Food: €{person:.0f} per person in {year} x {ratio:.2f} living alone ({household} people per household), prices {latest} -> €{value:.0f} a month, groceries €{groceries:.0f}")
+    return round(value / 5) * 5, round(groceries / 5) * 5, year, latest
 
 
 # Full fare of a monthly pass for adults (25 to 64), December 2026.
@@ -164,17 +194,19 @@ def main() -> None:
         },
     }
     try:
-        value, year, month = groceries()
-        data["costs"]["food"] = {"value": value, "type": "yearly", "note": {
-            "en": f"What people living alone in Belgium spend on groceries (household budget survey {year}, Eurostat), at {month} food prices. Eating out not included",
-            "nl": f"Wat alleenwonenden in België uitgeven aan boodschappen (huishoudbudgetonderzoek {year}, Eurostat), aan voedingsprijzen van {month}. Uit eten niet inbegrepen"}}
+        value, home, year, month = food()
+        data["costs"]["food"] = {"value": value, "type": "estimate", "note": {
+            "en": f"Food, drinks and eating out for one person living alone, from what Belgium spends in total (national accounts {year}, Eurostat), at {month} prices. "
+                  f"If you always cook at home, count on about €{home}",
+            "nl": f"Eten, drinken en uit eten voor één alleenwonende, op basis van wat heel België uitgeeft (nationale rekeningen {year}, Eurostat), aan prijzen van {month}. "
+                  f"Kook je altijd thuis, reken dan op ongeveer €{home}"}}
     except Exception as e:  # keep last run's figure
-        print(f"Groceries failed: {e}", file=sys.stderr)
+        print(f"Food failed: {e}", file=sys.stderr)
     fixed_costs(data)
     data["sources"] = [s for s in data["sources"] if not s["name"].startswith("Eurostat")] + [
-        {"name": "Eurostat: household budget survey, price levels and food prices (hbs_exp_t134, hbs_str_t224, prc_ppp_ind_1, prc_hicp_minr)",
-         "url": "https://ec.europa.eu/eurostat/databrowser/view/hbs_exp_t134/default/table",
-         "covers": "Groceries for people living alone"},
+        {"name": "Eurostat: national accounts, household budget survey and food prices (nama_10_cp18, hbs_exp_t134, prc_hicp_minr)",
+         "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_cp18/default/table",
+         "covers": "Food, drinks and eating out for people living alone"},
         {"name": "Eurostat: electricity and gas prices for household consumers (nrg_pc_204, nrg_pc_202)",
          "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table",
          "covers": f"Energy prices per kWh in Belgium ({period_e})"},
