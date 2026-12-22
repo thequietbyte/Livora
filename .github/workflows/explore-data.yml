@@ -1,32 +1,26 @@
 name: Explore data sources
-
-# Manual helper: prints what the official data portals offer, so the price
-# scripts can be pointed at the right files.
 on:
   workflow_dispatch:
-
 jobs:
   explore:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
-      - name: Eurostat household budget and prices for Belgium
-        run: |
+      - run: |
           python3 - <<'PY'
-          import json, urllib.request
-          base = 'https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/'
-          def get(q):
-              with urllib.request.urlopen(base + q, timeout=120) as r:
-                  return json.load(r)
-          for ds in ('hbs_exp_t133?geo=BE&lang=en', 'hbs_exp_t135?geo=BE&lang=en', 'nrg_pc_204?geo=BE&lang=en', 'nrg_pc_202?geo=BE&lang=en', 'prc_hicp_midx?geo=BE&lang=en&unit=I15&sinceTimePeriod=2025-01'):
-              try:
-                  d = get(ds)
-              except Exception as e:
-                  print('=====', ds, 'ERR', e); continue
-              print('=====', ds, d.get('label'))
-              for dim in d['id']:
-                  cat = d['dimension'][dim]['category']
-                  labels = cat.get('label', {})
-                  idx = cat['index']
-                  keys = sorted(idx, key=lambda k: idx[k])
-                  print('  ', dim, len(keys), [(k, labels.get(k)) for k in keys[:70]])
+          import json, urllib.request, itertools
+          base='https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/'
+          def show(q):
+              try: d=json.loads(urllib.request.urlopen(base+q+'&lang=en',timeout=60).read())
+              except Exception as e: print('=====',q,'ERR',e); return
+              print('=====',q,d.get('label'),d['id'])
+              cats=[sorted(d['dimension'][i]['category']['index'],key=d['dimension'][i]['category']['index'].get) for i in d['id']]
+              for k,c in enumerate(itertools.product(*cats)):
+                  if str(k) in d['value']: print('  ',c,d['value'][str(k)])
+          for g in ('RO','BE'):
+              cur='CP_MNAC'
+              for ds,dim in (('nama_10_co3_p3','coicop'),('nama_10_cp18','coicop18')):
+                  for co in ('CP01','CP021','CP11','CP111'):
+                      show(f'{ds}?geo={g}&{dim}={co}&unit={cur}&sinceTimePeriod=2022')
+              show(f'demo_pjan?geo={g}&age=TOTAL&sex=T&sinceTimePeriod=2022')
           PY
