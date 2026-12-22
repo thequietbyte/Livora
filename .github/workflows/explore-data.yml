@@ -1,32 +1,57 @@
 name: Explore data sources
-
-# Manual helper: prints what the official data portals offer, so the price
-# scripts can be pointed at the right files.
 on:
   workflow_dispatch:
-
 jobs:
   explore:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [oecd, statcan, psa]
     steps:
-      - name: Eurostat household budget and prices for Belgium
+      - env:
+          PART: ${{ matrix.part }}
         run: |
           python3 - <<'PY'
-          import json, urllib.request
-          base = 'https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/'
-          def get(q):
-              with urllib.request.urlopen(base + q, timeout=120) as r:
-                  return json.load(r)
-          for ds in ('hbs_exp_t133?geo=BE&lang=en', 'hbs_exp_t135?geo=BE&lang=en', 'nrg_pc_204?geo=BE&lang=en', 'nrg_pc_202?geo=BE&lang=en', 'prc_hicp_midx?geo=BE&lang=en&unit=I15&sinceTimePeriod=2025-01'):
-              try:
-                  d = get(ds)
-              except Exception as e:
-                  print('=====', ds, 'ERR', e); continue
-              print('=====', ds, d.get('label'))
-              for dim in d['id']:
-                  cat = d['dimension'][dim]['category']
-                  labels = cat.get('label', {})
-                  idx = cat['index']
-                  keys = sorted(idx, key=lambda k: idx[k])
-                  print('  ', dim, len(keys), [(k, labels.get(k)) for k in keys[:70]])
+          import os, json, urllib.request, csv, io, zipfile
+          UA={'User-Agent':'Mozilla/5.0','Accept':'application/vnd.sdmx.data+csv; charset=utf-8'}
+          def get(u,b=None,h=UA):
+              return urllib.request.urlopen(urllib.request.Request(u,data=json.dumps(b).encode() if b else None,headers=dict(h,**({'Content-Type':'application/json'} if b else {}))),timeout=100).read()
+          part=os.environ['PART']
+          if part=='oecd':
+              for flow in ('DSD_NAMAIN10@DF_TABLE5_T501','DSD_NAMAIN10@DF_TABLE5','DSD_NAMAIN10@DF_TABLE5_COICOP18'):
+                  for c in ('KOR','CAN'):
+                      u=f'https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,{flow}/A.{c}?startPeriod=2023&dimensionAtObservation=AllDimensions&format=csvfilewithlabels'
+                      for v in (u, u.replace(f'/A.{c}?',f'/A.{c}.........?'), u.replace(f'/A.{c}?',f'/A.{c}..........?')):
+                          try: t=get(v).decode()
+                          except Exception as e: print('ERR',flow,c,e, getattr(e,'read',lambda:b'')()[:200]); continue
+                          rows=list(csv.DictReader(io.StringIO(t))); print('=====',flow,c,len(rows),list(rows[0]) if rows else '')
+                          for r in rows:
+                              k=[r[x] for x in r if x in ('EXPENDITURE','Expenditure','TRANSACTION','UNIT_MEASURE','PRICE_BASE','TIME_PERIOD','OBS_VALUE','UNIT_MULT')]
+                              if any(s in ' '.join(k) for s in ('CP01','CP02','CP11')): print('  ',k)
+                          break
+          if part=='statcan':
+              for t,flt in (('36100124','x'),('36100225','x')):
+                  z=zipfile.ZipFile(io.BytesIO(get(f'https://www150.statcan.gc.ca/n1/tbl/csv/{t}-eng.zip',h={'User-Agent':'livora'})))
+                  n=[x for x in z.namelist() if 'MetaData' not in x][0]
+                  rows=[r for r in csv.DictReader(io.TextIOWrapper(z.open(n),'utf-8-sig'))]
+                  y=max(r['REF_DATE'] for r in rows); print('=====',t,y,list(rows[0]))
+                  for r in rows:
+                      if r['REF_DATE'][:4]==y[:4] and any(s in ' '.join(r.values()).lower() for s in ('food','alcohol','restaurant')) and r['VALUE']: print('  ',r['REF_DATE'],[v for k,v in r.items() if k not in('DGUID','UOM_ID','SCALAR_ID','VECTOR','COORDINATE','STATUS','SYMBOL','TERMINATED','DECIMALS')])
+              z=zipfile.ZipFile(io.BytesIO(get('https://www150.statcan.gc.ca/n1/tbl/csv/11100224-eng.zip',h={'User-Agent':'livora'})))
+              n=[x for x in z.namelist() if 'MetaData' not in x][0]
+              for r in csv.DictReader(io.TextIOWrapper(z.open(n),'utf-8-sig')):
+                  s=' '.join(r.values())
+                  if r['REF_DATE']=='2023' and ('One person' in s or 'All classes' in s) and ('Food' in s or 'food' in s or 'Alcoholic' in s or 'Household size' in s): print('  SHS',[v for v in r.values()][3:14])
+          if part=='psa':
+              B='https://openstat.psa.gov.ph/PXWeb/api/v1/en/DB/'
+              def walk(p,d=0):
+                  try: items=json.loads(get(B+p,h={'User-Agent':'Mozilla/5.0'}))
+                  except Exception as e: print('ERR',p,e); return
+                  for i in items:
+                      if d<4 and i['type']=='l': walk(p+i['id']+'/',d+1)
+                      elif i['type']=='t' and any(s in i['text'].lower() for s in ('household final','hfce','food')): print('T',p+i['id'],i['text'])
+              print([(i['id'],i['text']) for i in json.loads(get(B,h={'User-Agent':'Mozilla/5.0'}))])
+              walk('2B/')
           PY
