@@ -1,18 +1,32 @@
 name: Explore data sources
+
+# Manual helper: prints what the official data portals offer, so the price
+# scripts can be pointed at the right files.
 on:
   workflow_dispatch:
-permissions:
-  contents: write
+
 jobs:
   explore:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
-      - run: python3 scripts/fetch_ro.py
-      - run: |
-          git config user.name "livora-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/data
-          git commit -m "Update Romania costs from the sources"
-          git push
+      - name: Eurostat household budget and prices for Belgium
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request
+          base = 'https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/'
+          def get(q):
+              with urllib.request.urlopen(base + q, timeout=120) as r:
+                  return json.load(r)
+          for ds in ('hbs_exp_t133?geo=BE&lang=en', 'hbs_exp_t135?geo=BE&lang=en', 'nrg_pc_204?geo=BE&lang=en', 'nrg_pc_202?geo=BE&lang=en', 'prc_hicp_midx?geo=BE&lang=en&unit=I15&sinceTimePeriod=2025-01'):
+              try:
+                  d = get(ds)
+              except Exception as e:
+                  print('=====', ds, 'ERR', e); continue
+              print('=====', ds, d.get('label'))
+              for dim in d['id']:
+                  cat = d['dimension'][dim]['category']
+                  labels = cat.get('label', {})
+                  idx = cat['index']
+                  keys = sorted(idx, key=lambda k: idx[k])
+                  print('  ', dim, len(keys), [(k, labels.get(k)) for k in keys[:70]])
+          PY
