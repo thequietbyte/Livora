@@ -72,7 +72,7 @@ export function homeIcon(id: string): IconName {
 }
 
 const TAG_ICONS: Record<RowTag, IconName> = {
-  official: 'checkCircle', yearly: 'calendar', estimate: 'approx', shared: 'users', yours: 'pencil', covered: 'gift',
+  official: 'checkCircle', yearly: 'calendar', listings: 'flat', estimate: 'approx', shared: 'users', yours: 'pencil', covered: 'gift',
 };
 
 /** Where a figure comes from: always an icon and words, never colour alone. */

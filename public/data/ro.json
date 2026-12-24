@@ -93,6 +93,10 @@
     "en": "One room with a small kitchen and bathroom",
     "nl": "Eén kamer met een kleine keuken en badkamer"
    },
+   "note": {
+    "en": "Average asking rent on the property site Storia (its 2026 rent analyses)",
+    "nl": "Gemiddelde vraagprijs op de immosite Storia (hun huuranalyses van 2026)"
+   },
    "ratioNote": {
     "en": "From public listing reports, this kind of home typically costs about 70% of a flat with one bedroom in the same city",
     "nl": "Volgens openbare advertentierapporten kost deze soort woning doorgaans zo'n 70% van een appartement met één slaapkamer in dezelfde stad"
@@ -121,6 +125,10 @@
     "nl": "Appartement met 2 slaapkamers (3 kamers)"
    },
    "ratio": 1.3,
+   "note": {
+    "en": "Average asking rent on the property site Storia (its 2026 rent analyses)",
+    "nl": "Gemiddelde vraagprijs op de immosite Storia (hun huuranalyses van 2026)"
+   },
    "ratioNote": {
     "en": "From public listing reports, this kind of home typically costs about 130% of a flat with one bedroom in the same city",
     "nl": "Volgens openbare advertentierapporten kost deze soort woning doorgaans zo'n 130% van een appartement met één slaapkamer in dezelfde stad"
@@ -144,8 +152,8 @@
   }
  ],
  "rentNote": {
-  "en": "Typical monthly rent of a flat with one bedroom (2 rooms). Romania publishes no official rents: these are our estimates from Storia and Imobiliare.ro listing reports (December 2026). Landlords usually ask in euros; converted at 5.35 lei to the euro (ECB)",
-  "nl": "Gangbare maandhuur van een appartement met één slaapkamer (2 kamers). Roemenië publiceert geen officiële huurprijzen: dit zijn onze schattingen op basis van advertentierapporten van Storia en Imobiliare.ro (december 2026). Verhuurders vragen meestal euro's; omgerekend aan 5,35 lei per euro (ECB)"
+  "en": "Typical asking rent of flats on Romanian property sites, December 2026 (apartamente.org, Bucharest per sector from Storia), close to what a flat with one bedroom (2 rooms) costs. Landlords usually ask in euros; converted at 5.35 lei to the euro (ECB)",
+  "nl": "Gangbare vraagprijs van appartementen op Roemeense immosites, december 2026 (apartamente.org, Boekarest per sector van Storia), dicht bij wat een appartement met één slaapkamer (2 kamers) kost. Verhuurders vragen meestal euro's; omgerekend aan 5,35 lei per euro (ECB)"
  },
  "regions": [
   {
@@ -156,20 +164,42 @@
     {
      "id": "sector-1",
      "name": "Sector 1",
-     "rent": 3700,
+     "rent": 3600,
      "range": [
-      2800,
-      5350
-     ]
+      2700,
+      5200
+     ],
+     "source": "listings",
+     "types": {
+      "studio": {
+       "rent": 2400,
+       "source": "listings"
+      },
+      "3-rooms": {
+       "rent": 6150,
+       "source": "listings"
+      }
+     }
     },
     {
      "id": "sector-2",
      "name": "Sector 2",
-     "rent": 3550,
+     "rent": 3600,
      "range": [
-      2650,
-      5150
-     ]
+      2700,
+      5200
+     ],
+     "source": "listings",
+     "types": {
+      "studio": {
+       "rent": 2000,
+       "source": "listings"
+      },
+      "3-rooms": {
+       "rent": 5350,
+       "source": "listings"
+      }
+     }
     },
     {
      "id": "sector-3",
@@ -178,34 +208,78 @@
      "range": [
       2300,
       4400
-     ]
+     ],
+     "source": "listings",
+     "types": {
+      "studio": {
+       "rent": 2150,
+       "source": "listings"
+      },
+      "3-rooms": {
+       "rent": 3750,
+       "source": "listings"
+      }
+     }
     },
     {
      "id": "sector-4",
      "name": "Sector 4",
-     "rent": 2750,
+     "rent": 2650,
      "range": [
-      2050,
-      4000
-     ]
+      2000,
+      3850
+     ],
+     "source": "listings",
+     "types": {
+      "studio": {
+       "rent": 2050,
+       "source": "listings"
+      },
+      "3-rooms": {
+       "rent": 3650,
+       "source": "listings"
+      }
+     }
     },
     {
      "id": "sector-5",
      "name": "Sector 5",
-     "rent": 3000,
+     "rent": 3200,
      "range": [
-      2250,
-      4350
-     ]
+      2400,
+      4650
+     ],
+     "source": "listings",
+     "types": {
+      "studio": {
+       "rent": 2150,
+       "source": "listings"
+      },
+      "3-rooms": {
+       "rent": 3500,
+       "source": "listings"
+      }
+     }
     },
     {
      "id": "sector-6",
      "name": "Sector 6",
-     "rent": 2800,
+     "rent": 2950,
      "range": [
-      2100,
-      4050
-     ]
+      2200,
+      4300
+     ],
+     "source": "listings",
+     "types": {
+      "studio": {
+       "rent": 2150,
+       "source": "listings"
+      },
+      "3-rooms": {
+       "rent": 3200,
+       "source": "listings"
+      }
+     }
     }
    ],
    "costs": {
@@ -231,34 +305,41 @@
      "range": [
       2400,
       4650
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "otopeni",
      "name": "Otopeni",
-     "rent": 2800,
+     "rent": 2750,
      "range": [
-      2100,
-      4050
-     ]
+      2050,
+      4000
+     ],
+     "source": "listings",
+     "ads": 263
     },
     {
      "id": "popesti-leordeni",
      "name": "Popești-Leordeni",
-     "rent": 2300,
+     "rent": 2400,
      "range": [
-      1700,
-      3350
-     ]
+      1800,
+      3500
+     ],
+     "source": "listings",
+     "ads": 578
     },
     {
      "id": "chiajna-militari-residence",
      "name": "Chiajna (Militari Residence)",
-     "rent": 2250,
+     "rent": 2000,
      "range": [
-      1700,
-      3250
-     ]
+      1500,
+      2900
+     ],
+     "source": "listings",
+     "ads": 408
     },
     {
      "id": "bragadiru",
@@ -267,7 +348,8 @@
      "range": [
       1600,
       3100
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "pantelimon",
@@ -276,7 +358,8 @@
      "range": [
       1600,
       3050
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "buftea",
@@ -285,7 +368,8 @@
      "range": [
       1550,
       2950
-     ]
+     ],
+     "estimated": "none"
     }
    ],
    "costs": {
@@ -307,11 +391,13 @@
     {
      "id": "alba-iulia",
      "name": "Alba Iulia",
-     "rent": 1950,
+     "rent": 1850,
      "range": [
-      1450,
-      2850
-     ]
+      1400,
+      2700
+     ],
+     "source": "listings",
+     "ads": 575
     },
     {
      "id": "sebes",
@@ -320,7 +406,8 @@
      "range": [
       1200,
       2300
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "aiud",
@@ -329,7 +416,8 @@
      "range": [
       1000,
       1900
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "blaj",
@@ -338,7 +426,8 @@
      "range": [
       1000,
       1900
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -350,11 +439,23 @@
     {
      "id": "arad",
      "name": "Arad",
-     "rent": 2000,
+     "rent": 1850,
      "range": [
-      1500,
-      2900
+      1400,
+      2700
      ],
+     "source": "listings",
+     "ads": 992,
+     "types": {
+      "studio": {
+       "rent": 1250,
+       "source": "listings"
+      },
+      "3-rooms": {
+       "rent": 2400,
+       "source": "listings"
+      }
+     },
      "costs": {
       "transport": 20
      }
@@ -366,7 +467,8 @@
      "range": [
       900,
       1750
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -382,7 +484,9 @@
      "range": [
       1550,
       2950
-     ]
+     ],
+     "source": "listings",
+     "ads": 619
     },
     {
      "id": "mioveni",
@@ -391,7 +495,8 @@
      "range": [
       1150,
       2250
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "campulung",
@@ -400,7 +505,8 @@
      "range": [
       1000,
       1950
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "curtea-de-arges",
@@ -409,7 +515,8 @@
      "range": [
       1000,
       1950
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -425,7 +532,9 @@
      "range": [
       1400,
       2700
-     ]
+     ],
+     "source": "listings",
+     "ads": 631
     },
     {
      "id": "onesti",
@@ -434,7 +543,8 @@
      "range": [
       950,
       1800
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "moinesti",
@@ -443,7 +553,8 @@
      "range": [
       800,
       1600
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -460,6 +571,18 @@
       1600,
       3100
      ],
+     "source": "listings",
+     "ads": 1297,
+     "types": {
+      "studio": {
+       "rent": 1600,
+       "source": "listings"
+      },
+      "3-rooms": {
+       "rent": 2600,
+       "source": "listings"
+      }
+     },
      "costs": {
       "transport": 110
      }
@@ -471,7 +594,8 @@
      "range": [
       950,
       1800
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "baile-felix",
@@ -480,7 +604,8 @@
      "range": [
       1300,
       2550
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -492,11 +617,13 @@
     {
      "id": "bistrita",
      "name": "Bistrița",
-     "rent": 1750,
+     "rent": 1850,
      "range": [
-      1300,
-      2550
-     ]
+      1400,
+      2700
+     ],
+     "source": "listings",
+     "ads": 258
     },
     {
      "id": "beclean",
@@ -505,7 +632,8 @@
      "range": [
       900,
       1750
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -521,7 +649,8 @@
      "range": [
       1100,
       2200
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "dorohoi",
@@ -530,7 +659,8 @@
      "range": [
       800,
       1500
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -546,7 +676,8 @@
      "range": [
       1300,
       2450
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -558,11 +689,23 @@
     {
      "id": "brasov",
      "name": "Brașov",
-     "rent": 2800,
+     "rent": 2650,
      "range": [
-      2100,
-      4050
+      2000,
+      3850
      ],
+     "source": "listings",
+     "ads": 2245,
+     "types": {
+      "studio": {
+       "rent": 1850,
+       "source": "listings"
+      },
+      "3-rooms": {
+       "rent": 3500,
+       "source": "listings"
+      }
+     },
      "costs": {
       "transport": 110
      }
@@ -574,7 +717,8 @@
      "range": [
       1400,
       2700
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "rasnov",
@@ -583,7 +727,8 @@
      "range": [
       1350,
       2600
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "codlea",
@@ -592,7 +737,8 @@
      "range": [
       1200,
       2300
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "fagaras",
@@ -601,7 +747,8 @@
      "range": [
       1200,
       2300
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -617,7 +764,8 @@
      "range": [
       1300,
       2450
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "ramnicu-sarat",
@@ -626,7 +774,8 @@
      "range": [
       950,
       1800
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -642,7 +791,8 @@
      "range": [
       1100,
       2200
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "oltenita",
@@ -651,7 +801,8 @@
      "range": [
       900,
       1750
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -667,7 +818,8 @@
      "range": [
       1000,
       1950
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "caransebes",
@@ -676,7 +828,8 @@
      "range": [
       950,
       1800
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -688,11 +841,23 @@
     {
      "id": "cluj-napoca",
      "name": "Cluj-Napoca",
-     "rent": 3200,
+     "rent": 3050,
      "range": [
-      2400,
-      4650
+      2300,
+      4400
      ],
+     "source": "listings",
+     "ads": 5664,
+     "types": {
+      "studio": {
+       "rent": 2150,
+       "source": "listings"
+      },
+      "3-rooms": {
+       "rent": 3750,
+       "source": "listings"
+      }
+     },
      "costs": {
       "transport": 213
      }
@@ -700,11 +865,13 @@
     {
      "id": "floresti",
      "name": "Florești",
-     "rent": 2550,
+     "rent": 2150,
      "range": [
-      1900,
-      3700
+      1600,
+      3100
      ],
+     "source": "listings",
+     "ads": 941,
      "costs": {
       "transport": 213
      }
@@ -716,7 +883,8 @@
      "range": [
       1300,
       2550
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "dej",
@@ -725,7 +893,8 @@
      "range": [
       1200,
       2300
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "campia-turzii",
@@ -734,7 +903,8 @@
      "range": [
       1100,
       2200
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -751,6 +921,18 @@
       2000,
       3850
      ],
+     "source": "listings",
+     "ads": 2072,
+     "types": {
+      "studio": {
+       "rent": 1750,
+       "source": "listings"
+      },
+      "3-rooms": {
+       "rent": 3500,
+       "source": "listings"
+      }
+     },
      "costs": {
       "transport": 150
      }
@@ -758,11 +940,13 @@
     {
      "id": "navodari-mamaia-nord",
      "name": "Năvodari (Mamaia Nord)",
-     "rent": 2300,
+     "rent": 2650,
      "range": [
-      1700,
-      3350
-     ]
+      2000,
+      3850
+     ],
+     "source": "listings",
+     "ads": 306
     },
     {
      "id": "ovidiu",
@@ -771,7 +955,8 @@
      "range": [
       1450,
       2850
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "mangalia",
@@ -780,7 +965,8 @@
      "range": [
       1550,
       2950
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "medgidia",
@@ -789,7 +975,8 @@
      "range": [
       1100,
       2100
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -805,7 +992,8 @@
      "range": [
       1100,
       2200
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "targu-secuiesc",
@@ -814,7 +1002,8 @@
      "range": [
       900,
       1750
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -830,7 +1019,8 @@
      "range": [
       1300,
       2550
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "moreni",
@@ -839,7 +1029,8 @@
      "range": [
       900,
       1750
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -851,11 +1042,23 @@
     {
      "id": "craiova",
      "name": "Craiova",
-     "rent": 2300,
+     "rent": 2250,
      "range": [
       1700,
-      3350
+      3250
      ],
+     "source": "listings",
+     "ads": 949,
+     "types": {
+      "studio": {
+       "rent": 1600,
+       "source": "listings"
+      },
+      "3-rooms": {
+       "rent": 2650,
+       "source": "listings"
+      }
+     },
      "costs": {
       "transport": 110
      }
@@ -867,7 +1070,8 @@
      "range": [
       900,
       1750
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "bailesti",
@@ -876,7 +1080,8 @@
      "range": [
       800,
       1500
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -893,6 +1098,8 @@
       1600,
       3100
      ],
+     "source": "listings",
+     "ads": 572,
      "costs": {
       "transport": 110
      }
@@ -904,7 +1111,8 @@
      "range": [
       950,
       1800
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -920,7 +1128,8 @@
      "range": [
       1100,
       2200
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -936,7 +1145,8 @@
      "range": [
       1200,
       2300
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "motru",
@@ -945,7 +1155,8 @@
      "range": [
       800,
       1500
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -961,7 +1172,8 @@
      "range": [
       1150,
       2250
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "odorheiu-secuiesc",
@@ -970,7 +1182,8 @@
      "range": [
       1200,
       2300
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "gheorgheni",
@@ -979,7 +1192,8 @@
      "range": [
       950,
       1800
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -995,7 +1209,8 @@
      "range": [
       1200,
       2300
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "hunedoara",
@@ -1004,7 +1219,8 @@
      "range": [
       1000,
       1950
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "petrosani",
@@ -1013,7 +1229,8 @@
      "range": [
       950,
       1800
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "orastie",
@@ -1022,7 +1239,8 @@
      "range": [
       950,
       1800
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -1038,7 +1256,8 @@
      "range": [
       1100,
       2100
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "urziceni",
@@ -1047,7 +1266,8 @@
      "range": [
       950,
       1800
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "fetesti",
@@ -1056,7 +1276,8 @@
      "range": [
       900,
       1750
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -1068,11 +1289,23 @@
     {
      "id": "iasi",
      "name": "Iași",
-     "rent": 2450,
+     "rent": 2150,
      "range": [
-      1850,
-      3550
+      1600,
+      3100
      ],
+     "source": "listings",
+     "ads": 3232,
+     "types": {
+      "studio": {
+       "rent": 1850,
+       "source": "listings"
+      },
+      "3-rooms": {
+       "rent": 2950,
+       "source": "listings"
+      }
+     },
      "costs": {
       "transport": 130
      }
@@ -1084,7 +1317,8 @@
      "range": [
       1000,
       1950
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -1096,11 +1330,13 @@
     {
      "id": "baia-mare",
      "name": "Baia Mare",
-     "rent": 1750,
+     "rent": 1850,
      "range": [
-      1300,
-      2550
-     ]
+      1400,
+      2700
+     ],
+     "source": "listings",
+     "ads": 527
     },
     {
      "id": "sighetu-marmatiei",
@@ -1109,7 +1345,8 @@
      "range": [
       1000,
       1950
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -1125,7 +1362,8 @@
      "range": [
       1100,
       2200
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "orsova",
@@ -1134,7 +1372,8 @@
      "range": [
       950,
       1800
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -1146,11 +1385,13 @@
     {
      "id": "targu-mures",
      "name": "Târgu Mureș",
-     "rent": 2050,
+     "rent": 2250,
      "range": [
-      1550,
-      2950
-     ]
+      1700,
+      3250
+     ],
+     "source": "listings",
+     "ads": 923
     },
     {
      "id": "sighisoara",
@@ -1159,7 +1400,8 @@
      "range": [
       1100,
       2200
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "reghin",
@@ -1168,7 +1410,8 @@
      "range": [
       1000,
       1950
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -1180,11 +1423,13 @@
     {
      "id": "piatra-neamt",
      "name": "Piatra Neamț",
-     "rent": 1700,
+     "rent": 1600,
      "range": [
-      1300,
-      2450
-     ]
+      1200,
+      2300
+     ],
+     "source": "listings",
+     "ads": 272
     },
     {
      "id": "roman",
@@ -1193,7 +1438,8 @@
      "range": [
       1000,
       1950
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -1209,7 +1455,8 @@
      "range": [
       1100,
       2200
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "caracal",
@@ -1218,7 +1465,8 @@
      "range": [
       900,
       1750
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -1230,11 +1478,13 @@
     {
      "id": "ploiesti",
      "name": "Ploiești",
-     "rent": 2250,
+     "rent": 2200,
      "range": [
-      1700,
-      3250
+      1650,
+      3200
      ],
+     "source": "listings",
+     "ads": 1315,
      "costs": {
       "transport": 131
      }
@@ -1246,7 +1496,8 @@
      "range": [
       1200,
       2300
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "sinaia",
@@ -1255,7 +1506,8 @@
      "range": [
       1700,
       3250
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "busteni",
@@ -1264,7 +1516,8 @@
      "range": [
       1550,
       2950
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -1280,7 +1533,8 @@
      "range": [
       1100,
       2200
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -1296,7 +1550,8 @@
      "range": [
       1300,
       2450
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "carei",
@@ -1305,7 +1560,8 @@
      "range": [
       950,
       1800
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -1317,11 +1573,23 @@
     {
      "id": "sibiu",
      "name": "Sibiu",
-     "rent": 2250,
+     "rent": 2150,
      "range": [
-      1700,
-      3250
+      1600,
+      3100
      ],
+     "source": "listings",
+     "ads": 2383,
+     "types": {
+      "studio": {
+       "rent": 1600,
+       "source": "listings"
+      },
+      "3-rooms": {
+       "rent": 2650,
+       "source": "listings"
+      }
+     },
      "costs": {
       "transport": 90
      }
@@ -1333,7 +1601,8 @@
      "range": [
       1300,
       2550
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "medias",
@@ -1342,7 +1611,8 @@
      "range": [
       1100,
       2200
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -1354,11 +1624,13 @@
     {
      "id": "suceava",
      "name": "Suceava",
-     "rent": 1950,
+     "rent": 2100,
      "range": [
-      1450,
-      2850
-     ]
+      1600,
+      3050
+     ],
+     "source": "listings",
+     "ads": 372
     },
     {
      "id": "radauti",
@@ -1367,7 +1639,8 @@
      "range": [
       1000,
       1900
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "falticeni",
@@ -1376,7 +1649,8 @@
      "range": [
       950,
       1800
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "campulung-moldovenesc",
@@ -1385,7 +1659,8 @@
      "range": [
       1000,
       1900
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -1401,7 +1676,8 @@
      "range": [
       1000,
       1950
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "rosiori-de-vede",
@@ -1410,7 +1686,8 @@
      "range": [
       800,
       1500
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "turnu-magurele",
@@ -1419,7 +1696,8 @@
      "range": [
       800,
       1500
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -1431,11 +1709,23 @@
     {
      "id": "timisoara",
      "name": "Timișoara",
-     "rent": 2400,
+     "rent": 2350,
      "range": [
-      1800,
-      3500
+      1750,
+      3400
      ],
+     "source": "listings",
+     "ads": 3442,
+     "types": {
+      "studio": {
+       "rent": 1600,
+       "source": "listings"
+      },
+      "3-rooms": {
+       "rent": 2650,
+       "source": "listings"
+      }
+     },
      "costs": {
       "transport": 160
      }
@@ -1443,11 +1733,13 @@
     {
      "id": "dumbravita",
      "name": "Dumbrăvița",
-     "rent": 2400,
+     "rent": 2650,
      "range": [
-      1800,
-      3500
+      2000,
+      3850
      ],
+     "source": "listings",
+     "ads": 271,
      "costs": {
       "transport": 160
      }
@@ -1455,11 +1747,13 @@
     {
      "id": "giroc",
      "name": "Giroc",
-     "rent": 2250,
+     "rent": 2150,
      "range": [
-      1700,
-      3250
+      1600,
+      3100
      ],
+     "source": "listings",
+     "ads": 362,
      "costs": {
       "transport": 160
      }
@@ -1471,7 +1765,8 @@
      "range": [
       1100,
       2200
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -1487,7 +1782,8 @@
      "range": [
       1200,
       2300
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -1503,7 +1799,8 @@
      "range": [
       1300,
       2450
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "dragasani",
@@ -1512,7 +1809,8 @@
      "range": [
       900,
       1750
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -1528,7 +1826,8 @@
      "range": [
       1000,
       1950
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "barlad",
@@ -1537,7 +1836,8 @@
      "range": [
       950,
       1800
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "husi",
@@ -1546,7 +1846,8 @@
      "range": [
       800,
       1500
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   },
@@ -1562,7 +1863,8 @@
      "range": [
       1200,
       2300
-     ]
+     ],
+     "estimated": "none"
     },
     {
      "id": "adjud",
@@ -1571,13 +1873,14 @@
      "range": [
       800,
       1500
-     ]
+     ],
+     "estimated": "none"
     }
    ]
   }
  ],
  "sample": false,
- "updated": "2026-12-22",
+ "updated": "2026-12-24",
  "sources": [
   {
    "name": "INS Romania, TEMPO-Online: average net wage (FOM106G)",
@@ -1620,9 +1923,14 @@
    "covers": "Public transport in Bucharest, Cluj-Napoca, Timișoara, Brașov, Iași and Sibiu"
   },
   {
-   "name": "Storia and Imobiliare.ro rent reports (2026)",
-   "url": "https://www.storia.ro/",
-   "covers": "Starting point for our rent estimates per city (not official)"
+   "name": "apartamente.org: monthly market report (CC BY 4.0)",
+   "url": "https://apartamente.org/raport-piata",
+   "covers": "Median asking rents in 29 cities, from ads on Romanian property sites, December 2026"
+  },
+  {
+   "name": "Storia: rent analysis (June and February 2026)",
+   "url": "https://www.storia.ro/blog/newsroom/analiza-storia-interesul-pentru-inchirieri-accelereaza",
+   "covers": "Average asking rents in the sectors of Bucharest, and of studios and three-room flats in ten cities"
   }
  ],
  "fetched": {
@@ -1664,6 +1972,130 @@
   "fx": [
    5.349,
    "2026-12-22"
+  ],
+  "listed": [
+   {
+    "București": [
+     600,
+     26414
+    ],
+    "Cluj-Napoca": [
+     570,
+     5664
+    ],
+    "Timișoara": [
+     440,
+     3442
+    ],
+    "Iași": [
+     400,
+     3232
+    ],
+    "Sibiu": [
+     400,
+     2383
+    ],
+    "Brașov": [
+     500,
+     2245
+    ],
+    "Constanța": [
+     500,
+     2072
+    ],
+    "Ploiești": [
+     410,
+     1315
+    ],
+    "Oradea": [
+     400,
+     1297
+    ],
+    "Arad": [
+     350,
+     992
+    ],
+    "Craiova": [
+     420,
+     949
+    ],
+    "Florești": [
+     400,
+     941
+    ],
+    "Târgu Mureș": [
+     420,
+     923
+    ],
+    "Mamaia": [
+     500,
+     667
+    ],
+    "Bacău": [
+     350,
+     631
+    ],
+    "Pitești": [
+     380,
+     619
+    ],
+    "Popești-Leordeni": [
+     450,
+     578
+    ],
+    "Alba Iulia": [
+     350,
+     575
+    ],
+    "Galați": [
+     400,
+     572
+    ],
+    "Baia Mare": [
+     350,
+     527
+    ],
+    "Șelimbăr": [
+     450,
+     464
+    ],
+    "Chiajna (Militari Residence)": [
+     370,
+     408
+    ],
+    "Suceava": [
+     390,
+     372
+    ],
+    "Giroc": [
+     400,
+     362
+    ],
+    "Năvodari (Mamaia Nord)": [
+     500,
+     306
+    ],
+    "Piatra Neamț": [
+     300,
+     272
+    ],
+    "Dumbrăvița": [
+     500,
+     271
+    ],
+    "Otopeni": [
+     510,
+     263
+    ],
+    "Bistrița": [
+     350,
+     258
+    ]
+   },
+   [
+    2026,
+    12
+   ]
   ]
  }
 }

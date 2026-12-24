@@ -24,10 +24,22 @@ Official, fetched here:
   * European Central Bank: the euro rate, since Romanian landlords ask rents
     in euros and the site shows lei.
 
+Property sites (labelled "property sites" on the site), asking rents in euros:
+  * apartamente.org, monthly market report: the median asking rent of flats in
+    about 30 cities, counted from the ads on Romanian property sites with
+    double ads merged. Its CSV may be reused under CC BY 4.0, with credit and
+    a link. It covers flats of every size; in the cities where Storia also
+    publishes two-room rents the two are within about 10%, so it stands in
+    for a two-room flat.
+  * Storia's own published rent analyses (typed below): Bucharest per sector,
+    and studios and three-room flats in ten cities.
+  We never read Storia, OLX or Imobiliare.ro listings ourselves: Storia's
+  terms forbid taking data from the platform.
+
 Estimates, typed in this file (labelled "estimate" on the site):
-  * Rent per city: a typical two-room flat (living room and one bedroom) in
-    December 2026, in euros, from Storia and Imobiliare.ro listing reports
-    (2026) and the size of each city. They are NOT moved with INS's rent
+  * Rent in the places those two don't cover: a typical two-room flat (living
+    room and one bedroom) in December 2026, in euros, from listing reports
+    (2026) and the size of each town. They are NOT moved with INS's rent
     index: since 2026 that index gives social housing a weight of about 26%,
     and it jumped by a third in one month (April 2026) while asking rents on
     the listing sites barely moved.
@@ -39,6 +51,8 @@ Usage: python3 scripts/fetch_ro.py
 
 from __future__ import annotations
 
+import csv
+import io
 import itertools
 import json
 import re
@@ -59,9 +73,8 @@ ELEC_KWH = 1300   # a year, one person in a small flat
 GAS_KWH = 6000    # a year, gas boiler (centrală) for heating and hot water in a small flat
 EUR_RON = 5.35    # fallback when the ECB can't be reached (BNR, December 2026)
 
-# Typical rent of a two-room flat (1 bedroom), euros a month, December 2026.
-# Big cities from Storia (March/April 2026) and Imobiliare.ro (September 2026)
-# reports; smaller towns are our own estimates from listings and city size.
+# Our own estimate of the rent of a two-room flat (1 bedroom), euros a month,
+# December 2026. Used only where the property-site figures below have none.
 # County id, county name, [(place, rent in EUR)]. Bucharest first.
 REGIONS = [
     ("bucuresti", "București", [
@@ -111,6 +124,25 @@ REGIONS = [
     ("vaslui", "Vaslui", [("Vaslui", 250), ("Bârlad", 230), ("Huși", 200)]),
     ("vrancea", "Vrancea", [("Focșani", 300), ("Adjud", 200)]),
 ]
+
+# Median asking rents per city, one CSV a month.
+REPORT = "https://apartamente.org/raport-piata"
+SKIP = {"Voluntari"}  # Pipera: mostly large, expensive flats, so its median is no guide to a two-room flat
+FEWEST_ADS = 100  # cities with fewer flats advertised keep our own estimate
+REPORT_NAME = {"Chiajna": "Chiajna (Militari Residence)",
+               "Năvodari": "Năvodari (Mamaia Nord)"}  # their name -> ours
+
+# Average asking rents published by Storia, euros a month: studio, two rooms,
+# three rooms. June 2026; the figures that report leaves out are from the
+# February 2026 one. Recheck when Storia publishes a new analysis:
+# https://www.storia.ro/blog/newsroom
+STORIA = {
+    "Sector 1": (449, 670, 1150), "Sector 2": (375, 670, 999), "Sector 3": (400, 570, 700),
+    "Sector 4": (380, 500, 680), "Sector 5": (400, 600, 650), "Sector 6": (398, 549, 600),
+    "Cluj-Napoca": (400, 560, 700), "Brașov": (350, 500, 650), "Constanța": (324, 500, 650),
+    "Iași": (350, 450, 550), "Timișoara": (300, 436, 500), "Craiova": (300, 420, 500),
+    "Sibiu": (300, 400, 500), "Oradea": (295, 400, 490), "Arad": (230, 350, 450),
+}
 
 # Share of the people living alone who are 65 or over (INS living conditions
 # survey, 2023), used to take their lower food spending out of the average.
@@ -263,6 +295,30 @@ def eurostat_price(dataset: str, band: str) -> tuple[float, str]:
     return float(next(iter(values.values()))), max(times, key=lambda k: times[k])
 
 
+def parse_report(text: str) -> dict[str, list[int]]:
+    """{city: [median asking rent in euros, flats advertised]} from the report's CSV."""
+    rows = csv.DictReader(line for line in io.StringIO(text) if not line.startswith("#"))
+    out = {}
+    for r in rows:
+        if r["tabel"] != "orase" or r["tranzactie"] != "inchiriere" or not r["pret_median_eur"]:
+            continue
+        rent, ads = round(float(r["pret_median_eur"])), int(r["apartamente"])
+        if r["oras"] not in SKIP and ads >= FEWEST_ADS and 100 <= rent <= 2000:
+            out[REPORT_NAME.get(r["oras"], r["oras"])] = [rent, ads]
+    if len(out) < 15:
+        raise ValueError(f"only {len(out)} cities with a rent; the file format may have changed")
+    return out
+
+
+def city_rents() -> tuple[dict[str, list[int]], tuple[int, int]]:
+    """Median asking rents of the newest finished monthly report."""
+    today = date.today()
+    year, month = (today.year, today.month - 1) if today.month > 1 else (today.year - 1, 12)
+    rents = parse_report(http(f"{REPORT}/{year}-{month:02d}.csv"))
+    print(f"  Asking rents {year}-{month:02d}: {len(rents)} cities")
+    return rents, (year, month)
+
+
 def euro_rate() -> tuple[float, str]:
     xml = http(ECB, timeout=60)
     rate = re.search(r"currency=['\"]RON['\"]\s+rate=['\"]([\d.]+)", xml)
@@ -327,6 +383,9 @@ def home_types() -> list[dict]:
         h = {"id": tid, "name": {"en": en, "nl": nl}, "ratio": ratio}
         if hint_en:
             h["hint"] = {"en": hint_en, "nl": hint_nl}
+        if tid in ("studio", "3-rooms"):
+            h["note"] = {"en": "Average asking rent on the property site Storia (its 2026 rent analyses)",
+                         "nl": "Gemiddelde vraagprijs op de immosite Storia (hun huuranalyses van 2026)"}
         if ratio != 1.0:
             pct = round(ratio * 100)
             h["ratioNote"] = {
@@ -361,6 +420,8 @@ def main() -> None:
     age = attempt("Food spending by age", working_age_food) or keep.get("age")
     elec = attempt("Eurostat electricity", eurostat_price, "nrg_pc_204", "KWH1000-2499") or keep.get("elec")
     gas = attempt("Eurostat gas", eurostat_price, "nrg_pc_202", "GJ_LT20") or keep.get("gas")
+    listed = attempt("Asking rents", city_rents) or keep.get("listed")
+    asked, asked_month = (listed[0], tuple(listed[1])) if listed else ({}, None)
     fx = attempt("ECB rate", euro_rate) or keep.get("fx") or (EUR_RON, "")
     print(f"Wage {wage}; food {food}; nation {nation}; prices {prices}; age {age}; electricity {elec}; gas {gas}; euro {fx}")
 
@@ -411,8 +472,19 @@ def main() -> None:
                 "nl": "Maandabonnement voor metro, bus en tram in Boekarest en Ilfov"}}
         out_cities = []
         for cname, eur in cities:
-            rent = r50(eur * fx[0])
+            storia = STORIA.get(cname)
+            found = asked.get(cname) or ([storia[1]] if storia else None)
+            rent = r50((found[0] if found else eur) * fx[0])
             city = {"id": slug(cname), "name": cname, "rent": rent, "range": [r50(rent * 0.75), r50(rent * 1.45)]}
+            if found:
+                city["source"] = "listings"
+                if len(found) > 1:
+                    city["ads"] = found[1]
+            else:
+                city["estimated"] = "none"
+            if storia:
+                city["types"] = {tid: {"rent": r50(eur_type * fx[0]), "source": "listings"}
+                                 for tid, eur_type in (("studio", storia[0]), ("3-rooms", storia[2]))}
             if cname in TRANSPORT_CITY:
                 city["costs"] = {"transport": TRANSPORT_CITY[cname]}
             out_cities.append(city)
@@ -422,6 +494,8 @@ def main() -> None:
         regions.append(region)
 
     rate_en = f"{fx[0]:.2f}"
+    asked_en = f", {en_month(asked_month)}" if asked_month else ""
+    asked_nl = f", {nl_month(asked_month)}" if asked_month else ""
     data = {
         "code": "RO",
         "name": {"en": "Romania", "nl": "Roemenië"},
@@ -435,10 +509,10 @@ def main() -> None:
         "rentType": "estimate",
         "homeTypes": home_types(),
         "rentNote": {
-            "en": "Typical monthly rent of a flat with one bedroom (2 rooms). Romania publishes no official rents: these are our estimates "
-                  f"from Storia and Imobiliare.ro listing reports (December 2026). Landlords usually ask in euros; converted at {rate_en} lei to the euro (ECB)",
-            "nl": "Gangbare maandhuur van een appartement met één slaapkamer (2 kamers). Roemenië publiceert geen officiële huurprijzen: dit zijn onze schattingen "
-                  f"op basis van advertentierapporten van Storia en Imobiliare.ro (december 2026). Verhuurders vragen meestal euro's; omgerekend aan {num_nl(rate_en)} lei per euro (ECB)"},
+            "en": f"Typical asking rent of flats on Romanian property sites{asked_en} (apartamente.org, Bucharest per sector from Storia), "
+                  f"close to what a flat with one bedroom (2 rooms) costs. Landlords usually ask in euros; converted at {rate_en} lei to the euro (ECB)",
+            "nl": f"Gangbare vraagprijs van appartementen op Roemeense immosites{asked_nl} (apartamente.org, Boekarest per sector van Storia), "
+                  f"dicht bij wat een appartement met één slaapkamer (2 kamers) kost. Verhuurders vragen meestal euro's; omgerekend aan {num_nl(rate_en)} lei per euro (ECB)"},
         "regions": regions,
         "sample": False,
         "updated": date.today().isoformat(),
@@ -467,11 +541,15 @@ def main() -> None:
             {"name": "Monthly transport passes in big Romanian cities (October 2026)",
              "url": "https://cristiangrosu.ro/abonament-de-transport-public-comparatie-de-preturi-in-marile-orase/",
              "covers": "Public transport in Bucharest, Cluj-Napoca, Timișoara, Brașov, Iași and Sibiu"},
-            {"name": "Storia and Imobiliare.ro rent reports (2026)",
-             "url": "https://www.storia.ro/",
-             "covers": "Starting point for our rent estimates per city (not official)"},
+            {"name": "apartamente.org: monthly market report (CC BY 4.0)",
+             "url": REPORT,
+             "covers": f"Median asking rents in {len(asked)} cities, from ads on Romanian property sites{asked_en}"},
+            {"name": "Storia: rent analysis (June and February 2026)",
+             "url": "https://www.storia.ro/blog/newsroom/analiza-storia-interesul-pentru-inchirieri-accelereaza",
+             "covers": "Average asking rents in the sectors of Bucharest, and of studios and three-room flats in ten cities"},
         ],
-        "fetched": {"wage": wage, "food": food, "nation": nation, "prices": prices, "age": age, "elec": elec, "gas": gas, "fx": fx},
+        "fetched": {"wage": wage, "food": food, "nation": nation, "prices": prices, "age": age, "elec": elec, "gas": gas, "fx": fx,
+                    "listed": [asked, asked_month] if asked else None},
     }
     # Keep what visitors shared from the previous run; apply_shared.py refreshes it.
     for r in data["regions"]:

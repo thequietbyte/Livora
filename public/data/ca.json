@@ -5201,7 +5201,7 @@
   {
    "name": "Statistics Canada, table 46-10-0092-01: Quarterly rent statistics",
    "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=4610009201",
-   "covers": "Asking rent in big cities by home type: rooms, studios, apartments and houses (Q3 2026)"
+   "covers": "Asking rent in big cities by home type: rooms, studios, apartments and houses (Q3 2026), compiled from ads on platforms such as Rentals.ca and Zumper"
   },
   {
    "name": "Statistics Canada, table 34-10-0133-01: CMHC average rents",
@@ -5225,8 +5225,8 @@
   }
  ],
  "rentNote": {
-  "en": "Average asking rent of a one-bedroom apartment, Q3 2026",
-  "nl": "Gemiddelde vraaghuur van een appartement met één slaapkamer, Q3 2026"
+  "en": "Average asking rent of a one-bedroom apartment, Q3 2026, from ads on sites such as Rentals.ca and Zumper (Statistics Canada)",
+  "nl": "Gemiddelde vraaghuur van een appartement met één slaapkamer, Q3 2026, uit zoekertjes op sites als Rentals.ca en Zumper (Statistics Canada)"
  },
  "homeTypes": [
   {

@@ -20,11 +20,21 @@ Official, fetched here (PSA OpenSTAT, open PX-Web API, no key needed):
   * Meralco's published residential rate (the advisory linked from
     meralco.com.ph each month), for the regions Meralco supplies.
 
+Property sites, typed in this file:
+  * BalayHub's quarterly price index: median asking rent per square metre,
+    per city, free to cite with a link. We turn it into the rent of a small
+    condo unit (25 m2) in the big condo markets (PER_SQM). Because the size
+    is our assumption, these stay labelled "estimate".
+  * LiveDavao's cost index (CC BY 4.0): median asking rents of two-bedroom
+    condos and houses in Davao City, from 281 ads on Lamudi and Dot Property
+    (DAVAO), labelled "property sites".
+  We never read Lamudi or another property site's listings ourselves.
+
 Estimates, typed in this file (labelled "estimate" on the site):
-  * Rent per city: a typical studio or one-bedroom flat in November 2026,
-    from public listing reports (BalayHub, RentScout, RentCircle, Listd)
-    and the size of each city. Updated each run with PSA's rent index for
-    the region.
+  * Rent in the other cities: a typical studio or one-bedroom flat in
+    November 2026, from public listing reports (BalayHub, RentScout,
+    RentCircle, Listd) and the size of each city.
+  All of these are updated each run with PSA's rent index for the region.
   * Electricity rate outside Meralco's area, water, internet and mobile.
 
 Usage: python3 scripts/fetch_ph.py
@@ -123,6 +133,19 @@ REGIONS = [
     ("barmm", "Bangsamoro (BARMM)", ["BANGSAMORO", "BARMM"], 10.0, [
         ("Cotabato City", 6500), ("Marawi", 5000), ("Jolo", 5000), ("Lamitan", 4500)]),
 ]
+
+# Median asking rent per square metre a month, BalayHub price index, 2026 Q3
+# (https://balayhub.com/reports/price-index). Only cities where most rentals
+# are condos: elsewhere the index mixes in houses measured by their lot, or
+# rests on a handful of ads. Recheck when a new quarter comes out.
+PER_SQM = {"Makati": 943, "Taguig": 987, "Mandaluyong": 739, "Quezon City": 684, "Pasig": 598, "Parañaque": 435,
+           "Las Piñas": 396, "Cebu City": 652, "Mandaue": 417, "Lapu-Lapu": 583, "Davao City": 676}
+UNIT_SQM = 25  # a studio or small one-bedroom unit
+
+# Median asking rents in Davao City with the middle half and number of ads,
+# collected 22 April 2026: https://livedavao.com/davao-cost-index/
+# House: two bedrooms.
+DAVAO = {"condo-2br": (28000, 24000, 40000, 53), "house": (25000, 20000, 30000, 32)}
 
 # CPI items, found by the start of their label.
 CPI_ITEMS = {
@@ -374,6 +397,9 @@ def home_types() -> list[dict]:
         h = {"id": tid, "name": {"en": en, "nl": nl}, "ratio": ratio}
         if hint_en:
             h["hint"] = {"en": hint_en, "nl": hint_nl}
+        if tid in DAVAO:
+            h["note"] = {"en": "Median asking rent in ads on Lamudi and Dot Property, April 2026 (LiveDavao)",
+                         "nl": "Mediane vraagprijs in zoekertjes op Lamudi en Dot Property, april 2026 (LiveDavao)"}
         if ratio != 1.0:
             pct = round(ratio * 100)
             h["ratioNote"] = {
@@ -455,8 +481,14 @@ def main() -> None:
         out_cities = []
         for cname, base in cities:
             cid = slug(cname)
+            if cname in PER_SQM:
+                base = PER_SQM[cname] * UNIT_SQM
             rent = r500(base * rent_up) if rent_up else prev.get(cid, base)
-            out_cities.append({"id": cid, "name": cname, "rent": rent, "range": [r500(rent * 0.65), r500(rent * 1.6)]})
+            city = {"id": cid, "name": cname, "rent": rent, "range": [r500(rent * 0.65), r500(rent * 1.6)]}
+            if cname == "Davao City":
+                city["types"] = {tid: {"rent": mid, "range": [low, high], "ads": n, "source": "listings"}
+                                 for tid, (mid, low, high, n) in DAVAO.items()}
+            out_cities.append(city)
         regions.append({"id": rid, "name": name, "deposit": 2, "costs": costs, "cities": out_cities})
 
     data = {
@@ -485,8 +517,8 @@ def main() -> None:
         "rentType": "estimate",
         "homeTypes": home_types(),
         "rentNote": {
-            "en": f"Typical monthly rent of a studio or one-bedroom flat. The Philippines publishes no official rents: these are our estimates from public listing reports (November 2026), moved along with PSA's rent index{f' to {month_en(cpi_month)}' if cpi_month else ''}",
-            "nl": f"Gangbare maandhuur van een studio of appartement met één slaapkamer. De Filipijnen publiceren geen officiële huurprijzen: dit zijn onze schattingen op basis van openbare advertentierapporten (november 2026), bijgewerkt met de huurindex van PSA{f' tot {month_nl(cpi_month)}' if cpi_month else ''}"},
+            "en": f"Typical monthly rent of a studio or one-bedroom flat. The Philippines publishes no official rents: these are our estimates from asking rents on property sites (2026), moved along with PSA's rent index{f' to {month_en(cpi_month)}' if cpi_month else ''}",
+            "nl": f"Gangbare maandhuur van een studio of appartement met één slaapkamer. De Filipijnen publiceren geen officiële huurprijzen: dit zijn onze schattingen op basis van vraagprijzen op immosites (2026), bijgewerkt met de huurindex van PSA{f' tot {month_nl(cpi_month)}' if cpi_month else ''}"},
         "regions": regions,
         "sample": False,
         "updated": date.today().isoformat(),
@@ -503,9 +535,15 @@ def main() -> None:
             {"name": "Meralco rates and charges",
              "url": "https://www.meralco.com.ph/residential/rates-and-charges",
              "covers": f"Electricity rate in Metro Manila, Central Luzon and Calabarzon{f' ({mer[1]})' if mer else ''}"},
+            {"name": "BalayHub: Philippine Residential Price Index, 2026 Q3",
+             "url": "https://balayhub.com/reports/price-index",
+             "covers": f"Median asking rent per m² in {len(PER_SQM)} big cities, for a condo unit of {UNIT_SQM} m²"},
+            {"name": "LiveDavao: Davao Living Cost Index, April 2026 (CC BY 4.0)",
+             "url": "https://livedavao.com/davao-cost-index/",
+             "covers": "Asking rents of two-bedroom condos and houses in Davao City, from ads on Lamudi and Dot Property"},
             {"name": "Listing reports by BalayHub, RentScout, RentCircle and Listd (2026)",
              "url": "https://balayhub.com/blog/cost-of-living-philippines-monthly-budget-2026",
-             "covers": "Starting point for our rent estimates per city (not official)"},
+             "covers": "Starting point for our rent estimates in the other cities (not official)"},
         ],
     }
     if mer:

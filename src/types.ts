@@ -2,7 +2,7 @@ export type Lang = 'en' | 'nl';
 export type Localized = Record<Lang, string>;
 
 /** How a figure was obtained, shown as a label next to every cost. */
-export type SourceType = 'official' | 'yearly' | 'estimate' | 'shared';
+export type SourceType = 'official' | 'yearly' | 'listings' | 'estimate' | 'shared';
 
 export type CostKey = 'util' | 'energy' | 'internet' | 'mobile' | 'food' | 'transport';
 
@@ -27,14 +27,19 @@ export interface City {
   range?: [number, number];
   /** Number of leases the figure is based on. */
   leases?: number;
+  /** listings: the rent is the asking rent in ads on property sites. */
+  source?: 'listings';
+  /** Number of ads the figure is based on, where the source tells. */
+  ads?: number;
   /** Set when the rent shown is our estimate rather than the official figure:
    *  few: too few leases, so the region's figure is used;
    *  rooms: student rooms pull the median far below what a flat costs;
+   *  asking: registered leases, raised to the level of asking rents;
    *  adjusted: an average of current tenants' rents, raised to new-lease level;
    *  none: no official figure at all, a hand estimate;
    *  scaled: no figure for the chosen home type here, so the place's usual
    *  rent is scaled by how that home type compares across the country. */
-  estimated?: 'few' | 'rooms' | 'adjusted' | 'none' | 'scaled';
+  estimated?: 'few' | 'rooms' | 'asking' | 'adjusted' | 'none' | 'scaled';
   /** The official figure, kept when we show a different one. */
   official?: number;
   /** City-level values for cost lines whose region-level entry (or the
@@ -77,7 +82,7 @@ export interface BuyData {
 }
 
 /** The rent of one home type in one place. */
-export type TypedRent = Pick<City, 'rent' | 'range' | 'leases' | 'estimated' | 'official' | 'deposit'>;
+export type TypedRent = Pick<City, 'rent' | 'range' | 'leases' | 'source' | 'ads' | 'estimated' | 'official' | 'deposit'>;
 
 /** A kind of home one can rent: studio, flat, house, room... */
 export interface HomeType {

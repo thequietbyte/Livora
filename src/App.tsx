@@ -180,6 +180,7 @@ export default function App() {
   const typedAnywhere = !!homeType && !!rawData?.regions.some((r) => r.cities.some((c) => c.types?.[homeType.id]));
   // Whether rents for this home type come from the data (in some places at
   // least), rather than all being scaled estimates.
+  const homeTypeListings = !!homeType && data.regions.some((r) => r.cities.some((c) => c.source === 'listings'));
   const homeTypeLive = !!homeType && data.rentType !== 'estimate'
     && data.regions.some((r) => r.cities.some((c) => !c.estimated));
   const kr = data.code === 'KR';
@@ -309,7 +310,7 @@ export default function App() {
                 </div>
                 <span className="help home-hint">
                   {homeType.hint && <>{homeType.hint[lang]} </>}
-                  <Tag tag={homeTypeLive ? 'official' : 'estimate'} text={homeTypeLive ? t.homeTypeLive : t.homeTypeEstimate} />
+                  <Tag tag={homeTypeListings ? 'listings' : homeTypeLive ? 'official' : 'estimate'} text={homeTypeListings ? t.homeTypeListings : homeTypeLive ? t.homeTypeLive : t.homeTypeEstimate} />
                 </span>
               </fieldset>
             )}
@@ -626,6 +627,7 @@ export default function App() {
               const official = money(c.official ?? 0);
               switch (c.estimated) {
                 case 'rooms': return t.rentRooms(official);
+                case 'asking': return t.rentAsking(official);
                 case 'adjusted': return t.rentAdjusted(official);
                 case 'none': return t.rentHand;
                 case 'few': return t.rentEstimated;
@@ -634,7 +636,7 @@ export default function App() {
               }
             };
             const note = r.key === 'rent' && !r.edited
-              ? [rentNoteFor(f.city), range ? t.rentRange(money(range[0] * (inputs!.share === 'two' ? 0.5 : 1)), money(range[1] * (inputs!.share === 'two' ? 0.5 : 1))) : ''].filter(Boolean).join('. ')
+              ? [rentNoteFor(f.city), f.city.source && f.city.ads ? t.rentAds(f.city.ads.toLocaleString(data.locale)) : '', f.city.source && f.city.official ? t.rentRegistered(money(f.city.official)) : '', range ? t.rentRange(money(range[0] * (inputs!.share === 'two' ? 0.5 : 1)), money(range[1] * (inputs!.share === 'two' ? 0.5 : 1))) : ''].filter(Boolean).join('. ')
               : r.key !== 'rent' && r.key !== 'other' && !r.edited
                 ? costFor(data!, region!, f.city, r.key).note?.[lang] ?? baseNote
                 : baseNote;
@@ -663,7 +665,7 @@ export default function App() {
           <div className="total-row"><span>{t.totalMonth}</span><span className="num">{money(f.costs)}</span></div>
           <div className="total-row left"><span>{f.left >= 0 ? t.leftOver : t.youWouldBeShort(f.city.name)}</span><span className={`num v-num-${f.verdict}`}>{money(Math.abs(f.left))}</span></div>
           <div className="tag-help">
-            {(['official', 'yearly', 'estimate', 'shared', 'yours'] as RowTag[]).map((k) => <span key={k}><Tag tag={k} text={t.tags[k]} /> {t.tagHelp[k]}</span>)}
+            {(['official', 'yearly', 'listings', 'estimate', 'shared', 'yours'] as RowTag[]).map((k) => <span key={k}><Tag tag={k} text={t.tags[k]} /> {t.tagHelp[k]}</span>)}
           </div>
         </div>
 

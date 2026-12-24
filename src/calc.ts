@@ -58,7 +58,7 @@ export function cityFor(data: CountryData, city: City, typeId: string): City {
   if (!types?.length || typeId === types[0].id) return city;
   const type = types.find((h) => h.id === typeId);
   if (!type) return city;
-  const { rent: _r, range: _g, leases: _l, estimated: _e, official: _o, types: _t, ...rest } = city;
+  const { rent: _r, range: _g, leases: _l, source: _so, ads: _a, estimated: _e, official: _o, types: _t, ...rest } = city;
   // What visitors shared as rent is for any home, so it doesn't apply here.
   const shared = city.shared && (({ rent: _s, ...others }) => others)(city.shared);
   const own = city.types?.[typeId];
@@ -112,7 +112,7 @@ export function costRows(data: CountryData, region: Region, city: City, inputs: 
     const covered = !!coverer && effects.has(coverer);
     const edited = !covered && inputs.overrides[overrideKey] !== undefined;
     const value = covered ? 0 : edited ? num(inputs.overrides[overrideKey]) : estimate;
-    const source: RowTag = key === 'rent' ? (city.estimated ? 'estimate' : data.rentType) : key === 'other' ? 'yours' : costFor(data, region, city, key).type;
+    const source: RowTag = key === 'rent' ? (city.estimated ? 'estimate' : city.source ?? data.rentType) : key === 'other' ? 'yours' : costFor(data, region, city, key).type;
     const tag: RowTag = covered ? 'covered' : edited ? 'yours' : source;
     return { key, overrideKey, value, estimate, edited, covered, tag };
   });
