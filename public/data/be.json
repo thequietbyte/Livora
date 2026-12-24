@@ -116,7 +116,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 950,
@@ -127,7 +126,8 @@
        "leases": 165,
        "official": 950
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "antwerpen",
@@ -170,7 +170,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 820,
@@ -183,9 +182,20 @@
       },
       "house": {
        "rent": 1925,
+       "range": [
+        1650,
+        2550
+       ],
+       "ads": 41,
        "source": "listings"
       }
-     }
+     },
+     "range": [
+      920,
+      1390
+     ],
+     "ads": 863,
+     "source": "listings"
     },
     {
      "id": "arendonk",
@@ -228,7 +238,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 860,
@@ -239,7 +248,8 @@
        "leases": 183,
        "official": 860
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "baarle-hertog",
@@ -273,7 +283,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 847,
@@ -284,7 +293,8 @@
        "leases": 77,
        "official": 847
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "balen",
@@ -327,7 +337,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -338,7 +347,8 @@
        "leases": 202,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "beerse",
@@ -381,7 +391,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 848,
@@ -392,7 +401,8 @@
        "leases": 218,
        "official": 848
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "berlaar",
@@ -435,7 +445,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 870,
@@ -446,7 +455,8 @@
        "leases": 159,
        "official": 870
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "boechout",
@@ -489,7 +499,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 900,
@@ -500,7 +509,8 @@
        "leases": 151,
        "official": 900
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "bonheiden",
@@ -543,7 +553,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1075,
@@ -554,7 +563,8 @@
        "leases": 135,
        "official": 1075
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "boom",
@@ -594,7 +604,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 860,
@@ -605,7 +614,8 @@
        "leases": 298,
        "official": 860
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "bornem",
@@ -648,7 +658,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 872,
@@ -659,7 +668,8 @@
        "leases": 261,
        "official": 872
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "brasschaat",
@@ -702,7 +712,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 950,
@@ -713,7 +722,13 @@
        "leases": 530,
        "official": 950
       }
-     }
+     },
+     "range": [
+      1070,
+      1500
+     ],
+     "ads": 28,
+     "source": "listings"
     },
     {
      "id": "brecht",
@@ -756,7 +771,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 925,
@@ -767,7 +781,8 @@
        "leases": 268,
        "official": 925
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "dessel",
@@ -804,7 +819,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 885,
@@ -815,7 +829,8 @@
        "leases": 120,
        "official": 885
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "duffel",
@@ -858,7 +873,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -869,7 +883,8 @@
        "leases": 276,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "edegem",
@@ -912,7 +927,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 950,
@@ -923,7 +937,13 @@
        "leases": 329,
        "official": 950
       }
-     }
+     },
+     "range": [
+      930,
+      1150
+     ],
+     "ads": 20,
+     "source": "listings"
     },
     {
      "id": "essen",
@@ -966,7 +986,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 875,
@@ -977,7 +996,8 @@
        "leases": 165,
        "official": 875
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "geel",
@@ -1020,7 +1040,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 725,
@@ -1031,7 +1050,8 @@
        "leases": 1063,
        "official": 725
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "grobbendonk",
@@ -1074,7 +1094,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -1085,7 +1104,8 @@
        "leases": 117,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "heist-op-den-berg",
@@ -1128,7 +1148,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 855,
@@ -1139,7 +1158,8 @@
        "leases": 543,
        "official": 855
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "hemiksem",
@@ -1179,7 +1199,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 875,
@@ -1190,7 +1209,8 @@
        "leases": 99,
        "official": 875
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "herentals",
@@ -1233,7 +1253,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 820,
@@ -1244,7 +1263,13 @@
        "leases": 494,
        "official": 820
       }
-     }
+     },
+     "range": [
+      840,
+      1120
+     ],
+     "ads": 30,
+     "source": "listings"
     },
     {
      "id": "herenthout",
@@ -1284,7 +1309,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 825,
@@ -1295,7 +1319,8 @@
        "leases": 88,
        "official": 825
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "herselt",
@@ -1338,7 +1363,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 870,
@@ -1349,7 +1373,8 @@
        "leases": 99,
        "official": 870
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "hoogstraten",
@@ -1392,7 +1417,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 920,
@@ -1403,7 +1427,8 @@
        "leases": 365,
        "official": 920
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "hove",
@@ -1446,7 +1471,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1000,
@@ -1457,7 +1481,8 @@
        "leases": 51,
        "official": 1000
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "hulshout",
@@ -1500,7 +1525,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 875,
@@ -1511,7 +1535,8 @@
        "leases": 87,
        "official": 875
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "kalmthout",
@@ -1554,7 +1579,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 880,
@@ -1565,7 +1589,8 @@
        "leases": 277,
        "official": 880
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "kapellen",
@@ -1608,7 +1633,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 975,
@@ -1619,7 +1643,8 @@
        "leases": 293,
        "official": 975
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "kasterlee",
@@ -1662,7 +1687,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 885,
@@ -1673,7 +1697,13 @@
        "leases": 254,
        "official": 885
       }
-     }
+     },
+     "range": [
+      860,
+      1025
+     ],
+     "ads": 20,
+     "source": "listings"
     },
     {
      "id": "kontich",
@@ -1716,7 +1746,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 975,
@@ -1727,7 +1756,8 @@
        "leases": 218,
        "official": 975
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "laakdal",
@@ -1770,7 +1800,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 822,
@@ -1781,7 +1810,8 @@
        "leases": 182,
        "official": 822
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "lier",
@@ -1824,7 +1854,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 875,
@@ -1835,7 +1864,13 @@
        "leases": 750,
        "official": 875
       }
-     }
+     },
+     "range": [
+      950,
+      1150
+     ],
+     "ads": 41,
+     "source": "listings"
     },
     {
      "id": "lille",
@@ -1878,7 +1913,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -1889,7 +1923,8 @@
        "leases": 186,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "lint",
@@ -1932,7 +1967,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 895,
@@ -1943,7 +1977,8 @@
        "leases": 88,
        "official": 895
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "malle",
@@ -1986,7 +2021,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 880,
@@ -1997,7 +2031,8 @@
        "leases": 223,
        "official": 880
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "mechelen",
@@ -2040,7 +2075,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 900,
@@ -2051,7 +2085,13 @@
        "leases": 1927,
        "official": 900
       }
-     }
+     },
+     "range": [
+      900,
+      1350
+     ],
+     "ads": 71,
+     "source": "listings"
     },
     {
      "id": "meerhout",
@@ -2091,7 +2131,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -2102,7 +2141,8 @@
        "leases": 99,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "merksplas",
@@ -2142,7 +2182,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 875,
@@ -2153,7 +2192,8 @@
        "leases": 134,
        "official": 875
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "mol",
@@ -2196,7 +2236,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 800,
@@ -2207,7 +2246,13 @@
        "leases": 703,
        "official": 800
       }
-     }
+     },
+     "range": [
+      940,
+      1300
+     ],
+     "ads": 27,
+     "source": "listings"
     },
     {
      "id": "mortsel",
@@ -2247,7 +2292,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 880,
@@ -2258,7 +2302,8 @@
        "leases": 445,
        "official": 880
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "niel",
@@ -2298,7 +2343,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 900,
@@ -2309,7 +2353,8 @@
        "leases": 88,
        "official": 900
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "nijlen",
@@ -2352,7 +2397,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 860,
@@ -2363,7 +2407,8 @@
        "leases": 198,
        "official": 860
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "olen",
@@ -2403,7 +2448,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 830,
@@ -2414,7 +2458,8 @@
        "leases": 147,
        "official": 830
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "oud-turnhout",
@@ -2457,7 +2502,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 900,
@@ -2468,7 +2512,8 @@
        "leases": 167,
        "official": 900
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "putte",
@@ -2511,7 +2556,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 890,
@@ -2522,7 +2566,8 @@
        "leases": 266,
        "official": 890
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "puurs-sint-amands",
@@ -2565,7 +2610,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 875,
@@ -2576,7 +2620,8 @@
        "leases": 355,
        "official": 875
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "ranst",
@@ -2619,7 +2664,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 925,
@@ -2630,7 +2674,8 @@
        "leases": 201,
        "official": 925
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "ravels",
@@ -2673,7 +2718,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 950,
@@ -2684,7 +2728,8 @@
        "leases": 264,
        "official": 950
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "retie",
@@ -2724,7 +2769,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 825,
@@ -2735,7 +2779,8 @@
        "leases": 167,
        "official": 825
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "rijkevorsel",
@@ -2775,7 +2820,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 841,
@@ -2786,7 +2830,8 @@
        "leases": 149,
        "official": 841
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "rumst",
@@ -2829,7 +2874,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 875,
@@ -2840,7 +2884,8 @@
        "leases": 132,
        "official": 875
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "schelle",
@@ -2880,7 +2925,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 880,
@@ -2891,7 +2935,8 @@
        "leases": 69,
        "official": 880
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "schilde",
@@ -2934,7 +2979,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1200,
@@ -2945,7 +2989,8 @@
        "leases": 194,
        "official": 1200
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "schoten",
@@ -2988,7 +3033,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 910,
@@ -2999,7 +3043,8 @@
        "leases": 383,
        "official": 910
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "sint-katelijne-waver",
@@ -3042,7 +3087,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 900,
@@ -3053,7 +3097,8 @@
        "leases": 230,
        "official": 900
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "stabroek",
@@ -3096,7 +3141,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 875,
@@ -3107,7 +3151,8 @@
        "leases": 283,
        "official": 875
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "turnhout",
@@ -3150,7 +3195,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 800,
@@ -3161,7 +3205,13 @@
        "leases": 1376,
        "official": 800
       }
-     }
+     },
+     "range": [
+      825,
+      995
+     ],
+     "ads": 38,
+     "source": "listings"
     },
     {
      "id": "vorselaar",
@@ -3204,7 +3254,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 800,
@@ -3215,7 +3264,8 @@
        "leases": 86,
        "official": 800
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "vosselaar",
@@ -3255,7 +3305,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 863,
@@ -3266,7 +3315,8 @@
        "leases": 139,
        "official": 863
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "westerlo",
@@ -3309,7 +3359,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 830,
@@ -3320,7 +3369,8 @@
        "leases": 264,
        "official": 830
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "wijnegem",
@@ -3360,7 +3410,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 975,
@@ -3371,7 +3420,8 @@
        "leases": 99,
        "official": 975
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "willebroek",
@@ -3414,7 +3464,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 950,
@@ -3425,7 +3474,13 @@
        "leases": 240,
        "official": 950
       }
-     }
+     },
+     "range": [
+      945,
+      1200
+     ],
+     "ads": 24,
+     "source": "listings"
     },
     {
      "id": "wommelgem",
@@ -3468,7 +3523,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 950,
@@ -3479,7 +3533,8 @@
        "leases": 133,
        "official": 950
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "wuustwezel",
@@ -3522,7 +3577,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 898,
@@ -3533,7 +3587,8 @@
        "leases": 290,
        "official": 898
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "zandhoven",
@@ -3576,7 +3631,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 950,
@@ -3587,7 +3641,8 @@
        "leases": 158,
        "official": 950
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "zoersel",
@@ -3630,7 +3685,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 960,
@@ -3641,7 +3695,8 @@
        "leases": 250,
        "official": 960
       }
-     }
+     },
+     "estimated": "asking"
     }
    ],
    "costs": {
@@ -3709,7 +3764,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 800,
@@ -3722,9 +3776,20 @@
       },
       "house": {
        "rent": 1350,
+       "range": [
+        1050,
+        1420
+       ],
+       "ads": 26,
        "source": "listings"
       }
-     }
+     },
+     "range": [
+      890,
+      1150
+     ],
+     "ads": 62,
+     "source": "listings"
     },
     {
      "id": "aalter",
@@ -3767,7 +3832,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 840,
@@ -3778,7 +3842,8 @@
        "leases": 512,
        "official": 840
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "assenede",
@@ -3818,7 +3883,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 882,
@@ -3829,7 +3893,8 @@
        "leases": 198,
        "official": 882
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "berlare",
@@ -3872,7 +3937,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -3883,7 +3947,8 @@
        "leases": 195,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "beveren-kruibeke-zwijndrecht",
@@ -3926,7 +3991,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 870,
@@ -3937,7 +4001,13 @@
        "leases": 1169,
        "official": 870
       }
-     }
+     },
+     "range": [
+      870,
+      1090
+     ],
+     "ads": 54,
+     "source": "listings"
     },
     {
      "id": "brakel",
@@ -3977,7 +4047,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 750,
@@ -3988,7 +4057,8 @@
        "leases": 132,
        "official": 750
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "buggenhout",
@@ -4031,7 +4101,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 928,
@@ -4042,7 +4111,8 @@
        "leases": 149,
        "official": 928
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "deinze",
@@ -4085,7 +4155,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 872,
@@ -4096,7 +4165,13 @@
        "leases": 761,
        "official": 872
       }
-     }
+     },
+     "range": [
+      795,
+      1000
+     ],
+     "ads": 26,
+     "source": "listings"
     },
     {
      "id": "denderleeuw",
@@ -4139,7 +4214,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 800,
@@ -4150,7 +4224,8 @@
        "leases": 211,
        "official": 800
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "dendermonde",
@@ -4193,7 +4268,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 795,
@@ -4204,7 +4278,13 @@
        "leases": 783,
        "official": 795
       }
-     }
+     },
+     "range": [
+      800,
+      1059
+     ],
+     "ads": 30,
+     "source": "listings"
     },
     {
      "id": "destelbergen",
@@ -4247,7 +4327,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1050,
@@ -4258,7 +4337,8 @@
        "leases": 191,
        "official": 1050
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "eeklo",
@@ -4301,7 +4381,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 795,
@@ -4312,7 +4391,13 @@
        "leases": 533,
        "official": 795
       }
-     }
+     },
+     "range": [
+      795,
+      945
+     ],
+     "ads": 20,
+     "source": "listings"
     },
     {
      "id": "erpe-mere",
@@ -4355,7 +4440,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 820,
@@ -4366,7 +4450,8 @@
        "leases": 239,
        "official": 820
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "evergem",
@@ -4409,7 +4494,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 950,
@@ -4420,7 +4504,8 @@
        "leases": 487,
        "official": 950
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "gavere",
@@ -4463,7 +4548,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 900,
@@ -4474,7 +4558,8 @@
        "leases": 169,
        "official": 900
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "gent",
@@ -4517,7 +4602,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 698,
@@ -4530,9 +4614,20 @@
       },
       "house": {
        "rent": 1495,
+       "range": [
+        1245,
+        1750
+       ],
+       "ads": 82,
        "source": "listings"
       }
-     }
+     },
+     "range": [
+      890,
+      1250
+     ],
+     "ads": 306,
+     "source": "listings"
     },
     {
      "id": "geraardsbergen",
@@ -4575,7 +4670,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 790,
@@ -4586,7 +4680,8 @@
        "leases": 468,
        "official": 790
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "haaltert",
@@ -4629,7 +4724,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 875,
@@ -4640,7 +4734,8 @@
        "leases": 211,
        "official": 875
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "hamme",
@@ -4683,7 +4778,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 785,
@@ -4694,7 +4788,8 @@
        "leases": 412,
        "official": 785
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "herzele",
@@ -4737,7 +4832,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 820,
@@ -4748,7 +4842,8 @@
        "leases": 237,
        "official": 820
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "horebeke",
@@ -4782,7 +4877,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 900,
@@ -4793,7 +4887,8 @@
        "leases": 8,
        "official": 900
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "kaprijke",
@@ -4833,7 +4928,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 895,
@@ -4844,7 +4938,8 @@
        "leases": 107,
        "official": 895
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "kluisbergen",
@@ -4884,7 +4979,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 800,
@@ -4895,7 +4989,8 @@
        "leases": 71,
        "official": 800
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "kruisem",
@@ -4935,7 +5030,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 875,
@@ -4946,7 +5040,8 @@
        "leases": 194,
        "official": 875
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "laarne",
@@ -4986,7 +5081,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 900,
@@ -4997,7 +5091,8 @@
        "leases": 173,
        "official": 900
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "lebbeke",
@@ -5040,7 +5135,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 845,
@@ -5051,7 +5145,8 @@
        "leases": 283,
        "official": 845
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "lede",
@@ -5094,7 +5189,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 835,
@@ -5105,7 +5199,8 @@
        "leases": 218,
        "official": 835
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "lierde",
@@ -5145,7 +5240,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 860,
@@ -5156,7 +5250,8 @@
        "leases": 45,
        "official": 860
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "lievegem",
@@ -5199,7 +5294,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 900,
@@ -5210,7 +5304,8 @@
        "leases": 366,
        "official": 900
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "lochristi",
@@ -5253,7 +5348,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 950,
@@ -5264,7 +5358,8 @@
        "leases": 387,
        "official": 950
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "lokeren",
@@ -5307,7 +5402,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 800,
@@ -5318,7 +5412,8 @@
        "leases": 772,
        "official": 800
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "maarkedal",
@@ -5355,7 +5450,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 935,
@@ -5366,7 +5460,8 @@
        "leases": 54,
        "official": 935
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "maldegem",
@@ -5409,7 +5504,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -5420,7 +5514,8 @@
        "leases": 389,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "merelbeke-melle",
@@ -5463,7 +5558,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 865,
@@ -5474,7 +5568,8 @@
        "leases": 635,
        "official": 865
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "nazareth-de-pinte",
@@ -5517,7 +5612,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1050,
@@ -5528,7 +5622,8 @@
        "leases": 294,
        "official": 1050
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "ninove",
@@ -5571,7 +5666,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 809,
@@ -5582,7 +5676,13 @@
        "leases": 590,
        "official": 809
       }
-     }
+     },
+     "range": [
+      840,
+      1025
+     ],
+     "ads": 20,
+     "source": "listings"
     },
     {
      "id": "oosterzele",
@@ -5622,7 +5722,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 950,
@@ -5633,7 +5732,8 @@
        "leases": 126,
        "official": 950
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "oudenaarde",
@@ -5676,7 +5776,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 800,
@@ -5687,7 +5786,13 @@
        "leases": 649,
        "official": 800
       }
-     }
+     },
+     "range": [
+      800,
+      1150
+     ],
+     "ads": 20,
+     "source": "listings"
     },
     {
      "id": "ronse",
@@ -5730,7 +5835,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 700,
@@ -5741,7 +5845,13 @@
        "leases": 503,
        "official": 700
       }
-     }
+     },
+     "range": [
+      750,
+      900
+     ],
+     "ads": 22,
+     "source": "listings"
     },
     {
      "id": "sint-gillis-waas",
@@ -5784,7 +5894,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 860,
@@ -5795,7 +5904,8 @@
        "leases": 268,
        "official": 860
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "sint-laureins",
@@ -5835,7 +5945,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -5846,7 +5955,8 @@
        "leases": 85,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "sint-lievens-houtem",
@@ -5886,7 +5996,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 900,
@@ -5897,7 +6006,8 @@
        "leases": 108,
        "official": 900
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "sint-martens-latem",
@@ -5937,7 +6047,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1350,
@@ -5948,7 +6057,8 @@
        "leases": 82,
        "official": 1350
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "sint-niklaas",
@@ -5991,7 +6101,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 800,
@@ -6002,7 +6111,13 @@
        "leases": 1534,
        "official": 800
       }
-     }
+     },
+     "range": [
+      895,
+      1195
+     ],
+     "ads": 31,
+     "source": "listings"
     },
     {
      "id": "stekene",
@@ -6045,7 +6160,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 830,
@@ -6056,7 +6170,8 @@
        "leases": 283,
        "official": 830
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "temse",
@@ -6099,7 +6214,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -6110,7 +6224,8 @@
        "leases": 496,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "waasmunster",
@@ -6150,7 +6265,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 950,
@@ -6161,7 +6275,8 @@
        "leases": 162,
        "official": 950
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "wetteren",
@@ -6204,7 +6319,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 850,
@@ -6215,7 +6329,13 @@
        "leases": 437,
        "official": 850
       }
-     }
+     },
+     "range": [
+      875,
+      950
+     ],
+     "ads": 20,
+     "source": "listings"
     },
     {
      "id": "wichelen",
@@ -6258,7 +6378,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -6269,7 +6388,8 @@
        "leases": 126,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "wortegem-petegem",
@@ -6309,7 +6429,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 875,
@@ -6320,7 +6439,8 @@
        "leases": 47,
        "official": 875
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "zele",
@@ -6363,7 +6483,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 825,
@@ -6374,7 +6493,8 @@
        "leases": 261,
        "official": 825
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "zelzate",
@@ -6417,7 +6537,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 790,
@@ -6428,7 +6547,8 @@
        "leases": 165,
        "official": 790
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "zottegem",
@@ -6471,7 +6591,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 750,
@@ -6482,7 +6601,13 @@
        "leases": 485,
        "official": 750
       }
-     }
+     },
+     "range": [
+      790,
+      950
+     ],
+     "ads": 27,
+     "source": "listings"
     },
     {
      "id": "zulte",
@@ -6522,7 +6647,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 798,
@@ -6533,7 +6657,8 @@
        "leases": 246,
        "official": 798
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "zwalm",
@@ -6573,7 +6698,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 938,
@@ -6584,7 +6708,8 @@
        "leases": 64,
        "official": 938
       }
-     }
+     },
+     "estimated": "asking"
     }
    ],
    "costs": {
@@ -6646,7 +6771,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 740,
@@ -6657,7 +6781,8 @@
        "leases": 39,
        "official": 740
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "anzegem",
@@ -6697,7 +6822,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 800,
@@ -6708,7 +6832,8 @@
        "leases": 198,
        "official": 800
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "ardooie",
@@ -6748,7 +6873,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 815,
@@ -6759,7 +6883,8 @@
        "leases": 156,
        "official": 815
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "avelgem",
@@ -6802,7 +6927,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 700,
@@ -6813,7 +6937,8 @@
        "leases": 139,
        "official": 700
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "beernem",
@@ -6856,7 +6981,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 806,
@@ -6867,7 +6991,8 @@
        "leases": 249,
        "official": 806
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "blankenberge",
@@ -6910,7 +7035,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 750,
@@ -6921,7 +7045,13 @@
        "leases": 630,
        "official": 750
       }
-     }
+     },
+     "range": [
+      750,
+      1000
+     ],
+     "ads": 35,
+     "source": "listings"
     },
     {
      "id": "bredene",
@@ -6964,7 +7094,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 752,
@@ -6975,7 +7104,8 @@
        "leases": 246,
        "official": 752
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "brugge",
@@ -7018,7 +7148,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 753,
@@ -7031,9 +7160,20 @@
       },
       "house": {
        "rent": 1300,
+       "range": [
+        1100,
+        1500
+       ],
+       "ads": 36,
        "source": "listings"
       }
-     }
+     },
+     "range": [
+      925,
+      1200
+     ],
+     "ads": 95,
+     "source": "listings"
     },
     {
      "id": "damme",
@@ -7073,7 +7213,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 875,
@@ -7084,7 +7223,8 @@
        "leases": 132,
        "official": 875
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "de-haan",
@@ -7127,7 +7267,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 775,
@@ -7138,7 +7277,8 @@
        "leases": 256,
        "official": 775
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "de-panne",
@@ -7181,7 +7321,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 745,
@@ -7192,7 +7331,8 @@
        "leases": 199,
        "official": 745
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "deerlijk",
@@ -7235,7 +7375,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 825,
@@ -7246,7 +7385,8 @@
        "leases": 161,
        "official": 825
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "dentergem",
@@ -7286,7 +7426,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 830,
@@ -7297,7 +7436,8 @@
        "leases": 108,
        "official": 830
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "diksmuide",
@@ -7340,7 +7480,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 750,
@@ -7351,7 +7490,8 @@
        "leases": 292,
        "official": 750
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "gistel",
@@ -7394,7 +7534,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 790,
@@ -7405,7 +7544,8 @@
        "leases": 157,
        "official": 790
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "harelbeke",
@@ -7448,7 +7588,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 750,
@@ -7459,7 +7598,8 @@
        "leases": 428,
        "official": 750
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "heuvelland",
@@ -7499,7 +7639,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 750,
@@ -7510,7 +7649,8 @@
        "leases": 69,
        "official": 750
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "hooglede",
@@ -7550,7 +7690,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 730,
@@ -7561,7 +7700,8 @@
        "leases": 147,
        "official": 730
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "houthulst",
@@ -7601,7 +7741,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 790,
@@ -7612,7 +7751,8 @@
        "leases": 123,
        "official": 790
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "ichtegem",
@@ -7652,7 +7792,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 771,
@@ -7663,7 +7802,8 @@
        "leases": 176,
        "official": 771
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "ieper",
@@ -7706,7 +7846,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 710,
@@ -7717,7 +7856,8 @@
        "leases": 712,
        "official": 710
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "ingelmunster",
@@ -7757,7 +7897,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 775,
@@ -7768,7 +7907,8 @@
        "leases": 140,
        "official": 775
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "izegem",
@@ -7811,7 +7951,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 728,
@@ -7822,7 +7961,8 @@
        "leases": 442,
        "official": 728
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "jabbeke",
@@ -7865,7 +8005,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 932,
@@ -7876,7 +8015,8 @@
        "leases": 188,
        "official": 932
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "knokke-heist",
@@ -7919,7 +8059,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 1032,
@@ -7930,7 +8069,13 @@
        "leases": 1055,
        "official": 1032
       }
-     }
+     },
+     "range": [
+      1180,
+      2000
+     ],
+     "ads": 139,
+     "source": "listings"
     },
     {
      "id": "koekelare",
@@ -7970,7 +8115,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 785,
@@ -7981,7 +8125,8 @@
        "leases": 123,
        "official": 785
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "koksijde",
@@ -8024,7 +8169,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 800,
@@ -8035,7 +8179,13 @@
        "leases": 412,
        "official": 800
       }
-     }
+     },
+     "range": [
+      760,
+      960
+     ],
+     "ads": 29,
+     "source": "listings"
     },
     {
      "id": "kortemark",
@@ -8075,7 +8225,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 790,
@@ -8086,7 +8235,8 @@
        "leases": 183,
        "official": 790
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "kortrijk",
@@ -8129,7 +8279,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 620,
@@ -8140,7 +8289,13 @@
        "leases": 2152,
        "official": 620
       }
-     }
+     },
+     "range": [
+      690,
+      1000
+     ],
+     "ads": 51,
+     "source": "listings"
     },
     {
      "id": "kuurne",
@@ -8183,7 +8338,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 750,
@@ -8194,7 +8348,8 @@
        "leases": 158,
        "official": 750
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "langemark-poelkapelle",
@@ -8234,7 +8389,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 728,
@@ -8245,7 +8399,8 @@
        "leases": 116,
        "official": 728
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "ledegem",
@@ -8285,7 +8440,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 772,
@@ -8296,7 +8450,8 @@
        "leases": 124,
        "official": 772
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "lendelede",
@@ -8336,7 +8491,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 734,
@@ -8347,7 +8501,8 @@
        "leases": 68,
        "official": 734
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "lichtervelde",
@@ -8387,7 +8542,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 795,
@@ -8398,7 +8552,8 @@
        "leases": 91,
        "official": 795
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "lo-reninge",
@@ -8435,7 +8590,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 795,
@@ -8446,7 +8600,8 @@
        "leases": 22,
        "official": 795
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "menen",
@@ -8489,7 +8644,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 650,
@@ -8500,7 +8654,8 @@
        "leases": 542,
        "official": 650
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "mesen",
@@ -8531,7 +8686,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 656,
@@ -8542,7 +8696,8 @@
        "leases": 15,
        "official": 656
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "middelkerke",
@@ -8585,7 +8740,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 700,
@@ -8596,7 +8750,13 @@
        "leases": 552,
        "official": 700
       }
-     }
+     },
+     "range": [
+      700,
+      900
+     ],
+     "ads": 26,
+     "source": "listings"
     },
     {
      "id": "moorslede",
@@ -8636,7 +8796,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 798,
@@ -8647,7 +8806,8 @@
        "leases": 184,
        "official": 798
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "nieuwpoort",
@@ -8690,7 +8850,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 750,
@@ -8701,7 +8860,13 @@
        "leases": 372,
        "official": 750
       }
-     }
+     },
+     "range": [
+      675,
+      990
+     ],
+     "ads": 20,
+     "source": "listings"
     },
     {
      "id": "oostende",
@@ -8744,7 +8909,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 725,
@@ -8755,7 +8919,13 @@
        "leases": 1832,
        "official": 725
       }
-     }
+     },
+     "range": [
+      775,
+      1050
+     ],
+     "ads": 100,
+     "source": "listings"
     },
     {
      "id": "oostkamp",
@@ -8798,7 +8968,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 820,
@@ -8809,7 +8978,8 @@
        "leases": 364,
        "official": 820
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "oostrozebeke",
@@ -8852,7 +9022,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 745,
@@ -8863,7 +9032,8 @@
        "leases": 81,
        "official": 745
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "oudenburg",
@@ -8903,7 +9073,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 770,
@@ -8914,7 +9083,8 @@
        "leases": 161,
        "official": 770
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "pittem",
@@ -8954,7 +9124,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 820,
@@ -8965,7 +9134,8 @@
        "leases": 104,
        "official": 820
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "poperinge",
@@ -9005,7 +9175,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 675,
@@ -9016,7 +9185,8 @@
        "leases": 311,
        "official": 675
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "roeselare",
@@ -9059,7 +9229,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 725,
@@ -9072,9 +9241,20 @@
       },
       "house": {
        "rent": 1025,
+       "range": [
+        900,
+        1100
+       ],
+       "ads": 20,
        "source": "listings"
       }
-     }
+     },
+     "range": [
+      750,
+      875
+     ],
+     "ads": 33,
+     "source": "listings"
     },
     {
      "id": "spiere-helkijn",
@@ -9108,7 +9288,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 664,
@@ -9119,7 +9298,8 @@
        "leases": 48,
        "official": 664
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "staden",
@@ -9159,7 +9339,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 770,
@@ -9170,7 +9349,8 @@
        "leases": 158,
        "official": 770
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "tielt",
@@ -9213,7 +9393,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 735,
@@ -9224,7 +9403,13 @@
        "leases": 497,
        "official": 735
       }
-     }
+     },
+     "range": [
+      800,
+      930
+     ],
+     "ads": 23,
+     "source": "listings"
     },
     {
      "id": "torhout",
@@ -9267,7 +9452,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 750,
@@ -9278,7 +9462,8 @@
        "leases": 333,
        "official": 750
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "veurne",
@@ -9321,7 +9506,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 800,
@@ -9332,7 +9516,8 @@
        "leases": 240,
        "official": 800
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "vleteren",
@@ -9369,7 +9554,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 668,
@@ -9380,7 +9564,8 @@
        "leases": 30,
        "official": 668
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "waregem",
@@ -9423,7 +9608,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 800,
@@ -9434,7 +9618,13 @@
        "leases": 782,
        "official": 800
       }
-     }
+     },
+     "range": [
+      800,
+      1000
+     ],
+     "ads": 24,
+     "source": "listings"
     },
     {
      "id": "wervik",
@@ -9474,7 +9664,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 620,
@@ -9485,7 +9674,8 @@
        "leases": 354,
        "official": 620
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "wevelgem",
@@ -9528,7 +9718,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 730,
@@ -9539,7 +9728,8 @@
        "leases": 408,
        "official": 730
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "wielsbeke",
@@ -9579,7 +9769,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 780,
@@ -9590,7 +9779,8 @@
        "leases": 129,
        "official": 780
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "wingene",
@@ -9633,7 +9823,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 790,
@@ -9644,7 +9833,8 @@
        "leases": 334,
        "official": 790
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "zedelgem",
@@ -9687,7 +9877,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 775,
@@ -9698,7 +9887,8 @@
        "leases": 260,
        "official": 775
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "zonnebeke",
@@ -9738,7 +9928,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 770,
@@ -9749,7 +9938,8 @@
        "leases": 123,
        "official": 770
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "zuienkerke",
@@ -9783,7 +9973,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 895,
@@ -9794,7 +9983,8 @@
        "leases": 25,
        "official": 895
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "zwevegem",
@@ -9837,7 +10027,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 738,
@@ -9848,7 +10037,8 @@
        "leases": 319,
        "official": 738
       }
-     }
+     },
+     "estimated": "asking"
     }
    ],
    "costs": {
@@ -9916,7 +10106,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 895,
@@ -9927,7 +10116,13 @@
        "leases": 548,
        "official": 895
       }
-     }
+     },
+     "range": [
+      915,
+      1150
+     ],
+     "ads": 22,
+     "source": "listings"
     },
     {
      "id": "affligem",
@@ -9970,7 +10165,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 950,
@@ -9981,7 +10175,8 @@
        "leases": 98,
        "official": 950
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "asse",
@@ -10024,7 +10219,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 961,
@@ -10035,7 +10229,8 @@
        "leases": 371,
        "official": 961
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "beersel",
@@ -10078,7 +10273,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1100,
@@ -10089,7 +10283,8 @@
        "leases": 201,
        "official": 1100
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "begijnendijk",
@@ -10129,7 +10324,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 950,
@@ -10140,7 +10334,8 @@
        "leases": 82,
        "official": 950
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "bekkevoort",
@@ -10177,7 +10372,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 962,
@@ -10188,7 +10382,8 @@
        "leases": 48,
        "official": 962
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "bertem",
@@ -10228,7 +10423,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1170,
@@ -10239,7 +10433,8 @@
        "leases": 129,
        "official": 1170
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "bever",
@@ -10276,7 +10471,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 875,
@@ -10287,7 +10481,8 @@
        "leases": 8,
        "official": 875
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "bierbeek",
@@ -10330,7 +10525,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1050,
@@ -10341,7 +10535,8 @@
        "leases": 127,
        "official": 1050
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "boortmeerbeek",
@@ -10381,7 +10576,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1075,
@@ -10392,7 +10586,8 @@
        "leases": 125,
        "official": 1075
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "boutersem",
@@ -10432,7 +10627,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1095,
@@ -10443,7 +10637,8 @@
        "leases": 43,
        "official": 1095
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "diest",
@@ -10486,7 +10681,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 800,
@@ -10497,7 +10691,8 @@
        "leases": 391,
        "official": 800
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "dilbeek",
@@ -10540,7 +10735,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 1035,
@@ -10551,7 +10745,13 @@
        "leases": 419,
        "official": 1035
       }
-     }
+     },
+     "range": [
+      1100,
+      1400
+     ],
+     "ads": 23,
+     "source": "listings"
     },
     {
      "id": "drogenbos",
@@ -10591,7 +10791,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1100,
@@ -10602,7 +10801,8 @@
        "leases": 89,
        "official": 1100
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "geetbets",
@@ -10642,7 +10842,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 788,
@@ -10653,7 +10852,8 @@
        "leases": 36,
        "official": 788
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "glabbeek",
@@ -10693,7 +10893,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1000,
@@ -10704,7 +10903,8 @@
        "leases": 27,
        "official": 1000
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "grimbergen",
@@ -10747,7 +10947,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 1050,
@@ -10758,7 +10957,13 @@
        "leases": 460,
        "official": 1050
       }
-     }
+     },
+     "range": [
+      970,
+      1250
+     ],
+     "ads": 23,
+     "source": "listings"
     },
     {
      "id": "haacht",
@@ -10798,7 +11003,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1050,
@@ -10809,7 +11013,8 @@
        "leases": 124,
        "official": 1050
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "halle",
@@ -10852,7 +11057,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 910,
@@ -10863,7 +11067,8 @@
        "leases": 595,
        "official": 910
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "herent",
@@ -10906,7 +11111,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1050,
@@ -10917,7 +11121,8 @@
        "leases": 349,
        "official": 1050
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "hoegaarden",
@@ -10960,7 +11165,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 895,
@@ -10971,7 +11175,8 @@
        "leases": 93,
        "official": 895
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "hoeilaart",
@@ -11011,7 +11216,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1250,
@@ -11022,7 +11226,8 @@
        "leases": 158,
        "official": 1250
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "holsbeek",
@@ -11062,7 +11267,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1050,
@@ -11073,7 +11277,8 @@
        "leases": 76,
        "official": 1050
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "huldenberg",
@@ -11113,7 +11318,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1250,
@@ -11124,7 +11328,8 @@
        "leases": 109,
        "official": 1250
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "kampenhout",
@@ -11167,7 +11372,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1250,
@@ -11178,7 +11382,8 @@
        "leases": 116,
        "official": 1250
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "kapelle-op-den-bos",
@@ -11218,7 +11423,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 915,
@@ -11229,7 +11433,8 @@
        "leases": 114,
        "official": 915
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "keerbergen",
@@ -11272,7 +11477,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1100,
@@ -11283,7 +11487,8 @@
        "leases": 93,
        "official": 1100
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "kortenaken",
@@ -11323,7 +11528,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 950,
@@ -11334,7 +11538,8 @@
        "leases": 43,
        "official": 950
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "kortenberg",
@@ -11377,7 +11582,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1050,
@@ -11388,7 +11592,8 @@
        "leases": 235,
        "official": 1050
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "kraainem",
@@ -11431,7 +11636,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 1475,
@@ -11442,7 +11646,13 @@
        "leases": 238,
        "official": 1475
       }
-     }
+     },
+     "range": [
+      1100,
+      1900
+     ],
+     "ads": 30,
+     "source": "listings"
     },
     {
      "id": "landen",
@@ -11485,7 +11695,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -11496,7 +11705,8 @@
        "leases": 121,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "lennik",
@@ -11536,7 +11746,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 960,
@@ -11547,7 +11756,8 @@
        "leases": 84,
        "official": 960
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "leuven",
@@ -11590,7 +11800,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 1011,
@@ -11604,9 +11813,20 @@
       },
       "house": {
        "rent": 1650,
+       "range": [
+        1450,
+        1950
+       ],
+       "ads": 56,
        "source": "listings"
       }
-     }
+     },
+     "range": [
+      930,
+      1350
+     ],
+     "ads": 197,
+     "source": "listings"
     },
     {
      "id": "liedekerke",
@@ -11649,7 +11869,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 900,
@@ -11660,7 +11879,8 @@
        "leases": 132,
        "official": 900
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "linkebeek",
@@ -11700,7 +11920,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1195,
@@ -11711,7 +11930,8 @@
        "leases": 40,
        "official": 1195
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "linter",
@@ -11751,7 +11971,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 878,
@@ -11762,7 +11981,8 @@
        "leases": 54,
        "official": 878
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "londerzeel",
@@ -11805,7 +12025,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1040,
@@ -11816,7 +12035,8 @@
        "leases": 237,
        "official": 1040
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "lubbeek",
@@ -11859,7 +12079,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1000,
@@ -11870,7 +12089,8 @@
        "leases": 128,
        "official": 1000
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "machelen",
@@ -11910,7 +12130,6 @@
        "estimated": "area"
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 1011,
@@ -11921,7 +12140,13 @@
        "leases": 188,
        "official": 1011
       }
-     }
+     },
+     "range": [
+      1195,
+      1450
+     ],
+     "ads": 20,
+     "source": "listings"
     },
     {
      "id": "meise",
@@ -11964,7 +12189,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1100,
@@ -11975,7 +12199,8 @@
        "leases": 224,
        "official": 1100
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "merchtem",
@@ -12018,7 +12243,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 930,
@@ -12029,7 +12253,8 @@
        "leases": 306,
        "official": 930
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "opwijk",
@@ -12072,7 +12297,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 880,
@@ -12083,7 +12307,8 @@
        "leases": 180,
        "official": 880
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "oud-heverlee",
@@ -12123,7 +12348,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1150,
@@ -12134,7 +12358,8 @@
        "leases": 134,
        "official": 1150
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "overijse",
@@ -12177,7 +12402,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1200,
@@ -12188,7 +12412,8 @@
        "leases": 322,
        "official": 1200
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "pajottegem",
@@ -12231,7 +12456,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 945,
@@ -12242,7 +12466,8 @@
        "leases": 194,
        "official": 945
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "pepingen",
@@ -12276,7 +12501,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1150,
@@ -12287,7 +12511,8 @@
        "leases": 23,
        "official": 1150
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "roosdaal",
@@ -12327,7 +12552,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 927,
@@ -12338,7 +12562,8 @@
        "leases": 82,
        "official": 927
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "rotselaar",
@@ -12381,7 +12606,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1025,
@@ -12392,7 +12616,8 @@
        "leases": 142,
        "official": 1025
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "scherpenheuvel-zichem",
@@ -12435,7 +12660,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 875,
@@ -12446,7 +12670,8 @@
        "leases": 301,
        "official": 875
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "sint-genesius-rode",
@@ -12489,7 +12714,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1250,
@@ -12500,7 +12724,8 @@
        "leases": 169,
        "official": 1250
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "sint-pieters-leeuw",
@@ -12543,7 +12768,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1000,
@@ -12554,7 +12778,8 @@
        "leases": 302,
        "official": 1000
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "steenokkerzeel",
@@ -12594,7 +12819,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1100,
@@ -12605,7 +12829,8 @@
        "leases": 92,
        "official": 1100
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "ternat",
@@ -12645,7 +12870,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 897,
@@ -12656,7 +12880,8 @@
        "leases": 148,
        "official": 897
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "tervuren",
@@ -12699,7 +12924,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 1350,
@@ -12712,9 +12936,20 @@
       },
       "house": {
        "rent": 2300,
+       "range": [
+        2100,
+        2850
+       ],
+       "ads": 36,
        "source": "listings"
       }
-     }
+     },
+     "range": [
+      1045,
+      1450
+     ],
+     "ads": 25,
+     "source": "listings"
     },
     {
      "id": "tielt-winge",
@@ -12757,7 +12992,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 925,
@@ -12768,7 +13002,8 @@
        "leases": 90,
        "official": 925
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "tienen",
@@ -12811,7 +13046,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 850,
@@ -12822,7 +13056,13 @@
        "leases": 534,
        "official": 850
       }
-     }
+     },
+     "range": [
+      895,
+      1150
+     ],
+     "ads": 33,
+     "source": "listings"
     },
     {
      "id": "tremelo",
@@ -12862,7 +13102,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 990,
@@ -12873,7 +13112,8 @@
        "leases": 155,
        "official": 990
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "vilvoorde",
@@ -12916,7 +13156,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 950,
@@ -12927,7 +13166,8 @@
        "leases": 529,
        "official": 950
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "wemmel",
@@ -12970,7 +13210,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1090,
@@ -12981,7 +13220,8 @@
        "leases": 257,
        "official": 1090
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "wezembeek-oppem",
@@ -13024,7 +13264,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1365,
@@ -13035,7 +13274,8 @@
        "leases": 254,
        "official": 1365
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "zaventem",
@@ -13078,7 +13318,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 1150,
@@ -13091,9 +13330,20 @@
       },
       "house": {
        "rent": 2250,
+       "range": [
+        1950,
+        2500
+       ],
+       "ads": 28,
        "source": "listings"
       }
-     }
+     },
+     "range": [
+      1100,
+      1475
+     ],
+     "ads": 35,
+     "source": "listings"
     },
     {
      "id": "zemst",
@@ -13133,7 +13383,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1100,
@@ -13144,7 +13393,8 @@
        "leases": 127,
        "official": 1100
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "zoutleeuw",
@@ -13184,7 +13434,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 895,
@@ -13195,7 +13444,8 @@
        "leases": 88,
        "official": 895
       }
-     }
+     },
+     "estimated": "asking"
     }
    ],
    "costs": {
@@ -13260,7 +13510,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -13271,7 +13520,8 @@
        "leases": 107,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "as",
@@ -13314,7 +13564,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 825,
@@ -13325,7 +13574,8 @@
        "leases": 71,
        "official": 825
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "beringen",
@@ -13368,7 +13618,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 840,
@@ -13379,7 +13628,8 @@
        "leases": 512,
        "official": 840
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "bilzen-hoeselt",
@@ -13422,7 +13672,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 818,
@@ -13433,7 +13682,8 @@
        "leases": 552,
        "official": 818
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "bocholt",
@@ -13476,7 +13726,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 835,
@@ -13487,7 +13736,8 @@
        "leases": 136,
        "official": 835
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "bree",
@@ -13530,7 +13780,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 830,
@@ -13541,7 +13790,8 @@
        "leases": 316,
        "official": 830
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "diepenbeek",
@@ -13584,7 +13834,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -13596,7 +13845,8 @@
        "estimated": "rooms",
        "official": 466
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "dilsen-stokkem",
@@ -13639,7 +13889,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 875,
@@ -13650,7 +13899,8 @@
        "leases": 232,
        "official": 875
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "genk",
@@ -13693,7 +13943,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 800,
@@ -13704,7 +13953,8 @@
        "leases": 903,
        "official": 800
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "gingelom",
@@ -13744,7 +13994,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 868,
@@ -13755,7 +14004,8 @@
        "leases": 38,
        "official": 868
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "halen",
@@ -13798,7 +14048,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 842,
@@ -13809,7 +14058,8 @@
        "leases": 108,
        "official": 842
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "hamont-achel",
@@ -13852,7 +14102,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 885,
@@ -13863,7 +14112,8 @@
        "leases": 139,
        "official": 885
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "hasselt",
@@ -13906,7 +14156,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 700,
@@ -13917,7 +14166,13 @@
        "leases": 2639,
        "official": 700
       }
-     }
+     },
+     "range": [
+      880,
+      1200
+     ],
+     "ads": 82,
+     "source": "listings"
     },
     {
      "id": "hechtel-eksel",
@@ -13957,7 +14212,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 800,
@@ -13968,7 +14222,8 @@
        "leases": 115,
        "official": 800
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "heers",
@@ -14005,7 +14260,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 878,
@@ -14016,7 +14270,8 @@
        "leases": 60,
        "official": 878
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "herk-de-stad",
@@ -14056,7 +14311,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -14067,7 +14321,8 @@
        "leases": 123,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "herstappe",
@@ -14096,14 +14351,14 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "official": 850,
      "types": {
       "any": {
        "rent": 850,
        "estimated": "few"
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "heusden-zolder",
@@ -14146,7 +14401,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 875,
@@ -14157,7 +14411,8 @@
        "leases": 326,
        "official": 875
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "houthalen-helchteren",
@@ -14200,7 +14455,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 875,
@@ -14211,7 +14465,8 @@
        "leases": 233,
        "official": 875
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "kinrooi",
@@ -14251,7 +14506,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 900,
@@ -14262,7 +14516,8 @@
        "leases": 137,
        "official": 900
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "lanaken",
@@ -14305,7 +14560,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -14316,7 +14570,8 @@
        "leases": 410,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "leopoldsburg",
@@ -14359,7 +14614,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 800,
@@ -14370,7 +14624,8 @@
        "leases": 233,
        "official": 800
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "lommel",
@@ -14413,7 +14668,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 900,
@@ -14424,7 +14678,8 @@
        "leases": 474,
        "official": 900
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "lummen",
@@ -14467,7 +14722,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 910,
@@ -14478,7 +14732,8 @@
        "leases": 153,
        "official": 910
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "maaseik",
@@ -14521,7 +14776,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 800,
@@ -14532,7 +14786,8 @@
        "leases": 322,
        "official": 800
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "maasmechelen",
@@ -14575,7 +14830,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 810,
@@ -14586,7 +14840,8 @@
        "leases": 454,
        "official": 810
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "nieuwerkerken",
@@ -14626,7 +14881,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 900,
@@ -14637,7 +14891,8 @@
        "leases": 46,
        "official": 900
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "oudsbergen",
@@ -14680,7 +14935,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 895,
@@ -14691,7 +14945,8 @@
        "leases": 216,
        "official": 895
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "peer",
@@ -14734,7 +14989,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -14745,7 +14999,8 @@
        "leases": 206,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "pelt",
@@ -14788,7 +15043,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -14799,7 +15053,8 @@
        "leases": 434,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "riemst",
@@ -14839,7 +15094,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -14850,7 +15104,8 @@
        "leases": 133,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "sint-truiden",
@@ -14893,7 +15148,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 775,
@@ -14904,7 +15158,13 @@
        "leases": 652,
        "official": 775
       }
-     }
+     },
+     "range": [
+      775,
+      875
+     ],
+     "ads": 21,
+     "source": "listings"
     },
     {
      "id": "tessenderlo-ham",
@@ -14947,7 +15207,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -14958,7 +15217,8 @@
        "leases": 341,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "tongeren-borgloon",
@@ -15001,7 +15261,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 800,
@@ -15012,7 +15271,13 @@
        "leases": 617,
        "official": 800
       }
-     }
+     },
+     "range": [
+      825,
+      900
+     ],
+     "ads": 21,
+     "source": "listings"
     },
     {
      "id": "voeren",
@@ -15046,7 +15311,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 950,
@@ -15057,7 +15321,8 @@
        "leases": 38,
        "official": 950
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "wellen",
@@ -15094,7 +15359,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -15105,7 +15369,8 @@
        "leases": 60,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "zonhoven",
@@ -15148,7 +15413,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 925,
@@ -15159,7 +15423,8 @@
        "leases": 224,
        "official": 925
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "zutendaal",
@@ -15202,7 +15467,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 900,
@@ -15213,7 +15477,8 @@
        "leases": 99,
        "official": 900
       }
-     }
+     },
+     "estimated": "asking"
     }
    ],
    "costs": {
@@ -15278,7 +15543,6 @@
        "estimated": "area"
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 735,
@@ -15289,7 +15553,13 @@
        "leases": 2539,
        "official": 735
       }
-     }
+     },
+     "range": [
+      900,
+      1300
+     ],
+     "ads": 100,
+     "source": "listings"
     },
     {
      "id": "auderghem-oudergem",
@@ -15329,7 +15599,6 @@
        "estimated": "area"
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 1100,
@@ -15340,7 +15609,13 @@
        "leases": 1085,
        "official": 1100
       }
-     }
+     },
+     "range": [
+      1150,
+      1700
+     ],
+     "ads": 117,
+     "source": "listings"
     },
     {
      "id": "berchem-sainte-agathe-sint-agatha-berchem",
@@ -15380,7 +15655,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 900,
@@ -15391,7 +15665,8 @@
        "leases": 333,
        "official": 900
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "bruxelles-brussel",
@@ -15431,7 +15706,6 @@
        "estimated": "area"
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 930,
@@ -15444,9 +15718,20 @@
       },
       "house": {
        "rent": 3450,
+       "range": [
+        2200,
+        4800
+       ],
+       "ads": 84,
        "source": "listings"
       }
-     }
+     },
+     "range": [
+      1200,
+      1920
+     ],
+     "ads": 1492,
+     "source": "listings"
     },
     {
      "id": "etterbeek",
@@ -15486,7 +15771,6 @@
        "estimated": "area"
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 1100,
@@ -15497,7 +15781,13 @@
        "leases": 2075,
        "official": 1100
       }
-     }
+     },
+     "range": [
+      1200,
+      1790
+     ],
+     "ads": 232,
+     "source": "listings"
     },
     {
      "id": "evere",
@@ -15537,7 +15827,6 @@
        "estimated": "area"
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 950,
@@ -15548,7 +15837,13 @@
        "leases": 1055,
        "official": 950
       }
-     }
+     },
+     "range": [
+      1100,
+      1500
+     ],
+     "ads": 101,
+     "source": "listings"
     },
     {
      "id": "forest-vorst",
@@ -15588,7 +15883,6 @@
        "estimated": "area"
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 956,
@@ -15599,7 +15893,13 @@
        "leases": 1134,
        "official": 956
       }
-     }
+     },
+     "range": [
+      1030,
+      1500
+     ],
+     "ads": 102,
+     "source": "listings"
     },
     {
      "id": "ganshoren",
@@ -15639,7 +15939,6 @@
        "estimated": "area"
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 850,
@@ -15650,7 +15949,13 @@
        "leases": 369,
        "official": 850
       }
-     }
+     },
+     "range": [
+      980,
+      1300
+     ],
+     "ads": 23,
+     "source": "listings"
     },
     {
      "id": "ixelles-elsene",
@@ -15690,7 +15995,6 @@
        "estimated": "area"
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 1090,
@@ -15703,9 +16007,20 @@
       },
       "house": {
        "rent": 4330,
+       "range": [
+        3000,
+        4950
+       ],
+       "ads": 45,
        "source": "listings"
       }
-     }
+     },
+     "range": [
+      1280,
+      2300
+     ],
+     "ads": 570,
+     "source": "listings"
     },
     {
      "id": "jette",
@@ -15745,7 +16060,6 @@
        "estimated": "area"
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 819,
@@ -15756,7 +16070,13 @@
        "leases": 1071,
        "official": 819
       }
-     }
+     },
+     "range": [
+      1000,
+      1275
+     ],
+     "ads": 50,
+     "source": "listings"
     },
     {
      "id": "koekelberg",
@@ -15790,7 +16110,6 @@
        "estimated": "area"
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 950,
@@ -15801,7 +16120,13 @@
        "leases": 324,
        "official": 950
       }
-     }
+     },
+     "range": [
+      950,
+      1275
+     ],
+     "ads": 22,
+     "source": "listings"
     },
     {
      "id": "molenbeek-saint-jean-sint-jans-molenbeek",
@@ -15841,7 +16166,6 @@
        "estimated": "area"
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 825,
@@ -15852,7 +16176,13 @@
        "leases": 1412,
        "official": 825
       }
-     }
+     },
+     "range": [
+      1000,
+      1400
+     ],
+     "ads": 67,
+     "source": "listings"
     },
     {
      "id": "saint-gilles-sint-gillis",
@@ -15892,7 +16222,6 @@
        "estimated": "area"
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 950,
@@ -15903,7 +16232,13 @@
        "leases": 1588,
        "official": 950
       }
-     }
+     },
+     "range": [
+      980,
+      1700
+     ],
+     "ads": 163,
+     "source": "listings"
     },
     {
      "id": "saint-josse-ten-noode-sint-joost-ten-node",
@@ -15943,7 +16278,6 @@
        "estimated": "area"
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 850,
@@ -15954,7 +16288,13 @@
        "leases": 528,
        "official": 850
       }
-     }
+     },
+     "range": [
+      965,
+      1350
+     ],
+     "ads": 49,
+     "source": "listings"
     },
     {
      "id": "schaerbeek-schaarbeek",
@@ -15994,7 +16334,6 @@
        "estimated": "area"
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 950,
@@ -16005,7 +16344,13 @@
        "leases": 2579,
        "official": 950
       }
-     }
+     },
+     "range": [
+      1050,
+      1600
+     ],
+     "ads": 189,
+     "source": "listings"
     },
     {
      "id": "uccle-ukkel",
@@ -16048,7 +16393,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 1200,
@@ -16061,9 +16405,20 @@
       },
       "house": {
        "rent": 2950,
+       "range": [
+        2400,
+        4200
+       ],
+       "ads": 58,
        "source": "listings"
       }
-     }
+     },
+     "range": [
+      1290,
+      2200
+     ],
+     "ads": 296,
+     "source": "listings"
     },
     {
      "id": "watermael-boitsfort-watermaal-bosvoorde",
@@ -16103,7 +16458,6 @@
        "estimated": "area"
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 1100,
@@ -16114,7 +16468,13 @@
        "leases": 609,
        "official": 1100
       }
-     }
+     },
+     "range": [
+      1200,
+      1790
+     ],
+     "ads": 50,
+     "source": "listings"
     },
     {
      "id": "woluwe-saint-lambert-sint-lambrechts-woluwe",
@@ -16154,7 +16514,6 @@
        "estimated": "area"
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 768,
@@ -16167,9 +16526,20 @@
       },
       "house": {
        "rent": 2450,
+       "range": [
+        2200,
+        2850
+       ],
+       "ads": 26,
        "source": "listings"
       }
-     }
+     },
+     "range": [
+      1150,
+      1600
+     ],
+     "ads": 276,
+     "source": "listings"
     },
     {
      "id": "woluwe-saint-pierre-sint-pieters-woluwe",
@@ -16212,7 +16582,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 1350,
@@ -16225,9 +16594,20 @@
       },
       "house": {
        "rent": 2680,
+       "range": [
+        2400,
+        3500
+       ],
+       "ads": 47,
        "source": "listings"
       }
-     }
+     },
+     "range": [
+      1300,
+      1950
+     ],
+     "ads": 175,
+     "source": "listings"
     }
    ],
    "costs": {
@@ -16292,7 +16672,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1010,
@@ -16303,7 +16682,8 @@
        "leases": 69,
        "official": 1010
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "braine-l-alleud",
@@ -16346,7 +16726,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 1100,
@@ -16359,9 +16738,20 @@
       },
       "house": {
        "rent": 1550,
+       "range": [
+        1450,
+        1750
+       ],
+       "ads": 21,
        "source": "listings"
       }
-     }
+     },
+     "range": [
+      850,
+      1280
+     ],
+     "ads": 34,
+     "source": "listings"
     },
     {
      "id": "braine-le-chateau",
@@ -16404,7 +16794,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1000,
@@ -16415,7 +16804,8 @@
        "leases": 98,
        "official": 1000
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "chastre",
@@ -16455,7 +16845,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 800,
@@ -16466,7 +16855,8 @@
        "leases": 76,
        "official": 800
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "chaumont-gistoux",
@@ -16506,7 +16896,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 998,
@@ -16517,7 +16906,8 @@
        "leases": 135,
        "official": 998
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "court-saint-etienne",
@@ -16560,7 +16950,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 925,
@@ -16571,7 +16960,8 @@
        "leases": 234,
        "official": 925
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "genappe",
@@ -16614,7 +17004,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 994,
@@ -16625,7 +17014,8 @@
        "leases": 190,
        "official": 994
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "grez-doiceau",
@@ -16665,7 +17055,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1095,
@@ -16676,7 +17065,8 @@
        "leases": 195,
        "official": 1095
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "helecine",
@@ -16713,7 +17103,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 920,
@@ -16724,7 +17113,8 @@
        "leases": 39,
        "official": 920
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "incourt",
@@ -16761,7 +17151,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 840,
@@ -16772,7 +17161,8 @@
        "leases": 60,
        "official": 840
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "ittre",
@@ -16812,7 +17202,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1013,
@@ -16823,7 +17212,8 @@
        "leases": 60,
        "official": 1013
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "jodoigne",
@@ -16866,7 +17256,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 900,
@@ -16877,7 +17266,8 @@
        "leases": 269,
        "official": 900
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "la-hulpe",
@@ -16917,7 +17307,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1250,
@@ -16928,7 +17317,8 @@
        "leases": 144,
        "official": 1250
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "lasne",
@@ -16968,7 +17358,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1480,
@@ -16979,7 +17368,8 @@
        "leases": 177,
        "official": 1480
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "mont-saint-guibert",
@@ -17022,7 +17412,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 950,
@@ -17033,7 +17422,8 @@
        "leases": 193,
        "official": 950
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "nivelles",
@@ -17076,7 +17466,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 880,
@@ -17087,7 +17476,13 @@
        "leases": 825,
        "official": 880
       }
-     }
+     },
+     "range": [
+      860,
+      1200
+     ],
+     "ads": 71,
+     "source": "listings"
     },
     {
      "id": "orp-jauche",
@@ -17127,7 +17522,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 980,
@@ -17138,7 +17532,8 @@
        "leases": 89,
        "official": 980
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "ottignies-louvain-la-neuve",
@@ -17181,7 +17576,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 955,
@@ -17193,7 +17587,13 @@
        "estimated": "rooms",
        "official": 289
       }
-     }
+     },
+     "range": [
+      900,
+      1290
+     ],
+     "ads": 62,
+     "source": "listings"
     },
     {
      "id": "perwez",
@@ -17236,7 +17636,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 900,
@@ -17247,7 +17646,8 @@
        "leases": 166,
        "official": 900
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "ramillies",
@@ -17287,7 +17687,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1000,
@@ -17298,7 +17697,8 @@
        "leases": 41,
        "official": 1000
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "rebecq",
@@ -17341,7 +17741,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 700,
@@ -17352,7 +17751,8 @@
        "leases": 155,
        "official": 700
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "rixensart",
@@ -17395,7 +17795,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1022,
@@ -17408,9 +17807,15 @@
       },
       "house": {
        "rent": 2100,
+       "range": [
+        1800,
+        2350
+       ],
+       "ads": 20,
        "source": "listings"
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "tubize",
@@ -17453,7 +17858,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 825,
@@ -17464,7 +17868,13 @@
        "leases": 415,
        "official": 825
       }
-     }
+     },
+     "range": [
+      880,
+      1200
+     ],
+     "ads": 20,
+     "source": "listings"
     },
     {
      "id": "villers-la-ville",
@@ -17504,7 +17914,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 955,
@@ -17515,7 +17924,8 @@
        "leases": 126,
        "official": 955
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "walhain",
@@ -17555,7 +17965,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 900,
@@ -17566,7 +17975,8 @@
        "leases": 96,
        "official": 900
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "waterloo",
@@ -17609,7 +18019,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 1400,
@@ -17622,9 +18031,20 @@
       },
       "house": {
        "rent": 2950,
+       "range": [
+        2150,
+        3700
+       ],
+       "ads": 52,
        "source": "listings"
       }
-     }
+     },
+     "range": [
+      1100,
+      1500
+     ],
+     "ads": 43,
+     "source": "listings"
     },
     {
      "id": "wavre",
@@ -17667,7 +18087,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 950,
@@ -17678,7 +18097,13 @@
        "leases": 625,
        "official": 950
       }
-     }
+     },
+     "range": [
+      950,
+      1250
+     ],
+     "ads": 68,
+     "source": "listings"
     }
    ],
    "costs": {
@@ -17743,7 +18168,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 618,
@@ -17754,7 +18178,8 @@
        "leases": 106,
        "official": 618
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "anderlues",
@@ -17794,7 +18219,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -17805,7 +18229,8 @@
        "leases": 139,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "antoing",
@@ -17845,7 +18270,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 675,
@@ -17856,7 +18280,8 @@
        "leases": 125,
        "official": 675
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "ath",
@@ -17899,7 +18324,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 768,
@@ -17910,7 +18334,13 @@
        "leases": 591,
        "official": 768
       }
-     }
+     },
+     "range": [
+      830,
+      950
+     ],
+     "ads": 22,
+     "source": "listings"
     },
     {
      "id": "beaumont",
@@ -17950,7 +18380,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 645,
@@ -17961,7 +18390,8 @@
        "leases": 113,
        "official": 645
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "beloeil",
@@ -18001,7 +18431,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 728,
@@ -18012,7 +18441,8 @@
        "leases": 191,
        "official": 728
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "bernissart",
@@ -18052,7 +18482,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 700,
@@ -18063,7 +18492,8 @@
        "leases": 103,
        "official": 700
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "binche",
@@ -18106,7 +18536,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 750,
@@ -18117,7 +18546,8 @@
        "leases": 417,
        "official": 750
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "boussu",
@@ -18157,7 +18587,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 564,
@@ -18168,7 +18597,8 @@
        "leases": 253,
        "official": 564
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "braine-le-comte",
@@ -18211,7 +18641,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -18222,7 +18651,8 @@
        "leases": 337,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "brugelette",
@@ -18262,7 +18692,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 795,
@@ -18273,7 +18702,8 @@
        "leases": 67,
        "official": 795
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "brunehaut",
@@ -18313,7 +18743,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 780,
@@ -18324,7 +18753,8 @@
        "leases": 83,
        "official": 780
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "celles",
@@ -18364,7 +18794,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 795,
@@ -18375,7 +18804,8 @@
        "leases": 59,
        "official": 795
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "chapelle-lez-herlaimont",
@@ -18415,7 +18845,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 650,
@@ -18426,7 +18855,8 @@
        "leases": 209,
        "official": 650
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "charleroi",
@@ -18469,7 +18899,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 650,
@@ -18482,9 +18911,20 @@
       },
       "house": {
        "rent": 790,
+       "range": [
+        450,
+        1000
+       ],
+       "ads": 56,
        "source": "listings"
       }
-     }
+     },
+     "range": [
+      600,
+      850
+     ],
+     "ads": 155,
+     "source": "listings"
     },
     {
      "id": "chimay",
@@ -18524,7 +18964,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 650,
@@ -18535,7 +18974,8 @@
        "leases": 145,
        "official": 650
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "chievres",
@@ -18575,7 +19015,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 750,
@@ -18586,7 +19025,8 @@
        "leases": 96,
        "official": 750
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "chatelet",
@@ -18629,7 +19069,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 700,
@@ -18640,7 +19079,8 @@
        "leases": 310,
        "official": 700
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "colfontaine",
@@ -18680,7 +19120,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 685,
@@ -18691,7 +19130,8 @@
        "leases": 214,
        "official": 685
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "comines-warneton",
@@ -18731,7 +19171,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 672,
@@ -18742,7 +19181,8 @@
        "leases": 300,
        "official": 672
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "courcelles",
@@ -18785,7 +19225,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 670,
@@ -18796,7 +19235,8 @@
        "leases": 511,
        "official": 670
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "dour",
@@ -18836,7 +19276,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 650,
@@ -18847,7 +19286,8 @@
        "leases": 182,
        "official": 650
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "ecaussinnes",
@@ -18887,7 +19327,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 875,
@@ -18898,7 +19337,8 @@
        "leases": 131,
        "official": 875
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "ellezelles",
@@ -18938,7 +19378,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 800,
@@ -18949,7 +19388,8 @@
        "leases": 32,
        "official": 800
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "enghien",
@@ -18992,7 +19432,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -19003,7 +19442,8 @@
        "leases": 259,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "erquelinnes",
@@ -19043,7 +19483,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 620,
@@ -19054,7 +19493,8 @@
        "leases": 113,
        "official": 620
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "estaimpuis",
@@ -19094,7 +19534,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 700,
@@ -19105,7 +19544,8 @@
        "leases": 147,
        "official": 700
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "estinnes",
@@ -19145,7 +19585,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 775,
@@ -19156,7 +19595,8 @@
        "leases": 90,
        "official": 775
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "farciennes",
@@ -19193,7 +19633,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 552,
@@ -19204,7 +19643,8 @@
        "leases": 121,
        "official": 552
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "fleurus",
@@ -19247,7 +19687,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 740,
@@ -19258,7 +19697,8 @@
        "leases": 291,
        "official": 740
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "flobecq",
@@ -19298,7 +19738,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 685,
@@ -19309,7 +19748,8 @@
        "leases": 48,
        "official": 685
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "fontaine-l-eveque",
@@ -19352,7 +19792,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 672,
@@ -19363,7 +19802,8 @@
        "leases": 247,
        "official": 672
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "frameries",
@@ -19406,7 +19846,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 700,
@@ -19417,7 +19856,8 @@
        "leases": 227,
        "official": 700
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "frasnes-lez-anvaing",
@@ -19457,7 +19897,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 840,
@@ -19468,7 +19907,8 @@
        "leases": 134,
        "official": 840
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "froidchapelle",
@@ -19505,7 +19945,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 675,
@@ -19516,7 +19955,8 @@
        "leases": 40,
        "official": 675
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "gerpinnes",
@@ -19556,7 +19996,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 872,
@@ -19567,7 +20006,8 @@
        "leases": 148,
        "official": 872
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "ham-sur-heure-nalinnes",
@@ -19607,7 +20047,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 893,
@@ -19618,7 +20057,8 @@
        "leases": 112,
        "official": 893
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "hensies",
@@ -19658,7 +20098,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 550,
@@ -19669,7 +20108,8 @@
        "leases": 61,
        "official": 550
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "honnelles",
@@ -19709,7 +20149,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 700,
@@ -19720,7 +20159,8 @@
        "leases": 35,
        "official": 700
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "jurbise",
@@ -19760,7 +20200,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1095,
@@ -19771,7 +20210,8 @@
        "leases": 153,
        "official": 1095
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "la-louviere",
@@ -19814,7 +20254,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 650,
@@ -19825,7 +20264,13 @@
        "leases": 1339,
        "official": 650
       }
-     }
+     },
+     "range": [
+      750,
+      950
+     ],
+     "ads": 32,
+     "source": "listings"
     },
     {
      "id": "le-roeulx",
@@ -19865,7 +20310,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -19876,7 +20320,8 @@
        "leases": 140,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "lens",
@@ -19910,7 +20355,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 900,
@@ -19921,7 +20365,8 @@
        "leases": 77,
        "official": 900
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "les-bons-villers",
@@ -19961,7 +20406,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -19972,7 +20416,8 @@
        "leases": 131,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "lessines",
@@ -20015,7 +20460,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 750,
@@ -20026,7 +20470,8 @@
        "leases": 211,
        "official": 750
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "leuze-en-hainaut",
@@ -20069,7 +20514,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 710,
@@ -20080,7 +20524,8 @@
        "leases": 224,
        "official": 710
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "lobbes",
@@ -20117,7 +20562,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 650,
@@ -20128,7 +20572,8 @@
        "leases": 55,
        "official": 650
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "manage",
@@ -20171,7 +20616,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 609,
@@ -20182,7 +20626,8 @@
        "leases": 316,
        "official": 609
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "merbes-le-chateau",
@@ -20219,7 +20664,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 650,
@@ -20230,7 +20674,8 @@
        "leases": 52,
        "official": 650
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "momignies",
@@ -20270,7 +20715,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 605,
@@ -20281,7 +20725,8 @@
        "leases": 64,
        "official": 605
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "mons",
@@ -20324,7 +20769,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 625,
@@ -20337,9 +20781,20 @@
       },
       "house": {
        "rent": 1400,
+       "range": [
+        1100,
+        1800
+       ],
+       "ads": 33,
        "source": "listings"
       }
-     }
+     },
+     "range": [
+      700,
+      1000
+     ],
+     "ads": 108,
+     "source": "listings"
     },
     {
      "id": "mont-de-l-enclus",
@@ -20376,7 +20831,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 875,
@@ -20387,7 +20841,8 @@
        "leases": 19,
        "official": 875
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "montigny-le-tilleul",
@@ -20427,7 +20882,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 700,
@@ -20438,7 +20892,8 @@
        "leases": 73,
        "official": 700
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "morlanwelz",
@@ -20481,7 +20936,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 700,
@@ -20492,7 +20946,8 @@
        "leases": 196,
        "official": 700
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "mouscron",
@@ -20535,7 +20990,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 700,
@@ -20546,7 +21000,13 @@
        "leases": 1314,
        "official": 700
       }
-     }
+     },
+     "range": [
+      725,
+      900
+     ],
+     "ads": 32,
+     "source": "listings"
     },
     {
      "id": "pecq",
@@ -20586,7 +21046,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 840,
@@ -20597,7 +21056,8 @@
        "leases": 81,
        "official": 840
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "pont-a-celles",
@@ -20640,7 +21100,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 802,
@@ -20651,7 +21110,8 @@
        "leases": 193,
        "official": 802
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "peruwelz",
@@ -20691,7 +21151,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 700,
@@ -20702,7 +21161,8 @@
        "leases": 250,
        "official": 700
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "quaregnon",
@@ -20739,7 +21199,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 700,
@@ -20750,7 +21209,8 @@
        "leases": 203,
        "official": 700
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "quievrain",
@@ -20790,7 +21250,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 641,
@@ -20801,7 +21260,8 @@
        "leases": 77,
        "official": 641
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "quevy",
@@ -20841,7 +21301,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 795,
@@ -20852,7 +21311,8 @@
        "leases": 65,
        "official": 795
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "rumes",
@@ -20892,7 +21352,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 750,
@@ -20903,7 +21362,8 @@
        "leases": 60,
        "official": 750
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "saint-ghislain",
@@ -20946,7 +21406,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 750,
@@ -20957,7 +21416,8 @@
        "leases": 317,
        "official": 750
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "seneffe",
@@ -21000,7 +21460,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 895,
@@ -21011,7 +21470,8 @@
        "leases": 160,
        "official": 895
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "silly",
@@ -21051,7 +21511,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 925,
@@ -21062,7 +21521,8 @@
        "leases": 77,
        "official": 925
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "sivry-rance",
@@ -21099,7 +21559,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 612,
@@ -21110,7 +21569,8 @@
        "leases": 58,
        "official": 612
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "soignies",
@@ -21153,7 +21613,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 868,
@@ -21164,7 +21623,8 @@
        "leases": 387,
        "official": 868
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "thuin",
@@ -21207,7 +21667,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 750,
@@ -21218,7 +21677,8 @@
        "leases": 199,
        "official": 750
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "tournai",
@@ -21261,7 +21721,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 666,
@@ -21274,9 +21733,20 @@
       },
       "house": {
        "rent": 1000,
+       "range": [
+        825,
+        1250
+       ],
+       "ads": 26,
        "source": "listings"
       }
-     }
+     },
+     "range": [
+      630,
+      850
+     ],
+     "ads": 89,
+     "source": "listings"
     }
    ],
    "costs": {
@@ -21341,7 +21811,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 700,
@@ -21352,7 +21821,8 @@
        "leases": 157,
        "official": 700
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "amel",
@@ -21386,7 +21856,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 650,
@@ -21397,7 +21866,8 @@
        "leases": 54,
        "official": 650
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "ans",
@@ -21440,7 +21910,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 750,
@@ -21451,7 +21920,8 @@
        "leases": 405,
        "official": 750
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "anthisnes",
@@ -21491,7 +21961,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -21502,7 +21971,8 @@
        "leases": 30,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "aubel",
@@ -21539,7 +22009,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -21550,7 +22019,8 @@
        "leases": 65,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "awans",
@@ -21590,7 +22060,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -21601,7 +22070,8 @@
        "leases": 77,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "aywaille",
@@ -21644,7 +22114,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 778,
@@ -21655,7 +22124,8 @@
        "leases": 214,
        "official": 778
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "baelen",
@@ -21689,7 +22159,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 725,
@@ -21700,7 +22169,8 @@
        "leases": 39,
        "official": 725
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "bassenge",
@@ -21740,7 +22210,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 770,
@@ -21751,7 +22220,8 @@
        "leases": 87,
        "official": 770
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "berloz",
@@ -21788,7 +22258,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 840,
@@ -21799,7 +22268,8 @@
        "leases": 25,
        "official": 840
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "beyne-heusay",
@@ -21839,7 +22309,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 750,
@@ -21850,7 +22319,8 @@
        "leases": 107,
        "official": 750
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "blegny",
@@ -21890,7 +22360,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 825,
@@ -21901,7 +22370,8 @@
        "leases": 173,
        "official": 825
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "braives",
@@ -21941,7 +22411,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -21952,7 +22421,8 @@
        "leases": 43,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "burdinne",
@@ -21989,7 +22459,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1000,
@@ -22000,7 +22469,8 @@
        "leases": 22,
        "official": 1000
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "burg-reuland",
@@ -22034,7 +22504,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 700,
@@ -22045,7 +22514,8 @@
        "leases": 25,
        "official": 700
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "bullingen",
@@ -22076,7 +22546,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 570,
@@ -22087,7 +22556,8 @@
        "leases": 40,
        "official": 570
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "butgenbach",
@@ -22124,7 +22594,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 650,
@@ -22135,7 +22604,8 @@
        "leases": 40,
        "official": 650
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "chaudfontaine",
@@ -22178,7 +22648,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 945,
@@ -22189,7 +22658,8 @@
        "leases": 254,
        "official": 945
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "clavier",
@@ -22226,7 +22696,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 785,
@@ -22237,7 +22706,8 @@
        "leases": 59,
        "official": 785
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "comblain-au-pont",
@@ -22274,7 +22744,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 600,
@@ -22285,7 +22754,8 @@
        "leases": 65,
        "official": 600
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "crisnee",
@@ -22322,7 +22792,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 900,
@@ -22333,7 +22802,8 @@
        "leases": 39,
        "official": 900
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "dalhem",
@@ -22373,7 +22843,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 900,
@@ -22384,7 +22853,8 @@
        "leases": 88,
        "official": 900
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "dison",
@@ -22427,7 +22897,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 600,
@@ -22438,7 +22907,8 @@
        "leases": 197,
        "official": 600
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "donceel",
@@ -22475,7 +22945,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 900,
@@ -22486,7 +22955,8 @@
        "leases": 36,
        "official": 900
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "engis",
@@ -22526,7 +22996,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 788,
@@ -22537,7 +23006,8 @@
        "leases": 96,
        "official": 788
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "esneux",
@@ -22580,7 +23050,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 800,
@@ -22591,7 +23060,8 @@
        "leases": 234,
        "official": 800
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "eupen",
@@ -22634,7 +23104,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 708,
@@ -22645,7 +23114,8 @@
        "leases": 389,
        "official": 708
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "faimes",
@@ -22682,7 +23152,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 860,
@@ -22693,7 +23162,8 @@
        "leases": 29,
        "official": 860
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "ferrieres",
@@ -22730,7 +23200,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 750,
@@ -22741,7 +23210,8 @@
        "leases": 47,
        "official": 750
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "fexhe-le-haut-clocher",
@@ -22778,7 +23248,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 950,
@@ -22789,7 +23258,8 @@
        "leases": 30,
        "official": 950
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "flemalle",
@@ -22832,7 +23302,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 700,
@@ -22843,7 +23312,8 @@
        "leases": 289,
        "official": 700
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "fleron",
@@ -22886,7 +23356,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 730,
@@ -22897,7 +23366,8 @@
        "leases": 263,
        "official": 730
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "geer",
@@ -22931,7 +23401,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 885,
@@ -22942,7 +23411,8 @@
        "leases": 26,
        "official": 885
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "grace-hollogne",
@@ -22985,7 +23455,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 650,
@@ -22996,7 +23465,8 @@
        "leases": 249,
        "official": 650
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "hamoir",
@@ -23033,7 +23503,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 750,
@@ -23044,7 +23513,8 @@
        "leases": 42,
        "official": 750
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "hannut",
@@ -23087,7 +23557,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 848,
@@ -23098,7 +23567,8 @@
        "leases": 256,
        "official": 848
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "herstal",
@@ -23141,7 +23611,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 700,
@@ -23152,7 +23621,8 @@
        "leases": 462,
        "official": 700
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "herve",
@@ -23195,7 +23665,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 750,
@@ -23206,7 +23675,8 @@
        "leases": 243,
        "official": 750
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "huy",
@@ -23249,7 +23719,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 690,
@@ -23260,7 +23729,13 @@
        "leases": 597,
        "official": 690
       }
-     }
+     },
+     "range": [
+      620,
+      875
+     ],
+     "ads": 21,
+     "source": "listings"
     },
     {
      "id": "heron",
@@ -23297,7 +23772,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 900,
@@ -23308,7 +23782,8 @@
        "leases": 50,
        "official": 900
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "jalhay",
@@ -23345,7 +23820,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -23356,7 +23830,8 @@
        "leases": 96,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "juprelle",
@@ -23396,7 +23871,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 950,
@@ -23407,7 +23881,8 @@
        "leases": 104,
        "official": 950
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "kelmis",
@@ -23450,7 +23925,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 675,
@@ -23461,7 +23935,8 @@
        "leases": 157,
        "official": 675
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "lierneux",
@@ -23498,7 +23973,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 725,
@@ -23509,7 +23983,8 @@
        "leases": 45,
        "official": 725
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "limbourg",
@@ -23546,7 +24021,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 675,
@@ -23557,7 +24031,8 @@
        "leases": 71,
        "official": 675
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "lincent",
@@ -23594,7 +24069,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 760,
@@ -23605,7 +24079,8 @@
        "leases": 39,
        "official": 760
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "liege",
@@ -23648,7 +24123,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 680,
@@ -23661,9 +24135,20 @@
       },
       "house": {
        "rent": 1100,
+       "range": [
+        850,
+        1275
+       ],
+       "ads": 28,
        "source": "listings"
       }
-     }
+     },
+     "range": [
+      675,
+      975
+     ],
+     "ads": 423,
+     "source": "listings"
     },
     {
      "id": "lontzen",
@@ -23700,7 +24185,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 700,
@@ -23711,7 +24195,8 @@
        "leases": 62,
        "official": 700
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "malmedy",
@@ -23754,7 +24239,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 725,
@@ -23765,7 +24249,8 @@
        "leases": 223,
        "official": 725
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "marchin",
@@ -23805,7 +24290,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -23816,7 +24300,8 @@
        "leases": 45,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "modave",
@@ -23853,7 +24338,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 822,
@@ -23864,7 +24348,8 @@
        "leases": 44,
        "official": 822
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "nandrin",
@@ -23901,7 +24386,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 895,
@@ -23912,7 +24396,8 @@
        "leases": 36,
        "official": 895
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "neupre",
@@ -23952,7 +24437,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 912,
@@ -23963,7 +24447,8 @@
        "leases": 98,
        "official": 912
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "olne",
@@ -24000,7 +24485,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -24011,7 +24495,8 @@
        "leases": 30,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "oreye",
@@ -24048,7 +24533,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 765,
@@ -24059,7 +24543,8 @@
        "leases": 42,
        "official": 765
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "ouffet",
@@ -24090,7 +24575,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 725,
@@ -24101,7 +24585,8 @@
        "leases": 36,
        "official": 725
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "oupeye",
@@ -24144,7 +24629,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 712,
@@ -24155,7 +24639,8 @@
        "leases": 281,
        "official": 712
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "pepinster",
@@ -24195,7 +24680,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 715,
@@ -24206,7 +24690,8 @@
        "leases": 147,
        "official": 715
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "plombieres",
@@ -24246,7 +24731,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 745,
@@ -24257,7 +24741,8 @@
        "leases": 103,
        "official": 745
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "raeren",
@@ -24297,7 +24782,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 732,
@@ -24308,7 +24792,8 @@
        "leases": 113,
        "official": 732
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "remicourt",
@@ -24348,7 +24833,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 838,
@@ -24359,7 +24843,8 @@
        "leases": 50,
        "official": 838
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "saint-georges-sur-meuse",
@@ -24399,7 +24884,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 800,
@@ -24410,7 +24894,8 @@
        "leases": 98,
        "official": 800
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "saint-nicolas",
@@ -24453,7 +24938,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 700,
@@ -24464,7 +24948,8 @@
        "leases": 257,
        "official": 700
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "sankt-vith",
@@ -24501,7 +24986,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 650,
@@ -24512,7 +24996,8 @@
        "leases": 167,
        "official": 650
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "seraing",
@@ -24555,7 +25040,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 630,
@@ -24566,7 +25050,13 @@
        "leases": 1047,
        "official": 630
       }
-     }
+     },
+     "range": [
+      700,
+      930
+     ],
+     "ads": 39,
+     "source": "listings"
     },
     {
      "id": "soumagne",
@@ -24609,7 +25099,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 790,
@@ -24620,7 +25109,8 @@
        "leases": 207,
        "official": 790
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "spa",
@@ -24663,7 +25153,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 720,
@@ -24674,7 +25163,13 @@
        "leases": 279,
        "official": 720
       }
-     }
+     },
+     "range": [
+      620,
+      900
+     ],
+     "ads": 23,
+     "source": "listings"
     },
     {
      "id": "sprimont",
@@ -24717,7 +25212,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 825,
@@ -24728,7 +25222,8 @@
        "leases": 172,
        "official": 825
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "stavelot",
@@ -24768,7 +25263,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 700,
@@ -24779,7 +25273,8 @@
        "leases": 99,
        "official": 700
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "stoumont",
@@ -24810,7 +25305,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 800,
@@ -24821,7 +25315,8 @@
        "leases": 28,
        "official": 800
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "theux",
@@ -24861,7 +25356,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 800,
@@ -24872,7 +25366,8 @@
        "leases": 157,
        "official": 800
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "thimister-clermont",
@@ -24912,7 +25407,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 918,
@@ -24923,7 +25417,8 @@
        "leases": 56,
        "official": 918
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "tinlot",
@@ -24954,7 +25449,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 760,
@@ -24965,7 +25459,8 @@
        "leases": 24,
        "official": 760
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "trois-ponts",
@@ -24999,7 +25494,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 700,
@@ -25010,7 +25504,8 @@
        "leases": 42,
        "official": 700
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "trooz",
@@ -25050,7 +25545,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 700,
@@ -25061,7 +25555,8 @@
        "leases": 111,
        "official": 700
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "verlaine",
@@ -25095,7 +25590,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 950,
@@ -25106,7 +25600,8 @@
        "leases": 27,
        "official": 950
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "verviers",
@@ -25149,7 +25644,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 650,
@@ -25160,7 +25654,13 @@
        "leases": 1080,
        "official": 650
       }
-     }
+     },
+     "range": [
+      650,
+      875
+     ],
+     "ads": 48,
+     "source": "listings"
     },
     {
      "id": "villers-le-bouillet",
@@ -25200,7 +25700,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 790,
@@ -25211,7 +25710,8 @@
        "leases": 66,
        "official": 790
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "vise",
@@ -25254,7 +25754,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 760,
@@ -25265,7 +25764,8 @@
        "leases": 240,
        "official": 760
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "waimes",
@@ -25302,7 +25802,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 700,
@@ -25313,7 +25812,8 @@
        "leases": 82,
        "official": 700
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "wanze",
@@ -25353,7 +25853,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 820,
@@ -25364,7 +25863,8 @@
        "leases": 175,
        "official": 820
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "waremme",
@@ -25407,7 +25907,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 800,
@@ -25418,7 +25917,8 @@
        "leases": 289,
        "official": 800
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "wasseiges",
@@ -25452,7 +25952,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 900,
@@ -25463,7 +25962,8 @@
        "leases": 33,
        "official": 900
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "welkenraedt",
@@ -25506,7 +26006,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 725,
@@ -25517,7 +26016,8 @@
        "leases": 147,
        "official": 725
       }
-     }
+     },
+     "estimated": "asking"
     }
    ],
    "costs": {
@@ -25585,7 +26085,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 950,
@@ -25596,7 +26095,13 @@
        "leases": 1058,
        "official": 950
       }
-     }
+     },
+     "range": [
+      850,
+      1250
+     ],
+     "ads": 50,
+     "source": "listings"
     },
     {
      "id": "attert",
@@ -25630,7 +26135,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1175,
@@ -25641,7 +26145,8 @@
        "leases": 50,
        "official": 1175
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "aubange",
@@ -25684,7 +26189,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 950,
@@ -25695,7 +26199,8 @@
        "leases": 215,
        "official": 950
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "bastogne",
@@ -25738,7 +26243,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 750,
@@ -25749,7 +26253,13 @@
        "leases": 566,
        "official": 750
       }
-     }
+     },
+     "range": [
+      750,
+      900
+     ],
+     "ads": 24,
+     "source": "listings"
     },
     {
      "id": "bertrix",
@@ -25789,7 +26299,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 750,
@@ -25800,7 +26309,8 @@
        "leases": 172,
        "official": 750
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "bouillon",
@@ -25840,7 +26350,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 600,
@@ -25851,7 +26360,8 @@
        "leases": 88,
        "official": 600
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "chiny",
@@ -25891,7 +26401,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 662,
@@ -25902,7 +26411,8 @@
        "leases": 62,
        "official": 662
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "daverdisse",
@@ -25936,7 +26446,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 700,
@@ -25947,7 +26456,8 @@
        "leases": 14,
        "official": 700
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "durbuy",
@@ -25990,7 +26500,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 730,
@@ -26001,7 +26510,8 @@
        "leases": 223,
        "official": 730
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "erezee",
@@ -26038,7 +26548,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 675,
@@ -26049,7 +26558,8 @@
        "leases": 56,
        "official": 675
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "etalle",
@@ -26089,7 +26599,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 910,
@@ -26100,7 +26609,8 @@
        "leases": 90,
        "official": 910
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "fauvillers",
@@ -26131,7 +26641,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -26142,7 +26651,8 @@
        "leases": 18,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "florenville",
@@ -26182,7 +26692,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 625,
@@ -26193,7 +26702,8 @@
        "leases": 109,
        "official": 625
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "gouvy",
@@ -26230,7 +26740,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 569,
@@ -26241,7 +26750,8 @@
        "leases": 61,
        "official": 569
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "habay",
@@ -26284,7 +26794,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 975,
@@ -26295,7 +26804,8 @@
        "leases": 138,
        "official": 975
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "herbeumont",
@@ -26326,7 +26836,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 670,
@@ -26337,7 +26846,8 @@
        "leases": 18,
        "official": 670
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "hotton",
@@ -26374,7 +26884,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 714,
@@ -26385,7 +26894,8 @@
        "leases": 128,
        "official": 714
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "houffalize",
@@ -26422,7 +26932,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 700,
@@ -26433,7 +26942,8 @@
        "leases": 81,
        "official": 700
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "la-roche-en-ardenne",
@@ -26470,7 +26980,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 712,
@@ -26481,7 +26990,8 @@
        "leases": 42,
        "official": 712
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "libin",
@@ -26521,7 +27031,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 700,
@@ -26532,7 +27041,8 @@
        "leases": 65,
        "official": 700
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "libramont-chevigny",
@@ -26575,7 +27085,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 750,
@@ -26586,7 +27095,8 @@
        "leases": 323,
        "official": 750
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "leglise",
@@ -26620,7 +27130,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 978,
@@ -26631,7 +27140,8 @@
        "leases": 78,
        "official": 978
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "manhay",
@@ -26668,7 +27178,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 758,
@@ -26679,7 +27188,8 @@
        "leases": 40,
        "official": 758
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "marche-en-famenne",
@@ -26722,7 +27232,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 750,
@@ -26733,7 +27242,13 @@
        "leases": 487,
        "official": 750
       }
-     }
+     },
+     "range": [
+      725,
+      950
+     ],
+     "ads": 20,
+     "source": "listings"
     },
     {
      "id": "martelange",
@@ -26764,7 +27279,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1004,
@@ -26775,7 +27289,8 @@
        "leases": 47,
        "official": 1004
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "meix-devant-virton",
@@ -26809,7 +27324,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 800,
@@ -26820,7 +27334,8 @@
        "leases": 21,
        "official": 800
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "messancy",
@@ -26863,7 +27378,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1000,
@@ -26874,7 +27388,8 @@
        "leases": 116,
        "official": 1000
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "musson",
@@ -26914,7 +27429,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 1000,
@@ -26925,7 +27439,8 @@
        "leases": 37,
        "official": 1000
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "nassogne",
@@ -26965,7 +27480,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 575,
@@ -26976,7 +27490,8 @@
        "leases": 79,
        "official": 575
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "neufchateau",
@@ -27019,7 +27534,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 795,
@@ -27030,7 +27544,8 @@
        "leases": 195,
        "official": 795
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "paliseul",
@@ -27070,7 +27585,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 675,
@@ -27081,7 +27595,8 @@
        "leases": 115,
        "official": 675
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "rendeux",
@@ -27118,7 +27633,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 750,
@@ -27129,7 +27643,8 @@
        "leases": 40,
        "official": 750
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "rouvroy",
@@ -27163,7 +27678,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 720,
@@ -27174,7 +27688,8 @@
        "leases": 24,
        "official": 720
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "saint-hubert",
@@ -27214,7 +27729,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 700,
@@ -27225,7 +27739,8 @@
        "leases": 86,
        "official": 700
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "saint-leger",
@@ -27262,7 +27777,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 870,
@@ -27273,7 +27787,8 @@
        "leases": 42,
        "official": 870
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "sainte-ode",
@@ -27307,7 +27822,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 620,
@@ -27318,7 +27832,8 @@
        "leases": 32,
        "official": 620
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "tellin",
@@ -27355,7 +27870,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 730,
@@ -27366,7 +27880,8 @@
        "leases": 38,
        "official": 730
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "tenneville",
@@ -27397,7 +27912,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 750,
@@ -27408,7 +27922,8 @@
        "leases": 31,
        "official": 750
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "tintigny",
@@ -27442,7 +27957,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -27453,7 +27967,8 @@
        "leases": 58,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "vaux-sur-sure",
@@ -27490,7 +28005,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 822,
@@ -27501,7 +28015,8 @@
        "leases": 119,
        "official": 822
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "vielsalm",
@@ -27544,7 +28059,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 650,
@@ -27555,7 +28069,8 @@
        "leases": 118,
        "official": 650
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "virton",
@@ -27595,7 +28110,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 750,
@@ -27606,7 +28120,8 @@
        "leases": 189,
        "official": 750
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "wellin",
@@ -27640,7 +28155,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 725,
@@ -27651,7 +28165,8 @@
        "leases": 57,
        "official": 725
       }
-     }
+     },
+     "estimated": "asking"
     }
    ],
    "costs": {
@@ -27719,7 +28234,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 800,
@@ -27730,7 +28244,13 @@
        "leases": 590,
        "official": 800
       }
-     }
+     },
+     "range": [
+      775,
+      990
+     ],
+     "ads": 39,
+     "source": "listings"
     },
     {
      "id": "anhee",
@@ -27770,7 +28290,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 750,
@@ -27781,7 +28300,8 @@
        "leases": 80,
        "official": 750
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "assesse",
@@ -27818,7 +28338,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -27829,7 +28348,8 @@
        "leases": 101,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "beauraing",
@@ -27869,7 +28389,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 728,
@@ -27880,7 +28399,8 @@
        "leases": 192,
        "official": 728
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "bievre",
@@ -27920,7 +28440,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 678,
@@ -27931,7 +28450,8 @@
        "leases": 48,
        "official": 678
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "cerfontaine",
@@ -27971,7 +28491,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 748,
@@ -27982,7 +28501,8 @@
        "leases": 48,
        "official": 748
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "ciney",
@@ -28025,7 +28545,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 750,
@@ -28036,7 +28555,13 @@
        "leases": 437,
        "official": 750
       }
-     }
+     },
+     "range": [
+      680,
+      900
+     ],
+     "ads": 31,
+     "source": "listings"
     },
     {
      "id": "couvin",
@@ -28076,7 +28601,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 655,
@@ -28087,7 +28611,8 @@
        "leases": 195,
        "official": 655
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "dinant",
@@ -28130,7 +28655,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 650,
@@ -28141,7 +28665,8 @@
        "leases": 308,
        "official": 650
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "doische",
@@ -28175,7 +28700,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 690,
@@ -28186,7 +28710,8 @@
        "leases": 24,
        "official": 690
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "eghezee",
@@ -28229,7 +28754,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 890,
@@ -28240,7 +28764,8 @@
        "leases": 198,
        "official": 890
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "fernelmont",
@@ -28280,7 +28805,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 875,
@@ -28291,7 +28815,8 @@
        "leases": 133,
        "official": 875
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "floreffe",
@@ -28331,7 +28856,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 850,
@@ -28342,7 +28866,8 @@
        "leases": 72,
        "official": 850
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "florennes",
@@ -28382,7 +28907,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 722,
@@ -28393,7 +28917,8 @@
        "leases": 145,
        "official": 722
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "fosses-la-ville",
@@ -28436,7 +28961,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 720,
@@ -28447,7 +28971,8 @@
        "leases": 126,
        "official": 720
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "gedinne",
@@ -28487,7 +29012,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 696,
@@ -28498,7 +29022,8 @@
        "leases": 82,
        "official": 696
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "gembloux",
@@ -28541,7 +29066,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 800,
@@ -28552,7 +29076,13 @@
        "leases": 563,
        "official": 800
       }
-     }
+     },
+     "range": [
+      750,
+      1080
+     ],
+     "ads": 31,
+     "source": "listings"
     },
     {
      "id": "gesves",
@@ -28592,7 +29122,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 950,
@@ -28603,7 +29132,8 @@
        "leases": 70,
        "official": 950
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "hamois",
@@ -28640,7 +29170,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 775,
@@ -28651,7 +29180,8 @@
        "leases": 101,
        "official": 775
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "hastiere",
@@ -28691,7 +29221,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 650,
@@ -28702,7 +29231,8 @@
        "leases": 70,
        "official": 650
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "havelange",
@@ -28742,7 +29272,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 740,
@@ -28753,7 +29282,8 @@
        "leases": 63,
        "official": 740
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "houyet",
@@ -28790,7 +29320,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 800,
@@ -28801,7 +29330,8 @@
        "leases": 67,
        "official": 800
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "jemeppe-sur-sambre",
@@ -28841,7 +29371,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 800,
@@ -28852,7 +29381,8 @@
        "leases": 155,
        "official": 800
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "la-bruyere",
@@ -28889,7 +29419,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 900,
@@ -28900,7 +29429,8 @@
        "leases": 85,
        "official": 900
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "mettet",
@@ -28940,7 +29470,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 820,
@@ -28951,7 +29480,8 @@
        "leases": 179,
        "official": 820
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "namur",
@@ -28994,7 +29524,6 @@
        ]
       }
      },
-     "source": "listings",
      "types": {
       "any": {
        "rent": 720,
@@ -29007,9 +29536,20 @@
       },
       "house": {
        "rent": 1250,
+       "range": [
+        850,
+        1400
+       ],
+       "ads": 33,
        "source": "listings"
       }
-     }
+     },
+     "range": [
+      775,
+      1050
+     ],
+     "ads": 188,
+     "source": "listings"
     },
     {
      "id": "ohey",
@@ -29046,7 +29586,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 838,
@@ -29057,7 +29596,8 @@
        "leases": 58,
        "official": 838
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "onhaye",
@@ -29094,7 +29634,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 700,
@@ -29105,7 +29644,8 @@
        "leases": 21,
        "official": 700
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "philippeville",
@@ -29145,7 +29685,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 700,
@@ -29156,7 +29695,8 @@
        "leases": 99,
        "official": 700
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "profondeville",
@@ -29199,7 +29739,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 862,
@@ -29210,7 +29749,8 @@
        "leases": 180,
        "official": 862
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "rochefort",
@@ -29253,7 +29793,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 700,
@@ -29264,7 +29803,8 @@
        "leases": 224,
        "official": 700
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "sambreville",
@@ -29307,7 +29847,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 750,
@@ -29318,7 +29857,8 @@
        "leases": 334,
        "official": 750
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "sombreffe",
@@ -29358,7 +29898,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 900,
@@ -29369,7 +29908,8 @@
        "leases": 70,
        "official": 900
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "somme-leuze",
@@ -29406,7 +29946,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 840,
@@ -29417,7 +29956,8 @@
        "leases": 66,
        "official": 840
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "viroinval",
@@ -29457,7 +29997,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 584,
@@ -29468,7 +30007,8 @@
        "leases": 68,
        "official": 584
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "vresse-sur-semois",
@@ -29505,7 +30045,6 @@
        "estimated": "area"
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 550,
@@ -29516,7 +30055,8 @@
        "leases": 25,
        "official": 550
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "walcourt",
@@ -29556,7 +30096,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 750,
@@ -29567,7 +30106,8 @@
        "leases": 156,
        "official": 750
       }
-     }
+     },
+     "estimated": "asking"
     },
     {
      "id": "yvoir",
@@ -29607,7 +30147,6 @@
        ]
       }
      },
-     "estimated": "asking",
      "types": {
       "any": {
        "rent": 750,
@@ -29618,7 +30157,8 @@
        "leases": 96,
        "official": 750
       }
-     }
+     },
+     "estimated": "asking"
     }
    ],
    "costs": {
@@ -29870,504 +30410,1044 @@
  "asking": {
   "date": "2026-11-25",
   "rents": {
-   "21004": {
-    "flat": {
-     "rent": 1450
-    },
-    "house": {
-     "rent": 3450
-    }
-   },
    "11002": {
-    "flat": {
-     "rent": 1100
-    },
     "house": {
-     "rent": 1925
-    }
-   },
-   "21009": {
-    "flat": {
-     "rent": 1650
+     "rent": 1925,
+     "range": [
+      1650,
+      2550
+     ],
+     "ads": 41
     },
-    "house": {
-     "rent": 4330
-    }
-   },
-   "62063": {
     "flat": {
-     "rent": 840
-    },
-    "house": {
-     "rent": 1100
-    }
-   },
-   "44021": {
-    "flat": {
-     "rent": 1090
-    },
-    "house": {
-     "rent": 1495
-    }
-   },
-   "21016": {
-    "flat": {
-     "rent": 1550
-    },
-    "house": {
-     "rent": 2950
-    }
-   },
-   "21018": {
-    "flat": {
-     "rent": 1400
-    },
-    "house": {
-     "rent": 2450
-    }
-   },
-   "21005": {
-    "flat": {
-     "rent": 1350
-    }
-   },
-   "24062": {
-    "flat": {
-     "rent": 1145
-    },
-    "house": {
-     "rent": 1650
-    }
-   },
-   "21015": {
-    "flat": {
-     "rent": 1300
-    }
-   },
-   "92094": {
-    "flat": {
-     "rent": 895
-    },
-    "house": {
-     "rent": 1250
-    }
-   },
-   "21019": {
-    "flat": {
-     "rent": 1560
-    },
-    "house": {
-     "rent": 2680
-    }
-   },
-   "21013": {
-    "flat": {
-     "rent": 1300
-    }
-   },
-   "52011": {
-    "flat": {
-     "rent": 755
-    },
-    "house": {
-     "rent": 790
-    }
-   },
-   "31043": {
-    "flat": {
-     "rent": 1400
-    }
-   },
-   "21002": {
-    "flat": {
-     "rent": 1390
-    }
-   },
-   "53053": {
-    "flat": {
-     "rent": 825
-    },
-    "house": {
-     "rent": 1400
-    }
-   },
-   "21007": {
-    "flat": {
-     "rent": 1260
-    }
-   },
-   "21006": {
-    "flat": {
-     "rent": 1270
-    }
-   },
-   "35013": {
-    "flat": {
-     "rent": 860
-    }
-   },
-   "21001": {
-    "flat": {
-     "rent": 1100
-    }
-   },
-   "31005": {
-    "flat": {
-     "rent": 1050
-    },
-    "house": {
-     "rent": 1300
-    }
-   },
-   "57081": {
-    "flat": {
-     "rent": 750
-    },
-    "house": {
-     "rent": 1000
-    }
-   },
-   "71072": {
-    "flat": {
-     "rent": 995
-    }
-   },
-   "12025": {
-    "flat": {
-     "rent": 1100
-    }
-   },
-   "25072": {
-    "flat": {
-     "rent": 1050
-    }
-   },
-   "25112": {
-    "flat": {
-     "rent": 1100
-    }
-   },
-   "21012": {
-    "flat": {
-     "rent": 1200
-    }
-   },
-   "41002": {
-    "flat": {
-     "rent": 950
-    },
-    "house": {
-     "rent": 1350
-    }
-   },
-   "25121": {
-    "flat": {
-     "rent": 1100
-    }
-   },
-   "46030": {
-    "flat": {
-     "rent": 975
-    }
-   },
-   "34022": {
-    "flat": {
-     "rent": 830
-    }
-   },
-   "21017": {
-    "flat": {
-     "rent": 1350
-    }
-   },
-   "81001": {
-    "flat": {
-     "rent": 990
-    }
-   },
-   "21010": {
-    "flat": {
-     "rent": 1150
-    }
-   },
-   "21014": {
-    "flat": {
-     "rent": 1250
-    }
-   },
-   "63079": {
-    "flat": {
-     "rent": 750
-    }
-   },
-   "25110": {
-    "flat": {
-     "rent": 1350
-    },
-    "house": {
-     "rent": 2950
-    }
-   },
-   "12021": {
-    "flat": {
-     "rent": 1050
-    }
-   },
-   "92003": {
-    "flat": {
-     "rent": 875
-    }
-   },
-   "62096": {
-    "flat": {
-     "rent": 800
-    }
-   },
-   "13040": {
-    "flat": {
-     "rent": 919
-    }
-   },
-   "23094": {
-    "flat": {
-     "rent": 1350
-    },
-    "house": {
-     "rent": 2250
-    }
-   },
-   "31004": {
-    "flat": {
-     "rent": 895
-    }
-   },
-   "25014": {
-    "flat": {
-     "rent": 1100
-    },
-    "house": {
-     "rent": 1550
-    }
-   },
-   "36015": {
-    "flat": {
-     "rent": 825
-    },
-    "house": {
-     "rent": 1025
-    }
-   },
-   "24107": {
-    "flat": {
-     "rent": 950
-    }
-   },
-   "57096": {
-    "flat": {
-     "rent": 800
-    }
-   },
-   "58001": {
-    "flat": {
-     "rent": 850
-    }
-   },
-   "46021": {
-    "flat": {
-     "rent": 950
-    }
-   },
-   "92142": {
-    "flat": {
-     "rent": 925
-    }
-   },
-   "91030": {
-    "flat": {
-     "rent": 750
-    }
-   },
-   "23099": {
-    "flat": {
-     "rent": 1450
-    }
-   },
-   "13011": {
-    "flat": {
-     "rent": 950
-    }
-   },
-   "42006": {
-    "flat": {
-     "rent": 962
-    }
-   },
-   "38014": {
-    "flat": {
-     "rent": 850
+     "rent": 1100,
+     "range": [
+      920,
+      1390
+     ],
+     "ads": 863
     }
    },
    "11008": {
     "flat": {
-     "rent": 1220
-    }
-   },
-   "13025": {
-    "flat": {
-     "rent": 1095
-    }
-   },
-   "41081": {
-    "flat": {
-     "rent": 875
-    }
-   },
-   "44083": {
-    "flat": {
-     "rent": 910
-    }
-   },
-   "35011": {
-    "flat": {
-     "rent": 800
-    }
-   },
-   "24104": {
-    "flat": {
-     "rent": 1295
-    },
-    "house": {
-     "rent": 2300
-    }
-   },
-   "34040": {
-    "flat": {
-     "rent": 885
-    }
-   },
-   "82039": {
-    "flat": {
-     "rent": 810
-    }
-   },
-   "12040": {
-    "flat": {
-     "rent": 990
-    }
-   },
-   "37022": {
-    "flat": {
-     "rent": 850
-    }
-   },
-   "63072": {
-    "flat": {
-     "rent": 800
-    }
-   },
-   "23025": {
-    "flat": {
-     "rent": 1100
-    }
-   },
-   "23016": {
-    "flat": {
-     "rent": 1200
-    }
-   },
-   "21008": {
-    "flat": {
-     "rent": 1100
-    }
-   },
-   "51004": {
-    "flat": {
-     "rent": 890
-    }
-   },
-   "45041": {
-    "flat": {
-     "rent": 875
-    }
-   },
-   "24001": {
-    "flat": {
-     "rent": 1025
-    }
-   },
-   "21011": {
-    "flat": {
-     "rent": 1200
-    }
-   },
-   "71053": {
-    "flat": {
-     "rent": 825
-    }
-   },
-   "73111": {
-    "flat": {
-     "rent": 880
-    }
-   },
-   "61031": {
-    "flat": {
-     "rent": 750
-    }
-   },
-   "43005": {
-    "flat": {
-     "rent": 850
-    }
-   },
-   "45035": {
-    "flat": {
-     "rent": 850
-    }
-   },
-   "42025": {
-    "flat": {
-     "rent": 890
-    }
-   },
-   "83034": {
-    "flat": {
-     "rent": 875
-    }
-   },
-   "13017": {
-    "flat": {
-     "rent": 940
-    }
-   },
-   "41048": {
-    "flat": {
-     "rent": 975
+     "rent": 1220,
+     "range": [
+      1070,
+      1500
+     ],
+     "ads": 28
     }
    },
    "11013": {
     "flat": {
-     "rent": 995
+     "rent": 995,
+     "range": [
+      930,
+      1150
+     ],
+     "ads": 20
     }
    },
-   "38016": {
+   "12021": {
     "flat": {
-     "rent": 875
+     "rent": 1050,
+     "range": [
+      950,
+      1150
+     ],
+     "ads": 41
     }
    },
-   "25105": {
+   "12025": {
     "flat": {
-     "rent": 950
+     "rent": 1100,
+     "range": [
+      900,
+      1350
+     ],
+     "ads": 71
+    }
+   },
+   "12040": {
+    "flat": {
+     "rent": 990,
+     "range": [
+      945,
+      1200
+     ],
+     "ads": 24
+    }
+   },
+   "13011": {
+    "flat": {
+     "rent": 950,
+     "range": [
+      840,
+      1120
+     ],
+     "ads": 30
+    }
+   },
+   "13017": {
+    "flat": {
+     "rent": 940,
+     "range": [
+      860,
+      1025
+     ],
+     "ads": 20
+    }
+   },
+   "13025": {
+    "flat": {
+     "rent": 1095,
+     "range": [
+      940,
+      1300
+     ],
+     "ads": 27
+    }
+   },
+   "13040": {
+    "flat": {
+     "rent": 919,
+     "range": [
+      825,
+      995
+     ],
+     "ads": 38
+    }
+   },
+   "21001": {
+    "flat": {
+     "rent": 1100,
+     "range": [
+      900,
+      1300
+     ],
+     "ads": 100
+    }
+   },
+   "21002": {
+    "flat": {
+     "rent": 1390,
+     "range": [
+      1150,
+      1700
+     ],
+     "ads": 117
+    }
+   },
+   "21004": {
+    "house": {
+     "rent": 3450,
+     "range": [
+      2200,
+      4800
+     ],
+     "ads": 84
+    },
+    "flat": {
+     "rent": 1450,
+     "range": [
+      1200,
+      1920
+     ],
+     "ads": 1492
+    }
+   },
+   "21005": {
+    "flat": {
+     "rent": 1350,
+     "range": [
+      1200,
+      1790
+     ],
+     "ads": 232
+    }
+   },
+   "21006": {
+    "flat": {
+     "rent": 1270,
+     "range": [
+      1100,
+      1500
+     ],
+     "ads": 101
+    }
+   },
+   "21007": {
+    "flat": {
+     "rent": 1260,
+     "range": [
+      1030,
+      1500
+     ],
+     "ads": 102
+    }
+   },
+   "21008": {
+    "flat": {
+     "rent": 1100,
+     "range": [
+      980,
+      1300
+     ],
+     "ads": 23
+    }
+   },
+   "21009": {
+    "house": {
+     "rent": 4330,
+     "range": [
+      3000,
+      4950
+     ],
+     "ads": 45
+    },
+    "flat": {
+     "rent": 1650,
+     "range": [
+      1280,
+      2300
+     ],
+     "ads": 570
+    }
+   },
+   "21010": {
+    "flat": {
+     "rent": 1150,
+     "range": [
+      1000,
+      1275
+     ],
+     "ads": 50
+    }
+   },
+   "21011": {
+    "flat": {
+     "rent": 1200,
+     "range": [
+      950,
+      1275
+     ],
+     "ads": 22
+    }
+   },
+   "21012": {
+    "flat": {
+     "rent": 1200,
+     "range": [
+      1000,
+      1400
+     ],
+     "ads": 67
+    }
+   },
+   "21013": {
+    "flat": {
+     "rent": 1300,
+     "range": [
+      980,
+      1700
+     ],
+     "ads": 163
+    }
+   },
+   "21014": {
+    "flat": {
+     "rent": 1250,
+     "range": [
+      965,
+      1350
+     ],
+     "ads": 49
+    }
+   },
+   "21015": {
+    "flat": {
+     "rent": 1300,
+     "range": [
+      1050,
+      1600
+     ],
+     "ads": 189
+    }
+   },
+   "21016": {
+    "house": {
+     "rent": 2950,
+     "range": [
+      2400,
+      4200
+     ],
+     "ads": 58
+    },
+    "flat": {
+     "rent": 1550,
+     "range": [
+      1290,
+      2200
+     ],
+     "ads": 296
+    }
+   },
+   "21017": {
+    "flat": {
+     "rent": 1350,
+     "range": [
+      1200,
+      1790
+     ],
+     "ads": 50
+    }
+   },
+   "21018": {
+    "house": {
+     "rent": 2450,
+     "range": [
+      2200,
+      2850
+     ],
+     "ads": 26
+    },
+    "flat": {
+     "rent": 1400,
+     "range": [
+      1150,
+      1600
+     ],
+     "ads": 276
+    }
+   },
+   "21019": {
+    "house": {
+     "rent": 2680,
+     "range": [
+      2400,
+      3500
+     ],
+     "ads": 47
+    },
+    "flat": {
+     "rent": 1560,
+     "range": [
+      1300,
+      1950
+     ],
+     "ads": 175
+    }
+   },
+   "23016": {
+    "flat": {
+     "rent": 1200,
+     "range": [
+      1100,
+      1400
+     ],
+     "ads": 23
+    }
+   },
+   "23025": {
+    "flat": {
+     "rent": 1100,
+     "range": [
+      970,
+      1250
+     ],
+     "ads": 23
     }
    },
    "23047": {
     "flat": {
-     "rent": 1280
+     "rent": 1280,
+     "range": [
+      1195,
+      1450
+     ],
+     "ads": 20
+    }
+   },
+   "23094": {
+    "house": {
+     "rent": 2250,
+     "range": [
+      1950,
+      2500
+     ],
+     "ads": 28
+    },
+    "flat": {
+     "rent": 1350,
+     "range": [
+      1100,
+      1475
+     ],
+     "ads": 35
+    }
+   },
+   "23099": {
+    "flat": {
+     "rent": 1450,
+     "range": [
+      1100,
+      1900
+     ],
+     "ads": 30
+    }
+   },
+   "24001": {
+    "flat": {
+     "rent": 1025,
+     "range": [
+      915,
+      1150
+     ],
+     "ads": 22
+    }
+   },
+   "24062": {
+    "house": {
+     "rent": 1650,
+     "range": [
+      1450,
+      1950
+     ],
+     "ads": 56
+    },
+    "flat": {
+     "rent": 1145,
+     "range": [
+      930,
+      1350
+     ],
+     "ads": 197
+    }
+   },
+   "24104": {
+    "house": {
+     "rent": 2300,
+     "range": [
+      2100,
+      2850
+     ],
+     "ads": 36
+    },
+    "flat": {
+     "rent": 1295,
+     "range": [
+      1045,
+      1450
+     ],
+     "ads": 25
+    }
+   },
+   "24107": {
+    "flat": {
+     "rent": 950,
+     "range": [
+      895,
+      1150
+     ],
+     "ads": 33
+    }
+   },
+   "25014": {
+    "house": {
+     "rent": 1550,
+     "range": [
+      1450,
+      1750
+     ],
+     "ads": 21
+    },
+    "flat": {
+     "rent": 1100,
+     "range": [
+      850,
+      1280
+     ],
+     "ads": 34
+    }
+   },
+   "25072": {
+    "flat": {
+     "rent": 1050,
+     "range": [
+      860,
+      1200
+     ],
+     "ads": 71
     }
    },
    "25091": {
     "house": {
-     "rent": 2100
+     "rent": 2100,
+     "range": [
+      1800,
+      2350
+     ],
+     "ads": 20
+    }
+   },
+   "25105": {
+    "flat": {
+     "rent": 950,
+     "range": [
+      880,
+      1200
+     ],
+     "ads": 20
+    }
+   },
+   "25110": {
+    "house": {
+     "rent": 2950,
+     "range": [
+      2150,
+      3700
+     ],
+     "ads": 52
+    },
+    "flat": {
+     "rent": 1350,
+     "range": [
+      1100,
+      1500
+     ],
+     "ads": 43
+    }
+   },
+   "25112": {
+    "flat": {
+     "rent": 1100,
+     "range": [
+      950,
+      1250
+     ],
+     "ads": 68
+    }
+   },
+   "25121": {
+    "flat": {
+     "rent": 1100,
+     "range": [
+      900,
+      1290
+     ],
+     "ads": 62
+    }
+   },
+   "31004": {
+    "flat": {
+     "rent": 895,
+     "range": [
+      750,
+      1000
+     ],
+     "ads": 35
+    }
+   },
+   "31005": {
+    "house": {
+     "rent": 1300,
+     "range": [
+      1100,
+      1500
+     ],
+     "ads": 36
+    },
+    "flat": {
+     "rent": 1050,
+     "range": [
+      925,
+      1200
+     ],
+     "ads": 95
+    }
+   },
+   "31043": {
+    "flat": {
+     "rent": 1400,
+     "range": [
+      1180,
+      2000
+     ],
+     "ads": 139
+    }
+   },
+   "34022": {
+    "flat": {
+     "rent": 830,
+     "range": [
+      690,
+      1000
+     ],
+     "ads": 51
+    }
+   },
+   "34040": {
+    "flat": {
+     "rent": 885,
+     "range": [
+      800,
+      1000
+     ],
+     "ads": 24
+    }
+   },
+   "35011": {
+    "flat": {
+     "rent": 800,
+     "range": [
+      700,
+      900
+     ],
+     "ads": 26
+    }
+   },
+   "35013": {
+    "flat": {
+     "rent": 860,
+     "range": [
+      775,
+      1050
+     ],
+     "ads": 100
+    }
+   },
+   "36015": {
+    "house": {
+     "rent": 1025,
+     "range": [
+      900,
+      1100
+     ],
+     "ads": 20
+    },
+    "flat": {
+     "rent": 825,
+     "range": [
+      750,
+      875
+     ],
+     "ads": 33
+    }
+   },
+   "37022": {
+    "flat": {
+     "rent": 850,
+     "range": [
+      800,
+      930
+     ],
+     "ads": 23
+    }
+   },
+   "38014": {
+    "flat": {
+     "rent": 850,
+     "range": [
+      760,
+      960
+     ],
+     "ads": 29
+    }
+   },
+   "38016": {
+    "flat": {
+     "rent": 875,
+     "range": [
+      675,
+      990
+     ],
+     "ads": 20
+    }
+   },
+   "41002": {
+    "house": {
+     "rent": 1350,
+     "range": [
+      1050,
+      1420
+     ],
+     "ads": 26
+    },
+    "flat": {
+     "rent": 950,
+     "range": [
+      890,
+      1150
+     ],
+     "ads": 62
+    }
+   },
+   "41048": {
+    "flat": {
+     "rent": 975,
+     "range": [
+      840,
+      1025
+     ],
+     "ads": 20
+    }
+   },
+   "41081": {
+    "flat": {
+     "rent": 875,
+     "range": [
+      790,
+      950
+     ],
+     "ads": 27
+    }
+   },
+   "42006": {
+    "flat": {
+     "rent": 962,
+     "range": [
+      800,
+      1059
+     ],
+     "ads": 30
+    }
+   },
+   "42025": {
+    "flat": {
+     "rent": 890,
+     "range": [
+      875,
+      950
+     ],
+     "ads": 20
+    }
+   },
+   "43005": {
+    "flat": {
+     "rent": 850,
+     "range": [
+      795,
+      945
+     ],
+     "ads": 20
+    }
+   },
+   "44021": {
+    "house": {
+     "rent": 1495,
+     "range": [
+      1245,
+      1750
+     ],
+     "ads": 82
+    },
+    "flat": {
+     "rent": 1090,
+     "range": [
+      890,
+      1250
+     ],
+     "ads": 306
+    }
+   },
+   "44083": {
+    "flat": {
+     "rent": 910,
+     "range": [
+      795,
+      1000
+     ],
+     "ads": 26
+    }
+   },
+   "45035": {
+    "flat": {
+     "rent": 850,
+     "range": [
+      800,
+      1150
+     ],
+     "ads": 20
+    }
+   },
+   "45041": {
+    "flat": {
+     "rent": 875,
+     "range": [
+      750,
+      900
+     ],
+     "ads": 22
+    }
+   },
+   "46021": {
+    "flat": {
+     "rent": 950,
+     "range": [
+      895,
+      1195
+     ],
+     "ads": 31
+    }
+   },
+   "46030": {
+    "flat": {
+     "rent": 975,
+     "range": [
+      870,
+      1090
+     ],
+     "ads": 54
+    }
+   },
+   "51004": {
+    "flat": {
+     "rent": 890,
+     "range": [
+      830,
+      950
+     ],
+     "ads": 22
+    }
+   },
+   "52011": {
+    "house": {
+     "rent": 790,
+     "range": [
+      450,
+      1000
+     ],
+     "ads": 56
+    },
+    "flat": {
+     "rent": 755,
+     "range": [
+      600,
+      850
+     ],
+     "ads": 155
+    }
+   },
+   "53053": {
+    "house": {
+     "rent": 1400,
+     "range": [
+      1100,
+      1800
+     ],
+     "ads": 33
+    },
+    "flat": {
+     "rent": 825,
+     "range": [
+      700,
+      1000
+     ],
+     "ads": 108
+    }
+   },
+   "57081": {
+    "house": {
+     "rent": 1000,
+     "range": [
+      825,
+      1250
+     ],
+     "ads": 26
+    },
+    "flat": {
+     "rent": 750,
+     "range": [
+      630,
+      850
+     ],
+     "ads": 89
+    }
+   },
+   "57096": {
+    "flat": {
+     "rent": 800,
+     "range": [
+      725,
+      900
+     ],
+     "ads": 32
+    }
+   },
+   "58001": {
+    "flat": {
+     "rent": 850,
+     "range": [
+      750,
+      950
+     ],
+     "ads": 32
+    }
+   },
+   "61031": {
+    "flat": {
+     "rent": 750,
+     "range": [
+      620,
+      875
+     ],
+     "ads": 21
+    }
+   },
+   "62063": {
+    "house": {
+     "rent": 1100,
+     "range": [
+      850,
+      1275
+     ],
+     "ads": 28
+    },
+    "flat": {
+     "rent": 840,
+     "range": [
+      675,
+      975
+     ],
+     "ads": 423
+    }
+   },
+   "62096": {
+    "flat": {
+     "rent": 800,
+     "range": [
+      700,
+      930
+     ],
+     "ads": 39
+    }
+   },
+   "63072": {
+    "flat": {
+     "rent": 800,
+     "range": [
+      620,
+      900
+     ],
+     "ads": 23
+    }
+   },
+   "63079": {
+    "flat": {
+     "rent": 750,
+     "range": [
+      650,
+      875
+     ],
+     "ads": 48
+    }
+   },
+   "71053": {
+    "flat": {
+     "rent": 825,
+     "range": [
+      775,
+      875
+     ],
+     "ads": 21
+    }
+   },
+   "71072": {
+    "flat": {
+     "rent": 995,
+     "range": [
+      880,
+      1200
+     ],
+     "ads": 82
+    }
+   },
+   "73111": {
+    "flat": {
+     "rent": 880,
+     "range": [
+      825,
+      900
+     ],
+     "ads": 21
+    }
+   },
+   "81001": {
+    "flat": {
+     "rent": 990,
+     "range": [
+      850,
+      1250
+     ],
+     "ads": 50
+    }
+   },
+   "82039": {
+    "flat": {
+     "rent": 810,
+     "range": [
+      750,
+      900
+     ],
+     "ads": 24
+    }
+   },
+   "83034": {
+    "flat": {
+     "rent": 875,
+     "range": [
+      725,
+      950
+     ],
+     "ads": 20
+    }
+   },
+   "91030": {
+    "flat": {
+     "rent": 750,
+     "range": [
+      680,
+      900
+     ],
+     "ads": 31
+    }
+   },
+   "92003": {
+    "flat": {
+     "rent": 875,
+     "range": [
+      775,
+      990
+     ],
+     "ads": 39
+    }
+   },
+   "92094": {
+    "house": {
+     "rent": 1250,
+     "range": [
+      850,
+      1400
+     ],
+     "ads": 33
+    },
+    "flat": {
+     "rent": 895,
+     "range": [
+      775,
+      1050
+     ],
+     "ads": 188
+    }
+   },
+   "92142": {
+    "flat": {
+     "rent": 925,
+     "range": [
+      750,
+      1080
+     ],
+     "ads": 31
     }
    }
   }

@@ -420,7 +420,9 @@ def main() -> None:
     age = attempt("Food spending by age", working_age_food) or keep.get("age")
     elec = attempt("Eurostat electricity", eurostat_price, "nrg_pc_204", "KWH1000-2499") or keep.get("elec")
     gas = attempt("Eurostat gas", eurostat_price, "nrg_pc_202", "GJ_LT20") or keep.get("gas")
-    listed = attempt("Asking rents", city_rents) or keep.get("listed")
+    listed, last = attempt("Asking rents", city_rents), keep.get("listed")
+    if last and (not listed or tuple(last[1]) > listed[1]):  # never go back to an older report
+        listed = last
     asked, asked_month = (listed[0], tuple(listed[1])) if listed else ({}, None)
     fx = attempt("ECB rate", euro_rate) or keep.get("fx") or (EUR_RON, "")
     print(f"Wage {wage}; food {food}; nation {nation}; prices {prices}; age {age}; electricity {elec}; gas {gas}; euro {fx}")
