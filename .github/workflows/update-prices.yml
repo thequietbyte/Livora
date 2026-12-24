@@ -24,6 +24,9 @@ jobs:
           python-version: '3.12'
       - name: Belgium, rent per municipality
         run: python3 scripts/fetch_be.py
+      - name: Belgium, asking rents from property sites
+        # After the rent step, which rewrites the list of municipalities.
+        run: python3 scripts/fetch_be_listings.py
       - name: Belgium, energy prices
         run: python3 scripts/fetch_be_costs.py
       - name: Belgium, sale prices and mortgage rate

@@ -334,13 +334,13 @@ def main() -> None:
     data["rentType"] = "official"
     data["homeTypes"] = home_types(ratios, q, year)
     data["rentNote"] = {
-        "en": f"Average asking rent of a one-bedroom apartment, {q}",
-        "nl": f"Gemiddelde vraaghuur van een appartement met één slaapkamer, {q}",
+        "en": f"Average asking rent of a one-bedroom apartment, {q}, from ads on sites such as Rentals.ca and Zumper (Statistics Canada)",
+        "nl": f"Gemiddelde vraaghuur van een appartement met één slaapkamer, {q}, uit zoekertjes op sites als Rentals.ca en Zumper (Statistics Canada)",
     }
     data["sources"] = [
         {"name": "Statistics Canada, table 46-10-0092-01: Quarterly rent statistics",
          "url": TABLE_PAGE.format(ASKING_TABLE),
-         "covers": f"Asking rent in big cities by home type: rooms, studios, apartments and houses ({q})"},
+         "covers": f"Asking rent in big cities by home type: rooms, studios, apartments and houses ({q}), compiled from ads on platforms such as Rentals.ca and Zumper"},
         {"name": "Statistics Canada, table 34-10-0133-01: CMHC average rents",
          "url": TABLE_PAGE.format(CMHC_TABLE),
          "covers": f"Average rent in smaller centres, studios and 1 to 3 bedroom apartments (October {year})"},

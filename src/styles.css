@@ -293,7 +293,7 @@ select.in { cursor: pointer; }
 .cbar { align-self: stretch; min-height: 36px; border-radius: 3px; }
 .row-name { font-weight: 700; }
 .tag { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 700; color: var(--ink-2); white-space: nowrap; }
-.tag-official .ic, .tag-yearly .ic { color: var(--good); }
+.tag-official .ic, .tag-yearly .ic, .tag-listings .ic { color: var(--good); }
 .tag-yours { color: var(--focus); }
 .tag-covered { color: var(--good); }
 .total-row { display: flex; justify-content: space-between; padding: 14px 78px 0 0; border-top: 2px solid var(--ink); font-weight: 700; font-size: 17px; }

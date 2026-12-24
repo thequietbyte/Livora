@@ -64,10 +64,13 @@ type Dict = {
   rentEstimated: string;
   rentRooms: (official: string) => string;
   rentAdjusted: (official: string) => string;
+  rentAsking: (registered: string) => string;
+  rentRegistered: (registered: string) => string;
+  rentAds: (n: string) => string;
   rentHand: string;
   rentScaled: (type: string, usual: string) => string;
   rentScaledFrom: (usual: string) => string;
-  homeType: string; homeTypeLive: string; homeTypeEstimate: string;
+  homeType: string; homeTypeLive: string; homeTypeListings: string; homeTypeEstimate: string;
   sharedAlso: (n: number, amount: string) => string;
   inCurrency: (name: string, symbol: string) => string;
   fx: {
@@ -96,7 +99,7 @@ type Dict = {
 
 const en: Dict = {
   title1: 'Can you afford your ', title2: 'own place', title3: '?',
-  intro: "Choose where you'd like to live and tell us what you earn. We fill in rent and living costs from official price data, and you can correct anything you already know.",
+  intro: "Choose where you'd like to live and tell us what you earn. We fill in rent and living costs from official figures and property sites, and you can correct anything you already know.",
   where: 'Where', income: 'Your income', country: 'Country', citiesLabel: "Cities you're considering",
   search: (n, r) => `Search ${n} places in ${r}`, selected: (n) => `${n} selected`,
   selectAll: 'Select all', clear: 'Clear', noMatch: 'No places match your search.',
@@ -117,7 +120,7 @@ const en: Dict = {
   tipShare: (a) => `Sharing with one other person would save you about ${a} a month.`,
   tipSave: (a, m) => `You need about ${a} more saved before moving${m ? `, around ${m} month${m === 1 ? '' : 's'} at your current surplus` : ''}.`,
   sampleNotice: 'Early version: the prices below are sample figures while we connect the official data sources.',
-  footer: 'Livora gives an estimate, not financial advice. Prices come from official statistics where available.',
+  footer: 'Livora gives an estimate, not financial advice. Prices come from official statistics and property sites where available.',
   support: 'Buy me a coffee',
   supportAria: 'Buy me a coffee (opens in a new tab)',
   supportFooter: 'Livora is free. If it helped you, you can buy me a coffee.',
@@ -128,9 +131,9 @@ const en: Dict = {
     tight: 'The bills are covered, but there is little room for surprises.',
     notYet: 'Your costs are too close to, or above, what comes in.',
   },
-  tags: { official: 'Official data', yearly: 'Yearly figure', estimate: 'Estimate', shared: 'Shared by locals', yours: 'Yours', covered: 'Covered' },
+  tags: { official: 'Official data', yearly: 'Yearly figure', listings: 'Property sites', estimate: 'Estimate', shared: 'Shared by locals', yours: 'Yours', covered: 'Covered' },
   tagHelp: {
-    official: 'fetched from government statistics', yearly: 'official yearly average', estimate: 'our best average', shared: 'median of what people here shared',
+    official: 'fetched from government statistics', yearly: 'official yearly average', listings: 'asking rents in current ads', estimate: 'our best average', shared: 'median of what people here shared',
     yours: 'you typed it', covered: 'paid by your employer',
   },
   rows: {
@@ -171,10 +174,13 @@ const en: Dict = {
   rentEstimated: 'Too few registered leases here, so we use the province figure',
   rentRooms: (o) => `Student rooms pull the official median down to ${o}, so we use the province figure for a flat`,
   rentAdjusted: (o) => `Current tenants pay ${o} on average; new leases cost more, so we raised it by the gap seen in the province's big cities`,
+  rentAsking: (o) => `Too few ads here for an asking rent. Registered leases have a median of ${o}, and flats advertised in this region cost more, so we raised it by that gap`,
+  rentRegistered: (o) => `Registered leases of all homes here have a median of ${o}`,
+  rentAds: (n) => `Based on ${n} ads`,
   rentHand: 'No official rent figure for this place, so this is our own estimate. Change it if you know better',
   rentScaled: (type, usual) => `Estimate: there is no figure for “${type}” here, so we scaled this place's usual rent (${usual}) by how this kind of home typically compares`,
   rentScaledFrom: (usual) => `Estimate based on this place's usual rent of ${usual}`,
-  homeType: 'Type of home', homeTypeLive: 'Rents from official data', homeTypeEstimate: 'Estimate',
+  homeType: 'Type of home', homeTypeLive: 'Rents from official data', homeTypeListings: 'Asking rents from property sites', homeTypeEstimate: 'Estimate',
   sharedAlso: (n, a) => `${n} people living here shared a median of ${a}`,
   inCurrency: (n, s) => `in ${n} (${s})`,
   fx: {
@@ -280,7 +286,7 @@ const en: Dict = {
 
 const nl: Dict = {
   title1: 'Kun je een ', title2: 'eigen plek', title3: ' betalen?',
-  intro: 'Kies waar je wilt wonen en vul in wat je verdient. Wij vullen huur en levenskosten in op basis van officiële prijsgegevens, en je kunt alles aanpassen wat je zelf al weet.',
+  intro: 'Kies waar je wilt wonen en vul in wat je verdient. Wij vullen huur en levenskosten in op basis van officiële cijfers en immosites, en je kunt alles aanpassen wat je zelf al weet.',
   where: 'Waar', income: 'Je inkomen', country: 'Land', citiesLabel: 'Gemeenten die je overweegt',
   search: (n, r) => `Zoek in ${n} plaatsen in ${r}`, selected: (n) => `${n} geselecteerd`,
   selectAll: 'Alles selecteren', clear: 'Wissen', noMatch: 'Geen plaatsen gevonden.',
@@ -301,7 +307,7 @@ const nl: Dict = {
   tipShare: (a) => `Samenwonen met één andere persoon bespaart je ongeveer ${a} per maand.`,
   tipSave: (a, m) => `Je moet nog ongeveer ${a} sparen voor je verhuist${m ? `, ongeveer ${m} maand${m === 1 ? '' : 'en'} aan je huidige overschot` : ''}.`,
   sampleNotice: 'Vroege versie: de prijzen hieronder zijn voorbeeldbedragen terwijl we de officiële gegevensbronnen koppelen.',
-  footer: 'Livora geeft een schatting, geen financieel advies. Prijzen komen waar mogelijk uit officiële statistieken.',
+  footer: 'Livora geeft een schatting, geen financieel advies. Prijzen komen waar mogelijk uit officiële statistieken en van immosites.',
   support: 'Trakteer op een koffie',
   supportAria: 'Trakteer op een koffie (opent in een nieuw tabblad)',
   supportFooter: 'Livora is gratis. Heeft het je geholpen? Trakteer me dan op een koffie.',
@@ -312,9 +318,9 @@ const nl: Dict = {
     tight: 'De rekeningen zijn betaald, maar er is weinig ruimte voor onverwachte kosten.',
     notYet: 'Je kosten liggen te dicht bij of boven wat er binnenkomt.',
   },
-  tags: { official: 'Officiële data', yearly: 'Jaarcijfer', estimate: 'Schatting', shared: 'Gedeeld door bewoners', yours: 'Van jou', covered: 'Gedekt' },
+  tags: { official: 'Officiële data', yearly: 'Jaarcijfer', listings: 'Immosites', estimate: 'Schatting', shared: 'Gedeeld door bewoners', yours: 'Van jou', covered: 'Gedekt' },
   tagHelp: {
-    official: 'uit overheidsstatistieken', yearly: 'officieel jaargemiddelde', estimate: 'ons beste gemiddelde', shared: 'mediaan van wat mensen hier deelden',
+    official: 'uit overheidsstatistieken', yearly: 'officieel jaargemiddelde', listings: 'vraagprijzen in huidige zoekertjes', estimate: 'ons beste gemiddelde', shared: 'mediaan van wat mensen hier deelden',
     yours: 'zelf ingevuld', covered: 'betaald door je werkgever',
   },
   rows: {
@@ -355,10 +361,13 @@ const nl: Dict = {
   rentEstimated: 'Te weinig geregistreerde huurcontracten, dus we gebruiken het cijfer van de provincie',
   rentRooms: (o) => `Studentenkoten trekken de officiële mediaan omlaag tot ${o}, dus we gebruiken het provinciecijfer voor een appartement`,
   rentAdjusted: (o) => `Huidige huurders betalen gemiddeld ${o}; een nieuw huurcontract kost meer, dus we tellen het verschil uit de grote steden van de provincie erbij`,
+  rentAsking: (o) => `Te weinig zoekertjes hier voor een vraagprijs. Geregistreerde huurcontracten hebben een mediaan van ${o}, en appartementen in zoekertjes in dit gewest zijn duurder, dus we tellen dat verschil erbij`,
+  rentRegistered: (o) => `Geregistreerde huurcontracten van alle woningen hier hebben een mediaan van ${o}`,
+  rentAds: (n) => `Op basis van ${n} zoekertjes`,
   rentHand: 'Geen officieel huurcijfer voor deze plaats, dus dit is onze eigen schatting. Pas het aan als je het beter weet',
   rentScaled: (type, usual) => `Schatting: er is hier geen cijfer voor “${type}”, dus we rekenden de gewone huur van deze plaats (${usual}) om volgens hoe deze soort woning doorgaans vergelijkt`,
   rentScaledFrom: (usual) => `Schatting op basis van de gewone huur van deze plaats, ${usual}`,
-  homeType: 'Soort woning', homeTypeLive: 'Huurprijzen uit officiële data', homeTypeEstimate: 'Schatting',
+  homeType: 'Soort woning', homeTypeLive: 'Huurprijzen uit officiële data', homeTypeListings: 'Vraagprijzen van immosites', homeTypeEstimate: 'Schatting',
   sharedAlso: (n, a) => `${n} mensen die hier wonen deelden een mediaan van ${a}`,
   inCurrency: (n, s) => `in ${n} (${s})`,
   fx: {

@@ -125,6 +125,10 @@
     "nl": "Condo-unit, 2 slaapkamers"
    },
    "ratio": 1.7,
+   "note": {
+    "en": "Median asking rent in ads on Lamudi and Dot Property, April 2026 (LiveDavao)",
+    "nl": "Mediane vraagprijs in zoekertjes op Lamudi en Dot Property, april 2026 (LiveDavao)"
+   },
    "ratioNote": {
     "en": "From public listing reports, this kind of home typically costs about 170% of a studio or one-bedroom condo unit in the same city",
     "nl": "Volgens openbare advertentierapporten kost deze soort woning doorgaans zo'n 170% van een condo-studio of -appartement met één slaapkamer in dezelfde stad"
@@ -141,6 +145,10 @@
     "en": "A whole house, usually 2 or 3 bedrooms, mostly outside the business districts",
     "nl": "Een volledig huis, meestal 2 of 3 slaapkamers, vooral buiten de zakenwijken"
    },
+   "note": {
+    "en": "Median asking rent in ads on Lamudi and Dot Property, April 2026 (LiveDavao)",
+    "nl": "Mediane vraagprijs in zoekertjes op Lamudi en Dot Property, april 2026 (LiveDavao)"
+   },
    "ratioNote": {
     "en": "From public listing reports, this kind of home typically costs about 150% of a studio or one-bedroom condo unit in the same city",
     "nl": "Volgens openbare advertentierapporten kost deze soort woning doorgaans zo'n 150% van een condo-studio of -appartement met één slaapkamer in dezelfde stad"
@@ -148,8 +156,8 @@
   }
  ],
  "rentNote": {
-  "en": "Typical monthly rent of a studio or one-bedroom flat. The Philippines publishes no official rents: these are our estimates from public listing reports (November 2026), moved along with PSA's rent index to November 2026",
-  "nl": "Gangbare maandhuur van een studio of appartement met één slaapkamer. De Filipijnen publiceren geen officiële huurprijzen: dit zijn onze schattingen op basis van openbare advertentierapporten (november 2026), bijgewerkt met de huurindex van PSA tot november 2026"
+  "en": "Typical monthly rent of a studio or one-bedroom flat. The Philippines publishes no official rents: these are our estimates from asking rents on property sites (2026), moved along with PSA's rent index to November 2026",
+  "nl": "Gangbare maandhuur van een studio of appartement met één slaapkamer. De Filipijnen publiceren geen officiële huurprijzen: dit zijn onze schattingen op basis van vraagprijzen op immosites (2026), bijgewerkt met de huurindex van PSA tot november 2026"
  },
  "regions": [
   {
@@ -186,37 +194,37 @@
     {
      "id": "makati",
      "name": "Makati",
-     "rent": 22000,
+     "rent": 23500,
      "range": [
-      14500,
-      35000
+      15500,
+      37500
      ]
     },
     {
      "id": "taguig",
      "name": "Taguig",
-     "rent": 24000,
+     "rent": 24500,
      "range": [
-      15500,
-      38500
+      16000,
+      39000
      ]
     },
     {
      "id": "pasig",
      "name": "Pasig",
-     "rent": 17000,
+     "rent": 15000,
      "range": [
-      11000,
-      27000
+      10000,
+      24000
      ]
     },
     {
      "id": "mandaluyong",
      "name": "Mandaluyong",
-     "rent": 17000,
+     "rent": 18500,
      "range": [
-      11000,
-      27000
+      12000,
+      29500
      ]
     },
     {
@@ -231,10 +239,10 @@
     {
      "id": "quezon-city",
      "name": "Quezon City",
-     "rent": 13000,
+     "rent": 17000,
      "range": [
-      8500,
-      21000
+      11000,
+      27000
      ]
     },
     {
@@ -258,10 +266,10 @@
     {
      "id": "paranaque",
      "name": "Parañaque",
-     "rent": 13000,
+     "rent": 11000,
      "range": [
-      8500,
-      21000
+      7000,
+      17500
      ]
     },
     {
@@ -276,10 +284,10 @@
     {
      "id": "las-pinas",
      "name": "Las Piñas",
-     "rent": 9000,
+     "rent": 10000,
      "range": [
-      6000,
-      14500
+      6500,
+      16000
      ]
     },
     {
@@ -1173,28 +1181,28 @@
     {
      "id": "cebu-city",
      "name": "Cebu City",
-     "rent": 15000,
+     "rent": 16500,
      "range": [
-      10000,
-      24000
+      10500,
+      26500
      ]
     },
     {
      "id": "mandaue",
      "name": "Mandaue",
-     "rent": 13000,
+     "rent": 10500,
      "range": [
-      8500,
-      21000
+      7000,
+      17000
      ]
     },
     {
      "id": "lapu-lapu",
      "name": "Lapu-Lapu",
-     "rent": 13000,
+     "rent": 14500,
      "range": [
-      8500,
-      21000
+      9500,
+      23000
      ]
     },
     {
@@ -1485,11 +1493,31 @@
     {
      "id": "davao-city",
      "name": "Davao City",
-     "rent": 12000,
+     "rent": 17000,
      "range": [
-      8000,
-      19000
-     ]
+      11000,
+      27000
+     ],
+     "types": {
+      "condo-2br": {
+       "rent": 28000,
+       "range": [
+        24000,
+        40000
+       ],
+       "ads": 53,
+       "source": "listings"
+      },
+      "house": {
+       "rent": 25000,
+       "range": [
+        20000,
+        30000
+       ],
+       "ads": 32,
+       "source": "listings"
+      }
+     }
     },
     {
      "id": "tagum",
@@ -1779,9 +1807,19 @@
    "covers": "Electricity rate in Metro Manila, Central Luzon and Calabarzon (December 2026)"
   },
   {
+   "name": "BalayHub: Philippine Residential Price Index, 2026 Q3",
+   "url": "https://balayhub.com/reports/price-index",
+   "covers": "Median asking rent per m² in 11 big cities, for a condo unit of 25 m²"
+  },
+  {
+   "name": "LiveDavao: Davao Living Cost Index, April 2026 (CC BY 4.0)",
+   "url": "https://livedavao.com/davao-cost-index/",
+   "covers": "Asking rents of two-bedroom condos and houses in Davao City, from ads on Lamudi and Dot Property"
+  },
+  {
    "name": "Listing reports by BalayHub, RentScout, RentCircle and Listd (2026)",
    "url": "https://balayhub.com/blog/cost-of-living-philippines-monthly-budget-2026",
-   "covers": "Starting point for our rent estimates per city (not official)"
+   "covers": "Starting point for our rent estimates in the other cities (not official)"
   }
  ],
  "meralco": {
